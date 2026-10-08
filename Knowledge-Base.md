@@ -197,7 +197,7 @@ Files ranked by composite score for the current query context. The ranking combi
 | 9 | `clip_bridge.py` | 0.1200 | 0.0000 | 0.0000 | 0.00 | 1.20 |
 | 10 | `check_syscall_sanitize.py` | 0.1125 | 0.0000 | 0.0000 | 0.00 | 1.12 |
 
-**Query anchors:** progs/paint/paint.c, progs/file/file.c, progs/nuklear/nuklear_minios.c, progs/pokemon/platform_minios.c
+**Query anchors:** progs/file/file.c, progs/nuklear/nuklear_minios.c, progs/pokemon/platform_minios.c, progs/paint/paint.c
 
 ---
 
@@ -696,17 +696,17 @@ Files sorted by how many other files would be affected if they changed. High-imp
 | `string.c` | 50 | 0 | 76 |
 | `m_fixed.h` | 9 | 50 | 59 |
 | `d_think.h` | 3 | 50 | 57 |
+| `info.h` | 4 | 50 | 56 |
 | `v_patch.h` | 2 | 50 | 54 |
-| `minios_abi.h` | 29 | 25 | 54 |
 | `i_video.h` | 18 | 35 | 53 |
 | `p_mobj.h` | 4 | 49 | 53 |
+| `sha1.h` | 5 | 48 | 53 |
+| `minios_abi.h` | 29 | 23 | 52 |
+| `d_event.h` | 13 | 38 | 51 |
 | `d_items.h` | 2 | 49 | 51 |
-| `d_mode.h` | 6 | 45 | 51 |
 | `doomdef.h` | 41 | 10 | 51 |
-| `i_timer.h` | 9 | 42 | 51 |
-| `info.h` | 4 | 47 | 51 |
 | `net_defs.h` | 9 | 42 | 51 |
-| `d_event.h` | 13 | 37 | 50 |
+| `d_mode.h` | 6 | 44 | 50 |
 | `d_ticcmd.h` | 6 | 44 | 50 |
 
 ---

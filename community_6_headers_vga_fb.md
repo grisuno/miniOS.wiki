@@ -71,6 +71,7 @@ This community groups 18 file(s) rooted at `headers` with dominant language h (c
 
 - [EXTRACTED] depends_on community 0 <-> 6 (strength 0.9): Extracted import edge crosses communities: headers/vga_fb.h imports headers/wm_notify.h.
 - [INFERRED] shares_context community 1 <-> 6 (strength 0.5): Inferred shared context (language h and layer utility) with no import path between community 1 (progs/doomgeneric: d_englsh) and community 6 (headers: vga_fb).
+- [INFERRED] shares_context community 2 <-> 6 (strength 0.5): Inferred shared context (layer utility) with no import path between community 2 (progs/src) and community 6 (headers: vga_fb).
 
 ## Risks
 

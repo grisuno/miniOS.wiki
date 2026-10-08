@@ -177,6 +177,8 @@ This community groups 64 file(s) rooted at `progs/src` with dominant language c 
 - [EXTRACTED] depends_on community 5 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports kernel/string.c.
 - [EXTRACTED] depends_on community 3 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomdef.h imports kernel/string.c.
 - [EXTRACTED] depends_on community 4 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomgeneric_xlib.c imports kernel/string.c.
+- [INFERRED] shares_context community 2 <-> 6 (strength 0.5): Inferred shared context (layer utility) with no import path between community 2 (progs/src) and community 6 (headers: vga_fb).
+- [INFERRED] shares_context community 2 <-> 9 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 2 (progs/src) and community 9 (orphans).
 
 ## Risks
 

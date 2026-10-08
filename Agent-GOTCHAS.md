@@ -22,13 +22,13 @@ Editing these files can break the listed number of dependents. Run their tests a
 - [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c) -- 50 direct, 76 total dependents
 - [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/m_fixed.h) -- 9 direct, 59 total dependents
 - [`progs/doomgeneric/d_think.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_think.h) -- 3 direct, 57 total dependents
+- [`progs/doomgeneric/info.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/info.h) -- 4 direct, 56 total dependents
 - [`progs/doomgeneric/v_patch.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/v_patch.h) -- 2 direct, 54 total dependents
-- [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h) -- 29 direct, 54 total dependents
 - [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h) -- 18 direct, 53 total dependents
 - [`progs/doomgeneric/p_mobj.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_mobj.h) -- 4 direct, 53 total dependents
-- [`progs/doomgeneric/d_items.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_items.h) -- 2 direct, 51 total dependents
-- [`progs/doomgeneric/d_mode.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_mode.h) -- 6 direct, 51 total dependents
-- [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomdef.h) -- 41 direct, 51 total dependents
+- [`progs/doomgeneric/sha1.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h) -- 5 direct, 53 total dependents
+- [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h) -- 29 direct, 52 total dependents
+- [`progs/doomgeneric/d_event.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_event.h) -- 13 direct, 51 total dependents
 
 ## Hotspots (complexity + centrality)
 

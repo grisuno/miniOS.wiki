@@ -34,7 +34,7 @@ Open work clusters around documentation (89% file coverage), 0 security findings
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target readmenator_miniOS_4a8krenx
+readmenator query "<question>" --target push_miniOS_20261007_212737
 ```
 
 ## Concept Wiki
