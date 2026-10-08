@@ -1,49 +1,81 @@
-# MiniOS - minimal 64-bit kernel for x86_64
+# Second Brain
 
-Commands: help clear ls cat echo edit rm mkdir cd pwd ps load run poweroff
+*Last synthesized: 2026-10-07 | 550 files | 10 concept pages | offline, zero tokens*
 
-The ramdisk directory structure (use `ls <dir>` to list each kind):
+> Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
+> Start here, then open one community page. Prefer grep over full reads.
 
-- `objects/` — ET_REL toolchain (`minigcc.o`, `ld.o`, `cvm.o`)
-- `bin/` — Linux ELFs + command-path utilities (`cp`, `freedom`)
-- `cvm/` — CVM modules (`fib.cvm`, `w1.cvm`, `minigcc.cvm`)
-- `src/` — C sources for ramdisk programs
-- `asm/` — miniGCC assembly (`*.s`)
-- `docs/` — HTML and documentation fixtures
+## Vault Overview
 
-Redirection: `<cmd> > <file>` stores output in a ramdisk file.
+The codebase centres on `string.c`, `doomtype.h`, `doomdef.h`. Architecturally it is 5 layers, dominant utility (428 files) across 10 import-based communities. Recorded risk surface: 0 security findings and 1 dependency cycles.
 
-Any ELF stored as `bin/<cmd>` runs as a plain Linux command without `run` or
-`load`:
+Surprising tissue lives between headers: kernel, progs/doomgeneric: d_englsh, progs/src: 14 extracted cross-community imports and 6 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
-  cp src/fib.c x.txt            cp is bin/cp, invoked directly
-  cat x.txt                     copies src/fib.c into x.txt
+Open work clusters around documentation (89% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
-`bin/cp` is compiled from `src/cp.c` through the miniGCC-to-ld chain; the
-source ships alongside the binary.
+## Stats
 
-Writing a program inside the OS:
+| Metric | Value |
+|--------|-------|
+| Files | 550 |
+| Symbols | 11648 |
+| Resolved imports | 1333 |
+| Languages | S, c, h, lua, py, s, sh |
+| Communities | 10 |
+| Doc coverage | 89% (487/550 files) |
+| Security findings | 0 |
+| Estimated read cost | ~206852 tokens (chars/4, offline so $0) |
 
-  edit src/p.c                       write the source
-  run objects/minigcc.o src/p.c > asm/p.s   compile to x86-64 AT&T assembly
-  run objects/ld.o -f elf -o bin/p.elf asm/p.s   assemble and link a Linux ELF
-  run bin/p.elf                      execute it
+## Reading Order
 
-Use `-f cvm` to build a CVM module:
+1. Skim Stats and God Nodes below for blast radius.
+2. Open the largest community page first, then follow Connections.
+3. Use `queries.md` for the next question; log the answer there.
 
-  run objects/ld.o -f cvm -o cvm/p.cvm asm/p.s
-  run cvm/p.cvm
+```
+grep -rn '<keyword>' index.md community_*.md
+readmenator query "<question>" --target readmenator_miniOS_4a8krenx
+```
 
-`bin/minigcc.elf` is the self-hosted compiler (minigcc gen3, linked by ld).
+## Concept Wiki
 
-Editor:
+- [headers: kernel (136 files, cohesion 0.88)](community_0_headers_kernel)
+- [progs/doomgeneric: d_englsh (98 files, cohesion 0.66)](community_1_progs_doomgeneric_d_englsh)
+- [progs/src (64 files, cohesion 0.69)](community_2_progs_src)
+- [progs/doomgeneric: p_spec (64 files, cohesion 0.54)](community_3_progs_doomgeneric_p_spec)
+- [tools: minios_hyper (27 files, cohesion 0.81)](community_4_tools_minios_hyper)
+- [progs/doomgeneric: net_defs (19 files, cohesion 0.40)](community_5_progs_doomgeneric_net_defs)
+- [headers: vga_fb (18 files, cohesion 0.70)](community_6_headers_vga_fb)
+- [headers: tls_crypto (15 files, cohesion 0.63)](community_7_headers_tls_crypto)
+- [tools: doom_pwad (2 files, cohesion 1.00)](community_8_tools_doom_pwad)
+- [orphans (107 files, cohesion 0.00)](community_9_orphans)
 
-  h help          l list           p N print line N
-  a append        i N insert       e N replace line N
-  d N delete      w save           x save and quit
-  q quit (refuses to discard changes)     q! quit discarding changes
+## God Nodes
 
-CVM modules (.cvm files):
+| File | Score |
+|------|-------|
+| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c) | 153.3 |
+| [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomtype.h) | 101.4 |
+| [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomdef.h) | 90.9 |
+| [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomstat.h) | 84.8 |
+| [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/z_zone.h) | 81.3 |
 
-  run cvm/fib.cvm    Runs the module on the C virtual machine.
-  run cvm/w1.cvm     Prints a string through the CVM write native.
+## Strongest Connections
+
+- 0 -> 2: depends_on (strength 0.9, EXTRACTED)
+- 7 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 7 -> 2: depends_on (strength 0.9, EXTRACTED)
+- 7 -> 4: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 6: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 4: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 2: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 5: depends_on (strength 0.9, EXTRACTED)
+- 5 -> 2: depends_on (strength 0.9, EXTRACTED)
+
+## Navigation Tips
+
+- Obsidian Graph View works: every community page links back here.
+- `connections.json` is machine-readable for GraphRAG pipelines.
+- `REPORT.md` states what was extracted vs inferred and current limits.
+- Regenerate offline: `readmenator . --rebuild` (no network, no tokens).
