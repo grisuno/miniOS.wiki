@@ -54,11 +54,11 @@ readmenator query "<question>" --target miniOS
 
 | File | Score |
 |------|-------|
-| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c) | 171.3 |
-| [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/doomgeneric/doomtype.h) | 101.4 |
-| [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/doomgeneric/doomdef.h) | 90.9 |
-| [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/doomgeneric/doomstat.h) | 84.8 |
-| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c) | 83.7 |
+| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c) | 171.3 |
+| [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomtype.h) | 101.4 |
+| [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h) | 90.9 |
+| [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h) | 84.8 |
+| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/syscalls.c) | 83.7 |
 
 ## Strongest Connections
 

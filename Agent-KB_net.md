@@ -173,7 +173,7 @@ int net_accept(int fd, uns...`
   - `LNX_FIONCLEX` (macro, line 1665) `#define LNX_FIONCLEX`
   - `LNX_FIOCLEX` (macro, line 1666) `#define LNX_FIOCLEX`
   - `LNX_ENOTTY` (macro, line 1667) `#define LNX_ENOTTY`
-- Depends on: [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/drivers/virtio_net.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/net.h), [`headers/net/rtl8139.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/net/rtl8139.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sched.h), [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls.h)
+- Depends on: [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/drivers/virtio_net.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/net.h), [`headers/net/rtl8139.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/net/rtl8139.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/sched.h), [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls.h)
 
 ## net/rtl8139.c
 - Doc: outl_port: Byte/word port I/O comes from kernel.h (outb/inb/outw/inw, same asm). * Only the...
@@ -210,7 +210,7 @@ int net_accept(int fd, uns...`
   - `RTL_REG_CONFIG1` (macro, line 53) `#define RTL_REG_CONFIG1`
   - `RTL_MIN_FRAME` (macro, line 99) `#define RTL_MIN_FRAME`
   - `RTL_TX_YIELD_EVERY` (macro, line 166) `#define RTL_TX_YIELD_EVERY`
-- Depends on: [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/drivers/pci.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/net.h), [`headers/net/rtl8139.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/net/rtl8139.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sched.h)
+- Depends on: [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/drivers/pci.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/net.h), [`headers/net/rtl8139.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/net/rtl8139.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/sched.h)
 
 ## net/tls.c
 - Doc: TLS 1.2 client sessions for MiniOS.
@@ -251,7 +251,7 @@ int net_accept(int fd, uns...`
   - `tls_now_days` (function, line 826) `long tls_now_days(void)`
   - `number` (function, line 64) `* The nonce_explicit is the sequence number (RFC 5288 allows it and * OpenSSL uses it);`
   - `PORT_IO_DEFINED` (macro, line 809) `#define PORT_IO_DEFINED`
-- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls_port.h), [`headers/tls_roots.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls_roots.h)
+- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls_port.h), [`headers/tls_roots.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls_roots.h)
 
 ## net/tls_crypto.c
 - Doc: the crypto behind the kernel TLS 1.2 client.
@@ -374,7 +374,7 @@ int net_accept(int fd, uns...`
   - `p256_scalar_valid` (function, line 1539) `int p256_scalar_valid(const unsigned char scalar[32])`
   - `word` (function, line 326) `* of the low word (hi holds bits 64..127, lo bits 0..63). Masked in, * so the shift never branches on key bits. */...`
   - `TLS_BN_WORDS` (macro, line 535) `#define TLS_BN_WORDS`
-- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls_port.h)
+- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls_port.h)
 
 ## net/tls_x509.c
 - Doc: minimal X.509 DER parsing and chain verification.
@@ -416,4 +416,4 @@ int net_accept(int fd, uns...`
   - `tls_x509_verify_chain` (function, line 521) `int tls_x509_verify_chain(const unsigned char *chain, unsigned chain_len,
                        ...`
   - `TLS_SAN_MAX` (macro, line 170) `#define TLS_SAN_MAX`
-- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tls_port.h)
+- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tls_port.h)

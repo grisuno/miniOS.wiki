@@ -16,7 +16,7 @@
   - `console_stdin_clear` (function, line 38) `void console_stdin_clear(void);`
   - `console_stdin_active` (function, line 39) `int console_stdin_active(void);`
   - `CONSOLE_IN_H` (macro, line 2) `#define CONSOLE_IN_H`
-- Imported by: [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/shell.h), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/console_in.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/shell.c)
+- Imported by: [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/shell.h), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/console_in.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/shell.c)
 
 ## headers/kernel/vga_cursor.h
 - Doc: Docstring: vga_cursor.h -- boundary of the pointer sprite layer
@@ -32,4 +32,4 @@
   - `VGA_CURSOR_H` (macro, line 2) `#define VGA_CURSOR_H`
   - `CURSOR_W` (macro, line 12) `#define CURSOR_W`
   - `CURSOR_H` (macro, line 13) `#define CURSOR_H`
-- Imported by: [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_fb.c)
+- Imported by: [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c)

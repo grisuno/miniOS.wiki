@@ -35,7 +35,7 @@
   - `PT_USER_RO` (macro, line 45) `#define PT_USER_RO`
   - `PT_USER_RW_ENTRY` (macro, line 46) `#define PT_USER_RW_ENTRY`
   - `PT_PTE_RW` (macro, line 47) `#define PT_PTE_RW`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/arch/x86/boot/bootdefs.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vga_fb.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/arch/x86/boot/bootdefs.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/vga_fb.h)
 
 ## kernel/mm/paging.c
 - Doc: Page table management for the user window and per-process KPTI.
@@ -81,7 +81,7 @@ int mm_anon_fault(unsign...`
   - `KMM_MAX_IDENTITY` (macro, line 203) `#define KMM_MAX_IDENTITY`
   - `KMM_DEVICE_FLAGS` (macro, line 210) `#define KMM_DEVICE_FLAGS`
   - `PT_OWNED_BYTES` (macro, line 370) `#define PT_OWNED_BYTES`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/arch/x86/msr.h), [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/ldso.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/pcache.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vga_fb.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/arch/x86/msr.h), [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/ldso.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/pcache.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/vga_fb.h)
 
 ## kernel/mm/swap.c
 - Doc: Swap-out/swap-in for the user window (LZ4-compressed disk swap).
@@ -99,4 +99,4 @@ int mm_anon_fault(unsign...`
   - `SWAP_HDR_SECTORS` (macro, line 20) `#define SWAP_HDR_SECTORS`
   - `SWAP_MAX_SECTORS` (macro, line 21) `#define SWAP_MAX_SECTORS`
   - `SWAP_MAGIC` (macro, line 22) `#define SWAP_MAGIC`
-- Depends on: [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/ide.h), [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/lz4_kernel.h)
+- Depends on: [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/ide.h), [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/lz4_kernel.h)

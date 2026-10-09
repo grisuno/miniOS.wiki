@@ -58,7 +58,7 @@ Previous: [KB_src_p2.md](Agent-KB_src_p2)
   - `test_bin_json` (function, line 239) `def test_bin_json()`
   - `test_bin_freedom` (function, line 253) `def test_bin_freedom()`
   - `main` (function, line 261) `def main()`
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/lua/minios.c)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/lua/minios.c)
 
 ## progs/src/test_all.sh
 - Doc: comprehensive non-interactive test suite for MiniOS.
@@ -80,7 +80,7 @@ Previous: [KB_src_p2.md](Agent-KB_src_p2)
   - `BUFSZ` (macro, line 24) `#define BUFSZ`
   - `EXPECTED_N` (macro, line 26) `#define EXPECTED_N`
   - `EXPECTED_SUM` (macro, line 27) `#define EXPECTED_SUM`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/src/mthreads.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/src/mthreads.h)
 
 ## progs/src/w1.c
 - Layer: utility

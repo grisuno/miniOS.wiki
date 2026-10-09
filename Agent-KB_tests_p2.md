@@ -21,7 +21,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_prefix_sequences` (function, line 263) `static void test_prefix_sequences(void)`
   - `test_fail_closed` (function, line 280) `static void test_fail_closed(void)`
   - `main` (function, line 293) `int main(void)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/freedomui/ps2_keymap.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/freedomui/ps2_keymap.h)
 
 ## tests/test_randmix.c
 - Doc: host test for the getrandom mixer in randmix.h
@@ -31,7 +31,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `popcount64` (function, line 18) `static int popcount64(unsigned long x)`
   - `main` (function, line 24) `int main(void)`
   - `CHECK` (macro, line 16) `#define CHECK(c, m)`
-- Depends on: [`headers/randmix.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/randmix.h)
+- Depends on: [`headers/randmix.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/randmix.h)
 
 ## tests/test_rcu.c
 - Doc: Docstring: Host test for kernel/rcu.c (make test-rcu).
@@ -42,7 +42,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_cb` (function, line 23) `static void test_cb(void *arg)`
   - `main` (function, line 37) `int main(void)`
   - `CHECK` (macro, line 30) `#define CHECK(cond, msg)`
-- Depends on: [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/rcu.h)
+- Depends on: [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/rcu.h)
 
 ## tests/test_rtc.c
 - Doc: host test for the pure date math in drivers/rtc.c
@@ -51,7 +51,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
 - Symbols:
   - `main` (function, line 18) `int main(void)`
   - `CHECK` (macro, line 16) `#define CHECK(c, m)`
-- Depends on: [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/rtc.h)
+- Depends on: [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/rtc.h)
 
 ## tests/test_sanitize.c
 - Doc: Docstring: Host test for sanitize.h (make test-sanitize).
@@ -67,7 +67,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `main` (function, line 67) `int main(void)`
   - `EFAULT` (macro, line 13) `#define EFAULT`
   - `CHECK` (macro, line 41) `#define CHECK(cond, msg)`
-- Depends on: [`headers/sanitize.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sanitize.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c)
+- Depends on: [`headers/sanitize.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/sanitize.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
 
 ## tests/test_seccomp_bpf.c
 - Doc: Docstring: Host test for kernel/seccomp_bpf.c (make test-seccomp-bpf).
@@ -91,7 +91,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `NR_MPROTECT` (macro, line 28) `#define NR_MPROTECT`
   - `PROT_EXEC` (macro, line 29) `#define PROT_EXEC`
   - `ARGS2_OFF` (macro, line 30) `#define ARGS2_OFF`
-- Depends on: [`headers/seccomp_bpf.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/seccomp_bpf.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c)
+- Depends on: [`headers/seccomp_bpf.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/seccomp_bpf.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
 
 ## tests/test_sync.c
 - Doc: Host-side unit test for the blocking sync primitives (kernel/sync.c).
@@ -104,7 +104,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `fresh_all` (function, line 52) `static void fresh_all(void)`
   - `main` (function, line 63) `int main(void)`
   - `CHECK` (macro, line 37) `#define CHECK(cond, msg)`
-- Depends on: [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sync.h)
+- Depends on: [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/sync.h)
 
 ## tests/test_theme.c
 - Doc: Docstring: host test for the shared Nuklear theme contract.
@@ -119,7 +119,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `main` (function, line 107) `int main(void)`
   - `CHECK` (macro, line 16) `#define CHECK(cond, msg)`
   - `X` (macro, line 29) `#define X(k, i)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/nuklear/nuklear_theme.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/nuklear/nuklear_theme.h)
 
 ## tests/test_tick.c
 - Doc: Docstring: Host test for kernel/tick.c (make test-tick).
@@ -132,7 +132,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `dummy` (function, line 47) `static void dummy(void *ctx)`
   - `main` (function, line 52) `int main(void)`
   - `CHECK` (macro, line 17) `#define CHECK(cond, msg)`
-- Depends on: [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/tick.h)
+- Depends on: [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/tick.h)
 
 ## tests/test_usbblk.c
 - Doc: Docstring: Host test for the USB mass-storage driver (make test-usbblk).
@@ -143,7 +143,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `device_find` (function, line 26) `device_t *device_find(const char *name)`
   - `main` (function, line 43) `int main(void)`
   - `CHECK` (macro, line 36) `#define CHECK(cond, msg)`
-- Depends on: [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/usbblk.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/xhci.c), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/driver.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/drivers/usbblk.h)
+- Depends on: [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/usbblk.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/xhci.c), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/driver.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/drivers/usbblk.h)
 
 ## tests/test_usbhid.c
 - Doc: Docstring: Host test for the USB HID driver (make test-usbhid).
@@ -156,7 +156,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
                      ...`
   - `main` (function, line 59) `int main(void)`
   - `CHECK` (macro, line 41) `#define CHECK(cond, msg)`
-- Depends on: [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/usbhid.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/xhci.c), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/drivers/usbhid.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c)
+- Depends on: [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/usbhid.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/xhci.c), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/drivers/usbhid.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
 
 ## tests/test_vedit_build.c
 - Doc: Docstring: Host test for the vedit IDE build contract (make test-vedit).
@@ -180,7 +180,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `t_parse_key` (function, line 312) `static int t_parse_key(const char *s)`
   - `main` (function, line 345) `int main(void)`
   - `CHECK` (macro, line 33) `#define CHECK(cond, msg)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
 
 ## tests/test_vma.c
 - Doc: Host-side unit test for the VMA red-black tree (vma.c).
@@ -197,7 +197,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `test_node_recycling` (function, line 201) `static void test_node_recycling(void)`
   - `main` (function, line 231) `int main(void)`
   - `CHECK` (macro, line 20) `#define CHECK(cond, msg)`
-- Depends on: [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vma.h)
+- Depends on: [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/vma.h)
 
 ## tests/test_vma_bench.c
 - Doc: RB-tree vs sorted-list benchmark (boyscout gap #9).
@@ -210,7 +210,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
   - `bench` (function, line 34) `static void bench(int n)`
   - `main` (function, line 54) `int main(void)`
   - `LIST_MAX` (macro, line 20) `#define LIST_MAX`
-- Depends on: [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vma.h), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/time.c)
+- Depends on: [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/vma.h), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/time.c)
 
 ## tests/test_wl.c
 - Doc: Host test for progs/wl/wl_mini.h (make test-wl).
@@ -219,7 +219,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
 - Symbols:
   - `main` (function, line 27) `int main(void)`
   - `CHECK` (macro, line 20) `#define CHECK(cond, msg)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/nk_palette.h), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/wl/wl_mbox.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/wl/wl_mini.h), [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/wl/wl_pixbuf.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/nk_palette.h), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/wl/wl_mbox.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/wl/wl_mini.h), [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/wl/wl_pixbuf.h)
 
 ## tests/test_wm.c
 - Doc: Docstring: Host test for wm_geom.h and wm_events.h (make test-wm).
@@ -228,7 +228,7 @@ Previous: [KB_tests.md](Agent-KB_tests)
 - Symbols:
   - `main` (function, line 29) `int main(void)`
   - `CHECK` (macro, line 22) `#define CHECK(cond, msg)`
-- Depends on: [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_events.h), [`headers/wm_focus.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_focus.h), [`headers/wm_geom.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_geom.h), [`headers/wm_gfxview.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_gfxview.h), [`headers/wm_layout.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_layout.h), [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_render.h), [`headers/wm_tiling.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_tiling.h), [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_window.h)
+- Depends on: [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_events.h), [`headers/wm_focus.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_focus.h), [`headers/wm_geom.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_geom.h), [`headers/wm_gfxview.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_gfxview.h), [`headers/wm_layout.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_layout.h), [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_render.h), [`headers/wm_tiling.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_tiling.h), [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_window.h)
 
 ## tests/test_xhci.c
 - Doc: Docstring: Host test for the xHCI controller driver (make test-xhci).
@@ -237,5 +237,5 @@ Previous: [KB_tests.md](Agent-KB_tests)
 - Symbols:
   - `main` (function, line 30) `int main(void)`
   - `CHECK` (macro, line 23) `#define CHECK(cond, msg)`
-- Depends on: [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/xhci.c), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/drivers/xhci.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c)
+- Depends on: [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/xhci.c), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/drivers/xhci.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
 

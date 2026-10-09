@@ -14,7 +14,7 @@
   - `ap_gdt32_end` (function, line 91)
   - `ap_gdt64_ptr` (function, line 93)
   - `ap_stub_end` (function, line 98)
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/arch/x86/boot/bootdefs.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/arch/x86/boot/bootdefs.h)
 
 ## arch/x86/ctx_sw.S
 - Doc: sched_park_capture: captured the rest.
@@ -68,4 +68,4 @@
   - `kstack_base` (function, line 52)
   - `sc_top_save_addr` (function, line 55)
   - `syscall_entry` (function, line 65)
-- Depends on: [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/syscall_asm.h)
+- Depends on: [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/syscall_asm.h)
