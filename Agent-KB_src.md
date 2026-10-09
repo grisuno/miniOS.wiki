@@ -1,5 +1,5 @@
-# Subsystem: src (page 1 of 2)
-Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
+# Subsystem: src (page 1 of 3)
+Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md](Agent-KB_src_p3)
 
 ## progs/src/aes.c
 - Doc: command path AES-256-CTR encryption tools: aes and unaes.
@@ -99,7 +99,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
   - `audio_stream_close` (function, line 68) `void audio_stream_close(int id)`
   - `audio_stream_submit` (function, line 72) `int audio_stream_submit(int id, const void *buf, unsigned len)`
   - `audio_stream_volume` (function, line 76) `void audio_stream_volume(int id, unsigned char vol)`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/minios_abi.h)
 
 ## progs/src/burn.c
 - Doc: burn -- SMP mixed-workload probe: brk plus mmap plus CPU burn with
@@ -142,11 +142,11 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
 - Language: c
 - Symbols:
   - `path` (function, line 7) `* execs a ghost path (must fail -2, exits 42). The parent checks
- * both statuses and prints "exe...`
-  - `ex_write` (function, line 18) `static void ex_write(const char *s, unsigned long len)`
-  - `ex_exit` (function, line 22) `static void ex_exit(long code)`
-  - `ex_fail` (function, line 27) `static void ex_fail(int step)`
-  - `lmain` (function, line 35) `int lmain(void)`
+ * both wait4 results with Linux...`
+  - `ex_write` (function, line 20) `static void ex_write(const char *s, unsigned long len)`
+  - `ex_exit` (function, line 24) `static void ex_exit(long code)`
+  - `ex_fail` (function, line 29) `static void ex_fail(int step)`
+  - `lmain` (function, line 37) `int lmain(void)`
   - `program` (function, line 5) `* * Proves the UNIX process composition the kernel lacked: a child * produced by fork replaces its image with execve...`
 
 ## progs/src/execthr.c
@@ -199,7 +199,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
   - `main` (function, line 148) `int main(void)`
   - `gettid` (function, line 21) `* * The same run smokes gettid (Phase 0.4: the two workers must observe * distinct tids, never the constant 1) and...`
   - `FP_ITERS` (macro, line 38) `#define FP_ITERS`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/mthreads.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/src/mthreads.h)
 
 ## progs/src/freedom.c
 - Doc: freedom - a headless text browser for MiniOS.
@@ -267,7 +267,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
   - `FREEDOM_DOM_BUF` (macro, line 80) `#define FREEDOM_DOM_BUF`
   - `FREEDOM_ATTR_MAX` (macro, line 81) `#define FREEDOM_ATTR_MAX`
   - `FREEDOM_LINE_MAX` (macro, line 82) `#define FREEDOM_LINE_MAX`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/string.c)
 
 ## progs/src/freedom_wl.c
 - Doc: freedom_wl - Wayland to MiniOS intermediate layer for FreeDom.
@@ -336,8 +336,8 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
   - `WL_FONT_H` (macro, line 63) `#define WL_FONT_H`
   - `WL_TAG_MAX` (macro, line 64) `#define WL_TAG_MAX`
   - `WL_ENT_MAX` (macro, line 65) `#define WL_ENT_MAX`
-- Depends on: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/nk_palette.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/wl/wl_mini.h)
-- Imported by: [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_freedom_wl.c)
+- Depends on: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/vga_fb.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/nk_palette.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/wl/wl_mini.h)
+- Imported by: [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_freedom_wl.c)
 
 ## progs/src/ftest.c
 - Doc: Exercises the kernel libc surface used by loaded .o programs:
@@ -446,54 +446,6 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
 - Language: c
 - Symbols:
   - `main` (function, line 1) `int main(void)`
-
-## progs/src/lxabi.c
-- Doc: Linux process, thread and descriptor ABI probe (FreeDom
-- Layer: utility
-- Language: c
-- Symbols:
-  - `thread_result` (struct, line 152)
-  - `tls_seen` (type_alias, line 151) `typedef struct thread_result { long tls_seen;`
-  - `report` (function, line 55) `static void report(const char *name, int ok, const char *detail)`
-  - `now_ms` (function, line 65) `static long now_ms(void)`
-  - `busy_wait_ms` (function, line 71) `static void busy_wait_ms(long ms)`
-  - `fork_probe` (function, line 85) `static void fork_probe(uint64_t *out)`
-  - `regs_match` (function, line 122) `static int regs_match(const uint64_t *r)`
-  - `check_fork_registers` (function, line 128) `static void check_fork_registers(void)`
-  - `worker` (function, line 158) `static void *worker(void *arg)`
-  - `check_threads` (function, line 172) `static void check_threads(void)`
-  - `detached_worker` (function, line 202) `static void *detached_worker(void *arg)`
-  - `check_detached_reaped` (function, line 208) `static void check_detached_reaped(void)`
-  - `signaller` (function, line 232) `static void *signaller(void *arg)`
-  - `check_condvar` (function, line 242) `static void check_condvar(void)`
-  - `check_pipe2_flags` (function, line 264) `static void check_pipe2_flags(void)`
-  - `check_pipe_blocking` (function, line 291) `static void check_pipe_blocking(void)`
-  - `check_pipe_epipe` (function, line 313) `static void check_pipe_epipe(void)`
-  - `check_writev_pipe` (function, line 324) `static void check_writev_pipe(void)`
-  - `check_poll` (function, line 336) `static void check_poll(void)`
-  - `check_eventfd` (function, line 360) `static void check_eventfd(void)`
-  - `check_close_range` (function, line 385) `static void check_close_range(void)`
-  - `check_time` (function, line 397) `static void check_time(void)`
-  - `check_mkdir` (function, line 406) `static void check_mkdir(void)`
-  - `main` (function, line 417) `int main(void)`
-  - `_GNU_SOURCE` (macro, line 17) `#define _GNU_SOURCE`
-  - `LXABI_CHILD_DELAY_MS` (macro, line 36) `#define LXABI_CHILD_DELAY_MS`
-  - `LXABI_THREADS` (macro, line 37) `#define LXABI_THREADS`
-  - `LXABI_THREAD_ITERS` (macro, line 38) `#define LXABI_THREAD_ITERS`
-  - `LXABI_DETACHED` (macro, line 39) `#define LXABI_DETACHED`
-  - `LXABI_WAIT_SPINS` (macro, line 40) `#define LXABI_WAIT_SPINS`
-  - `LXABI_TIMEDWAIT_MS` (macro, line 41) `#define LXABI_TIMEDWAIT_MS`
-  - `LXABI_EPOCH_2023` (macro, line 42) `#define LXABI_EPOCH_2023`
-  - `LXABI_CLOCK_SKEW_S` (macro, line 43) `#define LXABI_CLOCK_SKEW_S`
-  - `LXABI_REG_PROBE_WORDS` (macro, line 44) `#define LXABI_REG_PROBE_WORDS`
-  - `LXABI_CLONE_NR` (macro, line 45) `#define LXABI_CLONE_NR`
-  - `LXABI_SIGCHLD` (macro, line 46) `#define LXABI_SIGCHLD`
-  - `LXABI_A6_MAGIC` (macro, line 47) `#define LXABI_A6_MAGIC`
-  - `LXABI_CHILD_BAD` (macro, line 48) `#define LXABI_CHILD_BAD`
-  - `LXABI_MKDIR_PATH` (macro, line 49) `#define LXABI_MKDIR_PATH`
-  - `LXABI_MKDIR_FILE` (macro, line 50) `#define LXABI_MKDIR_FILE`
-  - `LXABI_CLOSE_RANGE_NR` (macro, line 51) `#define LXABI_CLOSE_RANGE_NR`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
 
 
 Next: [KB_src_p2.md](Agent-KB_src_p2)
