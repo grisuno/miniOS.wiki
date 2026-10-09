@@ -349,15 +349,15 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
 - Layer: utility
 - Language: py
 - Symbols:
-  - `read_serial` (function, line 44) `def read_serial(master, timeout)`
-  - `QMP` (class, line 60) `class QMP`
-  - `main` (method, line 112) `def main()`
-  - `__init__` (method, line 61) `def __init__(self, path)`
-  - `cmd` (method, line 73) `def cmd(self, obj)`
-  - `_recv` (method, line 77) `def _recv(self)`
-  - `mouse` (method, line 92) `def mouse(self, dx, dy, click)`
-  - `key` (method, line 102) `def key(self, qcode, up)`
-  - `screendump` (method, line 108) `def screendump(self, path)`
+  - `read_serial` (function, line 50) `def read_serial(master, timeout)`
+  - `QMP` (class, line 66) `class QMP`
+  - `main` (method, line 118) `def main()`
+  - `__init__` (method, line 67) `def __init__(self, path)`
+  - `cmd` (method, line 79) `def cmd(self, obj)`
+  - `_recv` (method, line 83) `def _recv(self)`
+  - `mouse` (method, line 98) `def mouse(self, dx, dy, click)`
+  - `key` (method, line 108) `def key(self, qcode, up)`
+  - `screendump` (method, line 114) `def screendump(self, path)`
 - Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
 
 ## tools/minios_hyper.py
@@ -478,10 +478,10 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
 - Language: sh
 - Symbols:
   - `usage` (function, line 51)
-  - `restore_sources` (function, line 126)
-  - `cleanup` (function, line 133)
-  - `record` (function, line 410)
-  - `find_index` (function, line 416)
+  - `restore_sources` (function, line 127)
+  - `cleanup` (function, line 134)
+  - `record` (function, line 418)
+  - `find_index` (function, line 424)
 
 ## tools/probe_compute_vga.py
 - Doc: Docstring: VGA liveness probe during CPU-bound ring-3 compute.

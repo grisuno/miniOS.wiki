@@ -88,13 +88,13 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2)
 | [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/rtc.h) | rtc_days_from_civil: Days since 1970-01-01 for a civil date (Howard Hinnant's algorithm, pure... | headers | 6 | 6 |
 | [`headers/sanitize.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sanitize.h) | Docstring: sanitize.h -- Single choke point for syscall argument checks. | headers | 5 | 3 |
 | [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sb16.h) | Sound Blaster 16 DMA audio driver contract. | headers | 28 | 6 |
-| [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h) | Forward: full view lives in kernel.h (needs KFILE first); the PCB | headers | 120 | 24 |
+| [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h) | Forward: full view lives in kernel.h (needs KFILE first); the PCB | headers | 148 | 24 |
 | [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/shell.h) | shared shell constants and the line reader/parser reused by | headers | 8 | 3 |
 | [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/smp.h) | SMP bring-up: wake the application processors (APs) via the LAPIC INIT/SIPI | headers | 11 | 4 |
 | [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/spawn.h) | Docstring: Scalar shared-window view saved across a child run. | headers | 9 | 3 |
 | [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/spinlock.h) | Lightweight spinlock for MiniOS kernel. | headers | 19 | 8 |
 | [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sync.h) | Blocking synchronization primitives (roadmap Phase 3.1). | headers | 36 | 7 |
-| [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h) | numeric contract for arch/x86/syscall_entry.S. | headers | 12 | 2 |
+| [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h) | numeric contract for arch/x86/syscall_entry.S. | headers | 13 | 2 |
 | [`headers/syscalls_proc.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscalls_proc.h) | process-management syscall handlers shared with the | headers | 15 | 1 |
 | [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/tick.h) | Docstring: Tick listener bus contract. | headers | 16 | 3 |
 | [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/tls.h) | tls_free_fd: Kernel built without the TLS engine (net/tls*.c unlinked): no session can ever... | headers | 73 | 6 |
@@ -143,13 +143,13 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2)
 | [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/serial.c) | COM1 16550 UART driver. | kernel | 9 | 0 |
 | [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/shell.c) | ShellRunDir: Runnable-file lookup: a bare name is mapped to a toolchain directory by its suffix... | kernel | 97 | 0 |
 | [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/spawn.c) | Docstring: Save the caller shared-window view into ctx. | kernel | 9 | 0 |
-| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c) | Kernel string and memory functions. | kernel | 13 | 76 |
+| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c) | Kernel string and memory functions. | kernel | 13 | 81 |
 | [`kernel/symtab.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/symtab.c) | - | kernel | 7 | 0 |
 | [`kernel/sync.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/sync.c) | Blocking synchronization primitives (roadmap Phase 3.1). | kernel | 26 | 0 |
 | [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/syscalls.c) | Linux x86-64 syscall dispatcher and SYS_SPAWN. | kernel | 141 | 0 |
 | [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/syscalls_proc.c) | Process-management syscall handlers. | kernel | 14 | 0 |
 | [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/tick.c) | Docstring: Tick listener bus implementation. | kernel | 11 | 0 |
-| [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c) | ktime_us: Microsecond resolution over the same calibrated ratio (Phase 0.2/0.3: clock_gettime... | kernel | 4 | 25 |
+| [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c) | ktime_us: Microsecond resolution over the same calibrated ratio (Phase 0.2/0.3: clock_gettime... | kernel | 4 | 27 |
 | [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/vga_cursor.c) | Docstring: Hardware pointer sprite layer (kernel/vga_cursor.c). | kernel | 13 | 0 |
 | [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/vga_fb.c) | wm_geom_cfg: /** Docstring: Focus ids share one space across terminals and graphics.... | kernel | 200 | 0 |
 | [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/vga_fx.c) | DOOM-melt desktop effects (see headers/vga_fx.h for the contract). | kernel | 9 | 0 |
@@ -365,7 +365,11 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2)
 | [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/z_zone.h) | Copyright(C) 1993-1996 Id Software, Inc. | doomgeneric | 13 | 40 |
 | [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c) | Docstring: MiniOS file browser (Nuklear ring-3 app, MiniFS: file/file.elf). | file | 65 | 0 |
 | [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file_assoc.h) | Docstring: dynamic association table for the MiniOS file browser. | file | 17 | 3 |
-| [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/freedomui_minios.c) | freedomui_minios - Real FreeDom browser on MiniOS, DOOM/Q2G pattern. | misc | 42 | 1 |
+| [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/freedomui_minios.c) | freedomui_minios - Real FreeDom browser on MiniOS, DOOM/Q2G pattern. | freedomui | 42 | 1 |
+| [`progs/freedomui/media_unavailable.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/media_unavailable.c) | FreeDom media decoder entry points for a build | freedomui | 2 | 0 |
+| [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/platform_minios.c) | MiniOS implementation of FreeDom's gui/platform.h. | freedomui | 42 | 0 |
+| [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/ps2_keymap.c) | pure PS/2 set 1 scancode to keysym translator (US layout). | freedomui | 82 | 0 |
+| [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/ps2_keymap.h) | pure PS/2 set 1 scancode to keysym translator (US layout). | freedomui | 13 | 3 |
 | [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lisp/lisp.c) | Node: Runtime value node with one payload per type. | lisp | 105 | 0 |
 | [`progs/lisp/tin.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lisp/tin.c) | - | lisp | 1 | 0 |
 | [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lua/lua_main.c) | - | lua | 7 | 0 |
@@ -376,7 +380,7 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2)
 | [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/micropython/variants/minios/minios_module.c) | msys5: /* ── raw syscall helper (x86-64 Linux ABI) ─────────────────────────── static long... | minios | 21 | 0 |
 | [`progs/micropython/variants/minios/mpconfigvariant.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/micropython/variants/minios/mpconfigvariant.h) | - | minios | 38 | 0 |
 | [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minicraft/minicraft.c) | Minecraft-like voxel walker for MiniOS (ring 3, static ELF). | misc | 237 | 0 |
-| [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h) | Single source of truth for the MiniOS user-kernel ABI. | progs | 153 | 29 |
+| [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h) | Single source of truth for the MiniOS user-kernel ABI. | progs | 153 | 30 |
 | [`progs/minios_png.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_png.h) | Docstring: shared ring-3 PNG helpers for MiniOS apps (progs/minios_png.h). | progs | 21 | 3 |
 | [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/nk_palette.h) | one shared hybrid palette for every NK-window app. | progs | 9 | 5 |
 | [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/nuklear/cvm_emit.c) | — node-graph to CVM bytecode compiler. | nuklear | 56 | 0 |
@@ -414,6 +418,7 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2)
 | [`progs/src/json.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/json.c) | command path JSON tool: validate, pretty-print and query. | src | 41 | 0 |
 | [`progs/src/kmem.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/kmem.c) | Kernel-pointer rejection probe. | src | 3 | 0 |
 | [`progs/src/ldhello.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/ldhello.c) | - | src | 1 | 0 |
+| [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/lxabi.c) | Linux process, thread and descriptor ABI probe (FreeDom | src | 41 | 0 |
 | [`progs/src/lxhello.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/lxhello.c) | lmain: static void lx_write_int(long v) { char buf[24]; int i = (int)sizeof(buf); int neg = 0... | src | 7 | 0 |
 | [`progs/src/lz4.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/lz4.c) | command path LZ4 (de)compression tools: lz4 and unlz4. | src | 26 | 0 |
 | [`progs/src/lzss.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/lzss.c) | command path LZSS (de)compression tools: lzss and unlzss. | src | 48 | 0 |
@@ -478,6 +483,7 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2)
 | [`tests/test_pcm.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_pcm.c) | Host-side unit test for the PCM ring buffer (headers/pcm_ring.h). | tests | 9 | 0 |
 | [`tests/test_percpu_rq.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_percpu_rq.c) | Docstring: Host test for kernel/percpu_rq.c (make test-percpu-rq). | tests | 2 | 0 |
 | [`tests/test_pipe.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_pipe.c) | Docstring: Host test for headers/pipe.h (make test-pipe). | tests | 2 | 0 |
+| [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_ps2_keymap.c) | test_ps2_keymap - host suite for the PS/2 set 1 to keysym translator. | tests | 15 | 0 |
 | [`tests/test_randmix.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_randmix.c) | host test for the getrandom mixer in randmix.h | tests | 3 | 0 |
 | [`tests/test_rcu.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_rcu.c) | Docstring: Host test for kernel/rcu.c (make test-rcu). | tests | 4 | 0 |
 | [`tests/test_rtc.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_rtc.c) | host test for the pure date math in drivers/rtc.c | tests | 2 | 0 |
@@ -490,11 +496,5 @@ Pages: [INDEX.md](Agent-INDEX), [INDEX_p2.md](Agent-INDEX_p2)
 | [`tests/test_vedit_build.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_vedit_build.c) | Docstring: Host test for the vedit IDE build contract (make test-vedit). | tests | 16 | 0 |
 | [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_vma.c) | Host-side unit test for the VMA red-black tree (vma.c). | tests | 9 | 0 |
 | [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_vma_bench.c) | RB-tree vs sorted-list benchmark (boyscout gap #9). | tests | 6 | 0 |
-| [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_wl.c) | Host test for progs/wl/wl_mini.h (make test-wl). | tests | 2 | 0 |
-| [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_wm.c) | Docstring: Host test for wm_geom.h and wm_events.h (make test-wm). | tests | 2 | 0 |
-| [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_xhci.c) | Docstring: Host test for the xHCI controller driver (make test-xhci). | tests | 2 | 0 |
-| [`tls_test.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tls_test.c) | host-side tests for the kernel TLS stack. | root | 23 | 0 |
-| [`tools/abi_stamp.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/abi_stamp.c) | Docstring: tools/abi_stamp.c -- Build-time ABI manifest generator. | tools | 1 | 0 |
-| [`tools/boot_run.sh`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/boot_run.sh) | boot the MiniOS image in QEMU and drive the shell over the serial console with a list of... | tools | 0 | 0 |
 
 Next: [INDEX_p2.md](Agent-INDEX_p2)

@@ -1,20 +1,16 @@
 # progs/doomgeneric: net_defs
 
-*Community 5 | 19 files | cohesion 0.40*
+*Community 7 | 13 files | cohesion 0.42*
 
 ## Definition
 
-This community groups 19 file(s) rooted at `progs/doomgeneric` with dominant language h (cohesion 0.40). Central symbols: `BACKUPTICS`, `BlockUntilStart`, `BuildNewTic`, `DOOM_STATDUMP_H`, `D_Disconnected`, `D_GameMissionString`, `D_GetNumEpisodes`, `D_InitNetGame`. Core file: [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h) (28 symbols). Documented purpose: Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the .
+This community groups 13 file(s) rooted at `progs/doomgeneric` with dominant language h (cohesion 0.42). Central symbols: `BACKUPTICS`, `BlockUntilStart`, `BuildNewTic`, `D_Disconnected`, `D_InitNetGame`, `D_QuitNetGame`, `D_ReceiveTic`, `D_RegisterLoopCallbacks`. Core file: [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h) (28 symbols). Documented purpose: Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the .
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c) | c | utility | 18 | yes |
-| [`progs/doomgeneric/d_loop.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h) | h | utility | 10 | yes |
-| [`progs/doomgeneric/d_mode.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_mode.c) | c | utility | 6 | yes |
-| [`progs/doomgeneric/d_mode.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_mode.h) | h | utility | 3 | yes |
-| [`progs/doomgeneric/d_player.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_player.h) | h | utility | 5 | yes |
 | [`progs/doomgeneric/d_ticcmd.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_ticcmd.h) | h | utility | 2 | yes |
 | [`progs/doomgeneric/net_client.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h) | h | infrastructure | 21 | yes |
 | [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h) | h | utility | 28 | yes |
@@ -27,8 +23,6 @@ This community groups 19 file(s) rooted at `progs/doomgeneric` with dominant lan
 | [`progs/doomgeneric/net_server.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_server.h) | h | utility | 6 | yes |
 | [`progs/doomgeneric/sha1.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c) | c | utility | 19 | yes |
 | [`progs/doomgeneric/sha1.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h) | h | utility | 9 | yes |
-| [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/statdump.c) | c | utility | 11 | no |
-| [`progs/doomgeneric/statdump.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/statdump.h) | h | utility | 3 | no |
 
 ## Key Symbols
 
@@ -50,29 +44,29 @@ This community groups 19 file(s) rooted at `progs/doomgeneric` with dominant lan
 - `SinglePlayerClear` (function, [`progs/doomgeneric/d_loop.c:689`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L689)) `static void SinglePlayerClear(ticcmd_set_t *set)`
 - `TryRunTics` (function, [`progs/doomgeneric/d_loop.c:706`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L706)) `void TryRunTics (void)`
 - `D_RegisterLoopCallbacks` (function, [`progs/doomgeneric/d_loop.c:822`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L822)) `void D_RegisterLoopCallbacks(loop_interface_t *i)`
-- `__D_LOOP__` (macro, [`progs/doomgeneric/d_loop.h:20`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L20)) `#define __D_LOOP__`
-- `loop_interface_t` (struct, [`progs/doomgeneric/d_loop.h:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L31))
-- `D_RegisterLoopCallbacks` (function, [`progs/doomgeneric/d_loop.h:52`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L52)) `void D_RegisterLoopCallbacks(loop_interface_t *i);` - Register callback functions for the main loop code to use.
-- `NetUpdate` (function, [`progs/doomgeneric/d_loop.h:55`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L55)) `void NetUpdate (void);` - Create any new ticcmds and broadcast to other players.
-- `D_QuitNetGame` (function, [`progs/doomgeneric/d_loop.h:59`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L59)) `void D_QuitNetGame (void);` - Broadcasts special packets to other players to notify of game exit
-- `TryRunTics` (function, [`progs/doomgeneric/d_loop.h:62`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L62)) `void TryRunTics (void);` - ? how many ticks to run?
-- `D_StartGameLoop` (function, [`progs/doomgeneric/d_loop.h:65`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L65)) `void D_StartGameLoop(void);` - Called at start of game loop to initialize timers
-- `D_StartNetGame` (function, [`progs/doomgeneric/d_loop.h:74`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L74)) `void D_StartNetGame(net_gamesettings_t *settings, netgame_startup_callback_t cal`
-- `singletics` (variable, [`progs/doomgeneric/d_loop.h:77`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L77)) `extern boolean singletics;`
-- `ticdup` (variable, [`progs/doomgeneric/d_loop.h:78`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h#L78)) `extern int gametic, ticdup;`
-- `D_ValidGameMode` (function, [`progs/doomgeneric/d_mode.c:50`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_mode.c#L50)) `boolean D_ValidGameMode(GameMission_t mission, GameMode_t mode)`
-- `D_ValidEpisodeMap` (function, [`progs/doomgeneric/d_mode.c:65`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_mode.c#L65)) `boolean D_ValidEpisodeMap(GameMission_t mission, GameMode_t mode,`
+- `__D_TICCMD__` (macro, [`progs/doomgeneric/d_ticcmd.h:22`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_ticcmd.h#L22)) `#define __D_TICCMD__`
+- `ticcmd_t` (struct, [`progs/doomgeneric/d_ticcmd.h:32`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_ticcmd.h#L32))
+- `NET_CLIENT_H` (macro, [`progs/doomgeneric/net_client.h:18`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L18)) `#define NET_CLIENT_H`
+- `NET_CL_Disconnect` (function, [`progs/doomgeneric/net_client.h:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L26)) `void NET_CL_Disconnect(void);`
+- `NET_CL_Run` (function, [`progs/doomgeneric/net_client.h:27`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L27)) `void NET_CL_Run(void);`
+- `NET_CL_Init` (function, [`progs/doomgeneric/net_client.h:28`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L28)) `void NET_CL_Init(void);`
+- `NET_CL_LaunchGame` (function, [`progs/doomgeneric/net_client.h:29`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L29)) `void NET_CL_LaunchGame(void);`
+- `NET_CL_StartGame` (function, [`progs/doomgeneric/net_client.h:30`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L30)) `void NET_CL_StartGame(net_gamesettings_t *settings);`
+- `NET_CL_SendTiccmd` (function, [`progs/doomgeneric/net_client.h:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L31)) `void NET_CL_SendTiccmd(ticcmd_t *ticcmd, int maketic);`
+- `NET_Init` (function, [`progs/doomgeneric/net_client.h:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L33)) `void NET_Init(void);`
+- `NET_BindVariables` (function, [`progs/doomgeneric/net_client.h:35`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L35)) `void NET_BindVariables(void);`
+- `net_client_connected` (variable, [`progs/doomgeneric/net_client.h:37`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L37)) `extern boolean net_client_connected;`
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 27
-- Cross-boundary resolved imports (EXTRACTED): 41
+- Internal resolved imports (EXTRACTED): 19
+- Cross-boundary resolved imports (EXTRACTED): 26
 
 ## Connections
 
-- [EXTRACTED] depends_on community 1 <-> 5 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_iwad.h imports progs/doomgeneric/d_mode.h.
-- [EXTRACTED] depends_on community 5 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports kernel/string.c.
-- [EXTRACTED] depends_on community 5 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports progs/doomgeneric/m_fixed.h.
+- [EXTRACTED] depends_on community 7 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports kernel/string.c.
+- [EXTRACTED] depends_on community 7 <-> 1 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports progs/doomgeneric/doomfeatures.h.
+- [EXTRACTED] depends_on community 7 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports progs/doomgeneric/d_loop.h.
 
 ## Risks
 
@@ -80,17 +74,12 @@ This community groups 19 file(s) rooted at `progs/doomgeneric` with dominant lan
 
 ## Open Questions
 
-- Why do 2 file(s) lack file-level docs (e.g. [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/statdump.c))? What purpose do they serve?
 - What would break if the most connected file in progs/doomgeneric: net_defs changed?
-- Should progs/doomgeneric: net_defs be split, given cohesion 0.40?
+- Should progs/doomgeneric: net_defs be split, given cohesion 0.42?
 
 ## Sources
 
 - [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c)
-- [`progs/doomgeneric/d_loop.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.h)
-- [`progs/doomgeneric/d_mode.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_mode.c)
-- [`progs/doomgeneric/d_mode.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_mode.h)
-- [`progs/doomgeneric/d_player.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_player.h)
 - [`progs/doomgeneric/d_ticcmd.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_ticcmd.h)
 - [`progs/doomgeneric/net_client.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h)
 - [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h)
@@ -103,5 +92,3 @@ This community groups 19 file(s) rooted at `progs/doomgeneric` with dominant lan
 - [`progs/doomgeneric/net_server.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_server.h)
 - [`progs/doomgeneric/sha1.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c)
 - [`progs/doomgeneric/sha1.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h)
-- [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/statdump.c)
-- [`progs/doomgeneric/statdump.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/statdump.h)

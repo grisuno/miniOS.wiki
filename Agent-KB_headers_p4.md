@@ -6,76 +6,81 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
 - Layer: utility
 - Language: h
 - Symbols:
-  - `cpu` (struct, line 206)
+  - `cpu` (struct, line 268)
   - `ctx_regs_t` (struct, line 33)
   - `proc_t` (struct, line 50)
+  - `syscall_frame_t` (struct, line 235)
   - `kfd_view_t` (type_alias, line 11) `typedef struct kfd_view kfd_view_t;`
-  - `limit` (type_alias, line 310) `typedef struct __attribute__((packed)) { uint16_t limit;`
-  - `__attribute__` (function, line 310) `typedef struct __attribute__((packed))`
-  - `entry` (function, line 120) `* private view with one KFILE ref per live entry (0 on OOM), release * drops the view at reap, cloexec closes marked...`
-  - `kfd_view_copy` (function, line 123) `int kfd_view_copy(proc_t *child, proc_t *parent);`
-  - `kfd_view_release` (function, line 124) `void kfd_view_release(proc_t *p);`
-  - `kfd_view_cloexec` (function, line 125) `void kfd_view_cloexec(void);`
-  - `kfd_view_root` (function, line 126) `kfd_view_t *kfd_view_root(void);`
-  - `sched_init` (function, line 314) `void sched_init(void);`
-  - `kstack_report` (function, line 315) `void kstack_report(void);`
-  - `schedtop_report` (function, line 316) `void schedtop_report(void);`
-  - `irqstat_report` (function, line 317) `void irqstat_report(void);`
-  - `gdb_regs_report` (function, line 318) `void gdb_regs_report(int pid);`
-  - `gdb_dump_report` (function, line 319) `void gdb_dump_report(unsigned long addr, unsigned long len);`
-  - `tss_init_ap` (function, line 323) `void tss_init_ap(int cpu);`
-  - `smp_ap_idle_loop` (function, line 324) `void smp_ap_idle_loop(void);`
-  - `proc_create` (function, line 325) `int proc_create(const char *name, int parent_pid);`
-  - `proc_get` (function, line 326) `proc_t *proc_get(int pid);`
-  - `schedule` (function, line 327) `void schedule(void);`
-  - `sched_set_nice` (function, line 328) `int sched_set_nice(int pid, int nice);`
-  - `seccomp_deny_one` (function, line 329) `int seccomp_deny_one(int pid, int n);`
-  - `seccomp_allow_one` (function, line 330) `int seccomp_allow_one(int pid, int n);`
-  - `seccomp_denied` (function, line 331) `int seccomp_denied(int pid, int n);`
-  - `rlimit_cpu_exceeded` (function, line 332) `int rlimit_cpu_exceeded(int pid);`
-  - `rlimit_cpu_tick` (function, line 333) `void rlimit_cpu_tick(int pid);`
-  - `switch_to` (function, line 334) `void switch_to(proc_t *prev, proc_t *next);`
-  - `switch_to_notrap` (function, line 335) `void switch_to_notrap(proc_t *prev, proc_t *next);`
-  - `switch_save_only` (function, line 336) `void switch_save_only(proc_t *prev);`
-  - `resume_iretq` (function, line 343) `void resume_iretq(void);`
-  - `yield` (function, line 344) `void yield(void);`
-  - `do_exit` (function, line 345) `void do_exit(int code);`
-  - `do_clone` (function, line 346) `long do_clone(long flags, long newsp);`
-  - `do_fork` (function, line 347) `long do_fork(void);`
-  - `aslr_stack_bytes` (function, line 357) `unsigned long aslr_stack_bytes(void);`
-  - `aslr_brk_pages` (function, line 358) `unsigned long aslr_brk_pages(void);`
-  - `aslr_mmap_pages` (function, line 359) `unsigned long aslr_mmap_pages(void);`
-  - `aslr_dyn_base` (function, line 360) `unsigned long aslr_dyn_base(void);`
-  - `failure` (function, line 365) `* failure (negative errno);`
-  - `do_execve` (function, line 366) `long do_execve(char *kpath, int kargc, char **kargv);`
-  - `do_thread_spawn` (function, line 367) `long do_thread_spawn(unsigned long fn, unsigned long stack, unsigned long arg);`
-  - `do_waitpid` (function, line 369) `int do_waitpid(int pid);`
-  - `do_waitpid_nb` (function, line 370) `int do_waitpid_nb(int pid);`
-  - `shell_reap_nb` (function, line 371) `int shell_reap_nb(int *pid_out, int *code_out);`
-  - `shell_reap_one` (function, line 372) `int shell_reap_one(int pid, int *code_out);`
-  - `shell_nchildren` (function, line 373) `int shell_nchildren(void);`
-  - `do_kill` (function, line 375) `int do_kill(int pid);`
-  - `timer_tick` (function, line 376) `void timer_tick(void);`
-  - `pt_clone_user` (function, line 379) `uint64_t pt_clone_user(uint64_t parent_cr3);`
-  - `pt_free_user` (function, line 380) `void pt_free_user(uint64_t cr3);`
-  - `caller` (function, line 385) `* caller (shell mrun) reaps it with do_waitpid. Returns pid or -1. * Programs using mmap/VMA or expecting a shared...`
-  - `cpus` (variable, line 232) `extern cpu_t cpus[MAX_CPUS];`
-  - `cpu_count` (variable, line 233) `extern int cpu_count;`
-  - `procs` (variable, line 271) `extern proc_t procs[MAX_PROCS];`
-  - `proc_count` (variable, line 272) `extern int proc_count;`
-  - `sys_ticks` (variable, line 273) `extern volatile uint64_t sys_ticks;`
-  - `user_program_active` (variable, line 274) `extern volatile int user_program_active;`
-  - `sched_lock` (variable, line 275) `extern spinlock_t sched_lock;`
-  - `sched_ready` (variable, line 276) `extern volatile int sched_ready;`
-  - `ap_idle_proc` (variable, line 294) `extern proc_t ap_idle_proc[MAX_CPUS];`
-  - `smp_dispatches` (variable, line 295) `extern volatile unsigned long smp_dispatches[MAX_CPUS];`
-  - `smp_idle_polls` (variable, line 296) `extern volatile unsigned long smp_idle_polls[MAX_CPUS];`
-  - `cpu_idle_ticks` (variable, line 299) `extern volatile unsigned long cpu_idle_ticks[MAX_CPUS];`
-  - `smp_dbg_bad_gs` (variable, line 302) `extern volatile unsigned smp_dbg_bad_gs;`
-  - `bsp_idtr` (variable, line 311) `extern idtr_t bsp_idtr;`
-  - `isr_cnt_kbd` (variable, line 320) `extern volatile unsigned long isr_cnt_kbd;`
-  - `isr_cnt_mouse` (variable, line 321) `extern volatile unsigned long isr_cnt_mouse;`
-  - `isr_cnt_sb16` (variable, line 322) `extern volatile unsigned long isr_cnt_sb16;`
+  - `limit` (type_alias, line 372) `typedef struct __attribute__((packed)) { uint16_t limit;`
+  - `__attribute__` (function, line 372) `typedef struct __attribute__((packed))`
+  - `group` (function, line 108) `* process is its own group (tgid == pid);`
+  - `entry` (function, line 135) `* private view with one KFILE ref per live entry (0 on OOM), release * drops the view at reap, cloexec closes marked...`
+  - `kfd_view_copy` (function, line 138) `int kfd_view_copy(proc_t *child, proc_t *parent);`
+  - `kfd_view_release` (function, line 139) `void kfd_view_release(proc_t *p);`
+  - `kfd_view_cloexec` (function, line 140) `void kfd_view_cloexec(void);`
+  - `kfd_view_root` (function, line 141) `kfd_view_t *kfd_view_root(void);`
+  - `bytes` (function, line 173) `* RLIM_AS total user bytes (brk growth + mmap) beyond the load base * RLIM_CPU timer ticks of CPU time, then...`
+  - `first` (function, line 232) `* address first (SYSCALL_FRAME_WORDS in syscall_asm.h). It ends exactly at * the saved top (sc_top_save[pid]);`
+  - `syscall_frame_current` (function, line 245) `const syscall_frame_t *syscall_frame_current(void);`
+  - `sched_init` (function, line 376) `void sched_init(void);`
+  - `kstack_report` (function, line 377) `void kstack_report(void);`
+  - `schedtop_report` (function, line 378) `void schedtop_report(void);`
+  - `irqstat_report` (function, line 379) `void irqstat_report(void);`
+  - `gdb_regs_report` (function, line 380) `void gdb_regs_report(int pid);`
+  - `gdb_dump_report` (function, line 381) `void gdb_dump_report(unsigned long addr, unsigned long len);`
+  - `tss_init_ap` (function, line 385) `void tss_init_ap(int cpu);`
+  - `smp_ap_idle_loop` (function, line 386) `void smp_ap_idle_loop(void);`
+  - `proc_create` (function, line 387) `int proc_create(const char *name, int parent_pid);`
+  - `proc_get` (function, line 388) `proc_t *proc_get(int pid);`
+  - `schedule` (function, line 389) `void schedule(void);`
+  - `sched_set_nice` (function, line 390) `int sched_set_nice(int pid, int nice);`
+  - `seccomp_deny_one` (function, line 391) `int seccomp_deny_one(int pid, int n);`
+  - `seccomp_allow_one` (function, line 392) `int seccomp_allow_one(int pid, int n);`
+  - `seccomp_denied` (function, line 393) `int seccomp_denied(int pid, int n);`
+  - `rlimit_cpu_exceeded` (function, line 394) `int rlimit_cpu_exceeded(int pid);`
+  - `rlimit_cpu_tick` (function, line 395) `void rlimit_cpu_tick(int pid);`
+  - `switch_to` (function, line 396) `void switch_to(proc_t *prev, proc_t *next);`
+  - `switch_to_notrap` (function, line 397) `void switch_to_notrap(proc_t *prev, proc_t *next);`
+  - `switch_save_only` (function, line 398) `void switch_save_only(proc_t *prev);`
+  - `resume_iretq` (function, line 405) `void resume_iretq(void);`
+  - `yield` (function, line 406) `void yield(void);`
+  - `do_exit` (function, line 407) `void do_exit(int code);`
+  - `do_clone` (function, line 408) `long do_clone(long flags, long newsp);`
+  - `do_fork` (function, line 409) `long do_fork(void);`
+  - `aslr_stack_bytes` (function, line 419) `unsigned long aslr_stack_bytes(void);`
+  - `aslr_brk_pages` (function, line 420) `unsigned long aslr_brk_pages(void);`
+  - `aslr_mmap_pages` (function, line 421) `unsigned long aslr_mmap_pages(void);`
+  - `aslr_dyn_base` (function, line 422) `unsigned long aslr_dyn_base(void);`
+  - `failure` (function, line 427) `* failure (negative errno);`
+  - `do_execve` (function, line 428) `long do_execve(char *kpath, int kargc, char **kargv);`
+  - `do_thread_spawn` (function, line 429) `long do_thread_spawn(unsigned long fn, unsigned long stack, unsigned long arg);`
+  - `do_waitpid` (function, line 431) `int do_waitpid(int pid);`
+  - `do_waitpid_nb` (function, line 432) `int do_waitpid_nb(int pid);`
+  - `shell_reap_nb` (function, line 433) `int shell_reap_nb(int *pid_out, int *code_out);`
+  - `shell_reap_one` (function, line 434) `int shell_reap_one(int pid, int *code_out);`
+  - `shell_nchildren` (function, line 435) `int shell_nchildren(void);`
+  - `do_kill` (function, line 437) `int do_kill(int pid);`
+  - `timer_tick` (function, line 438) `void timer_tick(void);`
+  - `pt_clone_user` (function, line 441) `uint64_t pt_clone_user(uint64_t parent_cr3);`
+  - `pt_free_user` (function, line 442) `void pt_free_user(uint64_t cr3);`
+  - `caller` (function, line 447) `* caller (shell mrun) reaps it with do_waitpid. Returns pid or -1. * Programs using mmap/VMA or expecting a shared...`
+  - `cpus` (variable, line 294) `extern cpu_t cpus[MAX_CPUS];`
+  - `cpu_count` (variable, line 295) `extern int cpu_count;`
+  - `procs` (variable, line 333) `extern proc_t procs[MAX_PROCS];`
+  - `proc_count` (variable, line 334) `extern int proc_count;`
+  - `sys_ticks` (variable, line 335) `extern volatile uint64_t sys_ticks;`
+  - `user_program_active` (variable, line 336) `extern volatile int user_program_active;`
+  - `sched_lock` (variable, line 337) `extern spinlock_t sched_lock;`
+  - `sched_ready` (variable, line 338) `extern volatile int sched_ready;`
+  - `ap_idle_proc` (variable, line 356) `extern proc_t ap_idle_proc[MAX_CPUS];`
+  - `smp_dispatches` (variable, line 357) `extern volatile unsigned long smp_dispatches[MAX_CPUS];`
+  - `smp_idle_polls` (variable, line 358) `extern volatile unsigned long smp_idle_polls[MAX_CPUS];`
+  - `cpu_idle_ticks` (variable, line 361) `extern volatile unsigned long cpu_idle_ticks[MAX_CPUS];`
+  - `smp_dbg_bad_gs` (variable, line 364) `extern volatile unsigned smp_dbg_bad_gs;`
+  - `bsp_idtr` (variable, line 373) `extern idtr_t bsp_idtr;`
+  - `isr_cnt_kbd` (variable, line 382) `extern volatile unsigned long isr_cnt_kbd;`
+  - `isr_cnt_mouse` (variable, line 383) `extern volatile unsigned long isr_cnt_mouse;`
+  - `isr_cnt_sb16` (variable, line 384) `extern volatile unsigned long isr_cnt_sb16;`
   - `SCHED_H` (macro, line 2) `#define SCHED_H`
   - `PROC_FREE` (macro, line 14) `#define PROC_FREE`
   - `PROC_READY` (macro, line 15) `#define PROC_READY`
@@ -91,41 +96,64 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `CTX_RIP_OFF` (macro, line 45) `#define CTX_RIP_OFF`
   - `CTX_RSP_OFF` (macro, line 46) `#define CTX_RSP_OFF`
   - `CTX_RFLAGS_OFF` (macro, line 47) `#define CTX_RFLAGS_OFF`
-  - `PROC_T_SIZE` (macro, line 117) `#define PROC_T_SIZE`
-  - `PROC_KSTACK_OFF` (macro, line 127) `#define PROC_KSTACK_OFF`
-  - `PROC_FPU_OFF` (macro, line 132) `#define PROC_FPU_OFF`
-  - `PROC_PID_OFF` (macro, line 139) `#define PROC_PID_OFF`
-  - `PROC_FSBASE_OFF` (macro, line 140) `#define PROC_FSBASE_OFF`
-  - `FPU_SAVE_SZ` (macro, line 142) `#define FPU_SAVE_SZ`
-  - `FPU_MXCSR_OFF` (macro, line 143) `#define FPU_MXCSR_OFF`
-  - `FPU_MXCSR_DEFAULT` (macro, line 144) `#define FPU_MXCSR_DEFAULT`
-  - `SECCOMP_MIN` (macro, line 148) `#define SECCOMP_MIN`
-  - `SECCOMP_MAX` (macro, line 149) `#define SECCOMP_MAX`
-  - `SECCOMP_BIT` (macro, line 150) `#define SECCOMP_BIT(n)`
-  - `SECCOMP_OP_DENY_ONE` (macro, line 153) `#define SECCOMP_OP_DENY_ONE`
-  - `SECCOMP_OP_ALLOW_ONE` (macro, line 154) `#define SECCOMP_OP_ALLOW_ONE`
-  - `SECCOMP_OP_DENY_ALL` (macro, line 155) `#define SECCOMP_OP_DENY_ALL`
-  - `RLIM_OP_SET` (macro, line 162) `#define RLIM_OP_SET`
-  - `RLIM_OP_GET` (macro, line 163) `#define RLIM_OP_GET`
-  - `RLIM_AS` (macro, line 164) `#define RLIM_AS`
-  - `RLIM_CPU` (macro, line 165) `#define RLIM_CPU`
-  - `RLIM_NOFILE` (macro, line 166) `#define RLIM_NOFILE`
-  - `RLIM_EXIT_CPU` (macro, line 167) `#define RLIM_EXIT_CPU`
-  - `NICE_MIN` (macro, line 169) `#define NICE_MIN`
-  - `NICE_MAX` (macro, line 170) `#define NICE_MAX`
-  - `NICE_DEFAULT` (macro, line 171) `#define NICE_DEFAULT`
-  - `SCHED_BASE_QUANTUM` (macro, line 176) `#define SCHED_BASE_QUANTUM`
-  - `SCHED_NICE_MULT_KEY` (macro, line 177) `#define SCHED_NICE_MULT_KEY`
-  - `SCHED_NICE_MULT_CHARGE` (macro, line 178) `#define SCHED_NICE_MULT_CHARGE`
-  - `SCHED_NICE_OFFSET` (macro, line 179) `#define SCHED_NICE_OFFSET`
-  - `CLONE_VM` (macro, line 182) `#define CLONE_VM`
-  - `CLONE_FILES` (macro, line 183) `#define CLONE_FILES`
-  - `current_pid` (macro, line 250) `#define current_pid`
-  - `DESKTOP_TICK_INTERVAL` (macro, line 254) `#define DESKTOP_TICK_INTERVAL`
-  - `TSS_SEL` (macro, line 307) `#define TSS_SEL(cpu)`
-  - `EXECVE_MAX_ARGS` (macro, line 350) `#define EXECVE_MAX_ARGS`
-  - `EXECVE_MAX_ARG` (macro, line 351) `#define EXECVE_MAX_ARG`
-  - `WAITPID_NONE` (macro, line 374) `#define WAITPID_NONE`
+  - `PROC_T_SIZE` (macro, line 132) `#define PROC_T_SIZE`
+  - `PROC_KSTACK_OFF` (macro, line 142) `#define PROC_KSTACK_OFF`
+  - `PROC_FPU_OFF` (macro, line 147) `#define PROC_FPU_OFF`
+  - `PROC_PID_OFF` (macro, line 154) `#define PROC_PID_OFF`
+  - `PROC_FSBASE_OFF` (macro, line 155) `#define PROC_FSBASE_OFF`
+  - `FPU_SAVE_SZ` (macro, line 157) `#define FPU_SAVE_SZ`
+  - `FPU_MXCSR_OFF` (macro, line 158) `#define FPU_MXCSR_OFF`
+  - `FPU_MXCSR_DEFAULT` (macro, line 159) `#define FPU_MXCSR_DEFAULT`
+  - `SECCOMP_MIN` (macro, line 163) `#define SECCOMP_MIN`
+  - `SECCOMP_MAX` (macro, line 164) `#define SECCOMP_MAX`
+  - `SECCOMP_BIT` (macro, line 165) `#define SECCOMP_BIT(n)`
+  - `SECCOMP_OP_DENY_ONE` (macro, line 168) `#define SECCOMP_OP_DENY_ONE`
+  - `SECCOMP_OP_ALLOW_ONE` (macro, line 169) `#define SECCOMP_OP_ALLOW_ONE`
+  - `SECCOMP_OP_DENY_ALL` (macro, line 170) `#define SECCOMP_OP_DENY_ALL`
+  - `RLIM_OP_SET` (macro, line 177) `#define RLIM_OP_SET`
+  - `RLIM_OP_GET` (macro, line 178) `#define RLIM_OP_GET`
+  - `RLIM_AS` (macro, line 179) `#define RLIM_AS`
+  - `RLIM_CPU` (macro, line 180) `#define RLIM_CPU`
+  - `RLIM_NOFILE` (macro, line 181) `#define RLIM_NOFILE`
+  - `RLIM_EXIT_CPU` (macro, line 182) `#define RLIM_EXIT_CPU`
+  - `NICE_MIN` (macro, line 184) `#define NICE_MIN`
+  - `NICE_MAX` (macro, line 185) `#define NICE_MAX`
+  - `NICE_DEFAULT` (macro, line 186) `#define NICE_DEFAULT`
+  - `SCHED_BASE_QUANTUM` (macro, line 191) `#define SCHED_BASE_QUANTUM`
+  - `SCHED_NICE_MULT_KEY` (macro, line 192) `#define SCHED_NICE_MULT_KEY`
+  - `SCHED_NICE_MULT_CHARGE` (macro, line 193) `#define SCHED_NICE_MULT_CHARGE`
+  - `SCHED_NICE_OFFSET` (macro, line 194) `#define SCHED_NICE_OFFSET`
+  - `CLONE_VM` (macro, line 197) `#define CLONE_VM`
+  - `CLONE_FILES` (macro, line 198) `#define CLONE_FILES`
+  - `LINUX_CLONE_SIGNAL_MASK` (macro, line 200) `#define LINUX_CLONE_SIGNAL_MASK`
+  - `LINUX_CLONE_VM` (macro, line 201) `#define LINUX_CLONE_VM`
+  - `LINUX_CLONE_FS` (macro, line 202) `#define LINUX_CLONE_FS`
+  - `LINUX_CLONE_FILES` (macro, line 203) `#define LINUX_CLONE_FILES`
+  - `LINUX_CLONE_SIGHAND` (macro, line 204) `#define LINUX_CLONE_SIGHAND`
+  - `LINUX_CLONE_PIDFD` (macro, line 205) `#define LINUX_CLONE_PIDFD`
+  - `LINUX_CLONE_PTRACE` (macro, line 206) `#define LINUX_CLONE_PTRACE`
+  - `LINUX_CLONE_VFORK` (macro, line 207) `#define LINUX_CLONE_VFORK`
+  - `LINUX_CLONE_PARENT` (macro, line 208) `#define LINUX_CLONE_PARENT`
+  - `LINUX_CLONE_THREAD` (macro, line 209) `#define LINUX_CLONE_THREAD`
+  - `LINUX_CLONE_NEWNS` (macro, line 210) `#define LINUX_CLONE_NEWNS`
+  - `LINUX_CLONE_SYSVSEM` (macro, line 211) `#define LINUX_CLONE_SYSVSEM`
+  - `LINUX_CLONE_SETTLS` (macro, line 212) `#define LINUX_CLONE_SETTLS`
+  - `LINUX_CLONE_PARENT_SETTID` (macro, line 213) `#define LINUX_CLONE_PARENT_SETTID`
+  - `LINUX_CLONE_CHILD_CLEARTID` (macro, line 214) `#define LINUX_CLONE_CHILD_CLEARTID`
+  - `LINUX_CLONE_DETACHED` (macro, line 215) `#define LINUX_CLONE_DETACHED`
+  - `LINUX_CLONE_UNTRACED` (macro, line 216) `#define LINUX_CLONE_UNTRACED`
+  - `LINUX_CLONE_CHILD_SETTID` (macro, line 217) `#define LINUX_CLONE_CHILD_SETTID`
+  - `LINUX_CLONE_NEWNS_MASK` (macro, line 218) `#define LINUX_CLONE_NEWNS_MASK`
+  - `LINUX_CLONE_IO` (macro, line 219) `#define LINUX_CLONE_IO`
+  - `LINUX_SIGCHLD` (macro, line 220) `#define LINUX_SIGCHLD`
+  - `LINUX_CLONE_THREAD_OK` (macro, line 223) `#define LINUX_CLONE_THREAD_OK`
+  - `LINUX_CLONE_FORK_OK` (macro, line 228) `#define LINUX_CLONE_FORK_OK`
+  - `current_pid` (macro, line 312) `#define current_pid`
+  - `DESKTOP_TICK_INTERVAL` (macro, line 316) `#define DESKTOP_TICK_INTERVAL`
+  - `TSS_SEL` (macro, line 369) `#define TSS_SEL(cpu)`
+  - `EXECVE_MAX_ARGS` (macro, line 412) `#define EXECVE_MAX_ARGS`
+  - `EXECVE_MAX_ARG` (macro, line 413) `#define EXECVE_MAX_ARG`
+  - `WAITPID_NONE` (macro, line 436) `#define WAITPID_NONE`
 - Depends on: [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/spinlock.h), [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vma.h)
 - Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/drivers/kbd.c), [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/drivers/pcm2.c), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/futex.h), [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/percpu_rq.h), [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/rcu.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/spawn.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sync.h), [`kernel.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel.c), [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/console.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/exec.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c), [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/minifetch.c), [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/mm.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/mm/cow.c), [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/panic.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/sched.c), [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/serial.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/shell.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/syscalls_proc.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/vga_fb.c), [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/rtl8139.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/smp.c)
 
@@ -268,6 +296,7 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `SYSCALL_CPU_SC_PID_OFF` (macro, line 23) `#define SYSCALL_CPU_SC_PID_OFF`
   - `SYSCALL_CPU_SC_RET_OFF` (macro, line 24) `#define SYSCALL_CPU_SC_RET_OFF`
   - `SYSCALL_CPU_SC_TMP_OFF` (macro, line 25) `#define SYSCALL_CPU_SC_TMP_OFF`
+  - `SYSCALL_FRAME_WORDS` (macro, line 29) `#define SYSCALL_FRAME_WORDS`
 - Imported by: [`arch/x86/syscall_entry.S`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/arch/x86/syscall_entry.S), [`kernel.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel.c)
 
 ## headers/syscalls_proc.h

@@ -64,10 +64,10 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `expect_count` (function, line 119)
   - `refute` (function, line 142)
   - `scenario_uefi` (function, line 167)
-  - `http_server_start` (function, line 1237)
-  - `http_server_stop` (function, line 1244)
-  - `http_fixture_start` (function, line 1249)
-  - `http_fixture_stop` (function, line 1256)
+  - `http_server_start` (function, line 1280)
+  - `http_server_stop` (function, line 1287)
+  - `http_fixture_start` (function, line 1292)
+  - `http_fixture_stop` (function, line 1299)
 
 ## tools/test_call_align.py
 - Doc: verify stack alignment at call sites, both parities.
@@ -107,6 +107,37 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `rel` (method, line 161) `def rel(self, dx, dy)`
   - `dump` (method, line 168) `def dump(self, name)`
   - `stop` (method, line 175) `def stop(self)`
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
+
+## tools/test_gui_freedom.py
+- Doc: GUI proof that freedom-gui takes real input.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `Config` (class, line 36) `class Config`
+  - `note` (method, line 66) `def note(ok, msg)`
+  - `Guest` (class, line 73) `class Guest`
+  - `region_diff` (method, line 213) `def region_diff(a_path, b_path, box)`
+  - `content_origin` (method, line 221) `def content_origin(listing)`
+  - `screen_box` (method, line 230) `def screen_box(origin, box)`
+  - `move_to` (method, line 235) `def move_to(g, frame_size, target)`
+  - `main` (method, line 247) `def main()`
+  - `__init__` (method, line 76) `def __init__(self, work)`
+  - `_connect` (method, line 100) `def _connect(self, path)`
+  - `_serial` (method, line 109) `def _serial(self)`
+  - `_reader` (method, line 114) `def _reader(self)`
+  - `snapshot` (method, line 125) `def snapshot(self)`
+  - `wait_for` (method, line 129) `def wait_for(self, text, timeout)`
+  - `send` (method, line 137) `def send(self, line, settle)`
+  - `qmp_cmd` (method, line 148) `def qmp_cmd(self, obj)`
+  - `_qmp` (method, line 155) `def _qmp(self, obj)`
+  - `keys` (method, line 163) `def keys(self, events)`
+  - `tap` (method, line 171) `def tap(self, qcode)`
+  - `chord` (method, line 174) `def chord(self, mod, qcode)`
+  - `rel` (method, line 177) `def rel(self, dx, dy)`
+  - `button` (method, line 182) `def button(self, down)`
+  - `dump` (method, line 188) `def dump(self, name)`
+  - `stop` (method, line 194) `def stop(self)`
 - Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
 
 ## tools/test_gui_gfxview.py

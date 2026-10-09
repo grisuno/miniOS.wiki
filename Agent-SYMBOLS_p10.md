@@ -1,8 +1,37 @@
-# Symbols (page 10 of 24)
+# Symbols (page 10 of 25)
 Previous: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `net_arp_lookup` | function | [`net/net.c:117`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L117) | `static int net_arp_lookup(const unsigned char *ip, unsigned char *mac_out)` |
+| `net_arp_request` | function | [`net/net.c:128`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L128) | `static void net_arp_request(const unsigned char *ip)` |
+| `net_arp_resolve` | function | [`net/net.c:146`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L146) | `static int net_arp_resolve(const unsigned char *ip, unsigned char *mac_out)` |
+| `net_arp_store` | function | [`net/net.c:102`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L102) | `static void net_arp_store(const unsigned char *ip, const unsigned char *mac)` |
+| `net_checksum` | function | [`net/net.c:77`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L77) | `static unsigned short net_checksum(const void *data, unsigned len)` |
+| `net_close` | function | [`net/net.c:880`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L880) | `void net_close(int fd)` |
+| `net_cmd_dns` | function | [`net/net.c:1204`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L1204) | `void net_cmd_dns(const char *host)` |
+| `net_cmd_ping` | function | [`net/net.c:1193`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L1193) | `void net_cmd_ping(const char *ip_text)` |
+| `net_cmd_status` | function | [`net/net.c:1165`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L1165) | `void net_cmd_status(void)` |
+| `net_connect` | function | [`net/net.c:856`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L856) | `int net_connect(const char *host, unsigned short port)` |
+| `net_dns_parse` | function | [`net/net.c:229`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L229) | `static void net_dns_parse(const unsigned char *data, unsigned len)` |
+| `net_dns_resolve` | function | [`net/net.c:267`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L267) | `static int net_dns_resolve(const char *host, unsigned char ip_out[4])` |
+| `net_dns_state` | struct | [`net/net.c:220`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L220) | `` |
+| `net_drv_poll` | function | [`net/net.c:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L42) | `static void net_drv_poll(void)` |
+| `net_drv_present` | function | [`net/net.c:47`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L47) | `static int net_drv_present(void)` |
+| `net_drv_send` | function | [`net/net.c:37`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L37) | `static int net_drv_send(const unsigned char *frame, unsigned len)` |
+| `net_get16` | function | [`net/net.c:68`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L68) | `static unsigned short net_get16(const unsigned char *p)` |
+| `net_get32` | function | [`net/net.c:72`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L72) | `static unsigned int net_get32(const unsigned char *p)` |
+| `net_get_addrs` | function | [`net/net.c:1187`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L1187) | `void net_get_addrs(unsigned char mac_out[NET_ETH_ALEN], unsigned char ip_out[4])` |
+| `net_icmp_rx` | function | [`net/net.c:347`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L347) | `static void net_icmp_rx(const unsigned char *ip, unsigned len)` |
+| `net_init` | function | [`net/net.c:1225`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L1225) | `void net_init(void)` |
+| `net_ip_send` | function | [`net/net.c:171`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L171) | `static int net_ip_send(const unsigned char *dip, unsigned char proto,                        cons...` |
+| `net_listen` | function | [`net/net.c:891`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L891) | `int net_listen(unsigned short port)` |
+| `net_open` | function | [`net/net.c:850`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L850) | `int net_open(void)` |
+| `net_parse_ip` | function | [`net/net.c:1140`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L1140) | `static int net_parse_ip(const char *text, unsigned char ip[4])` |
+| `net_ping` | function | [`net/net.c:376`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L376) | `static int net_ping(const unsigned char ip[4])` |
+| `net_put16` | function | [`net/net.c:56`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L56) | `static void net_put16(unsigned char *p, unsigned short v)` |
+| `net_put32` | function | [`net/net.c:61`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L61) | `static void net_put32(unsigned char *p, unsigned int v)` |
+| `net_recv` | function | [`net/net.c:870`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L870) | `int net_recv(int fd, char *buf, int len)` |
 | `net_recv_timeout` | function | [`net/net.c:875`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L875) | `int net_recv_timeout(int fd, char *buf, int len, unsigned long timeout_ms)` |
 | `net_register_symbols` | function | [`net/net.c:1217`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L1217) | `void net_register_symbols(void)` |
 | `net_rx_handle_frame` | function | [`net/net.c:788`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/net/net.c#L788) | `void net_rx_handle_frame(const unsigned char *frame, unsigned len)` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p9.md](Agent-SYMBOLS_p9)
 | `DMAP_NUKE_FLOOR` | macro | [`progs/doomedit/doomedit.c:99`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L99) | `#define DMAP_NUKE_FLOOR` |
 | `DMAP_NUKE_MID` | macro | [`progs/doomedit/doomedit.c:93`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L93) | `#define DMAP_NUKE_MID` |
 | `DMAP_NUKE_SPECIAL` | macro | [`progs/doomedit/doomedit.c:105`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L105) | `#define DMAP_NUKE_SPECIAL` |
-| `DMAP_PANEL_MIN_H` | macro | [`progs/doomedit/doomedit.c:62`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L62) | `#define DMAP_PANEL_MIN_H` |
-| `DMAP_PLAYER_TYPE` | macro | [`progs/doomedit/doomedit.c:82`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L82) | `#define DMAP_PLAYER_TYPE` |
-| `DMAP_PREV_H` | macro | [`progs/doomedit/doomedit.c:64`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L64) | `#define DMAP_PREV_H` |
-| `DMAP_PREV_W` | macro | [`progs/doomedit/doomedit.c:63`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L63) | `#define DMAP_PREV_W` |
-| `DMAP_RANDOM_ATTEMPTS` | macro | [`progs/doomedit/doomedit.c:71`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L71) | `#define DMAP_RANDOM_ATTEMPTS` |
-| `DMAP_ROOM_MAX` | macro | [`progs/doomedit/doomedit.c:73`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L73) | `#define DMAP_ROOM_MAX` |
-| `DMAP_ROOM_TRIES` | macro | [`progs/doomedit/doomedit.c:74`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L74) | `#define DMAP_ROOM_TRIES` |
-| `DMAP_SAVE_TXT` | macro | [`progs/doomedit/doomedit.c:108`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L108) | `#define DMAP_SAVE_TXT` |
-| `DMAP_SAVE_WAD` | macro | [`progs/doomedit/doomedit.c:109`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L109) | `#define DMAP_SAVE_WAD` |
-| `DMAP_SLOTS` | macro | [`progs/doomedit/doomedit.c:69`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L69) | `#define DMAP_SLOTS` |
-| `DMAP_STATUS_MAX` | macro | [`progs/doomedit/doomedit.c:68`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L68) | `#define DMAP_STATUS_MAX` |
-| `DMAP_THING_OPT` | macro | [`progs/doomedit/doomedit.c:83`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L83) | `#define DMAP_THING_OPT` |
-| `DMAP_TILE` | macro | [`progs/doomedit/doomedit.c:59`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L59) | `#define DMAP_TILE` |
-| `DMAP_TITLE` | macro | [`progs/doomedit/doomedit.c:110`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L110) | `#define DMAP_TITLE` |
-| `DMAP_TOOL_DOOM` | macro | [`progs/doomedit/doomedit.c:107`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L107) | `#define DMAP_TOOL_DOOM` |
-| `DMAP_TOOL_FILL` | macro | [`progs/doomedit/doomedit.c:115`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L115) | `#define DMAP_TOOL_FILL` |
-| `DMAP_TOOL_LINE` | macro | [`progs/doomedit/doomedit.c:113`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L113) | `#define DMAP_TOOL_LINE` |
-| `DMAP_TOOL_PAINT` | macro | [`progs/doomedit/doomedit.c:112`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L112) | `#define DMAP_TOOL_PAINT` |
-| `DMAP_TOOL_RECT` | macro | [`progs/doomedit/doomedit.c:114`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L114) | `#define DMAP_TOOL_RECT` |
-| `DMAP_TURN_STEP` | macro | [`progs/doomedit/doomedit.c:76`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L76) | `#define DMAP_TURN_STEP` |
-| `DMAP_UI_MEMORY` | macro | [`progs/doomedit/doomedit.c:65`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L65) | `#define DMAP_UI_MEMORY` |
-| `DMAP_UNUSED_TEX` | macro | [`progs/doomedit/doomedit.c:94`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L94) | `#define DMAP_UNUSED_TEX` |
-| `DMAP_WAD_MAX` | macro | [`progs/doomedit/doomedit.c:66`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L66) | `#define DMAP_WAD_MAX` |
-| `DMAP_WALL_MID` | macro | [`progs/doomedit/doomedit.c:89`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L89) | `#define DMAP_WALL_MID` |
-| `areas` | function | [`progs/doomedit/doomedit.c:1150`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1150) | `* floor areas (doors stand alone, dark and nukage never merge);` |
-| `dmap_apply_cell` | function | [`progs/doomedit/doomedit.c:326`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L326) | `static void dmap_apply_cell(int r, int c, int brush)` |
-| `dmap_brush_combo` | function | [`progs/doomedit/doomedit.c:1760`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1760) | `static void dmap_brush_combo(struct nk_context *ctx)` |
-| `dmap_build_wad` | function | [`progs/doomedit/doomedit.c:1343`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1343) | `static int dmap_build_wad(int *size_out)` |
-| `dmap_canvas` | function | [`progs/doomedit/doomedit.c:1773`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1773) | `static void dmap_canvas(struct nk_context *ctx)` |
 
 Next: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)

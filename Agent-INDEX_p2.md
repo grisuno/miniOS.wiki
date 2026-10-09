@@ -3,6 +3,12 @@ Previous: [INDEX.md](Agent-INDEX)
 
 | File | Purpose | Subsystem | Symbols | Used by |
 |------|---------|-----------|---------|---------|
+| [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_wl.c) | Host test for progs/wl/wl_mini.h (make test-wl). | tests | 2 | 0 |
+| [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_wm.c) | Docstring: Host test for wm_geom.h and wm_events.h (make test-wm). | tests | 2 | 0 |
+| [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_xhci.c) | Docstring: Host test for the xHCI controller driver (make test-xhci). | tests | 2 | 0 |
+| [`tls_test.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tls_test.c) | host-side tests for the kernel TLS stack. | root | 23 | 0 |
+| [`tools/abi_stamp.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/abi_stamp.c) | Docstring: tools/abi_stamp.c -- Build-time ABI manifest generator. | tools | 1 | 0 |
+| [`tools/boot_run.sh`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/boot_run.sh) | boot the MiniOS image in QEMU and drive the shell over the serial console with a list of... | tools | 0 | 0 |
 | [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/boot_wl.py) | boot the miniOS Wayland-mini desktop in one step. | tools | 15 | 0 |
 | [`tools/check_abi_numbers.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_abi_numbers.py) | MiniOS syscall numbers vs Linux x86-64 truth. | tools | 4 | 0 |
 | [`tools/check_addons.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_addons.py) | validate the MiniOS addon marketplace index. | tools | 2 | 0 |
@@ -47,6 +53,7 @@ Previous: [INDEX.md](Agent-INDEX)
 | [`tools/test_call_align.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_call_align.py) | verify stack alignment at call sites, both parities. | tools | 4 | 0 |
 | [`tools/test_codecs.sh`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_codecs.sh) | exercise the lzss/lz4/aes command-pair tools inside the OS. | tools | 0 | 0 |
 | [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_fashion.py) | GUI proof for the cursor/flicker/quit fixes. | tools | 18 | 0 |
+| [`tools/test_gui_freedom.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_freedom.py) | GUI proof that freedom-gui takes real input. | tools | 24 | 0 |
 | [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_gfxview.py) | pixel + serial proof of the graphics view contract. | tools | 7 | 0 |
 | [`tools/test_gui_icon_cwd.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_icon_cwd.py) | GUI proof that dock launches ignore shell cwd. | tools | 17 | 0 |
 | [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_menu.py) | serial proof that the minicraft pause menu works. | tools | 1 | 0 |

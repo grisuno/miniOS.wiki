@@ -1,6 +1,103 @@
 # API (page 19 of 19)
 Previous: [API_p18.md](Agent-API_p18)
 
+## tools/check_complexity.py
+- `count_symbols` (function) [`tools/check_complexity.py:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_complexity.py#L24) `def count_symbols(filepath)` -- Count top-level function and global variable definitions.
+- `load_approval` (function) [`tools/check_complexity.py:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_complexity.py#L46) `def load_approval(policy_path)` -- Load explicit complexity approval from ARCH_POLICY.yaml.
+- `main` (function) [`tools/check_complexity.py:61`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_complexity.py#L61) `def main()`
+
+## tools/check_kb_sync.py
+- `regenerate_kb` (function) [`tools/check_kb_sync.py:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_kb_sync.py#L24) `def regenerate_kb()` -- Attempt to regenerate KNOWLEDGE_BASE.md using readmenator.
+- `main` (function) [`tools/check_kb_sync.py:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_kb_sync.py#L43) `def main()`
+
+## tools/check_mutant_anchors.py
+- `Config.bash_unquote` (method) [`tools/check_mutant_anchors.py:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L26) `def bash_unquote(expr)` -- Collapse the escapes bash applies inside the MUTATIONS string.
+- `Config.parse_mutations` (method) [`tools/check_mutant_anchors.py:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L41) `def parse_mutations(text)` -- Extract (name, expression, target) triples from the MUTATIONS block.
+- `Config.anchor_matches` (method) [`tools/check_mutant_anchors.py:67`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L67) `def anchor_matches(repo, target, expr)` -- Apply the sed expression to a scratch copy; True when it changes it.
+- `Config.main` (method) [`tools/check_mutant_anchors.py:86`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L86) `def main()` -- Entry point: report anchors that change nothing and exit nonzero.
+
+## tools/check_spin_discipline.py
+- `Config.iter_functions` (method) [`tools/check_spin_discipline.py:38`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_spin_discipline.py#L38) `def iter_functions(path)` -- Yield (name, first_line, body_lines) with a brace-depth split.
+- `Config.check_file` (method) [`tools/check_spin_discipline.py:64`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_spin_discipline.py#L64) `def check_file(path)` -- Return a list of violation strings for one translation unit.
+- `Config.main` (method) [`tools/check_spin_discipline.py:99`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_spin_discipline.py#L99) `def main(argv)` -- Walk the configured roots and fail closed on any violation.
+
+## tools/check_surprising.py
+- `load_cpg` (function) [`tools/check_surprising.py:25`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L25) `def load_cpg(path)` -- Load and parse the CPG JSON-LD file.
+- `build_graph` (function) [`tools/check_surprising.py:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L33) `def build_graph(cpg)` -- Build adjacency list from CPG nodes and edges.
+- `bfs_min_hops` (function) [`tools/check_surprising.py:56`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L56) `def bfs_min_hops(nodes, edges, source, target_community, max_hops)` -- BFS from source to any node in target_community, returning hop count.
+- `find_surprising_connections` (function) [`tools/check_surprising.py:87`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L87) `def find_surprising_connections(nodes, edges, min_hops)` -- Find connections of min_hops or more between distinct communities.
+- `main` (function) [`tools/check_surprising.py:118`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L118) `def main()`
+
+## tools/check_syscall_sanitize.py
+- `Config.split_functions` (method) [`tools/check_syscall_sanitize.py:69`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L69) `def split_functions(lines)` -- Yield (name, start, body_lines) triples using brace depth.
+- `Config.checked_names` (method) [`tools/check_syscall_sanitize.py:112`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L112) `def checked_names(body)` -- Return identifiers named inside sanitizer checks in a body.
+- `Config.delegated_only` (method) [`tools/check_syscall_sanitize.py:122`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L122) `def delegated_only(body, alias)` -- Decide whether an alias flows only into sanitizing callees.
+- `Config.split_top_args` (method) [`tools/check_syscall_sanitize.py:143`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L143) `def split_top_args(argtext)` -- Split a call argument list on top-level commas only.
+- `Config.audit_body` (method) [`tools/check_syscall_sanitize.py:162`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L162) `def audit_body(name, body)` -- Return violation strings for one function body.
+- `Config.audit_file` (method) [`tools/check_syscall_sanitize.py:217`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L217) `def audit_file(path)` -- Audit every handler in one file, return violation strings.
+- `Config.main` (method) [`tools/check_syscall_sanitize.py:228`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L228) `def main()` -- Entry point used by lint and CI.
+
+## tools/clip_bridge.py
+- `ClipBridgeConfig.valid_dst` (method) [`tools/clip_bridge.py:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L41) `def valid_dst(name, cfg)` -- True when name is a safe guest path.
+- `ClipBridgeConfig.printable_line` (method) [`tools/clip_bridge.py:52`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L52) `def printable_line(line, cfg)` -- True when every char survives the kernel readline.
+- `ClipBridgeConfig.build_plan` (method) [`tools/clip_bridge.py:59`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L59) `def build_plan(text, dst, cfg)` -- Return (ok, lines, diagnostic) for carrying text to dst.
+- `ClipBridgeConfig.main` (method) [`tools/clip_bridge.py:84`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L84) `def main(argv)` -- Entry point: clip_bridge.py <src-file> <dst-name>.
+
+## tools/doom_pwad.py
+Imported by: [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_doom_pwad.py)
+- `PwadError.pad_tex` (method) [`tools/doom_pwad.py:165`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L165) `def pad_tex(raw)` -- Return a texture or flat name padded to its 8-byte field.
+- `PwadError.parse_grid` (method) [`tools/doom_pwad.py:172`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L172) `def parse_grid(text)` -- Parse grid text into rows, refusing empty or ragged input.
+- `PwadError.grid_extents` (method) [`tools/doom_pwad.py:195`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L195) `def grid_extents(rows)` -- Return coordinate bounds of the lattice in map units.
+- `PwadError.is_wall` (method) [`tools/doom_pwad.py:203`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L203) `def is_wall(rows, row, col)` -- Treat out-of-bounds cells as solid wall so maps stay closed.
+- `PwadError.flood_reachable` (method) [`tools/doom_pwad.py:210`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L210) `def flood_reachable(rows)` -- Return the walkable set reachable from the player start tile.
+- `PwadError.validate_grid` (method) [`tools/doom_pwad.py:240`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L240) `def validate_grid(rows)` -- Enforce single player, single exit, and full reachability.
+- `PwadError.cell_corners` (method) [`tools/doom_pwad.py:269`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L269) `def cell_corners(row, col)` -- Return cell corners as (x0, x1, y_top, y_bottom) in map units.
+- `PwadError.cell_class` (method) [`tools/doom_pwad.py:279`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L279) `def cell_class(cell)` -- Classify a walkable cell: doors stand alone, styles never merge.
+- `PwadError.label_regions` (method) [`tools/doom_pwad.py:291`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L291) `def label_regions(rows)` -- Flood same-class walkable cells into region ids; walls stay -1.
+- `PwadError.region_sector` (method) [`tools/doom_pwad.py:326`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L326) `def region_sector(region, door_tag)` -- Map a labelled region to its sector record fields and wall skin.
+- `PwadError.compile_geometry` (method) [`tools/doom_pwad.py:371`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L371) `def compile_geometry(rows, exit_pos, wall_side)` -- Compile edges into vertexes, two-sided rooms and tagged doors.
+- `PwadError.vertex` (method) [`tools/doom_pwad.py:386`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L386) `def vertex(x, y)` -- Deduplicate lattice points shared by adjacent edges.
+- `PwadError.compile_things` (method) [`tools/doom_pwad.py:485`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L485) `def compile_things(rows)` -- Compile thing stamps into mapthing records in scan order.
+- `PwadError.seg_angle` (method) [`tools/doom_pwad.py:506`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L506) `def seg_angle(dx, dy)` -- Return the stored short angle for a seg direction vector.
+- `PwadError.build_lumps` (method) [`tools/doom_pwad.py:516`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L516) `def build_lumps(rows)` -- Compile a validated grid into the eleven E1M1 lump payloads.
+- `PwadError.build_pwad` (method) [`tools/doom_pwad.py:597`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L597) `def build_pwad(rows)` -- Assemble lump payloads into a complete PWAD byte string.
+- `PwadError.read_pwad` (method) [`tools/doom_pwad.py:616`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L616) `def read_pwad(data)` -- Split PWAD bytes into header fields and an ordered lump table.
+- `PwadError.check_pwad` (method) [`tools/doom_pwad.py:639`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L639) `def check_pwad(data)` -- Validate lump order, record sizes and cross-lump references.
+- `PwadError.payload` (method) [`tools/doom_pwad.py:650`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L650) `def payload(name)` -- Slice one lump payload out of the file image.
+- `PwadError.check_multiple` (method) [`tools/doom_pwad.py:655`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L655) `def check_multiple(name, fmt)` -- Require the lump length to hold whole records only.
+- `PwadError.cmd_build` (method) [`tools/doom_pwad.py:816`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L816) `def cmd_build(grid_path, out_path)` -- Build a PWAD from a grid file, refusing to write on any error.
+- `PwadError.cmd_check` (method) [`tools/doom_pwad.py:826`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L826) `def cmd_check(path)` -- Validate a PWAD file and report its lump census on success.
+- `PwadError.main` (method) [`tools/doom_pwad.py:834`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L834) `def main(argv)` -- Dispatch the build, check and info verbs with host-safe errors.
+
+## tools/gdb_repro.py
+Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
+- `rs` (function) [`tools/gdb_repro.py:23`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L23) `def rs(m, t)`
+- `main` (function) [`tools/gdb_repro.py:27`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L27) `def main()`
+- `send` (function) [`tools/gdb_repro.py:65`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L65) `def send(line)`
+- `quit_doom` (function) [`tools/gdb_repro.py:70`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L70) `def quit_doom()`
+
+## tools/gen_desktop_pngs.py
+- `write_atomic` (function) [`tools/gen_desktop_pngs.py:69`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_desktop_pngs.py#L69) `def write_atomic(img, path)`
+- `main` (function) [`tools/gen_desktop_pngs.py:75`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_desktop_pngs.py#L75) `def main()`
+
+## tools/gen_icons.py
+- `make_png` (function) [`tools/gen_icons.py:179`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_icons.py#L179) `def make_png(pixels, palette, width, height)` -- Create a minimal indexed-colour PNG from pixel indices and a palette.
+- `make_chunk` (function) [`tools/gen_icons.py:209`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_icons.py#L209) `def make_chunk(chunk_type, data)`
+- `main` (function) [`tools/gen_icons.py:214`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_icons.py#L214) `def main()`
+
+## tools/gen_zip_fixtures.py
+- `write_zip` (function) [`tools/gen_zip_fixtures.py:28`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_zip_fixtures.py#L28) `def write_zip(path, entries)` -- entries: list of (name, data_or_None).  data None marks a directory.
+- `main` (function) [`tools/gen_zip_fixtures.py:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_zip_fixtures.py#L42) `def main()`
+
+## tools/kernel_feature_survey.py
+- `SurveyConfig.iter_sources` (method) [`tools/kernel_feature_survey.py:34`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L34) `def iter_sources(root)` -- Yield C source paths under root, skipping vendored and cache dirs.
+- `SurveyConfig.find_fnptr_hits` (method) [`tools/kernel_feature_survey.py:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L43) `def find_fnptr_hits(path, text)` -- Return line numbers declaring function pointers.
+- `SurveyConfig.find_asm_constraints` (method) [`tools/kernel_feature_survey.py:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L49) `def find_asm_constraints(path, text)` -- Return sorted constraint letters used in extended asm.
+- `SurveyConfig.count_params` (method) [`tools/kernel_feature_survey.py:59`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L59) `def count_params(params)` -- Count parameters, treating void and empty as zero.
+- `SurveyConfig.survey` (method) [`tools/kernel_feature_survey.py:67`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L67) `def survey(root)` -- Collect findings per category across all sources.
+- `SurveyConfig.render_text` (method) [`tools/kernel_feature_survey.py:103`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L103) `def render_text(findings)` -- Render findings as plain text.
+- `SurveyConfig.main` (method) [`tools/kernel_feature_survey.py:122`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L122) `def main(argv)` -- Entry point for the survey tool.
+
 ## tools/lisp_scoped.sh
 - `say` (function) [`tools/lisp_scoped.sh:8`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/lisp_scoped.sh#L8)
 - `die` (function) [`tools/lisp_scoped.sh:9`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/lisp_scoped.sh#L9)
@@ -71,13 +168,13 @@ Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e6745
 
 ## tools/minios_gui.py
 Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
-- `read_serial` (function) [`tools/minios_gui.py:44`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L44) `def read_serial(master, timeout)`
-- `QMP.__init__` (method) [`tools/minios_gui.py:61`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L61) `def __init__(self, path)`
-- `QMP.cmd` (method) [`tools/minios_gui.py:73`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L73) `def cmd(self, obj)`
-- `QMP.mouse` (method) [`tools/minios_gui.py:92`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L92) `def mouse(self, dx, dy, click)`
-- `QMP.key` (method) [`tools/minios_gui.py:102`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L102) `def key(self, qcode, up)`
-- `QMP.screendump` (method) [`tools/minios_gui.py:108`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L108) `def screendump(self, path)`
-- `QMP.main` (method) [`tools/minios_gui.py:112`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L112) `def main()`
+- `read_serial` (function) [`tools/minios_gui.py:50`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L50) `def read_serial(master, timeout)`
+- `QMP.__init__` (method) [`tools/minios_gui.py:67`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L67) `def __init__(self, path)`
+- `QMP.cmd` (method) [`tools/minios_gui.py:79`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L79) `def cmd(self, obj)`
+- `QMP.mouse` (method) [`tools/minios_gui.py:98`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L98) `def mouse(self, dx, dy, click)`
+- `QMP.key` (method) [`tools/minios_gui.py:108`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L108) `def key(self, qcode, up)`
+- `QMP.screendump` (method) [`tools/minios_gui.py:114`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L114) `def screendump(self, path)`
+- `QMP.main` (method) [`tools/minios_gui.py:118`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_gui.py#L118) `def main()`
 
 ## tools/minios_hyper.py
 Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
@@ -154,10 +251,10 @@ Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e6745
 
 ## tools/mutate.sh
 - `usage` (function) [`tools/mutate.sh:51`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L51)
-- `restore_sources` (function) [`tools/mutate.sh:126`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L126)
-- `cleanup` (function) [`tools/mutate.sh:133`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L133)
-- `record` (function) [`tools/mutate.sh:410`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L410)
-- `find_index` (function) [`tools/mutate.sh:416`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L416) -- Locate a mutant by name.
+- `restore_sources` (function) [`tools/mutate.sh:127`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L127)
+- `cleanup` (function) [`tools/mutate.sh:134`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L134)
+- `record` (function) [`tools/mutate.sh:418`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L418)
+- `find_index` (function) [`tools/mutate.sh:424`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/mutate.sh#L424) -- Locate a mutant by name.
 
 ## tools/probe_compute_vga.py
 Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)

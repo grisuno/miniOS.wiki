@@ -1,14 +1,14 @@
 # tools: minios_hyper
 
-*Community 4 | 27 files | cohesion 0.81*
+*Community 4 | 29 files | cohesion 0.80*
 
 ## Definition
 
-This community groups 27 file(s) rooted at `tools` with dominant language py (cohesion 0.81). Central symbols: `AddonError`, `AddonState`, `CHECK`, `Client`, `Config`, `DG_DrawFrame`, `DG_GetKey`, `DG_GetTicksMs`. Core file: [`tools/minios_hyper.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_hyper.py) (51 symbols). Documented purpose: pure time-conversion helpers shared by the kernel clock.
+This community groups 29 file(s) rooted at `tools` with dominant language py (cohesion 0.80). Central symbols: `AddonError`, `AddonState`, `CHECK`, `Client`, `Config`, `DG_DrawFrame`, `DG_GetKey`, `DG_GetTicksMs`. Core file: [`tools/minios_hyper.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/minios_hyper.py) (51 symbols). Documented purpose: pure time-conversion helpers shared by the kernel clock.
 
 ## Files
 
-### `tools` (17 files)
+### `tools` (18 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -21,7 +21,6 @@ This community groups 27 file(s) rooted at `tools` with dominant language py (co
 | [`tools/probe_minicraft.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/probe_minicraft.py) | py | utility | 6 | yes |
 | [`tools/qga_client.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/qga_client.py) | py | infrastructure | 4 | yes |
 | [`tools/repro_gui.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/repro_gui.py) | py | utility | 10 | yes |
-| [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_fashion.py) | py | testing | 18 | yes |
 
 ### `mcp` (4 files)
 
@@ -57,13 +56,19 @@ This community groups 27 file(s) rooted at `tools` with dominant language py (co
 |------|----------|-------|---------|-----|
 | [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric_xlib.c) | c | utility | 9 | no |
 
+### `progs/src` (1 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/lxabi.c) | c | utility | 41 | yes |
+
 ### `progs/tls_u` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/tls_u/tls_u_port.c) | c | utility | 15 | yes |
 
-*... and 7 more files in this community.*
+*... and 9 more files in this community.*
 
 
 ## Key Symbols
@@ -101,15 +106,15 @@ This community groups 27 file(s) rooted at `tools` with dominant language py (co
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 31
-- Cross-boundary resolved imports (EXTRACTED): 7
+- Internal resolved imports (EXTRACTED): 34
+- Cross-boundary resolved imports (EXTRACTED): 8
 
 ## Connections
 
-- [EXTRACTED] depends_on community 7 <-> 4 (strength 0.9): Extracted import edge crosses communities: headers/tls_port.h imports kernel/time.c.
+- [EXTRACTED] depends_on community 6 <-> 4 (strength 0.9): Extracted import edge crosses communities: headers/tls_port.h imports kernel/time.c.
 - [EXTRACTED] depends_on community 0 <-> 4 (strength 0.9): Extracted import edge crosses communities: kernel/syscalls.c imports headers/ktime.h.
 - [EXTRACTED] depends_on community 4 <-> 1 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomgeneric_xlib.c imports progs/doomgeneric/doomkeys.h.
-- [EXTRACTED] depends_on community 4 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomgeneric_xlib.c imports kernel/string.c.
+- [EXTRACTED] depends_on community 4 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomgeneric_xlib.c imports kernel/string.c.
 
 ## Risks
 
@@ -134,7 +139,7 @@ This community groups 27 file(s) rooted at `tools` with dominant language py (co
 - Why do 1 file(s) lack file-level docs (e.g. [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric_xlib.c))? What purpose do they serve?
 - Is the dangerous import `subprocess` in [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/mcp/mcp_dbg_driver.py) still required, or can it be isolated?
 - What would break if the most connected file in tools: minios_hyper changed?
-- Should tools: minios_hyper be split, given cohesion 0.81?
+- Should tools: minios_hyper be split, given cohesion 0.80?
 
 ## Sources
 
@@ -145,6 +150,7 @@ This community groups 27 file(s) rooted at `tools` with dominant language py (co
 - [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/mcp/minios_addons.py)
 - [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/mcp/minios_mcp.py)
 - [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric_xlib.c)
+- [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/lxabi.c)
 - [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/tls_u/tls_u_port.c)
 - [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_ktime.c)
 - [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_vma_bench.c)
@@ -157,5 +163,4 @@ This community groups 27 file(s) rooted at `tools` with dominant language py (co
 - [`tools/probe_minicraft.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/probe_minicraft.py)
 - [`tools/qga_client.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/qga_client.py)
 - [`tools/repro_gui.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/repro_gui.py)
-- [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_fashion.py)
-- *... and 7 more*
+- *... and 9 more*

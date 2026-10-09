@@ -1,21 +1,21 @@
 # headers: kernel
 
-*Community 0 | 136 files | cohesion 0.88*
+*Community 0 | 138 files | cohesion 0.88*
 
 ## Definition
 
-This community groups 136 file(s) rooted at `headers` with dominant language c (cohesion 0.88). Central symbols: `A20_CONTROL_PORT`, `A20_ENABLE_BIT`, `A20_RESET_CLEAR_MASK`, `ABI_BAD_FORMAT`, `ABI_CHECKSUM_MISMATCH`, `ABI_H`, `ABI_MANIFEST_MAX`, `ABI_MANIFEST_NAME`. Core file: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/kernel.h) (383 symbols). Documented purpose: SMP application-processor bootstrap stub..
+This community groups 138 file(s) rooted at `headers` with dominant language c (cohesion 0.88). Central symbols: `A20_CONTROL_PORT`, `A20_ENABLE_BIT`, `A20_RESET_CLEAR_MASK`, `ABI_BAD_FORMAT`, `ABI_CHECKSUM_MISMATCH`, `ABI_H`, `ABI_MANIFEST_MAX`, `ABI_MANIFEST_NAME`. Core file: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/kernel.h) (383 symbols). Documented purpose: SMP application-processor bootstrap stub..
 
 ## Files
 
-### `headers` (42 files)
+### `headers` (43 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/abi.h) | h | utility | 10 | yes |
 | [`headers/ap_stub.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/ap_stub.h) | h | testing | 0 | yes |
 
-### `tests` (26 files)
+### `tests` (27 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -93,7 +93,7 @@ This community groups 136 file(s) rooted at `headers` with dominant language c (
 |------|----------|-------|---------|-----|
 | [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/kernel/console_in.h) | h | utility | 11 | yes |
 
-*... and 116 more files in this community.*
+*... and 118 more files in this community.*
 
 
 ## Key Symbols
@@ -131,15 +131,16 @@ This community groups 136 file(s) rooted at `headers` with dominant language c (
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 288
+- Internal resolved imports (EXTRACTED): 290
 - Cross-boundary resolved imports (EXTRACTED): 38
 
 ## Connections
 
-- [EXTRACTED] depends_on community 0 <-> 2 (strength 0.9): Extracted import edge crosses communities: drivers/pcm2.c imports headers/pcm_ring.h.
-- [EXTRACTED] depends_on community 7 <-> 0 (strength 0.9): Extracted import edge crosses communities: drivers/virtio_net.c imports headers/drivers/pci.h.
-- [EXTRACTED] depends_on community 0 <-> 6 (strength 0.9): Extracted import edge crosses communities: headers/vga_fb.h imports headers/wm_notify.h.
+- [EXTRACTED] depends_on community 6 <-> 0 (strength 0.9): Extracted import edge crosses communities: drivers/virtio_net.c imports headers/drivers/pci.h.
+- [EXTRACTED] depends_on community 0 <-> 3 (strength 0.9): Extracted import edge crosses communities: headers/kernel.h imports progs/minios_abi.h.
+- [EXTRACTED] depends_on community 0 <-> 5 (strength 0.9): Extracted import edge crosses communities: headers/vga_fb.h imports headers/wm_notify.h.
 - [EXTRACTED] depends_on community 0 <-> 4 (strength 0.9): Extracted import edge crosses communities: kernel/syscalls.c imports headers/ktime.h.
+- [INFERRED] shares_context community 0 <-> 8 (strength 0.5): Inferred shared context (layer utility) with no import path between community 0 (headers: kernel) and community 8 (tools: doom_pwad).
 - [INFERRED] shares_context community 0 <-> 9 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (headers: kernel) and community 9 (orphans).
 
 ## Risks
@@ -188,4 +189,4 @@ This community groups 136 file(s) rooted at `headers` with dominant language c (
 - [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/drivers/xhci.c)
 - [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/fs/ext4.c)
 - [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/fs/fat32.c)
-- *... and 116 more*
+- *... and 118 more*

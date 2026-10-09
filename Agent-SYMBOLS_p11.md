@@ -1,8 +1,37 @@
-# Symbols (page 11 of 24)
+# Symbols (page 11 of 25)
 Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `DMAP_PANEL_MIN_H` | macro | [`progs/doomedit/doomedit.c:62`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L62) | `#define DMAP_PANEL_MIN_H` |
+| `DMAP_PLAYER_TYPE` | macro | [`progs/doomedit/doomedit.c:82`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L82) | `#define DMAP_PLAYER_TYPE` |
+| `DMAP_PREV_H` | macro | [`progs/doomedit/doomedit.c:64`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L64) | `#define DMAP_PREV_H` |
+| `DMAP_PREV_W` | macro | [`progs/doomedit/doomedit.c:63`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L63) | `#define DMAP_PREV_W` |
+| `DMAP_RANDOM_ATTEMPTS` | macro | [`progs/doomedit/doomedit.c:71`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L71) | `#define DMAP_RANDOM_ATTEMPTS` |
+| `DMAP_ROOM_MAX` | macro | [`progs/doomedit/doomedit.c:73`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L73) | `#define DMAP_ROOM_MAX` |
+| `DMAP_ROOM_TRIES` | macro | [`progs/doomedit/doomedit.c:74`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L74) | `#define DMAP_ROOM_TRIES` |
+| `DMAP_SAVE_TXT` | macro | [`progs/doomedit/doomedit.c:108`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L108) | `#define DMAP_SAVE_TXT` |
+| `DMAP_SAVE_WAD` | macro | [`progs/doomedit/doomedit.c:109`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L109) | `#define DMAP_SAVE_WAD` |
+| `DMAP_SLOTS` | macro | [`progs/doomedit/doomedit.c:69`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L69) | `#define DMAP_SLOTS` |
+| `DMAP_STATUS_MAX` | macro | [`progs/doomedit/doomedit.c:68`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L68) | `#define DMAP_STATUS_MAX` |
+| `DMAP_THING_OPT` | macro | [`progs/doomedit/doomedit.c:83`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L83) | `#define DMAP_THING_OPT` |
+| `DMAP_TILE` | macro | [`progs/doomedit/doomedit.c:59`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L59) | `#define DMAP_TILE` |
+| `DMAP_TITLE` | macro | [`progs/doomedit/doomedit.c:110`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L110) | `#define DMAP_TITLE` |
+| `DMAP_TOOL_DOOM` | macro | [`progs/doomedit/doomedit.c:107`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L107) | `#define DMAP_TOOL_DOOM` |
+| `DMAP_TOOL_FILL` | macro | [`progs/doomedit/doomedit.c:115`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L115) | `#define DMAP_TOOL_FILL` |
+| `DMAP_TOOL_LINE` | macro | [`progs/doomedit/doomedit.c:113`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L113) | `#define DMAP_TOOL_LINE` |
+| `DMAP_TOOL_PAINT` | macro | [`progs/doomedit/doomedit.c:112`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L112) | `#define DMAP_TOOL_PAINT` |
+| `DMAP_TOOL_RECT` | macro | [`progs/doomedit/doomedit.c:114`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L114) | `#define DMAP_TOOL_RECT` |
+| `DMAP_TURN_STEP` | macro | [`progs/doomedit/doomedit.c:76`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L76) | `#define DMAP_TURN_STEP` |
+| `DMAP_UI_MEMORY` | macro | [`progs/doomedit/doomedit.c:65`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L65) | `#define DMAP_UI_MEMORY` |
+| `DMAP_UNUSED_TEX` | macro | [`progs/doomedit/doomedit.c:94`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L94) | `#define DMAP_UNUSED_TEX` |
+| `DMAP_WAD_MAX` | macro | [`progs/doomedit/doomedit.c:66`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L66) | `#define DMAP_WAD_MAX` |
+| `DMAP_WALL_MID` | macro | [`progs/doomedit/doomedit.c:89`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L89) | `#define DMAP_WALL_MID` |
+| `areas` | function | [`progs/doomedit/doomedit.c:1150`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1150) | `* floor areas (doors stand alone, dark and nukage never merge);` |
+| `dmap_apply_cell` | function | [`progs/doomedit/doomedit.c:326`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L326) | `static void dmap_apply_cell(int r, int c, int brush)` |
+| `dmap_brush_combo` | function | [`progs/doomedit/doomedit.c:1760`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1760) | `static void dmap_brush_combo(struct nk_context *ctx)` |
+| `dmap_build_wad` | function | [`progs/doomedit/doomedit.c:1343`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1343) | `static int dmap_build_wad(int *size_out)` |
+| `dmap_canvas` | function | [`progs/doomedit/doomedit.c:1773`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1773) | `static void dmap_canvas(struct nk_context *ctx)` |
 | `dmap_cell_class` | function | [`progs/doomedit/doomedit.c:583`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L583) | `static int dmap_cell_class(int cell)` |
 | `dmap_cell_color` | function | [`progs/doomedit/doomedit.c:594`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L594) | `static struct nk_color dmap_cell_color(int cell)` |
 | `dmap_check_wad` | function | [`progs/doomedit/doomedit.c:1675`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c#L1675) | `static int dmap_check_wad(const char *path)` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p10.md](Agent-SYMBOLS_p10)
 | `D_SuggestGameName` | function | [`progs/doomgeneric/d_iwad.c:835`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L835) | `char *D_SuggestGameName(GameMission_t mission, GameMode_t mode)` |
 | `D_SuggestIWADName` | function | [`progs/doomgeneric/d_iwad.c:820`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L820) | `char *D_SuggestIWADName(GameMission_t mission, GameMode_t mode)` |
 | `D_TryFindWADByName` | function | [`progs/doomgeneric/d_iwad.c:681`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L681) | `char *D_TryFindWADByName(char *filename)` |
-| `DirIsFile` | function | [`progs/doomgeneric/d_iwad.c:391`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L391) | `static boolean DirIsFile(char *path, char *filename)` |
-| `GetRegistryString` | function | [`progs/doomgeneric/d_iwad.c:192`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L192) | `static char *GetRegistryString(registry_value_t *reg_val)` |
-| `IdentifyIWADByName` | function | [`progs/doomgeneric/d_iwad.c:477`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L477) | `static GameMission_t IdentifyIWADByName(char *name, int mask)` |
-| `MAX_IWAD_DIRS` | macro | [`progs/doomgeneric/d_iwad.c:58`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L58) | `#define MAX_IWAD_DIRS` |
-| `SOFTWARE_KEY` | macro | [`progs/doomgeneric/d_iwad.c:102`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L102) | `#define SOFTWARE_KEY` |
-| `SOFTWARE_KEY` | macro | [`progs/doomgeneric/d_iwad.c:104`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L104) | `#define SOFTWARE_KEY` |
-| `STEAM_BFG_GUS_PATCHES` | macro | [`progs/doomgeneric/d_iwad.c:189`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L189) | `#define STEAM_BFG_GUS_PATCHES` |
-| `SearchDirectoryForIWAD` | function | [`progs/doomgeneric/d_iwad.c:449`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L449) | `static char *SearchDirectoryForIWAD(char *dir, int mask, GameMission_t *mission)` |
-| `UNINSTALLER_STRING` | macro | [`progs/doomgeneric/d_iwad.c:90`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L90) | `#define UNINSTALLER_STRING` |
-| `WIN32_LEAN_AND_MEAN` | macro | [`progs/doomgeneric/d_iwad.c:80`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L80) | `#define WIN32_LEAN_AND_MEAN` |
-| `registry_value_t` | struct | [`progs/doomgeneric/d_iwad.c:83`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L83) | `` |
-| `D_CheckCorrectIWAD` | function | [`progs/doomgeneric/d_iwad.h:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L49) | `void D_CheckCorrectIWAD(GameMission_t mission);` |
-| `D_FindAllIWADs` | function | [`progs/doomgeneric/d_iwad.h:45`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L45) | `const iwad_t **D_FindAllIWADs(int mask);` |
-| `D_FindIWAD` | function | [`progs/doomgeneric/d_iwad.h:44`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L44) | `char *D_FindIWAD(int mask, GameMission_t *mission);` |
-| `D_FindWADByName` | function | [`progs/doomgeneric/d_iwad.h:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L42) | `char *D_FindWADByName(char *filename);` |
-| `D_SaveGameIWADName` | function | [`progs/doomgeneric/d_iwad.h:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L46) | `char *D_SaveGameIWADName(GameMission_t gamemission);` |
-| `D_SuggestGameName` | function | [`progs/doomgeneric/d_iwad.h:48`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L48) | `char *D_SuggestGameName(GameMission_t mission, GameMode_t mode);` |
-| `D_SuggestIWADName` | function | [`progs/doomgeneric/d_iwad.h:47`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L47) | `char *D_SuggestIWADName(GameMission_t mission, GameMode_t mode);` |
-| `D_TryFindWADByName` | function | [`progs/doomgeneric/d_iwad.h:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L43) | `char *D_TryFindWADByName(char *filename);` |
-| `IWAD_MASK_DOOM` | macro | [`progs/doomgeneric/d_iwad.h:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L24) | `#define IWAD_MASK_DOOM` |
-| `IWAD_MASK_HERETIC` | macro | [`progs/doomgeneric/d_iwad.h:30`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L30) | `#define IWAD_MASK_HERETIC` |
-| `IWAD_MASK_HEXEN` | macro | [`progs/doomgeneric/d_iwad.h:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L31) | `#define IWAD_MASK_HEXEN` |
-| `IWAD_MASK_STRIFE` | macro | [`progs/doomgeneric/d_iwad.h:32`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L32) | `#define IWAD_MASK_STRIFE` |
-| `__D_IWAD__` | macro | [`progs/doomgeneric/d_iwad.h:20`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L20) | `#define __D_IWAD__` |
-| `iwad_t` | struct | [`progs/doomgeneric/d_iwad.h:34`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L34) | `` |
-| `BlockUntilStart` | function | [`progs/doomgeneric/d_loop.c:315`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L315) | `static void BlockUntilStart(net_gamesettings_t *settings,                             netgame_sta...` |
-| `BuildNewTic` | function | [`progs/doomgeneric/d_loop.c:136`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L136) | `static boolean BuildNewTic(void)` |
-| `D_Disconnected` | function | [`progs/doomgeneric/d_loop.c:252`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L252) | `static void D_Disconnected(void)` |
-| `D_InitNetGame` | function | [`progs/doomgeneric/d_loop.c:452`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L452) | `boolean D_InitNetGame(net_connect_data_t *connect_data)` |
 
 Next: [SYMBOLS_p12.md](Agent-SYMBOLS_p12)

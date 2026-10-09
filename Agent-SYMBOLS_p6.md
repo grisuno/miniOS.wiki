@@ -1,4 +1,4 @@
-# Symbols (page 6 of 24)
+# Symbols (page 6 of 25)
 Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 
 | Symbol | Kind | File:Line | Signature |
@@ -63,125 +63,153 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `sb16_stream_volume` | function | [`headers/sb16.h:82`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sb16.h#L82) | `void sb16_stream_volume(int id, unsigned char vol);` |
 | `sb16_tone` | function | [`headers/sb16.h:67`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sb16.h#L67) | `void sb16_tone(unsigned freq);` |
 | `BOOT_CPU` | macro | [`headers/sched.h:30`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L30) | `#define BOOT_CPU` |
-| `CLONE_FILES` | macro | [`headers/sched.h:183`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L183) | `#define CLONE_FILES` |
-| `CLONE_VM` | macro | [`headers/sched.h:182`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L182) | `#define CLONE_VM` |
+| `CLONE_FILES` | macro | [`headers/sched.h:198`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L198) | `#define CLONE_FILES` |
+| `CLONE_VM` | macro | [`headers/sched.h:197`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L197) | `#define CLONE_VM` |
 | `CTX_RBP_OFF` | macro | [`headers/sched.h:44`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L44) | `#define CTX_RBP_OFF` |
 | `CTX_RFLAGS_OFF` | macro | [`headers/sched.h:47`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L47) | `#define CTX_RFLAGS_OFF` |
 | `CTX_RIP_OFF` | macro | [`headers/sched.h:45`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L45) | `#define CTX_RIP_OFF` |
 | `CTX_RSP_OFF` | macro | [`headers/sched.h:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L46) | `#define CTX_RSP_OFF` |
-| `DESKTOP_TICK_INTERVAL` | macro | [`headers/sched.h:254`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L254) | `#define DESKTOP_TICK_INTERVAL` |
-| `EXECVE_MAX_ARG` | macro | [`headers/sched.h:351`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L351) | `#define EXECVE_MAX_ARG` |
-| `EXECVE_MAX_ARGS` | macro | [`headers/sched.h:350`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L350) | `#define EXECVE_MAX_ARGS` |
-| `FPU_MXCSR_DEFAULT` | macro | [`headers/sched.h:144`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L144) | `#define FPU_MXCSR_DEFAULT` |
-| `FPU_MXCSR_OFF` | macro | [`headers/sched.h:143`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L143) | `#define FPU_MXCSR_OFF` |
-| `FPU_SAVE_SZ` | macro | [`headers/sched.h:142`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L142) | `#define FPU_SAVE_SZ` |
+| `DESKTOP_TICK_INTERVAL` | macro | [`headers/sched.h:316`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L316) | `#define DESKTOP_TICK_INTERVAL` |
+| `EXECVE_MAX_ARG` | macro | [`headers/sched.h:413`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L413) | `#define EXECVE_MAX_ARG` |
+| `EXECVE_MAX_ARGS` | macro | [`headers/sched.h:412`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L412) | `#define EXECVE_MAX_ARGS` |
+| `FPU_MXCSR_DEFAULT` | macro | [`headers/sched.h:159`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L159) | `#define FPU_MXCSR_DEFAULT` |
+| `FPU_MXCSR_OFF` | macro | [`headers/sched.h:158`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L158) | `#define FPU_MXCSR_OFF` |
+| `FPU_SAVE_SZ` | macro | [`headers/sched.h:157`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L157) | `#define FPU_SAVE_SZ` |
+| `LINUX_CLONE_CHILD_CLEARTID` | macro | [`headers/sched.h:214`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L214) | `#define LINUX_CLONE_CHILD_CLEARTID` |
+| `LINUX_CLONE_CHILD_SETTID` | macro | [`headers/sched.h:217`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L217) | `#define LINUX_CLONE_CHILD_SETTID` |
+| `LINUX_CLONE_DETACHED` | macro | [`headers/sched.h:215`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L215) | `#define LINUX_CLONE_DETACHED` |
+| `LINUX_CLONE_FILES` | macro | [`headers/sched.h:203`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L203) | `#define LINUX_CLONE_FILES` |
+| `LINUX_CLONE_FORK_OK` | macro | [`headers/sched.h:228`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L228) | `#define LINUX_CLONE_FORK_OK` |
+| `LINUX_CLONE_FS` | macro | [`headers/sched.h:202`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L202) | `#define LINUX_CLONE_FS` |
+| `LINUX_CLONE_IO` | macro | [`headers/sched.h:219`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L219) | `#define LINUX_CLONE_IO` |
+| `LINUX_CLONE_NEWNS` | macro | [`headers/sched.h:210`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L210) | `#define LINUX_CLONE_NEWNS` |
+| `LINUX_CLONE_NEWNS_MASK` | macro | [`headers/sched.h:218`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L218) | `#define LINUX_CLONE_NEWNS_MASK` |
+| `LINUX_CLONE_PARENT` | macro | [`headers/sched.h:208`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L208) | `#define LINUX_CLONE_PARENT` |
+| `LINUX_CLONE_PARENT_SETTID` | macro | [`headers/sched.h:213`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L213) | `#define LINUX_CLONE_PARENT_SETTID` |
+| `LINUX_CLONE_PIDFD` | macro | [`headers/sched.h:205`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L205) | `#define LINUX_CLONE_PIDFD` |
+| `LINUX_CLONE_PTRACE` | macro | [`headers/sched.h:206`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L206) | `#define LINUX_CLONE_PTRACE` |
+| `LINUX_CLONE_SETTLS` | macro | [`headers/sched.h:212`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L212) | `#define LINUX_CLONE_SETTLS` |
+| `LINUX_CLONE_SIGHAND` | macro | [`headers/sched.h:204`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L204) | `#define LINUX_CLONE_SIGHAND` |
+| `LINUX_CLONE_SIGNAL_MASK` | macro | [`headers/sched.h:200`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L200) | `#define LINUX_CLONE_SIGNAL_MASK` |
+| `LINUX_CLONE_SYSVSEM` | macro | [`headers/sched.h:211`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L211) | `#define LINUX_CLONE_SYSVSEM` |
+| `LINUX_CLONE_THREAD` | macro | [`headers/sched.h:209`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L209) | `#define LINUX_CLONE_THREAD` |
+| `LINUX_CLONE_THREAD_OK` | macro | [`headers/sched.h:223`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L223) | `#define LINUX_CLONE_THREAD_OK` |
+| `LINUX_CLONE_UNTRACED` | macro | [`headers/sched.h:216`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L216) | `#define LINUX_CLONE_UNTRACED` |
+| `LINUX_CLONE_VFORK` | macro | [`headers/sched.h:207`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L207) | `#define LINUX_CLONE_VFORK` |
+| `LINUX_CLONE_VM` | macro | [`headers/sched.h:201`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L201) | `#define LINUX_CLONE_VM` |
+| `LINUX_SIGCHLD` | macro | [`headers/sched.h:220`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L220) | `#define LINUX_SIGCHLD` |
 | `MAX_CPUS` | macro | [`headers/sched.h:29`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L29) | `#define MAX_CPUS` |
 | `MAX_PROCS` | macro | [`headers/sched.h:25`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L25) | `#define MAX_PROCS` |
-| `NICE_DEFAULT` | macro | [`headers/sched.h:171`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L171) | `#define NICE_DEFAULT` |
-| `NICE_MAX` | macro | [`headers/sched.h:170`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L170) | `#define NICE_MAX` |
-| `NICE_MIN` | macro | [`headers/sched.h:169`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L169) | `#define NICE_MIN` |
+| `NICE_DEFAULT` | macro | [`headers/sched.h:186`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L186) | `#define NICE_DEFAULT` |
+| `NICE_MAX` | macro | [`headers/sched.h:185`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L185) | `#define NICE_MAX` |
+| `NICE_MIN` | macro | [`headers/sched.h:184`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L184) | `#define NICE_MIN` |
 | `PROC_BLOCKED` | macro | [`headers/sched.h:17`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L17) | `#define PROC_BLOCKED` |
-| `PROC_FPU_OFF` | macro | [`headers/sched.h:132`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L132) | `#define PROC_FPU_OFF` |
+| `PROC_FPU_OFF` | macro | [`headers/sched.h:147`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L147) | `#define PROC_FPU_OFF` |
 | `PROC_FREE` | macro | [`headers/sched.h:14`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L14) | `#define PROC_FREE` |
-| `PROC_FSBASE_OFF` | macro | [`headers/sched.h:140`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L140) | `#define PROC_FSBASE_OFF` |
-| `PROC_KSTACK_OFF` | macro | [`headers/sched.h:127`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L127) | `#define PROC_KSTACK_OFF` |
+| `PROC_FSBASE_OFF` | macro | [`headers/sched.h:155`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L155) | `#define PROC_FSBASE_OFF` |
+| `PROC_KSTACK_OFF` | macro | [`headers/sched.h:142`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L142) | `#define PROC_KSTACK_OFF` |
 | `PROC_KSTACK_SZ` | macro | [`headers/sched.h:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L26) | `#define PROC_KSTACK_SZ` |
-| `PROC_PID_OFF` | macro | [`headers/sched.h:139`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L139) | `#define PROC_PID_OFF` |
+| `PROC_PID_OFF` | macro | [`headers/sched.h:154`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L154) | `#define PROC_PID_OFF` |
 | `PROC_READY` | macro | [`headers/sched.h:15`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L15) | `#define PROC_READY` |
 | `PROC_RUNNING` | macro | [`headers/sched.h:16`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L16) | `#define PROC_RUNNING` |
 | `PROC_SWITCHING` | macro | [`headers/sched.h:22`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L22) | `#define PROC_SWITCHING` |
-| `PROC_T_SIZE` | macro | [`headers/sched.h:117`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L117) | `#define PROC_T_SIZE` |
+| `PROC_T_SIZE` | macro | [`headers/sched.h:132`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L132) | `#define PROC_T_SIZE` |
 | `PROC_ZOMBIE` | macro | [`headers/sched.h:18`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L18) | `#define PROC_ZOMBIE` |
-| `RLIM_AS` | macro | [`headers/sched.h:164`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L164) | `#define RLIM_AS` |
-| `RLIM_CPU` | macro | [`headers/sched.h:165`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L165) | `#define RLIM_CPU` |
-| `RLIM_EXIT_CPU` | macro | [`headers/sched.h:167`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L167) | `#define RLIM_EXIT_CPU` |
-| `RLIM_NOFILE` | macro | [`headers/sched.h:166`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L166) | `#define RLIM_NOFILE` |
-| `RLIM_OP_GET` | macro | [`headers/sched.h:163`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L163) | `#define RLIM_OP_GET` |
-| `RLIM_OP_SET` | macro | [`headers/sched.h:162`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L162) | `#define RLIM_OP_SET` |
-| `SCHED_BASE_QUANTUM` | macro | [`headers/sched.h:176`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L176) | `#define SCHED_BASE_QUANTUM` |
+| `RLIM_AS` | macro | [`headers/sched.h:179`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L179) | `#define RLIM_AS` |
+| `RLIM_CPU` | macro | [`headers/sched.h:180`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L180) | `#define RLIM_CPU` |
+| `RLIM_EXIT_CPU` | macro | [`headers/sched.h:182`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L182) | `#define RLIM_EXIT_CPU` |
+| `RLIM_NOFILE` | macro | [`headers/sched.h:181`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L181) | `#define RLIM_NOFILE` |
+| `RLIM_OP_GET` | macro | [`headers/sched.h:178`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L178) | `#define RLIM_OP_GET` |
+| `RLIM_OP_SET` | macro | [`headers/sched.h:177`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L177) | `#define RLIM_OP_SET` |
+| `SCHED_BASE_QUANTUM` | macro | [`headers/sched.h:191`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L191) | `#define SCHED_BASE_QUANTUM` |
 | `SCHED_H` | macro | [`headers/sched.h:2`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L2) | `#define SCHED_H` |
-| `SCHED_NICE_MULT_CHARGE` | macro | [`headers/sched.h:178`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L178) | `#define SCHED_NICE_MULT_CHARGE` |
-| `SCHED_NICE_MULT_KEY` | macro | [`headers/sched.h:177`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L177) | `#define SCHED_NICE_MULT_KEY` |
-| `SCHED_NICE_OFFSET` | macro | [`headers/sched.h:179`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L179) | `#define SCHED_NICE_OFFSET` |
-| `SECCOMP_BIT` | macro | [`headers/sched.h:150`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L150) | `#define SECCOMP_BIT(n)` |
-| `SECCOMP_MAX` | macro | [`headers/sched.h:149`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L149) | `#define SECCOMP_MAX` |
-| `SECCOMP_MIN` | macro | [`headers/sched.h:148`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L148) | `#define SECCOMP_MIN` |
-| `SECCOMP_OP_ALLOW_ONE` | macro | [`headers/sched.h:154`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L154) | `#define SECCOMP_OP_ALLOW_ONE` |
-| `SECCOMP_OP_DENY_ALL` | macro | [`headers/sched.h:155`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L155) | `#define SECCOMP_OP_DENY_ALL` |
-| `SECCOMP_OP_DENY_ONE` | macro | [`headers/sched.h:153`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L153) | `#define SECCOMP_OP_DENY_ONE` |
-| `TSS_SEL` | macro | [`headers/sched.h:307`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L307) | `#define TSS_SEL(cpu)` |
-| `WAITPID_NONE` | macro | [`headers/sched.h:374`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L374) | `#define WAITPID_NONE` |
-| `__attribute__` | function | [`headers/sched.h:310`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L310) | `typedef struct __attribute__((packed))` |
-| `ap_idle_proc` | variable | [`headers/sched.h:294`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L294) | `extern proc_t ap_idle_proc[MAX_CPUS];` |
-| `aslr_brk_pages` | function | [`headers/sched.h:358`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L358) | `unsigned long aslr_brk_pages(void);` |
-| `aslr_dyn_base` | function | [`headers/sched.h:360`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L360) | `unsigned long aslr_dyn_base(void);` |
-| `aslr_mmap_pages` | function | [`headers/sched.h:359`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L359) | `unsigned long aslr_mmap_pages(void);` |
-| `aslr_stack_bytes` | function | [`headers/sched.h:357`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L357) | `unsigned long aslr_stack_bytes(void);` |
-| `bsp_idtr` | variable | [`headers/sched.h:311`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L311) | `extern idtr_t bsp_idtr;` |
-| `caller` | function | [`headers/sched.h:385`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L385) | `* caller (shell mrun) reaps it with do_waitpid. Returns pid or -1. * Programs using mmap/VMA or expecting a shared...` |
-| `cpu` | struct | [`headers/sched.h:206`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L206) | `` |
-| `cpu_count` | variable | [`headers/sched.h:233`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L233) | `extern int cpu_count;` |
-| `cpu_idle_ticks` | variable | [`headers/sched.h:299`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L299) | `extern volatile unsigned long cpu_idle_ticks[MAX_CPUS];` |
-| `cpus` | variable | [`headers/sched.h:232`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L232) | `extern cpu_t cpus[MAX_CPUS];` |
+| `SCHED_NICE_MULT_CHARGE` | macro | [`headers/sched.h:193`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L193) | `#define SCHED_NICE_MULT_CHARGE` |
+| `SCHED_NICE_MULT_KEY` | macro | [`headers/sched.h:192`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L192) | `#define SCHED_NICE_MULT_KEY` |
+| `SCHED_NICE_OFFSET` | macro | [`headers/sched.h:194`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L194) | `#define SCHED_NICE_OFFSET` |
+| `SECCOMP_BIT` | macro | [`headers/sched.h:165`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L165) | `#define SECCOMP_BIT(n)` |
+| `SECCOMP_MAX` | macro | [`headers/sched.h:164`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L164) | `#define SECCOMP_MAX` |
+| `SECCOMP_MIN` | macro | [`headers/sched.h:163`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L163) | `#define SECCOMP_MIN` |
+| `SECCOMP_OP_ALLOW_ONE` | macro | [`headers/sched.h:169`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L169) | `#define SECCOMP_OP_ALLOW_ONE` |
+| `SECCOMP_OP_DENY_ALL` | macro | [`headers/sched.h:170`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L170) | `#define SECCOMP_OP_DENY_ALL` |
+| `SECCOMP_OP_DENY_ONE` | macro | [`headers/sched.h:168`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L168) | `#define SECCOMP_OP_DENY_ONE` |
+| `TSS_SEL` | macro | [`headers/sched.h:369`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L369) | `#define TSS_SEL(cpu)` |
+| `WAITPID_NONE` | macro | [`headers/sched.h:436`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L436) | `#define WAITPID_NONE` |
+| `__attribute__` | function | [`headers/sched.h:372`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L372) | `typedef struct __attribute__((packed))` |
+| `ap_idle_proc` | variable | [`headers/sched.h:356`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L356) | `extern proc_t ap_idle_proc[MAX_CPUS];` |
+| `aslr_brk_pages` | function | [`headers/sched.h:420`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L420) | `unsigned long aslr_brk_pages(void);` |
+| `aslr_dyn_base` | function | [`headers/sched.h:422`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L422) | `unsigned long aslr_dyn_base(void);` |
+| `aslr_mmap_pages` | function | [`headers/sched.h:421`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L421) | `unsigned long aslr_mmap_pages(void);` |
+| `aslr_stack_bytes` | function | [`headers/sched.h:419`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L419) | `unsigned long aslr_stack_bytes(void);` |
+| `bsp_idtr` | variable | [`headers/sched.h:373`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L373) | `extern idtr_t bsp_idtr;` |
+| `bytes` | function | [`headers/sched.h:173`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L173) | `* RLIM_AS total user bytes (brk growth + mmap) beyond the load base * RLIM_CPU timer ticks of CPU time, then...` |
+| `caller` | function | [`headers/sched.h:447`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L447) | `* caller (shell mrun) reaps it with do_waitpid. Returns pid or -1. * Programs using mmap/VMA or expecting a shared...` |
+| `cpu` | struct | [`headers/sched.h:268`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L268) | `` |
+| `cpu_count` | variable | [`headers/sched.h:295`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L295) | `extern int cpu_count;` |
+| `cpu_idle_ticks` | variable | [`headers/sched.h:361`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L361) | `extern volatile unsigned long cpu_idle_ticks[MAX_CPUS];` |
+| `cpus` | variable | [`headers/sched.h:294`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L294) | `extern cpu_t cpus[MAX_CPUS];` |
 | `ctx_regs_t` | struct | [`headers/sched.h:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L33) | `` |
-| `current_pid` | macro | [`headers/sched.h:250`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L250) | `#define current_pid` |
-| `do_clone` | function | [`headers/sched.h:346`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L346) | `long do_clone(long flags, long newsp);` |
-| `do_execve` | function | [`headers/sched.h:366`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L366) | `long do_execve(char *kpath, int kargc, char **kargv);` |
-| `do_exit` | function | [`headers/sched.h:345`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L345) | `void do_exit(int code);` |
-| `do_fork` | function | [`headers/sched.h:347`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L347) | `long do_fork(void);` |
-| `do_kill` | function | [`headers/sched.h:375`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L375) | `int do_kill(int pid);` |
-| `do_thread_spawn` | function | [`headers/sched.h:367`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L367) | `long do_thread_spawn(unsigned long fn, unsigned long stack, unsigned long arg);` |
-| `do_waitpid` | function | [`headers/sched.h:369`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L369) | `int do_waitpid(int pid);` |
-| `do_waitpid_nb` | function | [`headers/sched.h:370`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L370) | `int do_waitpid_nb(int pid);` |
-| `entry` | function | [`headers/sched.h:120`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L120) | `* private view with one KFILE ref per live entry (0 on OOM), release * drops the view at reap, cloexec closes marked...` |
-| `failure` | function | [`headers/sched.h:365`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L365) | `* failure (negative errno);` |
-| `gdb_dump_report` | function | [`headers/sched.h:319`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L319) | `void gdb_dump_report(unsigned long addr, unsigned long len);` |
-| `gdb_regs_report` | function | [`headers/sched.h:318`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L318) | `void gdb_regs_report(int pid);` |
-| `irqstat_report` | function | [`headers/sched.h:317`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L317) | `void irqstat_report(void);` |
-| `isr_cnt_kbd` | variable | [`headers/sched.h:320`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L320) | `extern volatile unsigned long isr_cnt_kbd;` |
-| `isr_cnt_mouse` | variable | [`headers/sched.h:321`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L321) | `extern volatile unsigned long isr_cnt_mouse;` |
-| `isr_cnt_sb16` | variable | [`headers/sched.h:322`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L322) | `extern volatile unsigned long isr_cnt_sb16;` |
-| `kfd_view_cloexec` | function | [`headers/sched.h:125`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L125) | `void kfd_view_cloexec(void);` |
-| `kfd_view_copy` | function | [`headers/sched.h:123`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L123) | `int kfd_view_copy(proc_t *child, proc_t *parent);` |
-| `kfd_view_release` | function | [`headers/sched.h:124`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L124) | `void kfd_view_release(proc_t *p);` |
-| `kfd_view_root` | function | [`headers/sched.h:126`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L126) | `kfd_view_t *kfd_view_root(void);` |
+| `current_pid` | macro | [`headers/sched.h:312`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L312) | `#define current_pid` |
+| `do_clone` | function | [`headers/sched.h:408`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L408) | `long do_clone(long flags, long newsp);` |
+| `do_execve` | function | [`headers/sched.h:428`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L428) | `long do_execve(char *kpath, int kargc, char **kargv);` |
+| `do_exit` | function | [`headers/sched.h:407`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L407) | `void do_exit(int code);` |
+| `do_fork` | function | [`headers/sched.h:409`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L409) | `long do_fork(void);` |
+| `do_kill` | function | [`headers/sched.h:437`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L437) | `int do_kill(int pid);` |
+| `do_thread_spawn` | function | [`headers/sched.h:429`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L429) | `long do_thread_spawn(unsigned long fn, unsigned long stack, unsigned long arg);` |
+| `do_waitpid` | function | [`headers/sched.h:431`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L431) | `int do_waitpid(int pid);` |
+| `do_waitpid_nb` | function | [`headers/sched.h:432`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L432) | `int do_waitpid_nb(int pid);` |
+| `entry` | function | [`headers/sched.h:135`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L135) | `* private view with one KFILE ref per live entry (0 on OOM), release * drops the view at reap, cloexec closes marked...` |
+| `failure` | function | [`headers/sched.h:427`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L427) | `* failure (negative errno);` |
+| `first` | function | [`headers/sched.h:232`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L232) | `* address first (SYSCALL_FRAME_WORDS in syscall_asm.h). It ends exactly at * the saved top (sc_top_save[pid]);` |
+| `gdb_dump_report` | function | [`headers/sched.h:381`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L381) | `void gdb_dump_report(unsigned long addr, unsigned long len);` |
+| `gdb_regs_report` | function | [`headers/sched.h:380`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L380) | `void gdb_regs_report(int pid);` |
+| `group` | function | [`headers/sched.h:108`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L108) | `* process is its own group (tgid == pid);` |
+| `irqstat_report` | function | [`headers/sched.h:379`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L379) | `void irqstat_report(void);` |
+| `isr_cnt_kbd` | variable | [`headers/sched.h:382`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L382) | `extern volatile unsigned long isr_cnt_kbd;` |
+| `isr_cnt_mouse` | variable | [`headers/sched.h:383`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L383) | `extern volatile unsigned long isr_cnt_mouse;` |
+| `isr_cnt_sb16` | variable | [`headers/sched.h:384`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L384) | `extern volatile unsigned long isr_cnt_sb16;` |
+| `kfd_view_cloexec` | function | [`headers/sched.h:140`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L140) | `void kfd_view_cloexec(void);` |
+| `kfd_view_copy` | function | [`headers/sched.h:138`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L138) | `int kfd_view_copy(proc_t *child, proc_t *parent);` |
+| `kfd_view_release` | function | [`headers/sched.h:139`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L139) | `void kfd_view_release(proc_t *p);` |
+| `kfd_view_root` | function | [`headers/sched.h:141`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L141) | `kfd_view_t *kfd_view_root(void);` |
 | `kfd_view_t` | type_alias | [`headers/sched.h:11`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L11) | `typedef struct kfd_view kfd_view_t;` |
-| `kstack_report` | function | [`headers/sched.h:315`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L315) | `void kstack_report(void);` |
-| `limit` | type_alias | [`headers/sched.h:310`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L310) | `typedef struct __attribute__((packed)) { uint16_t limit;` |
-| `proc_count` | variable | [`headers/sched.h:272`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L272) | `extern int proc_count;` |
-| `proc_create` | function | [`headers/sched.h:325`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L325) | `int proc_create(const char *name, int parent_pid);` |
-| `proc_get` | function | [`headers/sched.h:326`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L326) | `proc_t *proc_get(int pid);` |
+| `kstack_report` | function | [`headers/sched.h:377`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L377) | `void kstack_report(void);` |
+| `limit` | type_alias | [`headers/sched.h:372`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L372) | `typedef struct __attribute__((packed)) { uint16_t limit;` |
+| `proc_count` | variable | [`headers/sched.h:334`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L334) | `extern int proc_count;` |
+| `proc_create` | function | [`headers/sched.h:387`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L387) | `int proc_create(const char *name, int parent_pid);` |
+| `proc_get` | function | [`headers/sched.h:388`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L388) | `proc_t *proc_get(int pid);` |
 | `proc_t` | struct | [`headers/sched.h:50`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L50) | `` |
-| `procs` | variable | [`headers/sched.h:271`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L271) | `extern proc_t procs[MAX_PROCS];` |
-| `pt_clone_user` | function | [`headers/sched.h:379`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L379) | `uint64_t pt_clone_user(uint64_t parent_cr3);` |
-| `pt_free_user` | function | [`headers/sched.h:380`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L380) | `void pt_free_user(uint64_t cr3);` |
-| `resume_iretq` | function | [`headers/sched.h:343`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L343) | `void resume_iretq(void);` |
-| `rlimit_cpu_exceeded` | function | [`headers/sched.h:332`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L332) | `int rlimit_cpu_exceeded(int pid);` |
-| `rlimit_cpu_tick` | function | [`headers/sched.h:333`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L333) | `void rlimit_cpu_tick(int pid);` |
-| `sched_init` | function | [`headers/sched.h:314`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L314) | `void sched_init(void);` |
-| `sched_lock` | variable | [`headers/sched.h:275`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L275) | `extern spinlock_t sched_lock;` |
-| `sched_ready` | variable | [`headers/sched.h:276`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L276) | `extern volatile int sched_ready;` |
-| `sched_set_nice` | function | [`headers/sched.h:328`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L328) | `int sched_set_nice(int pid, int nice);` |
-| `schedtop_report` | function | [`headers/sched.h:316`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L316) | `void schedtop_report(void);` |
-| `schedule` | function | [`headers/sched.h:327`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L327) | `void schedule(void);` |
-| `seccomp_allow_one` | function | [`headers/sched.h:330`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L330) | `int seccomp_allow_one(int pid, int n);` |
-| `seccomp_denied` | function | [`headers/sched.h:331`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L331) | `int seccomp_denied(int pid, int n);` |
-| `seccomp_deny_one` | function | [`headers/sched.h:329`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L329) | `int seccomp_deny_one(int pid, int n);` |
-| `shell_nchildren` | function | [`headers/sched.h:373`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L373) | `int shell_nchildren(void);` |
-| `shell_reap_nb` | function | [`headers/sched.h:371`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L371) | `int shell_reap_nb(int *pid_out, int *code_out);` |
-| `shell_reap_one` | function | [`headers/sched.h:372`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L372) | `int shell_reap_one(int pid, int *code_out);` |
-| `smp_ap_idle_loop` | function | [`headers/sched.h:324`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L324) | `void smp_ap_idle_loop(void);` |
-| `smp_dbg_bad_gs` | variable | [`headers/sched.h:302`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L302) | `extern volatile unsigned smp_dbg_bad_gs;` |
-| `smp_dispatches` | variable | [`headers/sched.h:295`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L295) | `extern volatile unsigned long smp_dispatches[MAX_CPUS];` |
-| `smp_idle_polls` | variable | [`headers/sched.h:296`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L296) | `extern volatile unsigned long smp_idle_polls[MAX_CPUS];` |
-| `switch_save_only` | function | [`headers/sched.h:336`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L336) | `void switch_save_only(proc_t *prev);` |
-| `switch_to` | function | [`headers/sched.h:334`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L334) | `void switch_to(proc_t *prev, proc_t *next);` |
-| `switch_to_notrap` | function | [`headers/sched.h:335`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L335) | `void switch_to_notrap(proc_t *prev, proc_t *next);` |
-| `sys_ticks` | variable | [`headers/sched.h:273`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L273) | `extern volatile uint64_t sys_ticks;` |
-| `timer_tick` | function | [`headers/sched.h:376`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L376) | `void timer_tick(void);` |
-| `tss_init_ap` | function | [`headers/sched.h:323`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L323) | `void tss_init_ap(int cpu);` |
-| `user_program_active` | variable | [`headers/sched.h:274`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L274) | `extern volatile int user_program_active;` |
-| `yield` | function | [`headers/sched.h:344`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L344) | `void yield(void);` |
+| `procs` | variable | [`headers/sched.h:333`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L333) | `extern proc_t procs[MAX_PROCS];` |
+| `pt_clone_user` | function | [`headers/sched.h:441`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L441) | `uint64_t pt_clone_user(uint64_t parent_cr3);` |
+| `pt_free_user` | function | [`headers/sched.h:442`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L442) | `void pt_free_user(uint64_t cr3);` |
+| `resume_iretq` | function | [`headers/sched.h:405`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L405) | `void resume_iretq(void);` |
+| `rlimit_cpu_exceeded` | function | [`headers/sched.h:394`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L394) | `int rlimit_cpu_exceeded(int pid);` |
+| `rlimit_cpu_tick` | function | [`headers/sched.h:395`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L395) | `void rlimit_cpu_tick(int pid);` |
+| `sched_init` | function | [`headers/sched.h:376`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L376) | `void sched_init(void);` |
+| `sched_lock` | variable | [`headers/sched.h:337`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L337) | `extern spinlock_t sched_lock;` |
+| `sched_ready` | variable | [`headers/sched.h:338`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L338) | `extern volatile int sched_ready;` |
+| `sched_set_nice` | function | [`headers/sched.h:390`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L390) | `int sched_set_nice(int pid, int nice);` |
+| `schedtop_report` | function | [`headers/sched.h:378`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L378) | `void schedtop_report(void);` |
+| `schedule` | function | [`headers/sched.h:389`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L389) | `void schedule(void);` |
+| `seccomp_allow_one` | function | [`headers/sched.h:392`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L392) | `int seccomp_allow_one(int pid, int n);` |
+| `seccomp_denied` | function | [`headers/sched.h:393`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L393) | `int seccomp_denied(int pid, int n);` |
+| `seccomp_deny_one` | function | [`headers/sched.h:391`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L391) | `int seccomp_deny_one(int pid, int n);` |
+| `shell_nchildren` | function | [`headers/sched.h:435`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L435) | `int shell_nchildren(void);` |
+| `shell_reap_nb` | function | [`headers/sched.h:433`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L433) | `int shell_reap_nb(int *pid_out, int *code_out);` |
+| `shell_reap_one` | function | [`headers/sched.h:434`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L434) | `int shell_reap_one(int pid, int *code_out);` |
+| `smp_ap_idle_loop` | function | [`headers/sched.h:386`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L386) | `void smp_ap_idle_loop(void);` |
+| `smp_dbg_bad_gs` | variable | [`headers/sched.h:364`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L364) | `extern volatile unsigned smp_dbg_bad_gs;` |
+| `smp_dispatches` | variable | [`headers/sched.h:357`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L357) | `extern volatile unsigned long smp_dispatches[MAX_CPUS];` |
+| `smp_idle_polls` | variable | [`headers/sched.h:358`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L358) | `extern volatile unsigned long smp_idle_polls[MAX_CPUS];` |
+| `switch_save_only` | function | [`headers/sched.h:398`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L398) | `void switch_save_only(proc_t *prev);` |
+| `switch_to` | function | [`headers/sched.h:396`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L396) | `void switch_to(proc_t *prev, proc_t *next);` |
+| `switch_to_notrap` | function | [`headers/sched.h:397`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L397) | `void switch_to_notrap(proc_t *prev, proc_t *next);` |
+| `sys_ticks` | variable | [`headers/sched.h:335`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L335) | `extern volatile uint64_t sys_ticks;` |
+| `syscall_frame_current` | function | [`headers/sched.h:245`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L245) | `const syscall_frame_t *syscall_frame_current(void);` |
+| `syscall_frame_t` | struct | [`headers/sched.h:235`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L235) | `` |
+| `timer_tick` | function | [`headers/sched.h:438`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L438) | `void timer_tick(void);` |
+| `tss_init_ap` | function | [`headers/sched.h:385`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L385) | `void tss_init_ap(int cpu);` |
+| `user_program_active` | variable | [`headers/sched.h:336`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L336) | `extern volatile int user_program_active;` |
+| `yield` | function | [`headers/sched.h:406`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/sched.h#L406) | `void yield(void);` |
 | `CMD_BUF_SZ` | macro | [`headers/shell.h:13`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/shell.h#L13) | `#define CMD_BUF_SZ` |
 | `MAX_ARGS` | macro | [`headers/shell.h:14`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/shell.h#L14) | `#define MAX_ARGS` |
 | `SHELL_H` | macro | [`headers/shell.h:2`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/shell.h#L2) | `#define SHELL_H` |
@@ -272,6 +300,7 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `SYSCALL_CPU_SC_RET_OFF` | macro | [`headers/syscall_asm.h:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h#L24) | `#define SYSCALL_CPU_SC_RET_OFF` |
 | `SYSCALL_CPU_SC_RIP_OFF` | macro | [`headers/syscall_asm.h:22`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h#L22) | `#define SYSCALL_CPU_SC_RIP_OFF` |
 | `SYSCALL_CPU_SC_TMP_OFF` | macro | [`headers/syscall_asm.h:25`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h#L25) | `#define SYSCALL_CPU_SC_TMP_OFF` |
+| `SYSCALL_FRAME_WORDS` | macro | [`headers/syscall_asm.h:29`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h#L29) | `#define SYSCALL_FRAME_WORDS` |
 | `SYSCALL_MAX_PROCS` | macro | [`headers/syscall_asm.h:19`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h#L19) | `#define SYSCALL_MAX_PROCS` |
 | `SYSCALL_PROC_KSTACK_OFF` | macro | [`headers/syscall_asm.h:18`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h#L18) | `#define SYSCALL_PROC_KSTACK_OFF` |
 | `SYSCALL_PROC_T_SIZE` | macro | [`headers/syscall_asm.h:17`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/syscall_asm.h#L17) | `#define SYSCALL_PROC_T_SIZE` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p5.md](Agent-SYMBOLS_p5)
 | `TASKBAR_CLOCK_CH` | macro | [`headers/vga_fb.h:119`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L119) | `#define TASKBAR_CLOCK_CH` |
 | `TASKBAR_H` | macro | [`headers/vga_fb.h:117`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L117) | `#define TASKBAR_H` |
 | `TASKBAR_ICON_W` | macro | [`headers/vga_fb.h:122`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L122) | `#define TASKBAR_ICON_W` |
-| `TASKBAR_KBD_CH` | macro | [`headers/vga_fb.h:125`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L125) | `#define TASKBAR_KBD_CH` |
-| `TASKBAR_KBD_W` | macro | [`headers/vga_fb.h:126`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L126) | `#define TASKBAR_KBD_W` |
-| `TASKBAR_PAD` | macro | [`headers/vga_fb.h:118`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L118) | `#define TASKBAR_PAD` |
-| `TASKBAR_THEME_CH` | macro | [`headers/vga_fb.h:128`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L128) | `#define TASKBAR_THEME_CH` |
-| `TASKBAR_THEME_W` | macro | [`headers/vga_fb.h:129`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L129) | `#define TASKBAR_THEME_W` |
-| `TASKBAR_VOL_CH` | macro | [`headers/vga_fb.h:120`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L120) | `#define TASKBAR_VOL_CH` |
-| `TASKBAR_VOL_STEP` | macro | [`headers/vga_fb.h:121`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L121) | `#define TASKBAR_VOL_STEP` |
-| `TERM_MAX_COLS` | macro | [`headers/vga_fb.h:113`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L113) | `#define TERM_MAX_COLS` |
-| `TERM_MAX_ROWS` | macro | [`headers/vga_fb.h:114`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L114) | `#define TERM_MAX_ROWS` |
-| `TILING_BOTTOM` | macro | [`headers/vga_fb.h:135`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L135) | `#define TILING_BOTTOM` |
-| `TILING_BOTTOM_LEFT` | macro | [`headers/vga_fb.h:138`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L138) | `#define TILING_BOTTOM_LEFT` |
-| `TILING_BOTTOM_RIGHT` | macro | [`headers/vga_fb.h:139`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L139) | `#define TILING_BOTTOM_RIGHT` |
-| `TILING_LEFT` | macro | [`headers/vga_fb.h:132`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L132) | `#define TILING_LEFT` |
-| `TILING_RIGHT` | macro | [`headers/vga_fb.h:133`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L133) | `#define TILING_RIGHT` |
-| `TILING_TOP` | macro | [`headers/vga_fb.h:134`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L134) | `#define TILING_TOP` |
-| `TILING_TOP_LEFT` | macro | [`headers/vga_fb.h:136`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L136) | `#define TILING_TOP_LEFT` |
-| `TILING_TOP_RIGHT` | macro | [`headers/vga_fb.h:137`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L137) | `#define TILING_TOP_RIGHT` |
-| `VGA_FB_H` | macro | [`headers/vga_fb.h:2`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L2) | `#define VGA_FB_H` |
-| `WALLPAPER_PATH` | macro | [`headers/vga_fb.h:103`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L103) | `#define WALLPAPER_PATH` |
-| `WALL_PAL_BASE` | macro | [`headers/vga_fb.h:104`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L104) | `#define WALL_PAL_BASE` |
-| `WALL_PAL_SIZE` | macro | [`headers/vga_fb.h:105`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L105) | `#define WALL_PAL_SIZE` |
-| `WM_BTN_CLOSE` | macro | [`headers/vga_fb.h:153`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L153) | `#define WM_BTN_CLOSE` |
-| `WM_BTN_H` | macro | [`headers/vga_fb.h:149`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L149) | `#define WM_BTN_H` |
-| `WM_BTN_MAX` | macro | [`headers/vga_fb.h:152`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L152) | `#define WM_BTN_MAX` |
-| `WM_BTN_MIN` | macro | [`headers/vga_fb.h:151`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L151) | `#define WM_BTN_MIN` |
-| `WM_BTN_PAD` | macro | [`headers/vga_fb.h:150`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L150) | `#define WM_BTN_PAD` |
-| `WM_BTN_W` | macro | [`headers/vga_fb.h:148`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L148) | `#define WM_BTN_W` |
-| `WM_FOCUS_GFX` | macro | [`headers/vga_fb.h:222`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L222) | `#define WM_FOCUS_GFX` |
-| `below` | function | [`headers/vga_fb.h:99`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L99) | `* file below (800x600 RGB PNG on the ramdisk, produced by * tools/gen_desktop_pngs.py) is decoded once per boot via...` |
 
 Next: [SYMBOLS_p7.md](Agent-SYMBOLS_p7)

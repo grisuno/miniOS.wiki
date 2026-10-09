@@ -1,8 +1,37 @@
-# Symbols (page 17 of 24)
+# Symbols (page 17 of 25)
 Previous: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `K1` | macro | [`progs/doomgeneric/sha1.c:84`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L84) | `#define K1` |
+| `K2` | macro | [`progs/doomgeneric/sha1.c:85`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L85) | `#define K2` |
+| `K3` | macro | [`progs/doomgeneric/sha1.c:86`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L86) | `#define K3` |
+| `K4` | macro | [`progs/doomgeneric/sha1.c:87`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L87) | `#define K4` |
+| `M` | macro | [`progs/doomgeneric/sha1.c:95`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L95) | `#define M(i)` |
+| `R` | macro | [`progs/doomgeneric/sha1.c:99`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L99) | `#define R(a,b,c,d,e,f,k,m)` |
+| `SHA1_Final` | function | [`progs/doomgeneric/sha1.c:238`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L238) | `void SHA1_Final(sha1_digest_t digest, sha1_context_t *hd)` |
+| `SHA1_Init` | function | [`progs/doomgeneric/sha1.c:40`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L40) | `void SHA1_Init(sha1_context_t *hd)` |
+| `SHA1_Update` | function | [`progs/doomgeneric/sha1.c:198`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L198) | `void SHA1_Update(sha1_context_t *hd, byte *inbuf, size_t inlen)` |
+| `SHA1_UpdateInt32` | function | [`progs/doomgeneric/sha1.c:303`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L303) | `void SHA1_UpdateInt32(sha1_context_t *context, unsigned int val)` |
+| `SHA1_UpdateString` | function | [`progs/doomgeneric/sha1.c:315`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L315) | `void SHA1_UpdateString(sha1_context_t *context, char *str)` |
+| `Transform` | function | [`progs/doomgeneric/sha1.c:55`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L55) | `static void Transform(sha1_context_t *hd, byte *data)` |
+| `X` | macro | [`progs/doomgeneric/sha1.c:288`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L288) | `#define X(a)` |
+| `X` | macro | [`progs/doomgeneric/sha1.c:290`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L290) | `#define X(a)` |
+| `rol` | macro | [`progs/doomgeneric/sha1.c:93`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.c#L93) | `#define rol(x,n)` |
+| `SHA1_Final` | function | [`progs/doomgeneric/sha1.h:35`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L35) | `void SHA1_Final(sha1_digest_t digest, sha1_context_t *context);` |
+| `SHA1_Init` | function | [`progs/doomgeneric/sha1.h:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L33) | `void SHA1_Init(sha1_context_t *context);` |
+| `SHA1_Update` | function | [`progs/doomgeneric/sha1.h:34`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L34) | `void SHA1_Update(sha1_context_t *context, byte *buf, size_t len);` |
+| `SHA1_UpdateInt32` | function | [`progs/doomgeneric/sha1.h:36`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L36) | `void SHA1_UpdateInt32(sha1_context_t *context, unsigned int val);` |
+| `SHA1_UpdateString` | function | [`progs/doomgeneric/sha1.h:37`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L37) | `void SHA1_UpdateString(sha1_context_t *context, char *str);` |
+| `__SHA1_H__` | macro | [`progs/doomgeneric/sha1.h:19`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L19) | `#define __SHA1_H__` |
+| `sha1_context_s` | struct | [`progs/doomgeneric/sha1.h:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L26) | `` |
+| `sha1_context_t` | type_alias | [`progs/doomgeneric/sha1.h:22`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L22) | `typedef struct sha1_context_s sha1_context_t;` |
+| `sha1_digest_t` | type_alias | [`progs/doomgeneric/sha1.h:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sha1.h#L24) | `typedef byte sha1_digest_t[20];` |
+| `MUSIC` | macro | [`progs/doomgeneric/sounds.c:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sounds.c#L31) | `#define MUSIC(name)` |
+| `SOUND` | macro | [`progs/doomgeneric/sounds.c:111`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sounds.c#L111) | `#define SOUND(name, priority)` |
+| `SOUND_LINK` | macro | [`progs/doomgeneric/sounds.c:113`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sounds.c#L113) | `#define SOUND_LINK(name, priority, link_id, pitch, volume)` |
+| `S_music` | variable | [`progs/doomgeneric/sounds.h:29`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sounds.h#L29) | `extern musicinfo_t S_music[];` |
+| `S_sfx` | variable | [`progs/doomgeneric/sounds.h:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sounds.h#L26) | `extern sfxinfo_t S_sfx[];` |
 | `__SOUNDS__` | macro | [`progs/doomgeneric/sounds.h:21`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/sounds.h#L21) | `#define __SOUNDS__` |
 | `STlib_drawNum` | function | [`progs/doomgeneric/st_lib.c:84`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/st_lib.c#L84) | `void STlib_drawNum ( st_number_t*	n,   boolean	refresh )` |
 | `STlib_init` | function | [`progs/doomgeneric/st_lib.c:51`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/st_lib.c#L51) | `void STlib_init(void)` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)
 | `FILE_ICON_N` | macro | [`progs/file/file.c:60`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L60) | `#define FILE_ICON_N` |
 | `FILE_ICON_OBJECT` | macro | [`progs/file/file.c:64`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L64) | `#define FILE_ICON_OBJECT` |
 | `FILE_ICON_PATH_FILES` | macro | [`progs/file/file.c:66`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L66) | `#define FILE_ICON_PATH_FILES` |
-| `FILE_ICON_PATH_FOLDER` | macro | [`progs/file/file.c:65`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L65) | `#define FILE_ICON_PATH_FOLDER` |
-| `FILE_ICON_PATH_IMAGE` | macro | [`progs/file/file.c:67`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L67) | `#define FILE_ICON_PATH_IMAGE` |
-| `FILE_ICON_PATH_OBJECT` | macro | [`progs/file/file.c:68`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L68) | `#define FILE_ICON_PATH_OBJECT` |
-| `FILE_ICON_SMALL` | macro | [`progs/file/file.c:57`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L57) | `#define FILE_ICON_SMALL` |
-| `FILE_LIST_CAP` | macro | [`progs/file/file.c:36`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L36) | `#define FILE_LIST_CAP` |
-| `FILE_LOG_LINE` | macro | [`progs/file/file.c:50`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L50) | `#define FILE_LOG_LINE` |
-| `FILE_MAX_ENTRIES` | macro | [`progs/file/file.c:34`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L34) | `#define FILE_MAX_ENTRIES` |
-| `FILE_MAX_PATH` | macro | [`progs/file/file.c:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L33) | `#define FILE_MAX_PATH` |
-| `FILE_NAME_MAX` | macro | [`progs/file/file.c:35`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L35) | `#define FILE_NAME_MAX` |
-| `FILE_PREVIEW_FILE_MAX` | macro | [`progs/file/file.c:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L46) | `#define FILE_PREVIEW_FILE_MAX` |
-| `FILE_PREVIEW_H` | macro | [`progs/file/file.c:45`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L45) | `#define FILE_PREVIEW_H` |
-| `FILE_PREVIEW_W` | macro | [`progs/file/file.c:44`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L44) | `#define FILE_PREVIEW_W` |
-| `FILE_PROG_MAX` | macro | [`progs/file/file.c:39`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L39) | `#define FILE_PROG_MAX` |
-| `FILE_STATUS_MAX` | macro | [`progs/file/file.c:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L42) | `#define FILE_STATUS_MAX` |
-| `FILE_TITLE` | macro | [`progs/file/file.c:47`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L47) | `#define FILE_TITLE` |
-| `FILE_TOOL_CVM` | macro | [`progs/file/file.c:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L41) | `#define FILE_TOOL_CVM` |
-| `FILE_TOOL_VEDIT` | macro | [`progs/file/file.c:40`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L40) | `#define FILE_TOOL_VEDIT` |
-| `FILE_UI_MEMORY` | macro | [`progs/file/file.c:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L43) | `#define FILE_UI_MEMORY` |
-| `MINIOS_LEAKCHECK_IMPL` | macro | [`progs/file/file.c:28`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L28) | `#define MINIOS_LEAKCHECK_IMPL` |
-| `MINIOS_LK_ENABLE` | macro | [`progs/file/file.c:29`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L29) | `#define MINIOS_LK_ENABLE` |
-| `STBI_NO_STDIO` | macro | [`progs/file/file.c:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L26) | `#define STBI_NO_STDIO` |
-| `STBI_ONLY_PNG` | macro | [`progs/file/file.c:25`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L25) | `#define STBI_ONLY_PNG` |
-| `STB_IMAGE_IMPLEMENTATION` | macro | [`progs/file/file.c:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L24) | `#define STB_IMAGE_IMPLEMENTATION` |
-| `file_action_of` | function | [`progs/file/file.c:323`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L323) | `static int file_action_of(const char *fname, const char **prog_out)` |
-| `file_activate` | function | [`progs/file/file.c:480`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L480) | `static void file_activate(const char *dir, const char *name)` |
-| `file_assoc` | struct | [`progs/file/file.c:76`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L76) | `` |
-| `file_assoc_line` | function | [`progs/file/file.c:269`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L269) | `static int file_assoc_line(const char *line, char *ext, char *prog)` |
-| `file_assoc_load` | function | [`progs/file/file.c:302`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L302) | `static void file_assoc_load(void)` |
-| `file_assoc_lookup` | function | [`progs/file/file.c:318`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c#L318) | `static const char *file_assoc_lookup(const char *ext)` |
 
 Next: [SYMBOLS_p18.md](Agent-SYMBOLS_p18)

@@ -1,10 +1,10 @@
 # progs/src
 
-*Community 2 | 64 files | cohesion 0.69*
+*Community 3 | 67 files | cohesion 0.70*
 
 ## Definition
 
-This community groups 64 file(s) rooted at `progs/src` with dominant language c (cohesion 0.69). Central symbols: `ARENA_DEFAULT_ALIGN`, `AUDIO_CHANNELS_MONO`, `AUDIO_FORMAT_S16`, `AUDIO_FORMAT_U8`, `AUDIO_H`, `AUDIO_RATE_DEFAULT`, `AllocTracker`, `BACKBUF`. Core file: [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/vedit/vedit.c) (243 symbols). Documented purpose: Docstring: bump arena for MiniOS, kernel and ring-3 alike..
+This community groups 67 file(s) rooted at `progs/src` with dominant language c (cohesion 0.70). Central symbols: `ARENA_DEFAULT_ALIGN`, `ASCII_BS`, `ASCII_CR`, `ASCII_DEL`, `ASCII_ESC`, `ASCII_TAB`, `AUDIO_CHANNELS_MONO`, `AUDIO_FORMAT_S16`. Core file: [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/vedit/vedit.c) (243 symbols). Documented purpose: Docstring: bump arena for MiniOS, kernel and ring-3 alike..
 
 ## Files
 
@@ -26,13 +26,19 @@ This community groups 64 file(s) rooted at `progs/src` with dominant language c 
 |------|----------|-------|---------|-----|
 | [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/nuklear/cvm_emit.c) | c | utility | 56 | yes |
 
+### `progs/freedomui` (5 files)
+
+| File | Language | Layer | Symbols | Doc |
+|------|----------|-------|---------|-----|
+| [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/freedomui_minios.c) | c | utility | 42 | yes |
+
 ### `progs/wl` (5 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/wl/wl_client.h) | h | infrastructure | 5 | yes |
 
-### `headers` (4 files)
+### `headers` (3 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -73,12 +79,6 @@ This community groups 64 file(s) rooted at `progs/src` with dominant language c 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
 | [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c) | c | utility | 108 | yes |
-
-### `progs/freedomui` (1 files)
-
-| File | Language | Layer | Symbols | Doc |
-|------|----------|-------|---------|-----|
-| [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/freedomui_minios.c) | c | utility | 42 | yes |
 
 ### `progs/lisp` (1 files)
 
@@ -128,7 +128,7 @@ This community groups 64 file(s) rooted at `progs/src` with dominant language c 
 |------|----------|-------|---------|-----|
 | [`progs/quake2generic/snddma_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/quake2generic/snddma_minios.c) | c | utility | 16 | yes |
 
-*... and 44 more files in this community.*
+*... and 47 more files in this community.*
 
 
 ## Key Symbols
@@ -166,19 +166,17 @@ This community groups 64 file(s) rooted at `progs/src` with dominant language c 
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 117
-- Cross-boundary resolved imports (EXTRACTED): 52
+- Internal resolved imports (EXTRACTED): 123
+- Cross-boundary resolved imports (EXTRACTED): 53
 
 ## Connections
 
-- [EXTRACTED] depends_on community 0 <-> 2 (strength 0.9): Extracted import edge crosses communities: drivers/pcm2.c imports headers/pcm_ring.h.
-- [EXTRACTED] depends_on community 7 <-> 2 (strength 0.9): Extracted import edge crosses communities: headers/tls_port.h imports kernel/string.c.
-- [EXTRACTED] depends_on community 1 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_iwad.c imports kernel/string.c.
-- [EXTRACTED] depends_on community 5 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports kernel/string.c.
-- [EXTRACTED] depends_on community 3 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomdef.h imports kernel/string.c.
-- [EXTRACTED] depends_on community 4 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomgeneric_xlib.c imports kernel/string.c.
-- [INFERRED] shares_context community 2 <-> 6 (strength 0.5): Inferred shared context (layer utility) with no import path between community 2 (progs/src) and community 6 (headers: vga_fb).
-- [INFERRED] shares_context community 2 <-> 9 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 2 (progs/src) and community 9 (orphans).
+- [EXTRACTED] depends_on community 0 <-> 3 (strength 0.9): Extracted import edge crosses communities: headers/kernel.h imports progs/minios_abi.h.
+- [EXTRACTED] depends_on community 6 <-> 3 (strength 0.9): Extracted import edge crosses communities: headers/tls_port.h imports kernel/string.c.
+- [EXTRACTED] depends_on community 1 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_iwad.c imports kernel/string.c.
+- [EXTRACTED] depends_on community 7 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports kernel/string.c.
+- [EXTRACTED] depends_on community 2 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomdef.h imports kernel/string.c.
+- [EXTRACTED] depends_on community 4 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomgeneric_xlib.c imports kernel/string.c.
 
 ## Risks
 
@@ -193,14 +191,13 @@ This community groups 64 file(s) rooted at `progs/src` with dominant language c 
 
 - Why do 8 file(s) lack file-level docs (e.g. [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lisp/lisp.c))? What purpose do they serve?
 - What would break if the most connected file in progs/src changed?
-- Should progs/src be split, given cohesion 0.69?
+- Should progs/src be split, given cohesion 0.70?
 
 ## Sources
 
 - [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/arena.h)
 - [`headers/audio.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/audio.h)
 - [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/leakcheck.h)
-- [`headers/pcm_ring.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/pcm_ring.h)
 - [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c)
 - [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomedit/doomedit.c)
 - [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric_minios.c)
@@ -209,12 +206,13 @@ This community groups 64 file(s) rooted at `progs/src` with dominant language c 
 - [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c)
 - [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file_assoc.h)
 - [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/freedomui_minios.c)
+- [`progs/freedomui/media_unavailable.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/media_unavailable.c)
+- [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/platform_minios.c)
+- [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/ps2_keymap.c)
+- [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/ps2_keymap.h)
 - [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lisp/lisp.c)
 - [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lua/lua_main.c)
 - [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lua/minios.c)
 - [`progs/micropython/variants/minios/lib/hello.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/micropython/variants/minios/lib/hello.py)
 - [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/micropython/variants/minios/minios_module.c)
-- [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minicraft/minicraft.c)
-- [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_abi.h)
-- [`progs/minios_png.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/minios_png.h)
-- *... and 44 more*
+- *... and 47 more*

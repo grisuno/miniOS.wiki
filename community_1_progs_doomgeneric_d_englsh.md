@@ -1,14 +1,14 @@
 # progs/doomgeneric: d_englsh
 
-*Community 1 | 98 files | cohesion 0.66*
+*Community 1 | 99 files | cohesion 0.66*
 
 ## Definition
 
-This community groups 98 file(s) rooted at `progs/doomgeneric` with dominant language c (cohesion 0.66). Central symbols: `AMSTR_FOLLOWOFF`, `AMSTR_FOLLOWON`, `AMSTR_GRIDOFF`, `AMSTR_GRIDON`, `AMSTR_MARKEDSPOT`, `AMSTR_MARKSCLEARED`, `AM_Drawer`, `AM_LevelInit`. Core file: [`progs/doomgeneric/d_englsh.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_englsh.h) (286 symbols). Documented purpose: Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the .
+This community groups 99 file(s) rooted at `progs/doomgeneric` with dominant language h (cohesion 0.66). Central symbols: `AMSTR_FOLLOWOFF`, `AMSTR_FOLLOWON`, `AMSTR_GRIDOFF`, `AMSTR_GRIDON`, `AMSTR_MARKEDSPOT`, `AMSTR_MARKSCLEARED`, `AM_Drawer`, `AM_LevelInit`. Core file: [`progs/doomgeneric/d_englsh.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_englsh.h) (286 symbols). Documented purpose: Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the .
 
 ## Files
 
-### `progs/doomgeneric` (97 files)
+### `progs/doomgeneric` (98 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
@@ -38,7 +38,7 @@ This community groups 98 file(s) rooted at `progs/doomgeneric` with dominant lan
 |------|----------|-------|---------|-----|
 | [`progs/pokemon/minios_stubs/SDL.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/pokemon/minios_stubs/SDL.h) | h | testing | 10 | yes |
 
-*... and 78 more files in this community.*
+*... and 79 more files in this community.*
 
 
 ## Key Symbols
@@ -76,17 +76,18 @@ This community groups 98 file(s) rooted at `progs/doomgeneric` with dominant lan
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 377
-- Cross-boundary resolved imports (EXTRACTED): 192
+- Internal resolved imports (EXTRACTED): 379
+- Cross-boundary resolved imports (EXTRACTED): 191
 
 ## Connections
 
-- [EXTRACTED] depends_on community 1 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/am_map.c imports progs/doomgeneric/doomdef.h.
-- [EXTRACTED] depends_on community 1 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_iwad.c imports kernel/string.c.
-- [EXTRACTED] depends_on community 1 <-> 5 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_iwad.h imports progs/doomgeneric/d_mode.h.
+- [EXTRACTED] depends_on community 1 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/am_map.c imports progs/doomgeneric/doomdef.h.
+- [EXTRACTED] depends_on community 1 <-> 3 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_iwad.c imports kernel/string.c.
+- [EXTRACTED] depends_on community 7 <-> 1 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports progs/doomgeneric/doomfeatures.h.
 - [EXTRACTED] depends_on community 4 <-> 1 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomgeneric_xlib.c imports progs/doomgeneric/doomkeys.h.
-- [INFERRED] shares_context community 1 <-> 6 (strength 0.5): Inferred shared context (language h and layer utility) with no import path between community 1 (progs/doomgeneric: d_englsh) and community 6 (headers: vga_fb).
-- [INFERRED] shares_context community 1 <-> 7 (strength 0.5): Inferred shared context (layer utility) with no import path between community 1 (progs/doomgeneric: d_englsh) and community 7 (headers: tls_crypto).
+- [INFERRED] shares_context community 1 <-> 5 (strength 0.5): Inferred shared context (language h and layer utility) with no import path between community 1 (progs/doomgeneric: d_englsh) and community 5 (headers: vga_fb).
+- [INFERRED] shares_context community 1 <-> 6 (strength 0.5): Inferred shared context (layer utility) with no import path between community 1 (progs/doomgeneric: d_englsh) and community 6 (headers: tls_crypto).
+- [INFERRED] shares_context community 1 <-> 8 (strength 0.5): Inferred shared context (layer utility) with no import path between community 1 (progs/doomgeneric: d_englsh) and community 8 (tools: doom_pwad).
 - [INFERRED] shares_context community 1 <-> 9 (strength 0.5): Inferred shared context (layer utility) with no import path between community 1 (progs/doomgeneric: d_englsh) and community 9 (orphans).
 
 ## Risks
@@ -106,7 +107,7 @@ This community groups 98 file(s) rooted at `progs/doomgeneric` with dominant lan
 
 ## Open Questions
 
-- Why do 5 file(s) lack file-level docs (e.g. [`progs/doomgeneric/doomgeneric.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric.c))? What purpose do they serve?
+- Why do 6 file(s) lack file-level docs (e.g. [`progs/doomgeneric/doomgeneric.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric.c))? What purpose do they serve?
 - What would break if the most connected file in progs/doomgeneric: d_englsh changed?
 - Should progs/doomgeneric: d_englsh be split, given cohesion 0.66?
 
@@ -132,4 +133,4 @@ This community groups 98 file(s) rooted at `progs/doomgeneric` with dominant lan
 - [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric_sdl.c)
 - [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric_soso.c)
 - [`progs/doomgeneric/doomgeneric_sosox.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomgeneric_sosox.c)
-- *... and 78 more*
+- *... and 79 more*

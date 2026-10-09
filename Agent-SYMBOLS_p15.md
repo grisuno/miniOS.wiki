@@ -1,8 +1,37 @@
-# Symbols (page 15 of 24)
+# Symbols (page 15 of 25)
 Previous: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `NET_DEDICATED_H` | macro | [`progs/doomgeneric/net_dedicated.h:19`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_dedicated.h#L19) | `#define NET_DEDICATED_H` |
+| `NET_DedicatedServer` | function | [`progs/doomgeneric/net_dedicated.h:21`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_dedicated.h#L21) | `void NET_DedicatedServer(void);` |
+| `BACKUPTICS` | macro | [`progs/doomgeneric/net_defs.h:45`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L45) | `#define BACKUPTICS` |
+| `MAXNETNODES` | macro | [`progs/doomgeneric/net_defs.h:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L31) | `#define MAXNETNODES` |
+| `MAXPLAYERNAME` | macro | [`progs/doomgeneric/net_defs.h:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L41) | `#define MAXPLAYERNAME` |
+| `NET_DEFS_H` | macro | [`progs/doomgeneric/net_defs.h:19`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L19) | `#define NET_DEFS_H` |
+| `NET_MAGIC_NUMBER` | macro | [`progs/doomgeneric/net_defs.h:103`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L103) | `#define NET_MAGIC_NUMBER` |
+| `NET_MAXPLAYERS` | macro | [`progs/doomgeneric/net_defs.h:37`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L37) | `#define NET_MAXPLAYERS` |
+| `NET_RELIABLE_PACKET` | macro | [`progs/doomgeneric/net_defs.h:107`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L107) | `#define NET_RELIABLE_PACKET` |
+| `NET_TICDIFF_BUTTONS` | macro | [`progs/doomgeneric/net_defs.h:196`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L196) | `#define NET_TICDIFF_BUTTONS` |
+| `NET_TICDIFF_CHATCHAR` | macro | [`progs/doomgeneric/net_defs.h:198`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L198) | `#define NET_TICDIFF_CHATCHAR` |
+| `NET_TICDIFF_CONSISTANCY` | macro | [`progs/doomgeneric/net_defs.h:197`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L197) | `#define NET_TICDIFF_CONSISTANCY` |
+| `NET_TICDIFF_FORWARD` | macro | [`progs/doomgeneric/net_defs.h:193`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L193) | `#define NET_TICDIFF_FORWARD` |
+| `NET_TICDIFF_RAVEN` | macro | [`progs/doomgeneric/net_defs.h:199`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L199) | `#define NET_TICDIFF_RAVEN` |
+| `NET_TICDIFF_SIDE` | macro | [`progs/doomgeneric/net_defs.h:194`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L194) | `#define NET_TICDIFF_SIDE` |
+| `NET_TICDIFF_STRIFE` | macro | [`progs/doomgeneric/net_defs.h:200`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L200) | `#define NET_TICDIFF_STRIFE` |
+| `NET_TICDIFF_TURN` | macro | [`progs/doomgeneric/net_defs.h:195`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L195) | `#define NET_TICDIFF_TURN` |
+| `_net_addr_s` | struct | [`progs/doomgeneric/net_defs.h:95`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L95) | `` |
+| `_net_module_s` | struct | [`progs/doomgeneric/net_defs.h:60`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L60) | `` |
+| `_net_packet_s` | struct | [`progs/doomgeneric/net_defs.h:52`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L52) | `` |
+| `net_addr_t` | type_alias | [`progs/doomgeneric/net_defs.h:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L49) | `typedef struct _net_addr_s net_addr_t;` |
+| `net_connect_data_t` | struct | [`progs/doomgeneric/net_defs.h:147`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L147) | `` |
+| `net_context_t` | type_alias | [`progs/doomgeneric/net_defs.h:50`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L50) | `typedef struct _net_context_s net_context_t;` |
+| `net_full_ticcmd_t` | struct | [`progs/doomgeneric/net_defs.h:210`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L210) | `` |
+| `net_gamesettings_t` | struct | [`progs/doomgeneric/net_defs.h:163`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L163) | `` |
+| `net_module_t` | type_alias | [`progs/doomgeneric/net_defs.h:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L46) | `typedef struct _net_module_s net_module_t;` |
+| `net_packet_t` | type_alias | [`progs/doomgeneric/net_defs.h:48`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L48) | `typedef struct _net_packet_s net_packet_t;` |
+| `net_querydata_t` | struct | [`progs/doomgeneric/net_defs.h:220`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L220) | `` |
+| `net_ticdiff_t` | struct | [`progs/doomgeneric/net_defs.h:202`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L202) | `` |
 | `net_waitdata_t` | struct | [`progs/doomgeneric/net_defs.h:233`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L233) | `` |
 | `NET_GUI_H` | macro | [`progs/doomgeneric/net_gui.h:22`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_gui.h#L22) | `#define NET_GUI_H` |
 | `NET_WaitForLaunch` | function | [`progs/doomgeneric/net_gui.h:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_gui.h#L26) | `extern void NET_WaitForLaunch(void);` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p14.md](Agent-SYMBOLS_p14)
 | `MAXLINEANIMS` | macro | [`progs/doomgeneric/p_spec.c:136`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L136) | `#define MAXLINEANIMS` |
 | `MAX_ADJOINING_SECTORS` | macro | [`progs/doomgeneric/p_spec.c:327`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L327) | `#define MAX_ADJOINING_SECTORS` |
 | `P_CrossSpecialLine` | function | [`progs/doomgeneric/p_spec.c:502`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L502) | `void P_CrossSpecialLine ( int		linenum,   int		side,   mobj_t*	thing )` |
-| `P_FindHighestCeilingSurrounding` | function | [`progs/doomgeneric/p_spec.c:417`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L417) | `fixed_t	P_FindHighestCeilingSurrounding(sector_t* sec)` |
-| `P_FindHighestFloorSurrounding` | function | [`progs/doomgeneric/p_spec.c:296`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L296) | `fixed_t	P_FindHighestFloorSurrounding(sector_t *sec)` |
-| `P_FindLowestCeilingSurrounding` | function | [`progs/doomgeneric/p_spec.c:392`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L392) | `fixed_t P_FindLowestCeilingSurrounding(sector_t* sec)` |
-| `P_FindLowestFloorSurrounding` | function | [`progs/doomgeneric/p_spec.c:269`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L269) | `fixed_t	P_FindLowestFloorSurrounding(sector_t* sec)` |
-| `P_FindMinSurroundingLight` | function | [`progs/doomgeneric/p_spec.c:464`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L464) | `int P_FindMinSurroundingLight ( sector_t*	sector,   int		max )` |
-| `P_FindNextHighestFloor` | function | [`progs/doomgeneric/p_spec.c:330`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L330) | `fixed_t P_FindNextHighestFloor ( sector_t* sec,   int       currentheight )` |
-| `P_FindSectorFromLineTag` | function | [`progs/doomgeneric/p_spec.c:444`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L444) | `int P_FindSectorFromLineTag ( line_t*	line,   int		start )` |
-| `P_InitPicAnims` | function | [`progs/doomgeneric/p_spec.c:143`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L143) | `void P_InitPicAnims (void)` |
-| `P_PlayerInSpecialSector` | function | [`progs/doomgeneric/p_spec.c:1019`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L1019) | `void P_PlayerInSpecialSector (player_t* player)` |
-| `P_ShootSpecialLine` | function | [`progs/doomgeneric/p_spec.c:969`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L969) | `void P_ShootSpecialLine ( mobj_t*	thing,   line_t*	line )` |
-| `P_SpawnSpecials` | function | [`progs/doomgeneric/p_spec.c:1374`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L1374) | `void P_SpawnSpecials (void)` |
-| `P_UpdateSpecials` | function | [`progs/doomgeneric/p_spec.c:1093`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L1093) | `void P_UpdateSpecials (void)` |
-| `anim_t` | struct | [`progs/doomgeneric/p_spec.c:55`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L55) | `` |
-| `animdef_t` | struct | [`progs/doomgeneric/p_spec.c:68`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L68) | `` |
-| `anims` | variable | [`progs/doomgeneric/p_spec.c:80`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L80) | `extern anim_t anims[MAXANIMS];` |
-| `getNextSector` | function | [`progs/doomgeneric/p_spec.c:250`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L250) | `sector_t* getNextSector ( line_t*	line,   sector_t*	sec )` |
-| `getSector` | function | [`progs/doomgeneric/p_spec.c:219`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L219) | `sector_t* getSector ( int		currentSector,   int		line,   int		side )` |
-| `getSide` | function | [`progs/doomgeneric/p_spec.c:203`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L203) | `side_t* getSide ( int		currentSector,   int		line,   int		side )` |
-| `lastanim` | variable | [`progs/doomgeneric/p_spec.c:81`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L81) | `extern anim_t* lastanim;` |
-| `linespeciallist` | variable | [`progs/doomgeneric/p_spec.c:139`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L139) | `extern line_t* linespeciallist[MAXLINEANIMS];` |
-| `numflats` | variable | [`progs/doomgeneric/p_spec.c:1185`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L1185) | `extern int numflats;` |
-| `numlinespecials` | variable | [`progs/doomgeneric/p_spec.c:138`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L138) | `extern short numlinespecials;` |
-| `twoSided` | function | [`progs/doomgeneric/p_spec.c:234`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.c#L234) | `int twoSided ( int	sector,   int	line )` |
-| `BUTTONTIME` | macro | [`progs/doomgeneric/p_spec.h:244`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.h#L244) | `#define BUTTONTIME` |
-| `CEILSPEED` | macro | [`progs/doomgeneric/p_spec.h:513`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.h#L513) | `#define CEILSPEED` |
-| `CEILWAIT` | macro | [`progs/doomgeneric/p_spec.h:514`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.h#L514) | `#define CEILWAIT` |
-| `EV_BuildStairs` | function | [`progs/doomgeneric/p_spec.h:617`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.h#L617) | `int EV_BuildStairs ( line_t* line, stair_e type );` |
-| `EV_CeilingCrushStop` | function | [`progs/doomgeneric/p_spec.h:527`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.h#L527) | `int EV_CeilingCrushStop(line_t* line);` |
-| `EV_DoCeiling` | function | [`progs/doomgeneric/p_spec.h:520`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/p_spec.h#L520) | `int EV_DoCeiling ( line_t* line, ceiling_e type );` |
 
 Next: [SYMBOLS_p16.md](Agent-SYMBOLS_p16)

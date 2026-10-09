@@ -1,15 +1,15 @@
 # Second Brain
 
-*Last synthesized: 2026-10-07 | 550 files | 10 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-08 | 557 files | 10 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `string.c`, `doomtype.h`, `doomdef.h`. Architecturally it is 5 layers, dominant utility (428 files) across 10 import-based communities. Recorded risk surface: 0 security findings and 1 dependency cycles.
+The codebase centres on `string.c`, `doomtype.h`, `doomdef.h`. Architecturally it is 5 layers, dominant utility (433 files) across 10 import-based communities. Recorded risk surface: 0 security findings and 1 dependency cycles.
 
-Surprising tissue lives between headers: kernel, progs/doomgeneric: d_englsh, progs/src: 14 extracted cross-community imports and 6 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between headers: kernel, progs/doomgeneric: d_englsh, progs/doomgeneric: p_spec: 14 extracted cross-community imports and 6 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
 Open work clusters around documentation (89% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
@@ -17,14 +17,14 @@ Open work clusters around documentation (89% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 550 |
-| Symbols | 11648 |
-| Resolved imports | 1333 |
+| Files | 557 |
+| Symbols | 11896 |
+| Resolved imports | 1345 |
 | Languages | S, c, h, lua, py, s, sh |
 | Communities | 10 |
-| Doc coverage | 89% (487/550 files) |
+| Doc coverage | 89% (494/557 files) |
 | Security findings | 0 |
-| Estimated read cost | ~206852 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~210322 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -34,19 +34,19 @@ Open work clusters around documentation (89% file coverage), 0 security findings
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target push_miniOS_20261007_212737
+readmenator query "<question>" --target miniOS
 ```
 
 ## Concept Wiki
 
-- [headers: kernel (136 files, cohesion 0.88)](community_0_headers_kernel)
-- [progs/doomgeneric: d_englsh (98 files, cohesion 0.66)](community_1_progs_doomgeneric_d_englsh)
-- [progs/src (64 files, cohesion 0.69)](community_2_progs_src)
-- [progs/doomgeneric: p_spec (64 files, cohesion 0.54)](community_3_progs_doomgeneric_p_spec)
-- [tools: minios_hyper (27 files, cohesion 0.81)](community_4_tools_minios_hyper)
-- [progs/doomgeneric: net_defs (19 files, cohesion 0.40)](community_5_progs_doomgeneric_net_defs)
-- [headers: vga_fb (18 files, cohesion 0.70)](community_6_headers_vga_fb)
-- [headers: tls_crypto (15 files, cohesion 0.63)](community_7_headers_tls_crypto)
+- [headers: kernel (138 files, cohesion 0.88)](community_0_headers_kernel)
+- [progs/doomgeneric: d_englsh (99 files, cohesion 0.66)](community_1_progs_doomgeneric_d_englsh)
+- [progs/doomgeneric: p_spec (69 files, cohesion 0.56)](community_2_progs_doomgeneric_p_spec)
+- [progs/src (67 files, cohesion 0.70)](community_3_progs_src)
+- [tools: minios_hyper (29 files, cohesion 0.80)](community_4_tools_minios_hyper)
+- [headers: vga_fb (18 files, cohesion 0.70)](community_5_headers_vga_fb)
+- [headers: tls_crypto (15 files, cohesion 0.63)](community_6_headers_tls_crypto)
+- [progs/doomgeneric: net_defs (13 files, cohesion 0.42)](community_7_progs_doomgeneric_net_defs)
 - [tools: doom_pwad (2 files, cohesion 1.00)](community_8_tools_doom_pwad)
 - [orphans (107 files, cohesion 0.00)](community_9_orphans)
 
@@ -54,7 +54,7 @@ readmenator query "<question>" --target push_miniOS_20261007_212737
 
 | File | Score |
 |------|-------|
-| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c) | 153.3 |
+| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c) | 163.3 |
 | [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomtype.h) | 101.4 |
 | [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomdef.h) | 90.9 |
 | [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/doomstat.h) | 84.8 |
@@ -62,16 +62,16 @@ readmenator query "<question>" --target push_miniOS_20261007_212737
 
 ## Strongest Connections
 
-- 0 -> 2: depends_on (strength 0.9, EXTRACTED)
-- 7 -> 0: depends_on (strength 0.9, EXTRACTED)
-- 7 -> 2: depends_on (strength 0.9, EXTRACTED)
-- 7 -> 4: depends_on (strength 0.9, EXTRACTED)
-- 0 -> 6: depends_on (strength 0.9, EXTRACTED)
+- 6 -> 0: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 6 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 6 -> 4: depends_on (strength 0.9, EXTRACTED)
+- 0 -> 5: depends_on (strength 0.9, EXTRACTED)
 - 0 -> 4: depends_on (strength 0.9, EXTRACTED)
-- 1 -> 3: depends_on (strength 0.9, EXTRACTED)
 - 1 -> 2: depends_on (strength 0.9, EXTRACTED)
-- 1 -> 5: depends_on (strength 0.9, EXTRACTED)
-- 5 -> 2: depends_on (strength 0.9, EXTRACTED)
+- 1 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 7 -> 3: depends_on (strength 0.9, EXTRACTED)
+- 7 -> 1: depends_on (strength 0.9, EXTRACTED)
 
 ## Navigation Tips
 

@@ -464,6 +464,28 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2)
   - `CHECK` (macro, line 16) `#define CHECK(cond, msg)`
 - Depends on: [`headers/pipe.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/pipe.h)
 
+## tests/test_ps2_keymap.c
+- Doc: test_ps2_keymap - host suite for the PS/2 set 1 to keysym translator.
+- Layer: testing
+- Language: c
+- Symbols:
+  - `check` (function, line 19) `static void check(int cond, const char *name)`
+  - `feed_seq` (function, line 29) `static int feed_seq(ps2_state *s, const unsigned char *seq, int n, ps2_key *out)`
+  - `press` (function, line 36) `static int press(ps2_state *s, unsigned char code, ps2_key *out)`
+  - `release` (function, line 41) `static int release(ps2_state *s, unsigned char code, ps2_key *out)`
+  - `test_letters_and_shift` (function, line 45) `static void test_letters_and_shift(void)`
+  - `test_caps_lock` (function, line 69) `static void test_caps_lock(void)`
+  - `test_punctuation` (function, line 90) `static void test_punctuation(void)`
+  - `test_control_key_text` (function, line 111) `static void test_control_key_text(void)`
+  - `test_chords_have_no_text` (function, line 128) `static void test_chords_have_no_text(void)`
+  - `test_extended_keys` (function, line 150) `static void test_extended_keys(void)`
+  - `test_function_keys` (function, line 202) `static void test_function_keys(void)`
+  - `test_keypad_num_lock` (function, line 218) `static void test_keypad_num_lock(void)`
+  - `test_prefix_sequences` (function, line 263) `static void test_prefix_sequences(void)`
+  - `test_fail_closed` (function, line 280) `static void test_fail_closed(void)`
+  - `main` (function, line 293) `int main(void)`
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/ps2_keymap.h)
+
 ## tests/test_randmix.c
 - Doc: host test for the getrandom mixer in randmix.h
 - Layer: testing
@@ -473,26 +495,6 @@ Pages: [KB_tests.md](Agent-KB_tests), [KB_tests_p2.md](Agent-KB_tests_p2)
   - `main` (function, line 24) `int main(void)`
   - `CHECK` (macro, line 16) `#define CHECK(c, m)`
 - Depends on: [`headers/randmix.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/randmix.h)
-
-## tests/test_rcu.c
-- Doc: Docstring: Host test for kernel/rcu.c (make test-rcu).
-- Layer: testing
-- Language: c
-- Symbols:
-  - `rcu_host_cpu` (function, line 19) `cpu_t *rcu_host_cpu(void)`
-  - `test_cb` (function, line 23) `static void test_cb(void *arg)`
-  - `main` (function, line 37) `int main(void)`
-  - `CHECK` (macro, line 30) `#define CHECK(cond, msg)`
-- Depends on: [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/rcu.h)
-
-## tests/test_rtc.c
-- Doc: host test for the pure date math in drivers/rtc.c
-- Layer: testing
-- Language: c
-- Symbols:
-  - `main` (function, line 18) `int main(void)`
-  - `CHECK` (macro, line 16) `#define CHECK(c, m)`
-- Depends on: [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/rtc.h)
 
 
 Next: [KB_tests_p2.md](Agent-KB_tests_p2)

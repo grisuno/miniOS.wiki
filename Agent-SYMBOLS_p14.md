@@ -1,8 +1,37 @@
-# Symbols (page 14 of 24)
+# Symbols (page 14 of 25)
 Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `I_SetGrabMouseCallback` | function | [`progs/doomgeneric/i_video.c:386`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L386) | `void I_SetGrabMouseCallback (grabmouse_callback_t func)` |
+| `I_SetPalette` | function | [`progs/doomgeneric/i_video.c:315`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L315) | `void I_SetPalette (byte* palette)` |
+| `I_SetWindowTitle` | function | [`progs/doomgeneric/i_video.c:377`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L377) | `void I_SetWindowTitle (char *title)` |
+| `I_ShutdownGraphics` | function | [`progs/doomgeneric/i_video.c:232`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L232) | `void I_ShutdownGraphics (void)` |
+| `I_StartFrame` | function | [`progs/doomgeneric/i_video.c:237`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L237) | `void I_StartFrame (void)` |
+| `I_StartTic` | function | [`progs/doomgeneric/i_video.c:242`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L242) | `void I_StartTic (void)` |
+| `I_UpdateNoBlit` | function | [`progs/doomgeneric/i_video.c:247`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L247) | `void I_UpdateNoBlit (void)` |
+| `cmap_to_fb` | function | [`progs/doomgeneric/i_video.c:152`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L152) | `void cmap_to_fb(uint8_t * out, uint8_t * in, int in_pixels)` |
+| `cmap_to_rgb565` | function | [`progs/doomgeneric/i_video.c:131`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L131) | `void cmap_to_rgb565(uint16_t * out, uint8_t * in, int in_pixels)` |
+| `col_t` | struct | [`progs/doomgeneric/i_video.c:120`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L120) | `` |
+| `color` | struct | [`progs/doomgeneric/i_video.c:80`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L80) | `` |
+| `minios_palette_dirty` | variable | [`progs/doomgeneric/i_video.c:52`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.c#L52) | `extern volatile int minios_palette_dirty;` |
+| `I_BeginRead` | function | [`progs/doomgeneric/i_video.h:112`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L112) | `void I_BeginRead (void);` |
+| `I_BindVideoVariables` | function | [`progs/doomgeneric/i_video.h:120`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L120) | `void I_BindVideoVariables(void);` |
+| `I_CheckIsScreensaver` | function | [`progs/doomgeneric/i_video.h:116`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L116) | `void I_CheckIsScreensaver(void);` |
+| `I_DisplayFPSDots` | function | [`progs/doomgeneric/i_video.h:119`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L119) | `void I_DisplayFPSDots(boolean dots_on);` |
+| `I_EnableLoadingDisk` | function | [`progs/doomgeneric/i_video.h:137`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L137) | `void I_EnableLoadingDisk(void);` |
+| `I_FinishUpdate` | function | [`progs/doomgeneric/i_video.h:108`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L108) | `void I_FinishUpdate (void);` |
+| `I_GetPaletteIndex` | function | [`progs/doomgeneric/i_video.h:105`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L105) | `int I_GetPaletteIndex(int r, int g, int b);` |
+| `I_GraphicsCheckCommandLine` | function | [`progs/doomgeneric/i_video.h:99`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L99) | `void I_GraphicsCheckCommandLine(void);` |
+| `I_InitGraphics` | function | [`progs/doomgeneric/i_video.h:97`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L97) | `void I_InitGraphics (void);` |
+| `I_InitWindowIcon` | function | [`progs/doomgeneric/i_video.h:123`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L123) | `void I_InitWindowIcon(void);` |
+| `I_InitWindowTitle` | function | [`progs/doomgeneric/i_video.h:122`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L122) | `void I_InitWindowTitle(void);` |
+| `I_ReadScreen` | function | [`progs/doomgeneric/i_video.h:110`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L110) | `void I_ReadScreen (byte* scr);` |
+| `I_SetGrabMouseCallback` | function | [`progs/doomgeneric/i_video.h:117`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L117) | `void I_SetGrabMouseCallback(grabmouse_callback_t func);` |
+| `I_SetPalette` | function | [`progs/doomgeneric/i_video.h:104`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L104) | `void I_SetPalette (byte* palette);` |
+| `I_SetWindowTitle` | function | [`progs/doomgeneric/i_video.h:114`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L114) | `void I_SetWindowTitle(char *title);` |
+| `I_ShutdownGraphics` | function | [`progs/doomgeneric/i_video.h:101`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L101) | `void I_ShutdownGraphics(void);` |
+| `I_StartFrame` | function | [`progs/doomgeneric/i_video.h:128`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L128) | `void I_StartFrame (void);` |
 | `I_StartTic` | function | [`progs/doomgeneric/i_video.h:133`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L133) | `void I_StartTic (void);` |
 | `I_UpdateNoBlit` | function | [`progs/doomgeneric/i_video.h:107`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L107) | `void I_UpdateNoBlit (void);` |
 | `I_VideoBuffer` | variable | [`progs/doomgeneric/i_video.h:147`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/i_video.h#L147) | `extern byte *I_VideoBuffer;` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)
 | `net_server_is_freedoom` | variable | [`progs/doomgeneric/net_client.h:45`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L45) | `extern unsigned int net_server_is_freedoom;` |
 | `net_server_wad_sha1sum` | variable | [`progs/doomgeneric/net_client.h:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L43) | `extern sha1_digest_t net_server_wad_sha1sum;` |
 | `net_waiting_for_launch` | variable | [`progs/doomgeneric/net_client.h:40`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_client.h#L40) | `extern boolean net_waiting_for_launch;` |
-| `NET_DEDICATED_H` | macro | [`progs/doomgeneric/net_dedicated.h:19`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_dedicated.h#L19) | `#define NET_DEDICATED_H` |
-| `NET_DedicatedServer` | function | [`progs/doomgeneric/net_dedicated.h:21`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_dedicated.h#L21) | `void NET_DedicatedServer(void);` |
-| `BACKUPTICS` | macro | [`progs/doomgeneric/net_defs.h:45`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L45) | `#define BACKUPTICS` |
-| `MAXNETNODES` | macro | [`progs/doomgeneric/net_defs.h:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L31) | `#define MAXNETNODES` |
-| `MAXPLAYERNAME` | macro | [`progs/doomgeneric/net_defs.h:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L41) | `#define MAXPLAYERNAME` |
-| `NET_DEFS_H` | macro | [`progs/doomgeneric/net_defs.h:19`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L19) | `#define NET_DEFS_H` |
-| `NET_MAGIC_NUMBER` | macro | [`progs/doomgeneric/net_defs.h:103`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L103) | `#define NET_MAGIC_NUMBER` |
-| `NET_MAXPLAYERS` | macro | [`progs/doomgeneric/net_defs.h:37`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L37) | `#define NET_MAXPLAYERS` |
-| `NET_RELIABLE_PACKET` | macro | [`progs/doomgeneric/net_defs.h:107`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L107) | `#define NET_RELIABLE_PACKET` |
-| `NET_TICDIFF_BUTTONS` | macro | [`progs/doomgeneric/net_defs.h:196`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L196) | `#define NET_TICDIFF_BUTTONS` |
-| `NET_TICDIFF_CHATCHAR` | macro | [`progs/doomgeneric/net_defs.h:198`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L198) | `#define NET_TICDIFF_CHATCHAR` |
-| `NET_TICDIFF_CONSISTANCY` | macro | [`progs/doomgeneric/net_defs.h:197`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L197) | `#define NET_TICDIFF_CONSISTANCY` |
-| `NET_TICDIFF_FORWARD` | macro | [`progs/doomgeneric/net_defs.h:193`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L193) | `#define NET_TICDIFF_FORWARD` |
-| `NET_TICDIFF_RAVEN` | macro | [`progs/doomgeneric/net_defs.h:199`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L199) | `#define NET_TICDIFF_RAVEN` |
-| `NET_TICDIFF_SIDE` | macro | [`progs/doomgeneric/net_defs.h:194`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L194) | `#define NET_TICDIFF_SIDE` |
-| `NET_TICDIFF_STRIFE` | macro | [`progs/doomgeneric/net_defs.h:200`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L200) | `#define NET_TICDIFF_STRIFE` |
-| `NET_TICDIFF_TURN` | macro | [`progs/doomgeneric/net_defs.h:195`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L195) | `#define NET_TICDIFF_TURN` |
-| `_net_addr_s` | struct | [`progs/doomgeneric/net_defs.h:95`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L95) | `` |
-| `_net_module_s` | struct | [`progs/doomgeneric/net_defs.h:60`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L60) | `` |
-| `_net_packet_s` | struct | [`progs/doomgeneric/net_defs.h:52`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L52) | `` |
-| `net_addr_t` | type_alias | [`progs/doomgeneric/net_defs.h:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L49) | `typedef struct _net_addr_s net_addr_t;` |
-| `net_connect_data_t` | struct | [`progs/doomgeneric/net_defs.h:147`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L147) | `` |
-| `net_context_t` | type_alias | [`progs/doomgeneric/net_defs.h:50`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L50) | `typedef struct _net_context_s net_context_t;` |
-| `net_full_ticcmd_t` | struct | [`progs/doomgeneric/net_defs.h:210`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L210) | `` |
-| `net_gamesettings_t` | struct | [`progs/doomgeneric/net_defs.h:163`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L163) | `` |
-| `net_module_t` | type_alias | [`progs/doomgeneric/net_defs.h:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L46) | `typedef struct _net_module_s net_module_t;` |
-| `net_packet_t` | type_alias | [`progs/doomgeneric/net_defs.h:48`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L48) | `typedef struct _net_packet_s net_packet_t;` |
-| `net_querydata_t` | struct | [`progs/doomgeneric/net_defs.h:220`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L220) | `` |
-| `net_ticdiff_t` | struct | [`progs/doomgeneric/net_defs.h:202`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/net_defs.h#L202) | `` |
 
 Next: [SYMBOLS_p15.md](Agent-SYMBOLS_p15)

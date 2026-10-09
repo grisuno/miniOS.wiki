@@ -447,50 +447,53 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2)
 - Symbols:
   - `main` (function, line 1) `int main(void)`
 
-## progs/src/lxhello.c
-- Doc: lmain: static void lx_write_int(long v) { char buf[24]; int i = (int)sizeof(buf); int neg = 0...
+## progs/src/lxabi.c
+- Doc: Linux process, thread and descriptor ABI probe (FreeDom
 - Layer: utility
 - Language: c
 - Symbols:
-  - `lx_syscall3` (function, line 11) `static long lx_syscall3(long n, long a1, long a2, long a3)`
-  - `lx_strlen` (function, line 23) `static unsigned long lx_strlen(const char *s)`
-  - `lx_write` (function, line 29) `static void lx_write(const char *s)`
-  - `lx_write_int` (function, line 33) `static void lx_write_int(long v)`
-  - `lmain` (function, line 46) `int lmain(long argc, char **argv)`
-  - `SYS_write` (macro, line 20) `#define SYS_write`
-  - `SYS_exit` (macro, line 21) `#define SYS_exit`
-
-## progs/src/lz4.c
-- Doc: command path LZ4 (de)compression tools: lz4 and unlz4.
-- Layer: utility
-- Language: c
-- Symbols:
-  - `lz4_has` (function, line 39) `static int lz4_has(const char *s, const char *needle)`
-  - `lz4_read_all` (function, line 53) `static char *lz4_read_all(const char *name, int *len)`
-  - `lz4_write_all` (function, line 70) `static int lz4_write_all(const char *name, char *data, int len)`
-  - `lz4_compress_file` (function, line 80) `static int lz4_compress_file(const char *src, const char *dst)`
-  - `lz4_decompress_file` (function, line 117) `static int lz4_decompress_file(const char *src, const char *dst)`
-  - `main` (function, line 164) `int main(int argc, char **argv)`
-  - `kernel` (function, line 6) `* * The codec lives in the kernel (lz4_kernel.c, the same one MiniFS uses), so * these tools are thin front-ends...`
-  - `free` (function, line 15) `void free();`
-  - `printf` (function, line 16) `int printf();`
-  - `strcmp` (function, line 17) `int strcmp();`
-  - `strlen` (function, line 18) `int strlen();`
-  - `fopen` (function, line 19) `void *fopen();`
-  - `fclose` (function, line 20) `int fclose();`
-  - `fread` (function, line 21) `int fread();`
-  - `fwrite` (function, line 22) `int fwrite();`
-  - `fseek` (function, line 23) `int fseek();`
-  - `ftell` (function, line 24) `int ftell();`
-  - `rewind` (function, line 25) `void rewind();`
-  - `lz4_compress` (function, line 27) `int lz4_compress(char *src, int srclen, char *dst, int dstcap);`
-  - `lz4_decompress` (function, line 28) `int lz4_decompress(char *src, int srclen, char *dst, int dstcap);`
-  - `LZ4_HDR_SIZE` (macro, line 30) `#define LZ4_HDR_SIZE`
-  - `LZ4_BOUND_DEN` (macro, line 31) `#define LZ4_BOUND_DEN`
-  - `LZ4_BOUND_SLACK` (macro, line 32) `#define LZ4_BOUND_SLACK`
-  - `LZ4_MAX_BLOCK` (macro, line 33) `#define LZ4_MAX_BLOCK`
-  - `LZ4_SEEK_END` (macro, line 35) `#define LZ4_SEEK_END`
-  - `LZ4_EXIT_FAIL` (macro, line 37) `#define LZ4_EXIT_FAIL`
+  - `thread_result` (struct, line 152)
+  - `tls_seen` (type_alias, line 151) `typedef struct thread_result { long tls_seen;`
+  - `report` (function, line 55) `static void report(const char *name, int ok, const char *detail)`
+  - `now_ms` (function, line 65) `static long now_ms(void)`
+  - `busy_wait_ms` (function, line 71) `static void busy_wait_ms(long ms)`
+  - `fork_probe` (function, line 85) `static void fork_probe(uint64_t *out)`
+  - `regs_match` (function, line 122) `static int regs_match(const uint64_t *r)`
+  - `check_fork_registers` (function, line 128) `static void check_fork_registers(void)`
+  - `worker` (function, line 158) `static void *worker(void *arg)`
+  - `check_threads` (function, line 172) `static void check_threads(void)`
+  - `detached_worker` (function, line 202) `static void *detached_worker(void *arg)`
+  - `check_detached_reaped` (function, line 208) `static void check_detached_reaped(void)`
+  - `signaller` (function, line 232) `static void *signaller(void *arg)`
+  - `check_condvar` (function, line 242) `static void check_condvar(void)`
+  - `check_pipe2_flags` (function, line 264) `static void check_pipe2_flags(void)`
+  - `check_pipe_blocking` (function, line 291) `static void check_pipe_blocking(void)`
+  - `check_pipe_epipe` (function, line 313) `static void check_pipe_epipe(void)`
+  - `check_writev_pipe` (function, line 324) `static void check_writev_pipe(void)`
+  - `check_poll` (function, line 336) `static void check_poll(void)`
+  - `check_eventfd` (function, line 360) `static void check_eventfd(void)`
+  - `check_close_range` (function, line 385) `static void check_close_range(void)`
+  - `check_time` (function, line 397) `static void check_time(void)`
+  - `check_mkdir` (function, line 406) `static void check_mkdir(void)`
+  - `main` (function, line 417) `int main(void)`
+  - `_GNU_SOURCE` (macro, line 17) `#define _GNU_SOURCE`
+  - `LXABI_CHILD_DELAY_MS` (macro, line 36) `#define LXABI_CHILD_DELAY_MS`
+  - `LXABI_THREADS` (macro, line 37) `#define LXABI_THREADS`
+  - `LXABI_THREAD_ITERS` (macro, line 38) `#define LXABI_THREAD_ITERS`
+  - `LXABI_DETACHED` (macro, line 39) `#define LXABI_DETACHED`
+  - `LXABI_WAIT_SPINS` (macro, line 40) `#define LXABI_WAIT_SPINS`
+  - `LXABI_TIMEDWAIT_MS` (macro, line 41) `#define LXABI_TIMEDWAIT_MS`
+  - `LXABI_EPOCH_2023` (macro, line 42) `#define LXABI_EPOCH_2023`
+  - `LXABI_CLOCK_SKEW_S` (macro, line 43) `#define LXABI_CLOCK_SKEW_S`
+  - `LXABI_REG_PROBE_WORDS` (macro, line 44) `#define LXABI_REG_PROBE_WORDS`
+  - `LXABI_CLONE_NR` (macro, line 45) `#define LXABI_CLONE_NR`
+  - `LXABI_SIGCHLD` (macro, line 46) `#define LXABI_SIGCHLD`
+  - `LXABI_A6_MAGIC` (macro, line 47) `#define LXABI_A6_MAGIC`
+  - `LXABI_CHILD_BAD` (macro, line 48) `#define LXABI_CHILD_BAD`
+  - `LXABI_MKDIR_PATH` (macro, line 49) `#define LXABI_MKDIR_PATH`
+  - `LXABI_MKDIR_FILE` (macro, line 50) `#define LXABI_MKDIR_FILE`
+  - `LXABI_CLOSE_RANGE_NR` (macro, line 51) `#define LXABI_CLOSE_RANGE_NR`
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
 
 
 Next: [KB_src_p2.md](Agent-KB_src_p2)

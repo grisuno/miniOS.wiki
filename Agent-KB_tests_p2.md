@@ -1,6 +1,26 @@
 # Subsystem: tests (page 2 of 2)
 Previous: [KB_tests.md](Agent-KB_tests)
 
+## tests/test_rcu.c
+- Doc: Docstring: Host test for kernel/rcu.c (make test-rcu).
+- Layer: testing
+- Language: c
+- Symbols:
+  - `rcu_host_cpu` (function, line 19) `cpu_t *rcu_host_cpu(void)`
+  - `test_cb` (function, line 23) `static void test_cb(void *arg)`
+  - `main` (function, line 37) `int main(void)`
+  - `CHECK` (macro, line 30) `#define CHECK(cond, msg)`
+- Depends on: [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/rcu.h)
+
+## tests/test_rtc.c
+- Doc: host test for the pure date math in drivers/rtc.c
+- Layer: testing
+- Language: c
+- Symbols:
+  - `main` (function, line 18) `int main(void)`
+  - `CHECK` (macro, line 16) `#define CHECK(c, m)`
+- Depends on: [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/rtc.h)
+
 ## tests/test_sanitize.c
 - Doc: Docstring: Host test for sanitize.h (make test-sanitize).
 - Layer: testing

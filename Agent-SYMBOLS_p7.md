@@ -1,8 +1,37 @@
-# Symbols (page 7 of 24)
+# Symbols (page 7 of 25)
 Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `TASKBAR_KBD_CH` | macro | [`headers/vga_fb.h:125`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L125) | `#define TASKBAR_KBD_CH` |
+| `TASKBAR_KBD_W` | macro | [`headers/vga_fb.h:126`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L126) | `#define TASKBAR_KBD_W` |
+| `TASKBAR_PAD` | macro | [`headers/vga_fb.h:118`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L118) | `#define TASKBAR_PAD` |
+| `TASKBAR_THEME_CH` | macro | [`headers/vga_fb.h:128`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L128) | `#define TASKBAR_THEME_CH` |
+| `TASKBAR_THEME_W` | macro | [`headers/vga_fb.h:129`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L129) | `#define TASKBAR_THEME_W` |
+| `TASKBAR_VOL_CH` | macro | [`headers/vga_fb.h:120`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L120) | `#define TASKBAR_VOL_CH` |
+| `TASKBAR_VOL_STEP` | macro | [`headers/vga_fb.h:121`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L121) | `#define TASKBAR_VOL_STEP` |
+| `TERM_MAX_COLS` | macro | [`headers/vga_fb.h:113`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L113) | `#define TERM_MAX_COLS` |
+| `TERM_MAX_ROWS` | macro | [`headers/vga_fb.h:114`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L114) | `#define TERM_MAX_ROWS` |
+| `TILING_BOTTOM` | macro | [`headers/vga_fb.h:135`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L135) | `#define TILING_BOTTOM` |
+| `TILING_BOTTOM_LEFT` | macro | [`headers/vga_fb.h:138`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L138) | `#define TILING_BOTTOM_LEFT` |
+| `TILING_BOTTOM_RIGHT` | macro | [`headers/vga_fb.h:139`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L139) | `#define TILING_BOTTOM_RIGHT` |
+| `TILING_LEFT` | macro | [`headers/vga_fb.h:132`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L132) | `#define TILING_LEFT` |
+| `TILING_RIGHT` | macro | [`headers/vga_fb.h:133`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L133) | `#define TILING_RIGHT` |
+| `TILING_TOP` | macro | [`headers/vga_fb.h:134`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L134) | `#define TILING_TOP` |
+| `TILING_TOP_LEFT` | macro | [`headers/vga_fb.h:136`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L136) | `#define TILING_TOP_LEFT` |
+| `TILING_TOP_RIGHT` | macro | [`headers/vga_fb.h:137`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L137) | `#define TILING_TOP_RIGHT` |
+| `VGA_FB_H` | macro | [`headers/vga_fb.h:2`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L2) | `#define VGA_FB_H` |
+| `WALLPAPER_PATH` | macro | [`headers/vga_fb.h:103`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L103) | `#define WALLPAPER_PATH` |
+| `WALL_PAL_BASE` | macro | [`headers/vga_fb.h:104`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L104) | `#define WALL_PAL_BASE` |
+| `WALL_PAL_SIZE` | macro | [`headers/vga_fb.h:105`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L105) | `#define WALL_PAL_SIZE` |
+| `WM_BTN_CLOSE` | macro | [`headers/vga_fb.h:153`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L153) | `#define WM_BTN_CLOSE` |
+| `WM_BTN_H` | macro | [`headers/vga_fb.h:149`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L149) | `#define WM_BTN_H` |
+| `WM_BTN_MAX` | macro | [`headers/vga_fb.h:152`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L152) | `#define WM_BTN_MAX` |
+| `WM_BTN_MIN` | macro | [`headers/vga_fb.h:151`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L151) | `#define WM_BTN_MIN` |
+| `WM_BTN_PAD` | macro | [`headers/vga_fb.h:150`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L150) | `#define WM_BTN_PAD` |
+| `WM_BTN_W` | macro | [`headers/vga_fb.h:148`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L148) | `#define WM_BTN_W` |
+| `WM_FOCUS_GFX` | macro | [`headers/vga_fb.h:222`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L222) | `#define WM_FOCUS_GFX` |
+| `below` | function | [`headers/vga_fb.h:99`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L99) | `* file below (800x600 RGB PNG on the ramdisk, produced by * tools/gen_desktop_pngs.py) is decoded once per boot via...` |
 | `dock_bounce_counts` | function | [`headers/vga_fb.h:253`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L253) | `void dock_bounce_counts(unsigned long *kicks, unsigned long *paints);` |
 | `dock_click_count` | function | [`headers/vga_fb.h:254`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L254) | `void dock_click_count(unsigned long *edges);` |
 | `dock_pending_active` | function | [`headers/vga_fb.h:255`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/vga_fb.h#L255) | `int dock_pending_active(void);` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p6.md](Agent-SYMBOLS_p6)
 | `exec_range` | struct | [`kernel/loader.c:97`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L97) | `` |
 | `images` | function | [`kernel/loader.c:783`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L783) | `* Static images (no dynamic section, or none needed) return 0 at * once, so the legacy paths never observe a...` |
 | `inodes` | function | [`kernel/loader.c:374`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L374) | `* Pseudo inodes (LDSO_INO_BASE + slot) keep registry pages apart from * MiniFS inodes in the shared cache. No unload...` |
-| `ldso_bind_into` | function | [`kernel/loader.c:787`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L787) | `int ldso_bind_into(void *data, unsigned size, unsigned long base,         unsigned long cr3, vma_...` |
-| `ldso_ensure_slot` | function | [`kernel/loader.c:476`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L476) | `static int ldso_ensure_slot(const char *needed, int *slot_out)` |
-| `ldso_pseudo_read` | function | [`kernel/loader.c:409`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L409) | `int ldso_pseudo_read(int ino, void *dst, unsigned long off, unsigned len)` |
-| `ldso_pseudo_stat` | function | [`kernel/loader.c:395`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L395) | `int ldso_pseudo_stat(int ino, unsigned long *size_out)` |
-| `ldso_read_file` | function | [`kernel/loader.c:434`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L434) | `static int ldso_read_file(const char *name, unsigned char **out,         unsigned *size_out)` |
-| `load_exec_elf` | function | [`kernel/loader.c:1060`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L1060) | `void *load_exec_elf(void *data, unsigned size)` |
-| `process` | function | [`kernel/loader.c:1084`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L1084) | `* atomic section: a 100 Hz tick between two segments would switch * CR3 into another process (copies landing in its...` |
-| `time` | function | [`kernel/loader.c:1262`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/loader.c#L1262) | `* time (with the failing offset);` |
-| `HASH_BITS` | macro | [`kernel/lz4_kernel.c:4`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L4) | `#define HASH_BITS` |
-| `HASH_SIZE` | macro | [`kernel/lz4_kernel.c:5`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L5) | `#define HASH_SIZE` |
-| `LZ4_compressBound` | function | [`kernel/lz4_kernel.c:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L33) | `int LZ4_compressBound(int inputSize)` |
-| `LZ4_compress_default` | function | [`kernel/lz4_kernel.c:40`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L40) | `int LZ4_compress_default(const char *src, char *dst, int srcSize, int dstCapacity)` |
-| `LZ4_decompress_safe` | function | [`kernel/lz4_kernel.c:176`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L176) | `int LZ4_decompress_safe(const char *src, char *dst, int compressedSize, int dstCapacity)` |
-| `LZ4_hash` | function | [`kernel/lz4_kernel.c:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L26) | `static unsigned int LZ4_hash(const unsigned char *p)` |
-| `LZ4_read16` | function | [`kernel/lz4_kernel.c:14`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L14) | `static inline unsigned int LZ4_read16(const unsigned char *p)` |
-| `LZ4_read32` | function | [`kernel/lz4_kernel.c:7`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L7) | `static inline unsigned int LZ4_read32(const unsigned char *p)` |
-| `LZ4_write16` | function | [`kernel/lz4_kernel.c:21`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L21) | `static inline void LZ4_write16(unsigned char *dst, unsigned short v)` |
-| `slots` | function | [`kernel/lz4_kernel.c:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/lz4_kernel.c#L43) | `* runs from file writes on 16 KB proc slots (stack discipline, * CLAUDE.md). OOM returns 0 and the caller stores...` |
-| `frame` | function | [`kernel/minifetch.c:159`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/minifetch.c#L159) | `* frame (stack discipline, CLAUDE.md). Fail-closed on OOM. */ char (*specs)[96] = (char (*)[96])kmalloc(20 * 96);` |
-| `minifetch_cfg` | struct | [`kernel/minifetch.c:21`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/minifetch.c#L21) | `` |
-| `minifetch_logo` | function | [`kernel/minifetch.c:81`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/minifetch.c#L81) | `static void minifetch_logo(char rows[16][33])` |
-| `minifetch_row` | function | [`kernel/minifetch.c:57`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/minifetch.c#L57) | `static void minifetch_row(const unsigned char *img, int w, int h, int row,                       ...` |
-| `minifetch_specs` | function | [`kernel/minifetch.c:101`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/minifetch.c#L101) | `static int minifetch_specs(char lines[20][96])` |
-| `shell_cmd_minifetch` | function | [`kernel/minifetch.c:156`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/minifetch.c#L156) | `void shell_cmd_minifetch(void)` |
-| `kallocator_init` | function | [`kernel/mm.c:13`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/mm.c#L13) | `void kallocator_init(void)` |
-| `kcalloc` | function | [`kernel/mm.c:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/mm.c#L49) | `void *kcalloc(unsigned long nmemb, unsigned long size)` |
-| `kfree` | function | [`kernel/mm.c:28`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/mm.c#L28) | `void kfree(void *ptr)` |
-| `kfree_aligned` | function | [`kernel/mm.c:81`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/mm.c#L81) | `void kfree_aligned(void *ptr)` |
-| `kmalloc` | function | [`kernel/mm.c:21`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/mm.c#L21) | `void *kmalloc(unsigned long size)` |
 
 Next: [SYMBOLS_p8.md](Agent-SYMBOLS_p8)

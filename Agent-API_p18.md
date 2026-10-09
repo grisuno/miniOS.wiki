@@ -1,6 +1,104 @@
 # API (page 18 of 19)
 Previous: [API_p17.md](Agent-API_p17)
 
+## progs/topogpt3/topogpt3.c
+Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c)
+- `printf` (function) [`progs/topogpt3/topogpt3.c:28`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L28) `extern int printf(const char *, ...);`
+- `fprintf` (function) [`progs/topogpt3/topogpt3.c:29`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L29) `extern int fprintf(FILE *, const char *, ...);`
+- `sprintf` (function) [`progs/topogpt3/topogpt3.c:30`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L30) `extern int sprintf(char *, const char *, ...);`
+- `snprintf` (function) [`progs/topogpt3/topogpt3.c:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L31) `extern int snprintf(char *, unsigned long, const char *, ...);`
+- `puts` (function) [`progs/topogpt3/topogpt3.c:32`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L32) `extern int puts(const char *);`
+- `putchar` (function) [`progs/topogpt3/topogpt3.c:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L33) `extern int putchar(int);`
+- `fputc` (function) [`progs/topogpt3/topogpt3.c:34`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L34) `extern int fputc(int, FILE *);`
+- `fputs` (function) [`progs/topogpt3/topogpt3.c:35`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L35) `extern int fputs(const char *, FILE *);`
+- `fopen` (function) [`progs/topogpt3/topogpt3.c:36`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L36) `extern FILE *fopen(const char *, const char *);`
+- `fclose` (function) [`progs/topogpt3/topogpt3.c:37`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L37) `extern int fclose(FILE *);`
+- `fread` (function) [`progs/topogpt3/topogpt3.c:38`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L38) `extern unsigned long fread(void *, unsigned long, unsigned long, FILE *);`
+- `fwrite` (function) [`progs/topogpt3/topogpt3.c:39`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L39) `extern unsigned long fwrite(const void *, unsigned long, unsigned long, FILE *);`
+- `fseek` (function) [`progs/topogpt3/topogpt3.c:40`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L40) `extern int fseek(FILE *, long, int);`
+- `ftell` (function) [`progs/topogpt3/topogpt3.c:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L41) `extern long ftell(FILE *);`
+- `fflush` (function) [`progs/topogpt3/topogpt3.c:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L42) `extern int fflush(FILE *);`
+- `malloc` (function) [`progs/topogpt3/topogpt3.c:47`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L47) `extern void *malloc(unsigned long);` -- define NULL ((void*)0) define SEEK_SET 0 define SEEK_CUR 1 define SEEK_END 2
+- `free` (function) [`progs/topogpt3/topogpt3.c:48`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L48) `extern void free(void *);`
+- `memcpy` (function) [`progs/topogpt3/topogpt3.c:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L49) `extern void *memcpy(void *, const void *, unsigned long);`
+- `memset` (function) [`progs/topogpt3/topogpt3.c:50`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L50) `extern void *memset(void *, int, unsigned long);`
+- `strcmp` (function) [`progs/topogpt3/topogpt3.c:51`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L51) `extern int strcmp(const char *, const char *);`
+- `strncmp` (function) [`progs/topogpt3/topogpt3.c:52`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L52) `extern int strncmp(const char *, const char *, unsigned long);`
+- `strlen` (function) [`progs/topogpt3/topogpt3.c:53`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L53) `extern unsigned long strlen(const char *);`
+- `strstr` (function) [`progs/topogpt3/topogpt3.c:54`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L54) `extern char *strstr(const char *, const char *);`
+- `tg_exp` (function) [`progs/topogpt3/topogpt3.c:114`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L114) `static float tg_exp(float x)`
+- `tg_tanh` (function) [`progs/topogpt3/topogpt3.c:128`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L128) `static float tg_tanh(float x)`
+- `tg_sin` (function) [`progs/topogpt3/topogpt3.c:135`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L135) `static float tg_sin(float x)`
+- `tg_cos` (function) [`progs/topogpt3/topogpt3.c:144`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L144) `static float tg_cos(float x)`
+- `tg_fabs` (function) [`progs/topogpt3/topogpt3.c:148`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L148) `static float tg_fabs(float x)`
+- `tg_log` (function) [`progs/topogpt3/topogpt3.c:152`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L152) `static float tg_log(float x)`
+- `tg_fmax` (function) [`progs/topogpt3/topogpt3.c:164`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L164) `static float tg_fmax(float a, float b)`
+- `tg_fmin` (function) [`progs/topogpt3/topogpt3.c:168`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L168) `static float tg_fmin(float a, float b)`
+- `load_vocab` (function) [`progs/topogpt3/topogpt3.c:255`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L255) `static void load_vocab(const char *path)`
+- `build_torus_graph` (function) [`progs/topogpt3/topogpt3.c:296`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L296) `static void build_torus_graph(void)`
+- `precompute_rope` (function) [`progs/topogpt3/topogpt3.c:327`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L327) `static void precompute_rope(void)`
+- `matvec` (function) [`progs/topogpt3/topogpt3.c:359`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L359) `static void matvec(const float *W, const float *x, float *y, int rows, int cols)`
+- `matvec_bias` (function) [`progs/topogpt3/topogpt3.c:370`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L370) `static void matvec_bias(const float *W, const float *b, const float *x, float *y,
+               ...`
+- `rmsnorm` (function) [`progs/topogpt3/topogpt3.c:382`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L382) `static void rmsnorm(const float *x, const float *w, float *y, int d)`
+- `softmax` (function) [`progs/topogpt3/topogpt3.c:391`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L391) `static void softmax(float *x, int n)`
+- `gelu` (function) [`progs/topogpt3/topogpt3.c:400`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L400) `static void gelu(float *x, int n)`
+- `silu` (function) [`progs/topogpt3/topogpt3.c:410`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L410) `static void silu(float *x, int n)`
+- `swiglu` (function) [`progs/topogpt3/topogpt3.c:418`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L418) `static void swiglu(const float *gate_w, const float *up_w, const float *down_w,
+                 ...`
+- `quat_normalize` (function) [`progs/topogpt3/topogpt3.c:435`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L435) `static void quat_normalize(float *q)`
+- `quat_hamilton` (function) [`progs/topogpt3/topogpt3.c:440`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L440) `static void quat_hamilton(const float *a, const float *b, float *c)`
+- `quat_linear` (function) [`progs/topogpt3/topogpt3.c:448`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L448) `static void quat_linear(const float *Ww, const float *Wx, const float *Wy, const float *Wz,
+     ...` -- static void quat_normalize(float *q) { float n = tg_sqrt(q[0]*q[0] + q[1]*q[1] + q[2]*q[2] + q[3]*q[3]); if (n >...
+- `ifft_radix2` (function) [`progs/topogpt3/topogpt3.c:505`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L505) `static void ifft_radix2(float *real, float *imag, int n)`
+- `rfft` (function) [`progs/topogpt3/topogpt3.c:513`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L513) `static void rfft(const float *x, float *Xr, float *Xi, int n)` -- cur_r = nr; } } } } static void ifft_radix2(float *real, float *imag, int n) { int i; for (i = 0; i < n; i++)...
+- `irfft` (function) [`progs/topogpt3/topogpt3.c:522`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L522) `static void irfft(const float *Xr, const float *Xi, float *x, int n)` -- fft_radix2(real, imag, n); for (i = 0; i < n; i++) { real[i] /= (float)n; imag[i] = -imag[i] / (float)n; } } /* Real...
+- `filter1d` (function) [`progs/topogpt3/topogpt3.c:537`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L537) `static void filter1d(const float *x, const float *kr, const float *ki,
+                      floa...`
+- `ifft2d` (function) [`progs/topogpt3/topogpt3.c:580`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L580) `static void ifft2d(float *data_r, float *data_i, int h, int w)`
+- `rfft2d_real` (function) [`progs/topogpt3/topogpt3.c:602`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L602) `static void rfft2d_real(const float *data, float *out_r, float *out_i,
+                         i...` -- ifft_radix2(row_re, row_im, w); for (c = 0; c < w; c++) { re[r*w+c] = row_re[c]; im[r*w+c] = row_im[c]; } } /* IFFT...
+- `irfft2d` (function) [`progs/topogpt3/topogpt3.c:629`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L629) `static void irfft2d(const float *in_r, const float *in_i, float *out,
+                     int h,...` -- for (r = 0; r < h; r++) { col_re[r] = re[r*w+c]; col_im[r] = im[r*w+c]; } fft_radix2(col_re, col_im, h); for (r = 0...
+- `cmul` (function) [`progs/topogpt3/topogpt3.c:664`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L664) `static void cmul(float ar, float ai, float cr, float di, float *rr, float *ri)`
+- `spectral_contract` (function) [`progs/topogpt3/topogpt3.c:670`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L670) `static void spectral_contract(const float *Wr, const float *Wi,
+                               co...`
+- `quat_spectral_layer_2d` (function) [`progs/topogpt3/topogpt3.c:695`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L695) `static void quat_spectral_layer_2d(
+    const float *x, float *y,
+    const float *kr_w, const fl...`
+- `spectral_ae_encode` (function) [`progs/topogpt3/topogpt3.c:785`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L785) `static void spectral_ae_encode(const float *x, float *z, const LayerWeights *lw)`
+- `spectral_ae_decode` (function) [`progs/topogpt3/topogpt3.c:793`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L793) `static void spectral_ae_decode(const float *z, float *x, const LayerWeights *lw)`
+- `process_torus_grid` (function) [`progs/topogpt3/topogpt3.c:800`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L800) `static void process_torus_grid(const float *grid, float *out, const LayerWeights *lw)`
+- `torus_soft_assign` (function) [`progs/topogpt3/topogpt3.c:821`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L821) `static void torus_soft_assign(const float *phi1, const float *phi2,
+                             ...`
+- `message_passing` (function) [`progs/topogpt3/topogpt3.c:843`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L843) `static void message_passing(const float *node_feat, float *out,
+                             cons...`
+- `torus_brain_forward` (function) [`progs/topogpt3/topogpt3.c:888`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L888) `static void torus_brain_forward(const float *x, float *out, float *recon_loss,
+                  ...`
+- `attention_forward` (function) [`progs/topogpt3/topogpt3.c:978`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L978) `static void attention_forward(const float *x, float *out, int layer_idx, int pos, int total_kv_co...`
+- `moe_forward` (function) [`progs/topogpt3/topogpt3.c:1078`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1078) `static void moe_forward(const float *x, float *out, const LayerWeights *lw)`
+- `forward` (function) [`progs/topogpt3/topogpt3.c:1128`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1128) `static void forward(const int *token_ids, int seq_len, float *logits_out)`
+- `tokenize_string` (function) [`progs/topogpt3/topogpt3.c:1195`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1195) `static int tokenize_string(const char *text, int *tokens, int max_tokens)`
+- `apply_temperature` (function) [`progs/topogpt3/topogpt3.c:1210`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1210) `static void apply_temperature(float *logits, int n, float temp)`
+- `apply_repetition_penalty` (function) [`progs/topogpt3/topogpt3.c:1216`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1216) `static void apply_repetition_penalty(float *logits, int n, const int *tokens,
+                   ...`
+- `apply_top_k` (function) [`progs/topogpt3/topogpt3.c:1229`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1229) `static void apply_top_k(float *logits, int n, int k)`
+- `sample` (function) [`progs/topogpt3/topogpt3.c:1248`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1248) `static int sample(const float *logits, int n)`
+- `load_weights` (function) [`progs/topogpt3/topogpt3.c:1282`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1282) `static int load_weights(const char *path)`
+- `load_weights_fp16` (function) [`progs/topogpt3/topogpt3.c:1452`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1452) `static int load_weights_fp16(const char *path)`
+- `load_weights_auto` (function) [`progs/topogpt3/topogpt3.c:1583`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1583) `static int load_weights_auto(const char *path)` -- printf("  Layer %d loaded\n", i); } READ_TENSOR16(W.final_norm, D_MODEL); #undef SKIP_TENSOR16 #undef READ_TENSOR16...
+- `time_now_ms` (function) [`progs/topogpt3/topogpt3.c:1600`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1600) `static double time_now_ms(void)`
+- `decode_token` (function) [`progs/topogpt3/topogpt3.c:1614`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1614) `static void decode_token(int tid)`
+- `load_token_file` (function) [`progs/topogpt3/topogpt3.c:1629`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1629) `static int load_token_file(const char *path, int *out_ids, int max_ids)` -- if (tid < 256) { /* Map GPT-2 byte-level encoding back to original byte int n = tid; if (n < 94) n += 33; else if (n...
+- `decode_token_tiktoken` (function) [`progs/topogpt3/topogpt3.c:1652`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1652) `static void decode_token_tiktoken(int tid)` -- if (fread(&n, 4, 1, f) != 1) { fclose(f); return 0; } if (n > (unsigned)max_ids) n = max_ids; int count = (int)n...
+- `generate_tokens` (function) [`progs/topogpt3/topogpt3.c:1661`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1661) `static void generate_tokens(int *prompt_tokens, int n_prompt, int max_new_tokens,
+               ...`
+- `generate` (function) [`progs/topogpt3/topogpt3.c:1725`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1725) `static void generate(const char *prompt, int max_new_tokens, float temperature,
+                 ...`
+- `interactive_mode` (function) [`progs/topogpt3/topogpt3.c:1736`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1736) `static void interactive_mode(void)`
+- `print_help` (function) [`progs/topogpt3/topogpt3.c:1850`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1850) `static void print_help(void)`
+- `main` (function) [`progs/topogpt3/topogpt3.c:1885`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/topogpt3/topogpt3.c#L1885) `int main(int argc, char **argv)`
+
 ## progs/vedit/vedit.c
 Depends on: [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/headers/leakcheck.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/string.c), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/nuklear/nuklear_theme.h)
 - `vedit_getc_raw` (function) [`progs/vedit/vedit.c:38`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/vedit/vedit.c#L38) `static long vedit_getc_raw(long blocking)` -- #include <stdio.h> #include <stdlib.h> #include <string.h> #include <stdint.h> #include <sys/stat.h> #include...
@@ -397,103 +495,6 @@ Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e6745
 - `compute_cohesion` (function) [`tools/check_cohesion.py:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_cohesion.py#L31) `def compute_cohesion(community_nodes, community_edges)` -- Compute cohesion as internal_edges / max_possible_edges.
 - `extract_communities` (function) [`tools/check_cohesion.py:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_cohesion.py#L42) `def extract_communities(cpg)` -- Extract communities and their internal edges from CPG.
 - `main` (function) [`tools/check_cohesion.py:58`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_cohesion.py#L58) `def main()`
-
-## tools/check_complexity.py
-- `count_symbols` (function) [`tools/check_complexity.py:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_complexity.py#L24) `def count_symbols(filepath)` -- Count top-level function and global variable definitions.
-- `load_approval` (function) [`tools/check_complexity.py:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_complexity.py#L46) `def load_approval(policy_path)` -- Load explicit complexity approval from ARCH_POLICY.yaml.
-- `main` (function) [`tools/check_complexity.py:61`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_complexity.py#L61) `def main()`
-
-## tools/check_kb_sync.py
-- `regenerate_kb` (function) [`tools/check_kb_sync.py:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_kb_sync.py#L24) `def regenerate_kb()` -- Attempt to regenerate KNOWLEDGE_BASE.md using readmenator.
-- `main` (function) [`tools/check_kb_sync.py:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_kb_sync.py#L43) `def main()`
-
-## tools/check_mutant_anchors.py
-- `Config.bash_unquote` (method) [`tools/check_mutant_anchors.py:26`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L26) `def bash_unquote(expr)` -- Collapse the escapes bash applies inside the MUTATIONS string.
-- `Config.parse_mutations` (method) [`tools/check_mutant_anchors.py:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L41) `def parse_mutations(text)` -- Extract (name, expression, target) triples from the MUTATIONS block.
-- `Config.anchor_matches` (method) [`tools/check_mutant_anchors.py:67`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L67) `def anchor_matches(repo, target, expr)` -- Apply the sed expression to a scratch copy; True when it changes it.
-- `Config.main` (method) [`tools/check_mutant_anchors.py:86`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_mutant_anchors.py#L86) `def main()` -- Entry point: report anchors that change nothing and exit nonzero.
-
-## tools/check_spin_discipline.py
-- `Config.iter_functions` (method) [`tools/check_spin_discipline.py:38`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_spin_discipline.py#L38) `def iter_functions(path)` -- Yield (name, first_line, body_lines) with a brace-depth split.
-- `Config.check_file` (method) [`tools/check_spin_discipline.py:64`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_spin_discipline.py#L64) `def check_file(path)` -- Return a list of violation strings for one translation unit.
-- `Config.main` (method) [`tools/check_spin_discipline.py:99`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_spin_discipline.py#L99) `def main(argv)` -- Walk the configured roots and fail closed on any violation.
-
-## tools/check_surprising.py
-- `load_cpg` (function) [`tools/check_surprising.py:25`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L25) `def load_cpg(path)` -- Load and parse the CPG JSON-LD file.
-- `build_graph` (function) [`tools/check_surprising.py:33`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L33) `def build_graph(cpg)` -- Build adjacency list from CPG nodes and edges.
-- `bfs_min_hops` (function) [`tools/check_surprising.py:56`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L56) `def bfs_min_hops(nodes, edges, source, target_community, max_hops)` -- BFS from source to any node in target_community, returning hop count.
-- `find_surprising_connections` (function) [`tools/check_surprising.py:87`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L87) `def find_surprising_connections(nodes, edges, min_hops)` -- Find connections of min_hops or more between distinct communities.
-- `main` (function) [`tools/check_surprising.py:118`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_surprising.py#L118) `def main()`
-
-## tools/check_syscall_sanitize.py
-- `Config.split_functions` (method) [`tools/check_syscall_sanitize.py:69`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L69) `def split_functions(lines)` -- Yield (name, start, body_lines) triples using brace depth.
-- `Config.checked_names` (method) [`tools/check_syscall_sanitize.py:112`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L112) `def checked_names(body)` -- Return identifiers named inside sanitizer checks in a body.
-- `Config.delegated_only` (method) [`tools/check_syscall_sanitize.py:122`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L122) `def delegated_only(body, alias)` -- Decide whether an alias flows only into sanitizing callees.
-- `Config.split_top_args` (method) [`tools/check_syscall_sanitize.py:143`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L143) `def split_top_args(argtext)` -- Split a call argument list on top-level commas only.
-- `Config.audit_body` (method) [`tools/check_syscall_sanitize.py:162`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L162) `def audit_body(name, body)` -- Return violation strings for one function body.
-- `Config.audit_file` (method) [`tools/check_syscall_sanitize.py:217`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L217) `def audit_file(path)` -- Audit every handler in one file, return violation strings.
-- `Config.main` (method) [`tools/check_syscall_sanitize.py:228`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/check_syscall_sanitize.py#L228) `def main()` -- Entry point used by lint and CI.
-
-## tools/clip_bridge.py
-- `ClipBridgeConfig.valid_dst` (method) [`tools/clip_bridge.py:41`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L41) `def valid_dst(name, cfg)` -- True when name is a safe guest path.
-- `ClipBridgeConfig.printable_line` (method) [`tools/clip_bridge.py:52`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L52) `def printable_line(line, cfg)` -- True when every char survives the kernel readline.
-- `ClipBridgeConfig.build_plan` (method) [`tools/clip_bridge.py:59`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L59) `def build_plan(text, dst, cfg)` -- Return (ok, lines, diagnostic) for carrying text to dst.
-- `ClipBridgeConfig.main` (method) [`tools/clip_bridge.py:84`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/clip_bridge.py#L84) `def main(argv)` -- Entry point: clip_bridge.py <src-file> <dst-name>.
-
-## tools/doom_pwad.py
-Imported by: [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_doom_pwad.py)
-- `PwadError.pad_tex` (method) [`tools/doom_pwad.py:165`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L165) `def pad_tex(raw)` -- Return a texture or flat name padded to its 8-byte field.
-- `PwadError.parse_grid` (method) [`tools/doom_pwad.py:172`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L172) `def parse_grid(text)` -- Parse grid text into rows, refusing empty or ragged input.
-- `PwadError.grid_extents` (method) [`tools/doom_pwad.py:195`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L195) `def grid_extents(rows)` -- Return coordinate bounds of the lattice in map units.
-- `PwadError.is_wall` (method) [`tools/doom_pwad.py:203`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L203) `def is_wall(rows, row, col)` -- Treat out-of-bounds cells as solid wall so maps stay closed.
-- `PwadError.flood_reachable` (method) [`tools/doom_pwad.py:210`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L210) `def flood_reachable(rows)` -- Return the walkable set reachable from the player start tile.
-- `PwadError.validate_grid` (method) [`tools/doom_pwad.py:240`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L240) `def validate_grid(rows)` -- Enforce single player, single exit, and full reachability.
-- `PwadError.cell_corners` (method) [`tools/doom_pwad.py:269`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L269) `def cell_corners(row, col)` -- Return cell corners as (x0, x1, y_top, y_bottom) in map units.
-- `PwadError.cell_class` (method) [`tools/doom_pwad.py:279`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L279) `def cell_class(cell)` -- Classify a walkable cell: doors stand alone, styles never merge.
-- `PwadError.label_regions` (method) [`tools/doom_pwad.py:291`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L291) `def label_regions(rows)` -- Flood same-class walkable cells into region ids; walls stay -1.
-- `PwadError.region_sector` (method) [`tools/doom_pwad.py:326`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L326) `def region_sector(region, door_tag)` -- Map a labelled region to its sector record fields and wall skin.
-- `PwadError.compile_geometry` (method) [`tools/doom_pwad.py:371`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L371) `def compile_geometry(rows, exit_pos, wall_side)` -- Compile edges into vertexes, two-sided rooms and tagged doors.
-- `PwadError.vertex` (method) [`tools/doom_pwad.py:386`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L386) `def vertex(x, y)` -- Deduplicate lattice points shared by adjacent edges.
-- `PwadError.compile_things` (method) [`tools/doom_pwad.py:485`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L485) `def compile_things(rows)` -- Compile thing stamps into mapthing records in scan order.
-- `PwadError.seg_angle` (method) [`tools/doom_pwad.py:506`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L506) `def seg_angle(dx, dy)` -- Return the stored short angle for a seg direction vector.
-- `PwadError.build_lumps` (method) [`tools/doom_pwad.py:516`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L516) `def build_lumps(rows)` -- Compile a validated grid into the eleven E1M1 lump payloads.
-- `PwadError.build_pwad` (method) [`tools/doom_pwad.py:597`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L597) `def build_pwad(rows)` -- Assemble lump payloads into a complete PWAD byte string.
-- `PwadError.read_pwad` (method) [`tools/doom_pwad.py:616`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L616) `def read_pwad(data)` -- Split PWAD bytes into header fields and an ordered lump table.
-- `PwadError.check_pwad` (method) [`tools/doom_pwad.py:639`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L639) `def check_pwad(data)` -- Validate lump order, record sizes and cross-lump references.
-- `PwadError.payload` (method) [`tools/doom_pwad.py:650`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L650) `def payload(name)` -- Slice one lump payload out of the file image.
-- `PwadError.check_multiple` (method) [`tools/doom_pwad.py:655`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L655) `def check_multiple(name, fmt)` -- Require the lump length to hold whole records only.
-- `PwadError.cmd_build` (method) [`tools/doom_pwad.py:816`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L816) `def cmd_build(grid_path, out_path)` -- Build a PWAD from a grid file, refusing to write on any error.
-- `PwadError.cmd_check` (method) [`tools/doom_pwad.py:826`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L826) `def cmd_check(path)` -- Validate a PWAD file and report its lump census on success.
-- `PwadError.main` (method) [`tools/doom_pwad.py:834`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/doom_pwad.py#L834) `def main(argv)` -- Dispatch the build, check and info verbs with host-safe errors.
-
-## tools/gdb_repro.py
-Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/kernel/time.c)
-- `rs` (function) [`tools/gdb_repro.py:23`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L23) `def rs(m, t)`
-- `main` (function) [`tools/gdb_repro.py:27`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L27) `def main()`
-- `send` (function) [`tools/gdb_repro.py:65`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L65) `def send(line)`
-- `quit_doom` (function) [`tools/gdb_repro.py:70`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gdb_repro.py#L70) `def quit_doom()`
-
-## tools/gen_desktop_pngs.py
-- `write_atomic` (function) [`tools/gen_desktop_pngs.py:69`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_desktop_pngs.py#L69) `def write_atomic(img, path)`
-- `main` (function) [`tools/gen_desktop_pngs.py:75`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_desktop_pngs.py#L75) `def main()`
-
-## tools/gen_icons.py
-- `make_png` (function) [`tools/gen_icons.py:179`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_icons.py#L179) `def make_png(pixels, palette, width, height)` -- Create a minimal indexed-colour PNG from pixel indices and a palette.
-- `make_chunk` (function) [`tools/gen_icons.py:209`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_icons.py#L209) `def make_chunk(chunk_type, data)`
-- `main` (function) [`tools/gen_icons.py:214`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_icons.py#L214) `def main()`
-
-## tools/gen_zip_fixtures.py
-- `write_zip` (function) [`tools/gen_zip_fixtures.py:28`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_zip_fixtures.py#L28) `def write_zip(path, entries)` -- entries: list of (name, data_or_None).  data None marks a directory.
-- `main` (function) [`tools/gen_zip_fixtures.py:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/gen_zip_fixtures.py#L42) `def main()`
-
-## tools/kernel_feature_survey.py
-- `SurveyConfig.iter_sources` (method) [`tools/kernel_feature_survey.py:34`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L34) `def iter_sources(root)` -- Yield C source paths under root, skipping vendored and cache dirs.
-- `SurveyConfig.find_fnptr_hits` (method) [`tools/kernel_feature_survey.py:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L43) `def find_fnptr_hits(path, text)` -- Return line numbers declaring function pointers.
-- `SurveyConfig.find_asm_constraints` (method) [`tools/kernel_feature_survey.py:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L49) `def find_asm_constraints(path, text)` -- Return sorted constraint letters used in extended asm.
-- `SurveyConfig.count_params` (method) [`tools/kernel_feature_survey.py:59`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L59) `def count_params(params)` -- Count parameters, treating void and empty as zero.
-- `SurveyConfig.survey` (method) [`tools/kernel_feature_survey.py:67`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L67) `def survey(root)` -- Collect findings per category across all sources.
-- `SurveyConfig.render_text` (method) [`tools/kernel_feature_survey.py:103`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L103) `def render_text(findings)` -- Render findings as plain text.
-- `SurveyConfig.main` (method) [`tools/kernel_feature_survey.py:122`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/kernel_feature_survey.py#L122) `def main(argv)` -- Entry point for the survey tool.
 
 
 Next: [API_p19.md](Agent-API_p19)

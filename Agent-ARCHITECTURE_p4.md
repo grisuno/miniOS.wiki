@@ -160,6 +160,10 @@ Previous: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)
 - [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file.c) -> nuklear.h, stb_image.h, stdint.h, stdio.h, stdlib.h
 - [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/file/file_assoc.h) -> stddef.h, stdlib.h
 - [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/freedomui_minios.c) -> html_parse.h, link_nav.h, stdint.h, stdio.h, stdlib.h, sys/socket.h, ui.h, unistd.h, url.h
+- [`progs/freedomui/media_unavailable.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/media_unavailable.c) -> errno.h, media_decoder.h, stdint.h, sys/types.h, unistd.h
+- [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/platform_minios.c) -> errno.h, platform.h, stdio.h, stdlib.h, sys/syscall.h, unistd.h
+- [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/ps2_keymap.c) -> stddef.h
+- [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/freedomui/ps2_keymap.h) -> key_event.h, stdint.h
 - [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lisp/lisp.c) -> ctype.h, errno.h, inttypes.h, limits.h, stdbool.h, stddef.h, stdint.h, stdio.h, stdlib.h
 - [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lua/lua_main.c) -> lauxlib.h, lua.h, lualib.h, stdio.h, stdlib.h
 - [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/lua/minios.c) -> lauxlib.h, lua.h, stdint.h
@@ -182,6 +186,7 @@ Previous: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)
 - [`progs/src/fptest.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/fptest.c) -> stdio.h
 - [`progs/src/freedom.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/freedom.c) -> stdio.h, sys/socket.h, unistd.h
 - [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/freedom_wl.c) -> stdint.h, stdio.h, sys/socket.h, unistd.h
+- [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/lxabi.c) -> errno.h, fcntl.h, poll.h, pthread.h, signal.h, stdint.h, stdio.h, stdlib.h, sys/eventfd.h, sys/stat.h, sys/syscall.h, sys/uio.h, sys/wait.h, unistd.h
 - [`progs/src/opl3.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/opl3.c) -> stdint.h, stdio.h
 - [`progs/src/sbtone.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/sbtone.c) -> math.h, stdio.h
 - [`progs/src/shell.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/src/shell.py) -> os, sys
@@ -224,6 +229,7 @@ Previous: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)
 - [`tests/test_pcm.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_pcm.c) -> stdio.h, stdlib.h
 - [`tests/test_percpu_rq.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_percpu_rq.c) -> stdio.h
 - [`tests/test_pipe.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_pipe.c) -> stdio.h
+- [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_ps2_keymap.c) -> stdio.h, xkbcommon/xkbcommon-keysyms.h
 - [`tests/test_randmix.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_randmix.c) -> stdio.h
 - [`tests/test_rcu.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_rcu.c) -> stdio.h
 - [`tests/test_rtc.c`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tests/test_rtc.c) -> stdio.h
@@ -276,6 +282,7 @@ Previous: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)
 - [`tools/repro_gui.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/repro_gui.py) -> json, os, pty, select, socket, subprocess, sys, tempfile
 - [`tools/test_call_align.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_call_align.py) -> os, shutil, subprocess, sys, tempfile
 - [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_fashion.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
+- [`tools/test_gui_freedom.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_freedom.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
 - [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_gfxview.py) -> PIL, os, sys
 - [`tools/test_gui_icon_cwd.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_icon_cwd.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
 - [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/tools/test_gui_menu.py) -> os, sys

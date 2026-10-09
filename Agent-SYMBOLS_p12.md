@@ -1,8 +1,37 @@
-# Symbols (page 12 of 24)
+# Symbols (page 12 of 25)
 Previous: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `DirIsFile` | function | [`progs/doomgeneric/d_iwad.c:391`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L391) | `static boolean DirIsFile(char *path, char *filename)` |
+| `GetRegistryString` | function | [`progs/doomgeneric/d_iwad.c:192`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L192) | `static char *GetRegistryString(registry_value_t *reg_val)` |
+| `IdentifyIWADByName` | function | [`progs/doomgeneric/d_iwad.c:477`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L477) | `static GameMission_t IdentifyIWADByName(char *name, int mask)` |
+| `MAX_IWAD_DIRS` | macro | [`progs/doomgeneric/d_iwad.c:58`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L58) | `#define MAX_IWAD_DIRS` |
+| `SOFTWARE_KEY` | macro | [`progs/doomgeneric/d_iwad.c:102`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L102) | `#define SOFTWARE_KEY` |
+| `SOFTWARE_KEY` | macro | [`progs/doomgeneric/d_iwad.c:104`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L104) | `#define SOFTWARE_KEY` |
+| `STEAM_BFG_GUS_PATCHES` | macro | [`progs/doomgeneric/d_iwad.c:189`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L189) | `#define STEAM_BFG_GUS_PATCHES` |
+| `SearchDirectoryForIWAD` | function | [`progs/doomgeneric/d_iwad.c:449`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L449) | `static char *SearchDirectoryForIWAD(char *dir, int mask, GameMission_t *mission)` |
+| `UNINSTALLER_STRING` | macro | [`progs/doomgeneric/d_iwad.c:90`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L90) | `#define UNINSTALLER_STRING` |
+| `WIN32_LEAN_AND_MEAN` | macro | [`progs/doomgeneric/d_iwad.c:80`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L80) | `#define WIN32_LEAN_AND_MEAN` |
+| `registry_value_t` | struct | [`progs/doomgeneric/d_iwad.c:83`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.c#L83) | `` |
+| `D_CheckCorrectIWAD` | function | [`progs/doomgeneric/d_iwad.h:49`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L49) | `void D_CheckCorrectIWAD(GameMission_t mission);` |
+| `D_FindAllIWADs` | function | [`progs/doomgeneric/d_iwad.h:45`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L45) | `const iwad_t **D_FindAllIWADs(int mask);` |
+| `D_FindIWAD` | function | [`progs/doomgeneric/d_iwad.h:44`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L44) | `char *D_FindIWAD(int mask, GameMission_t *mission);` |
+| `D_FindWADByName` | function | [`progs/doomgeneric/d_iwad.h:42`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L42) | `char *D_FindWADByName(char *filename);` |
+| `D_SaveGameIWADName` | function | [`progs/doomgeneric/d_iwad.h:46`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L46) | `char *D_SaveGameIWADName(GameMission_t gamemission);` |
+| `D_SuggestGameName` | function | [`progs/doomgeneric/d_iwad.h:48`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L48) | `char *D_SuggestGameName(GameMission_t mission, GameMode_t mode);` |
+| `D_SuggestIWADName` | function | [`progs/doomgeneric/d_iwad.h:47`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L47) | `char *D_SuggestIWADName(GameMission_t mission, GameMode_t mode);` |
+| `D_TryFindWADByName` | function | [`progs/doomgeneric/d_iwad.h:43`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L43) | `char *D_TryFindWADByName(char *filename);` |
+| `IWAD_MASK_DOOM` | macro | [`progs/doomgeneric/d_iwad.h:24`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L24) | `#define IWAD_MASK_DOOM` |
+| `IWAD_MASK_HERETIC` | macro | [`progs/doomgeneric/d_iwad.h:30`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L30) | `#define IWAD_MASK_HERETIC` |
+| `IWAD_MASK_HEXEN` | macro | [`progs/doomgeneric/d_iwad.h:31`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L31) | `#define IWAD_MASK_HEXEN` |
+| `IWAD_MASK_STRIFE` | macro | [`progs/doomgeneric/d_iwad.h:32`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L32) | `#define IWAD_MASK_STRIFE` |
+| `__D_IWAD__` | macro | [`progs/doomgeneric/d_iwad.h:20`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L20) | `#define __D_IWAD__` |
+| `iwad_t` | struct | [`progs/doomgeneric/d_iwad.h:34`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_iwad.h#L34) | `` |
+| `BlockUntilStart` | function | [`progs/doomgeneric/d_loop.c:315`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L315) | `static void BlockUntilStart(net_gamesettings_t *settings,                             netgame_sta...` |
+| `BuildNewTic` | function | [`progs/doomgeneric/d_loop.c:136`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L136) | `static boolean BuildNewTic(void)` |
+| `D_Disconnected` | function | [`progs/doomgeneric/d_loop.c:252`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L252) | `static void D_Disconnected(void)` |
+| `D_InitNetGame` | function | [`progs/doomgeneric/d_loop.c:452`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L452) | `boolean D_InitNetGame(net_connect_data_t *connect_data)` |
 | `D_QuitNetGame` | function | [`progs/doomgeneric/d_loop.c:560`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L560) | `void D_QuitNetGame (void)` |
 | `D_ReceiveTic` | function | [`progs/doomgeneric/d_loop.c:271`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L271) | `void D_ReceiveTic(ticcmd_t *ticcmds, boolean *players_mask)` |
 | `D_RegisterLoopCallbacks` | function | [`progs/doomgeneric/d_loop.c:822`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/d_loop.c#L822) | `void D_RegisterLoopCallbacks(loop_interface_t *i)` |
@@ -467,34 +496,5 @@ Previous: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)
 | `wipe_EndScreen` | function | [`progs/doomgeneric/f_wipe.h:47`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/f_wipe.h#L47) | `int wipe_EndScreen ( int x, int y, int width, int height );` |
 | `wipe_ScreenWipe` | function | [`progs/doomgeneric/f_wipe.h:55`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/f_wipe.h#L55) | `int wipe_ScreenWipe ( int wipeno, int x, int y, int width, int height, int ticks );` |
 | `wipe_StartScreen` | function | [`progs/doomgeneric/f_wipe.h:39`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/f_wipe.h#L39) | `int wipe_StartScreen ( int x, int y, int width, int height );` |
-| `BODYQUESIZE` | macro | [`progs/doomgeneric/g_game.c:225`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L225) | `#define	BODYQUESIZE` |
-| `DEMOMARKER` | macro | [`progs/doomgeneric/g_game.c:1895`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1895) | `#define DEMOMARKER` |
-| `DemoVersionDescription` | function | [`progs/doomgeneric/g_game.c:2115`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L2115) | `static char *DemoVersionDescription(int version)` |
-| `G_BeginRecording` | function | [`progs/doomgeneric/g_game.c:2058`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L2058) | `void G_BeginRecording (void)` |
-| `G_BuildTiccmd` | function | [`progs/doomgeneric/g_game.c:322`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L322) | `void G_BuildTiccmd (ticcmd_t* cmd, int maketic)` |
-| `G_CheckDemoStatus` | function | [`progs/doomgeneric/g_game.c:2243`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L2243) | `boolean G_CheckDemoStatus (void)` |
-| `G_CheckSpot` | function | [`progs/doomgeneric/g_game.c:1116`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1116) | `boolean G_CheckSpot ( int		playernum,   mapthing_t*	mthing )` |
-| `G_CmdChecksum` | function | [`progs/doomgeneric/g_game.c:233`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L233) | `int G_CmdChecksum (ticcmd_t* cmd)` |
-| `G_DeathMatchSpawnPlayer` | function | [`progs/doomgeneric/g_game.c:1223`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1223) | `void G_DeathMatchSpawnPlayer (int playernum)` |
-| `G_DeferedInitNew` | function | [`progs/doomgeneric/g_game.c:1698`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1698) | `void G_DeferedInitNew ( skill_t	skill,   int		episode,   int		map)` |
-| `G_DeferedPlayDemo` | function | [`progs/doomgeneric/g_game.c:2107`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L2107) | `void G_DeferedPlayDemo (char* name)` |
-| `G_DoCompleted` | function | [`progs/doomgeneric/g_game.c:1346`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1346) | `void G_DoCompleted (void)` |
-| `G_DoLoadGame` | function | [`progs/doomgeneric/g_game.c:1548`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1548) | `void G_DoLoadGame (void)` |
-| `G_DoLoadLevel` | function | [`progs/doomgeneric/g_game.c:603`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L603) | `void G_DoLoadLevel (void)` |
-| `G_DoNewGame` | function | [`progs/doomgeneric/g_game.c:1710`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1710) | `void G_DoNewGame (void)` |
-| `G_DoPlayDemo` | function | [`progs/doomgeneric/g_game.c:2152`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L2152) | `void G_DoPlayDemo (void)` |
-| `G_DoReborn` | function | [`progs/doomgeneric/g_game.c:1250`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1250) | `void G_DoReborn (int playernum)` |
-| `G_DoSaveGame` | function | [`progs/doomgeneric/g_game.c:1610`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1610) | `void G_DoSaveGame (void)` |
-| `G_DoVictory` | function | [`progs/doomgeneric/g_game.c:88`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L88) | `void G_DoVictory (void);` |
-| `G_DoWorldDone` | function | [`progs/doomgeneric/g_game.c:1519`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1519) | `void G_DoWorldDone (void)` |
-| `G_ExitLevel` | function | [`progs/doomgeneric/g_game.c:1328`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1328) | `void G_ExitLevel (void)` |
-| `G_InitNew` | function | [`progs/doomgeneric/g_game.c:1727`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1727) | `void G_InitNew ( skill_t	skill,   int		episode,   int		map )` |
-| `G_InitPlayer` | function | [`progs/doomgeneric/g_game.c:1039`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1039) | `void G_InitPlayer (int player)` |
-| `G_LoadGame` | function | [`progs/doomgeneric/g_game.c:1539`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1539) | `void G_LoadGame (char* name)` |
-| `G_NextWeapon` | function | [`progs/doomgeneric/g_game.c:281`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L281) | `static int G_NextWeapon(int direction)` |
-| `G_PlayerFinishLevel` | function | [`progs/doomgeneric/g_game.c:1051`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1051) | `void G_PlayerFinishLevel (int player)` |
-| `G_PlayerReborn` | function | [`progs/doomgeneric/g_game.c:1072`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1072) | `void G_PlayerReborn (int player)` |
-| `G_ReadDemoTiccmd` | function | [`progs/doomgeneric/g_game.c:1898`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L1898) | `void G_ReadDemoTiccmd (ticcmd_t* cmd)` |
-| `G_RecordDemo` | function | [`progs/doomgeneric/g_game.c:2010`](https://github.com/grisuno/miniOS/blob/f352c8e674526e14546caced1e68d8254c6bce72/progs/doomgeneric/g_game.c#L2010) | `void G_RecordDemo (char *name)` |
 
 Next: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)

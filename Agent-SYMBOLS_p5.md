@@ -1,4 +1,4 @@
-# Symbols (page 5 of 24)
+# Symbols (page 5 of 25)
 Previous: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
 
 | Symbol | Kind | File:Line | Signature |
