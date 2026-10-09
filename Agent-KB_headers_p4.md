@@ -11,7 +11,7 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `SANITIZE_RANGE` (macro, line 37) `#define SANITIZE_RANGE(ptr, len)`
   - `SANITIZE_STR` (macro, line 43) `#define SANITIZE_STR(ptr, maxlen)`
   - `SANITIZE_COPY_IN` (macro, line 49) `#define SANITIZE_COPY_IN(kbuf, uptr, count, elemsz)`
-- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/proc_sec.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls_proc.c), [`tests/test_sanitize.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_sanitize.c)
+- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/proc_sec.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls_proc.c), [`tests/test_sanitize.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_sanitize.c)
 
 ## headers/sb16.h
 - Doc: Sound Blaster 16 DMA audio driver contract.
@@ -46,7 +46,7 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `SB16_ARM_PERIOD_MS` (macro, line 36) `#define SB16_ARM_PERIOD_MS`
   - `SB16_STREAMS` (macro, line 42) `#define SB16_STREAMS`
   - `SB16_STREAM_BUF` (macro, line 43) `#define SB16_STREAM_BUF`
-- Imported by: [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/drivers/pcm2.c), [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/drivers/sb16.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c)
+- Imported by: [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/pcm2.c), [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/sb16.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c)
 
 ## headers/sched.h
 - Doc: Forward: full view lives in kernel.h (needs KFILE first); the PCB
@@ -96,26 +96,28 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `do_fork` (function, line 409) `long do_fork(void);`
   - `do_fork_ex` (function, line 410) `long do_fork_ex(uint64_t set_tid, uint64_t clear_tid);`
   - `do_linux_clone` (function, line 411) `long do_linux_clone(unsigned long flags, unsigned long newsp, unsigned long ptid, unsigned long ctid, unsigned long...`
-  - `do_exit_group_threads` (function, line 413) `void do_exit_group_threads(void);`
-  - `fork_child_settid` (function, line 414) `void fork_child_settid(void);`
-  - `aslr_stack_bytes` (function, line 424) `unsigned long aslr_stack_bytes(void);`
-  - `aslr_brk_pages` (function, line 425) `unsigned long aslr_brk_pages(void);`
-  - `aslr_mmap_pages` (function, line 426) `unsigned long aslr_mmap_pages(void);`
-  - `aslr_dyn_base` (function, line 427) `unsigned long aslr_dyn_base(void);`
-  - `failure` (function, line 432) `* failure (negative errno);`
-  - `do_execve` (function, line 433) `long do_execve(char *kpath, int kargc, char **kargv);`
-  - `do_thread_spawn` (function, line 434) `long do_thread_spawn(unsigned long fn, unsigned long stack, unsigned long arg);`
-  - `do_waitpid` (function, line 436) `int do_waitpid(int pid);`
-  - `do_waitpid_nb` (function, line 437) `int do_waitpid_nb(int pid);`
-  - `shell_reap_nb` (function, line 438) `int shell_reap_nb(int *pid_out, int *code_out);`
-  - `shell_reap_one` (function, line 439) `int shell_reap_one(int pid, int *code_out);`
-  - `shell_nchildren` (function, line 440) `int shell_nchildren(void);`
-  - `do_waitpid_linux` (function, line 444) `int do_waitpid_linux(int pid, int nohang, int *found);`
-  - `do_kill` (function, line 445) `int do_kill(int pid);`
-  - `timer_tick` (function, line 446) `void timer_tick(void);`
-  - `pt_clone_user` (function, line 449) `uint64_t pt_clone_user(uint64_t parent_cr3);`
-  - `pt_free_user` (function, line 450) `void pt_free_user(uint64_t cr3);`
-  - `caller` (function, line 455) `* caller (shell mrun) reaps it with do_waitpid. Returns pid or -1. * Programs using mmap/VMA or expecting a shared...`
+  - `do_group_exit` (function, line 413) `void do_group_exit(int code);`
+  - `mm_view_claim_current` (function, line 414) `void mm_view_claim_current(void);`
+  - `do_kill_code` (function, line 415) `int do_kill_code(int pid, int code);`
+  - `fork_child_settid` (function, line 418) `void fork_child_settid(void);`
+  - `aslr_stack_bytes` (function, line 428) `unsigned long aslr_stack_bytes(void);`
+  - `aslr_brk_pages` (function, line 429) `unsigned long aslr_brk_pages(void);`
+  - `aslr_mmap_pages` (function, line 430) `unsigned long aslr_mmap_pages(void);`
+  - `aslr_dyn_base` (function, line 431) `unsigned long aslr_dyn_base(void);`
+  - `failure` (function, line 436) `* failure (negative errno);`
+  - `do_execve` (function, line 437) `long do_execve(char *kpath, int kargc, char **kargv);`
+  - `do_thread_spawn` (function, line 438) `long do_thread_spawn(unsigned long fn, unsigned long stack, unsigned long arg);`
+  - `do_waitpid` (function, line 440) `int do_waitpid(int pid);`
+  - `do_waitpid_nb` (function, line 441) `int do_waitpid_nb(int pid);`
+  - `shell_reap_nb` (function, line 442) `int shell_reap_nb(int *pid_out, int *code_out);`
+  - `shell_reap_one` (function, line 443) `int shell_reap_one(int pid, int *code_out);`
+  - `shell_nchildren` (function, line 444) `int shell_nchildren(void);`
+  - `do_waitpid_linux` (function, line 448) `int do_waitpid_linux(int pid, int nohang, int *found);`
+  - `do_kill` (function, line 449) `int do_kill(int pid);`
+  - `timer_tick` (function, line 450) `void timer_tick(void);`
+  - `pt_clone_user` (function, line 453) `uint64_t pt_clone_user(uint64_t parent_cr3);`
+  - `pt_free_user` (function, line 454) `void pt_free_user(uint64_t cr3);`
+  - `caller` (function, line 459) `* caller (shell mrun) reaps it with do_waitpid. Returns pid or -1. * Programs using mmap/VMA or expecting a shared...`
   - `cpus` (variable, line 294) `extern cpu_t cpus[MAX_CPUS];`
   - `cpu_count` (variable, line 295) `extern int cpu_count;`
   - `procs` (variable, line 333) `extern proc_t procs[MAX_PROCS];`
@@ -203,12 +205,13 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `current_pid` (macro, line 312) `#define current_pid`
   - `DESKTOP_TICK_INTERVAL` (macro, line 316) `#define DESKTOP_TICK_INTERVAL`
   - `TSS_SEL` (macro, line 369) `#define TSS_SEL(cpu)`
-  - `EXECVE_MAX_ARGS` (macro, line 417) `#define EXECVE_MAX_ARGS`
-  - `EXECVE_MAX_ARG` (macro, line 418) `#define EXECVE_MAX_ARG`
-  - `WAITPID_NONE` (macro, line 441) `#define WAITPID_NONE`
-  - `WAITPID_NOCHILD` (macro, line 443) `#define WAITPID_NOCHILD`
-- Depends on: [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/spinlock.h), [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/vma.h)
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/drivers/kbd.c), [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/drivers/pcm2.c), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/futex.h), [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/percpu_rq.h), [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/rcu.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/spawn.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/sync.h), [`kernel.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel.c), [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/console.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/exec.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/loader.c), [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/minifetch.c), [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/mm.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/mm/cow.c), [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/panic.c), [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/proc_sec.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sched.c), [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/serial.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/shell.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls_proc.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/vga_fb.c), [`net/net.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/net/net.c), [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/net/rtl8139.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/smp.c)
+  - `USER_FAULT_SIGNAL` (macro, line 417) `#define USER_FAULT_SIGNAL`
+  - `EXECVE_MAX_ARGS` (macro, line 421) `#define EXECVE_MAX_ARGS`
+  - `EXECVE_MAX_ARG` (macro, line 422) `#define EXECVE_MAX_ARG`
+  - `WAITPID_NONE` (macro, line 445) `#define WAITPID_NONE`
+  - `WAITPID_NOCHILD` (macro, line 447) `#define WAITPID_NOCHILD`
+- Depends on: [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/spinlock.h), [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vma.h)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/kbd.c), [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/pcm2.c), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/futex.h), [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/percpu_rq.h), [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/rcu.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/spawn.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sync.h), [`kernel.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel.c), [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/console.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/exec.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/loader.c), [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/minifetch.c), [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/mm.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/mm/cow.c), [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/panic.c), [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/proc_sec.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sched.c), [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/serial.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/shell.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls_proc.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_fb.c), [`net/net.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/net/net.c), [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/net/rtl8139.c), [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/src/lxabi.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/smp.c)
 
 ## headers/seccomp_bpf.h
 - Doc: Docstring: seccomp_bpf.h -- classic BPF checker and interpreter for
@@ -273,7 +276,7 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `SBPF_A` (macro, line 84) `#define SBPF_A`
   - `SBPF_TAX` (macro, line 85) `#define SBPF_TAX`
   - `SBPF_TXA` (macro, line 86) `#define SBPF_TXA`
-- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/proc_sec.c), [`kernel/seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/seccomp_bpf.c), [`tests/test_seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_seccomp_bpf.c)
+- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/proc_sec.c), [`kernel/seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/seccomp_bpf.c), [`tests/test_seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_seccomp_bpf.c)
 
 ## headers/shell.h
 - Doc: shared shell constants and the line reader/parser reused by
@@ -288,8 +291,8 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `SHELL_H` (macro, line 2) `#define SHELL_H`
   - `CMD_BUF_SZ` (macro, line 13) `#define CMD_BUF_SZ`
   - `MAX_ARGS` (macro, line 14) `#define MAX_ARGS`
-- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/kernel.h), [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/kernel/console_in.h)
-- Imported by: [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/editor.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c)
+- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/kernel.h), [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/kernel/console_in.h)
+- Imported by: [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/editor.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c)
 
 ## headers/smp.h
 - Doc: SMP bring-up: wake the application processors (APs) via the LAPIC INIT/SIPI
@@ -307,8 +310,8 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `lapic_cal_10ms` (variable, line 38) `extern unsigned lapic_cal_10ms;`
   - `lapic_cal_valid` (variable, line 39) `extern int lapic_cal_valid;`
   - `SMP_H` (macro, line 2) `#define SMP_H`
-- Depends on: [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/spinlock.h)
-- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/shell.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/smp.c)
+- Depends on: [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/spinlock.h)
+- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/shell.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/smp.c)
 
 ## headers/spawn.h
 - Doc: Docstring: Scalar shared-window view saved across a child run.
@@ -316,16 +319,16 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
 - Language: h
 - Symbols:
   - `spawn_ctx_t` (struct, line 9)
-  - `spawn_backup` (function, line 27) `int spawn_backup(spawn_ctx_t *ctx);`
-  - `spawn_restore` (function, line 30) `void spawn_restore(spawn_ctx_t *ctx);`
-  - `spawn_validate_argv` (function, line 33) `int spawn_validate_argv(int argc, const char **uargv);`
-  - `spawn_copy_argv` (function, line 38) `char **spawn_copy_argv(int argc, const char **uargv);`
-  - `spawn_free_argv` (function, line 41) `void spawn_free_argv(char **kargv, int argc);`
-  - `spawn_load_image` (function, line 44) `unsigned char *spawn_load_image(const char *resolved, unsigned *size_out);`
-  - `spawn_execute` (function, line 47) `int spawn_execute(const char *resolved, const char *redirect, unsigned char *data, unsigned data_size, int argc...`
+  - `spawn_backup` (function, line 28) `int spawn_backup(spawn_ctx_t *ctx);`
+  - `spawn_restore` (function, line 31) `void spawn_restore(spawn_ctx_t *ctx);`
+  - `spawn_validate_argv` (function, line 34) `int spawn_validate_argv(int argc, const char **uargv);`
+  - `spawn_copy_argv` (function, line 39) `char **spawn_copy_argv(int argc, const char **uargv);`
+  - `spawn_free_argv` (function, line 42) `void spawn_free_argv(char **kargv, int argc);`
+  - `spawn_load_image` (function, line 45) `unsigned char *spawn_load_image(const char *resolved, unsigned *size_out);`
+  - `spawn_execute` (function, line 48) `int spawn_execute(const char *resolved, const char *redirect, unsigned char *data, unsigned data_size, int argc...`
   - `SPAWN_H` (macro, line 2) `#define SPAWN_H`
-- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/kernel.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/sched.h), [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/vma.h)
-- Imported by: [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sched.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c)
+- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/kernel.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sched.h), [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vma.h)
+- Imported by: [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sched.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c)
 
 ## headers/spinlock.h
 - Doc: Lightweight spinlock for MiniOS kernel.
@@ -351,7 +354,7 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `spin_unlock_irqrestore` (function, line 150) `static inline void spin_unlock_irqrestore(spinlock_t *lock, irqflags_t flags)`
   - `SPINLOCK_H` (macro, line 2) `#define SPINLOCK_H`
   - `SPINLOCK_INIT` (macro, line 44) `#define SPINLOCK_INIT`
-- Imported by: [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/drivers/pcm2.c), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/futex.h), [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/kernel.h), [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/percpu_rq.h), [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/rcu.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/smp.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/sync.h)
+- Imported by: [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/pcm2.c), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/futex.h), [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/kernel.h), [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/percpu_rq.h), [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/rcu.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/smp.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sync.h)
 
 ## headers/sync.h
 - Doc: Blocking synchronization primitives (roadmap Phase 3.1).
@@ -394,8 +397,8 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `SEM_INIT` (macro, line 87) `#define SEM_INIT(n)`
   - `COND_INIT` (macro, line 101) `#define COND_INIT`
   - `RWLOCK_INIT` (macro, line 116) `#define RWLOCK_INIT`
-- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/sched.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/spinlock.h)
-- Imported by: [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/drivers/sb16.c), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/futex.h), [`kernel/futex.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/futex.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sched.c), [`kernel/sync.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sync.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c), [`tests/test_sync.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_sync.c)
+- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/sched.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/spinlock.h)
+- Imported by: [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/sb16.c), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/futex.h), [`kernel/futex.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/futex.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sched.c), [`kernel/sync.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sync.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c), [`tests/test_sync.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_sync.c)
 
 ## headers/syscall_asm.h
 - Doc: numeric contract for arch/x86/syscall_entry.S.
@@ -415,7 +418,7 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `SYSCALL_CPU_SC_RET_OFF` (macro, line 24) `#define SYSCALL_CPU_SC_RET_OFF`
   - `SYSCALL_CPU_SC_TMP_OFF` (macro, line 25) `#define SYSCALL_CPU_SC_TMP_OFF`
   - `SYSCALL_FRAME_WORDS` (macro, line 29) `#define SYSCALL_FRAME_WORDS`
-- Imported by: [`arch/x86/syscall_entry.S`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/arch/x86/syscall_entry.S), [`kernel.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel.c)
+- Imported by: [`arch/x86/syscall_entry.S`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/arch/x86/syscall_entry.S), [`kernel.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel.c)
 
 ## headers/syscalls_proc.h
 - Doc: process-management syscall handlers shared with the
@@ -436,9 +439,13 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `sys_linux_exit` (function, line 22) `long sys_linux_exit(long a1, long a2, long a3, long a4, long a5, long a6);`
   - `sys_linux_wait4` (function, line 23) `long sys_linux_wait4(long a1, long a2, long a3, long a4, long a5, long a6);`
   - `sys_linux_kill` (function, line 24) `long sys_linux_kill(long a1, long a2, long a3, long a4, long a5, long a6);`
-  - `do_proc_exit` (function, line 27) `long do_proc_exit(long code);`
+  - `linux_signal_fatal` (function, line 31) `int linux_signal_fatal(long sig);`
+  - `do_proc_exit` (function, line 34) `long do_proc_exit(long code);`
   - `SYSCALLS_PROC_H` (macro, line 2) `#define SYSCALLS_PROC_H`
-- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/proc_sec.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c)
+  - `LINUX_SIGNAL_MAX` (macro, line 28) `#define LINUX_SIGNAL_MAX`
+  - `LINUX_SIGNAL_EXIT_BASE` (macro, line 29) `#define LINUX_SIGNAL_EXIT_BASE`
+  - `LINUX_EXIT_STATUS_MASK` (macro, line 30) `#define LINUX_EXIT_STATUS_MASK`
+- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/proc_sec.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls_proc.c)
 
 ## headers/tick.h
 - Doc: Docstring: Tick listener bus contract.
@@ -461,7 +468,7 @@ Previous: [KB_headers_p3.md](Agent-KB_headers_p3)
   - `TICK_MAX_DESKTOP_LISTENERS` (macro, line 31) `#define TICK_MAX_DESKTOP_LISTENERS`
   - `TICK_MAX_USB_LISTENERS` (macro, line 34) `#define TICK_MAX_USB_LISTENERS`
   - `TICK_CONFIG_DEFAULT` (macro, line 37) `#define TICK_CONFIG_DEFAULT`
-- Imported by: [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sched.c), [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/tick.c), [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_tick.c)
+- Imported by: [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sched.c), [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/tick.c), [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_tick.c)
 
 
 Next: [KB_headers_p5.md](Agent-KB_headers_p5)

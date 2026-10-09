@@ -99,7 +99,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `audio_stream_close` (function, line 68) `void audio_stream_close(int id)`
   - `audio_stream_submit` (function, line 72) `int audio_stream_submit(int id, const void *buf, unsigned len)`
   - `audio_stream_volume` (function, line 76) `void audio_stream_volume(int id, unsigned char vol)`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/minios_abi.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/minios_abi.h)
 
 ## progs/src/burn.c
 - Doc: burn -- SMP mixed-workload probe: brk plus mmap plus CPU burn with
@@ -199,7 +199,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `main` (function, line 148) `int main(void)`
   - `gettid` (function, line 21) `* * The same run smokes gettid (Phase 0.4: the two workers must observe * distinct tids, never the constant 1) and...`
   - `FP_ITERS` (macro, line 38) `#define FP_ITERS`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/src/mthreads.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/src/mthreads.h)
 
 ## progs/src/freedom.c
 - Doc: freedom - a headless text browser for MiniOS.
@@ -267,7 +267,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `FREEDOM_DOM_BUF` (macro, line 80) `#define FREEDOM_DOM_BUF`
   - `FREEDOM_ATTR_MAX` (macro, line 81) `#define FREEDOM_ATTR_MAX`
   - `FREEDOM_LINE_MAX` (macro, line 82) `#define FREEDOM_LINE_MAX`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c)
 
 ## progs/src/freedom_wl.c
 - Doc: freedom_wl - Wayland to MiniOS intermediate layer for FreeDom.
@@ -336,8 +336,8 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `WL_FONT_H` (macro, line 63) `#define WL_FONT_H`
   - `WL_TAG_MAX` (macro, line 64) `#define WL_TAG_MAX`
   - `WL_ENT_MAX` (macro, line 65) `#define WL_ENT_MAX`
-- Depends on: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/vga_fb.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/nk_palette.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/wl/wl_mini.h)
-- Imported by: [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_freedom_wl.c)
+- Depends on: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vga_fb.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/nk_palette.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/wl/wl_mini.h)
+- Imported by: [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_freedom_wl.c)
 
 ## progs/src/ftest.c
 - Doc: Exercises the kernel libc surface used by loaded .o programs:

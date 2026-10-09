@@ -9,4 +9,4 @@
 - Doc: frozen demo: runs at import time as a smoke test.
 - Layer: utility
 - Language: py
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/lua/minios.c)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/lua/minios.c)

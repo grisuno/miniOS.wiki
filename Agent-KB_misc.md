@@ -206,10 +206,14 @@ Pages: [KB_misc.md](Agent-KB_misc), [KB_misc_p2.md](Agent-KB_misc_p2), [KB_misc_
   - `CMOS_INDEX_PORT` (macro, line 286) `#define CMOS_INDEX_PORT`
   - `CMOS_DATA_PORT` (macro, line 287) `#define CMOS_DATA_PORT`
   - `CMOS_NMI_DISABLE` (macro, line 288) `#define CMOS_NMI_DISABLE`
-  - `CMOS_REG_SECONDS` (macro, line 289) `#define CMOS_REG_SECONDS`
-  - `CMOS_REG_MINUTES` (macro, line 290) `#define CMOS_REG_MINUTES`
-  - `CMOS_REG_HOURS` (macro, line 291) `#define CMOS_REG_HOURS`
-- Imported by: [`arch/x86/ap_entry.S`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/arch/x86/ap_entry.S), [`arch/x86/boot/stage1.S`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/arch/x86/boot/stage1.S), [`arch/x86/boot/stage2.S`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/arch/x86/boot/stage2.S), [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/drivers/pcm2.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/exec.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/mm/paging.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/sched.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/vga_fb.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/smp.c)
+  - `CMOS_REG_EXTMEM_LO` (macro, line 290) `#define CMOS_REG_EXTMEM_LO`
+  - `CMOS_REG_EXTMEM_HI` (macro, line 291) `#define CMOS_REG_EXTMEM_HI`
+  - `CMOS_EXTMEM_BASE` (macro, line 292) `#define CMOS_EXTMEM_BASE`
+  - `CMOS_EXTMEM_UNIT` (macro, line 293) `#define CMOS_EXTMEM_UNIT`
+  - `CMOS_REG_SECONDS` (macro, line 294) `#define CMOS_REG_SECONDS`
+  - `CMOS_REG_MINUTES` (macro, line 295) `#define CMOS_REG_MINUTES`
+  - `CMOS_REG_HOURS` (macro, line 296) `#define CMOS_REG_HOURS`
+- Imported by: [`arch/x86/ap_entry.S`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/arch/x86/ap_entry.S), [`arch/x86/boot/stage1.S`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/arch/x86/boot/stage1.S), [`arch/x86/boot/stage2.S`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/arch/x86/boot/stage2.S), [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/drivers/pcm2.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/exec.c), [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/mm.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/mm/paging.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/sched.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_fb.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/smp.c)
 
 ## headers/net/rtl8139.h
 - Doc: rtl_present: rtl8139 NIC driver interface.
@@ -224,8 +228,8 @@ Pages: [KB_misc.md](Agent-KB_misc), [KB_misc_p2.md](Agent-KB_misc_p2), [KB_misc_
   - `rtl_iobase` (function, line 35) `unsigned short rtl_iobase(void);`
   - `rtl_counters` (function, line 38) `void rtl_counters(unsigned int *tx_frames, unsigned int *rx_frames);`
   - `RTL8139_H` (macro, line 2) `#define RTL8139_H`
-- Depends on: [`headers/net.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/net.h)
-- Imported by: [`net/net.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/net/net.c), [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/net/rtl8139.c)
+- Depends on: [`headers/net.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/net.h)
+- Imported by: [`net/net.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/net/net.c), [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/net/rtl8139.c)
 
 ## progs/doomedit/doomedit.c
 - Doc: tile map editor that builds playable Doom PWADs.
@@ -340,7 +344,7 @@ Pages: [KB_misc.md](Agent-KB_misc), [KB_misc_p2.md](Agent-KB_misc_p2), [KB_misc_
   - `DMAP_TOOL_RECT` (macro, line 114) `#define DMAP_TOOL_RECT`
   - `DMAP_TOOL_FILL` (macro, line 115) `#define DMAP_TOOL_FILL`
   - `DMAP_BRUSH_COUNT` (macro, line 230) `#define DMAP_BRUSH_COUNT`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/minios_abi.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/progs/nuklear/nuklear_theme.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/minios_abi.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/progs/nuklear/nuklear_theme.h)
 
 
 Next: [KB_misc_p2.md](Agent-KB_misc_p2)

@@ -18,7 +18,7 @@ Previous: [KB_headers_p5.md](Agent-KB_headers_p5)
   - `wm_notify_src_name` (function, line 98) `static inline const char *wm_notify_src_name(int source)`
   - `WM_NOTIFY_H` (macro, line 2) `#define WM_NOTIFY_H`
   - `WM_NOTIFY_MAX_HANDLERS` (macro, line 41) `#define WM_NOTIFY_MAX_HANDLERS`
-- Imported by: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/vga_fb.h), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/shell.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/vga_fb.c), [`tests/test_notify.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_notify.c)
+- Imported by: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/vga_fb.h), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/shell.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_fb.c), [`tests/test_notify.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_notify.c)
 
 ## headers/wm_render.h
 - Doc: Docstring: Render pipeline contract for the MiniOS desktop.
@@ -30,8 +30,8 @@ Previous: [KB_headers_p5.md](Agent-KB_headers_p5)
   - `wm_build_render_plan` (function, line 39) `static inline int wm_build_render_plan(const wm_render_config_t *cfg, const int *present, int nte...`
   - `WM_RENDER_H` (macro, line 11) `#define WM_RENDER_H`
   - `WM_RENDER_CONFIG_DEFAULT` (macro, line 36) `#define WM_RENDER_CONFIG_DEFAULT`
-- Depends on: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/wm_window.h)
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_wm.c)
+- Depends on: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_window.h)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_wm.c)
 
 ## headers/wm_tiling.h
 - Doc: Docstring: Tiling layout contract for the MiniOS desktop.
@@ -41,7 +41,7 @@ Previous: [KB_headers_p5.md](Agent-KB_headers_p5)
   - `wm_tile_cell_t` (struct, line 13)
   - `wm_tile_layout` (function, line 22) `static inline int wm_tile_layout(const int *present, int nterms, int gfx_active, int max_cols, in...`
   - `WM_TILING_H` (macro, line 10) `#define WM_TILING_H`
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_wm.c)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_wm.c)
 
 ## headers/wm_window.h
 - Doc: Docstring: Unified window contract for the MiniOS desktop.
@@ -58,8 +58,8 @@ Previous: [KB_headers_p5.md](Agent-KB_headers_p5)
   - `WM_WINDOW_H` (macro, line 11) `#define WM_WINDOW_H`
   - `WM_WINDOW_GFX_ID` (macro, line 23) `#define WM_WINDOW_GFX_ID`
   - `WM_WINDOW_MAX_TERMS` (macro, line 26) `#define WM_WINDOW_MAX_TERMS`
-- Depends on: [`headers/wm_geom.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/wm_geom.h)
-- Imported by: [`headers/wm_focus.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/wm_focus.h), [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/headers/wm_render.h), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/tests/test_wm.c)
+- Depends on: [`headers/wm_geom.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_geom.h)
+- Imported by: [`headers/wm_focus.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_focus.h), [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/headers/wm_render.h), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/tests/test_wm.c)
 
 ## headers/zip.h
 - Doc: — MiniOS integration API for the miniz zip library.
@@ -69,5 +69,5 @@ Previous: [KB_headers_p5.md](Agent-KB_headers_p5)
   - `miniz` (function, line 6) `* * The shell builtins over miniz (see zip.c) are declared here so kernel.c's * shell dispatcher can route the...`
   - `shell_cmd_zip` (function, line 15) `void shell_cmd_zip(int argc, char **argv);`
   - `ZIP_H` (macro, line 2) `#define ZIP_H`
-- Imported by: [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7c197c4f01ff519bf4bc7696081bff686effa380/kernel/syscalls.c)
+- Imported by: [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/db67df2f4225257ee387fefa7d191ac7fad286d9/kernel/syscalls.c)
 
