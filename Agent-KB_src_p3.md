@@ -176,7 +176,7 @@ static void sign_rotr(unsigned int *lo, un...`
   - `test_bin_json` (function, line 239) `def test_bin_json()`
   - `test_bin_freedom` (function, line 253) `def test_bin_freedom()`
   - `main` (function, line 261) `def main()`
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/lua/minios.c)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/lua/minios.c)
 
 ## progs/src/test_all.sh
 - Doc: comprehensive non-interactive test suite for MiniOS.
@@ -198,7 +198,7 @@ static void sign_rotr(unsigned int *lo, un...`
   - `BUFSZ` (macro, line 24) `#define BUFSZ`
   - `EXPECTED_N` (macro, line 26) `#define EXPECTED_N`
   - `EXPECTED_SUM` (macro, line 27) `#define EXPECTED_SUM`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mthreads.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/mthreads.h)
 
 ## progs/src/w1.c
 - Layer: utility

@@ -4,34 +4,34 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `headers` with dominant language c (cohesion 0.67). Central symbols: `BATCH_ERR_COUNT`, `BATCH_ERR_OPCODE`, `BATCH_ERR_PTR`, `BATCH_H`, `BATCH_MAX_OPS`, `BATCH_OK`, `BATCH_OP_GETPID`, `BATCH_OP_NOP`. Core file: [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h) (12 symbols). Documented purpose: Docstring: batch.h -- Batched synchronous syscall submission..
+This community groups 3 file(s) rooted at `headers` with dominant language c (cohesion 0.67). Central symbols: `BATCH_ERR_COUNT`, `BATCH_ERR_OPCODE`, `BATCH_ERR_PTR`, `BATCH_H`, `BATCH_MAX_OPS`, `BATCH_OK`, `BATCH_OP_GETPID`, `BATCH_OP_NOP`. Core file: [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h) (12 symbols). Documented purpose: Docstring: batch.h -- Batched synchronous syscall submission..
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h) | h | utility | 12 | yes |
-| [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/batch.c) | c | utility | 1 | yes |
-| [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_batch.c) | c | testing | 3 | yes |
+| [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h) | h | utility | 12 | yes |
+| [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/batch.c) | c | utility | 1 | yes |
+| [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_batch.c) | c | testing | 3 | yes |
 
 ## Key Symbols
 
-- `BATCH_H` (macro, [`headers/batch.h:2`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L2)) `#define BATCH_H`
-- `BATCH_MAX_OPS` (macro, [`headers/batch.h:41`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L41)) `#define BATCH_MAX_OPS`
-- `BATCH_OP_NOP` (macro, [`headers/batch.h:43`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L43)) `#define BATCH_OP_NOP`
-- `BATCH_OP_YIELD` (macro, [`headers/batch.h:44`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L44)) `#define BATCH_OP_YIELD`
-- `BATCH_OP_TIME` (macro, [`headers/batch.h:45`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L45)) `#define BATCH_OP_TIME`
-- `BATCH_OP_GETPID` (macro, [`headers/batch.h:46`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L46)) `#define BATCH_OP_GETPID`
-- `BATCH_OK` (macro, [`headers/batch.h:48`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L48)) `#define BATCH_OK`
-- `BATCH_ERR_COUNT` (macro, [`headers/batch.h:49`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L49)) `#define BATCH_ERR_COUNT`
-- `BATCH_ERR_PTR` (macro, [`headers/batch.h:50`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L50)) `#define BATCH_ERR_PTR`
-- `BATCH_ERR_OPCODE` (macro, [`headers/batch.h:51`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L51)) `#define BATCH_ERR_OPCODE`
-- `batch_op_t` (struct, [`headers/batch.h:53`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L53))
-- `batch_exec` (function, [`headers/batch.h:62`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h#L62)) `long batch_exec(const batch_op_t *ops, long *results, int count, int *completed,`
-- `batch_exec` (function, [`kernel/batch.c:19`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/batch.c#L19)) `long batch_exec(const batch_op_t *ops, long *results, int count,` - Docstring: Run ops in order, storing one result per index.  Returns BATCH_OK when every operation di
-- `CHECK` (macro, [`tests/test_batch.c:17`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_batch.c#L17)) `#define CHECK(cond, msg)`
-- `stub_dispatch` (function, [`tests/test_batch.c:24`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_batch.c#L24)) `static long stub_dispatch(uint32_t opcode)`
-- `main` (function, [`tests/test_batch.c:31`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_batch.c#L31)) `int main(void)`
+- `BATCH_H` (macro, [`headers/batch.h:2`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L2)) `#define BATCH_H`
+- `BATCH_MAX_OPS` (macro, [`headers/batch.h:41`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L41)) `#define BATCH_MAX_OPS`
+- `BATCH_OP_NOP` (macro, [`headers/batch.h:43`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L43)) `#define BATCH_OP_NOP`
+- `BATCH_OP_YIELD` (macro, [`headers/batch.h:44`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L44)) `#define BATCH_OP_YIELD`
+- `BATCH_OP_TIME` (macro, [`headers/batch.h:45`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L45)) `#define BATCH_OP_TIME`
+- `BATCH_OP_GETPID` (macro, [`headers/batch.h:46`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L46)) `#define BATCH_OP_GETPID`
+- `BATCH_OK` (macro, [`headers/batch.h:48`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L48)) `#define BATCH_OK`
+- `BATCH_ERR_COUNT` (macro, [`headers/batch.h:49`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L49)) `#define BATCH_ERR_COUNT`
+- `BATCH_ERR_PTR` (macro, [`headers/batch.h:50`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L50)) `#define BATCH_ERR_PTR`
+- `BATCH_ERR_OPCODE` (macro, [`headers/batch.h:51`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L51)) `#define BATCH_ERR_OPCODE`
+- `batch_op_t` (struct, [`headers/batch.h:53`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L53))
+- `batch_exec` (function, [`headers/batch.h:62`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h#L62)) `long batch_exec(const batch_op_t *ops, long *results, int count, int *completed,`
+- `batch_exec` (function, [`kernel/batch.c:19`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/batch.c#L19)) `long batch_exec(const batch_op_t *ops, long *results, int count,` - Docstring: Run ops in order, storing one result per index.  Returns BATCH_OK when every operation di
+- `CHECK` (macro, [`tests/test_batch.c:17`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_batch.c#L17)) `#define CHECK(cond, msg)`
+- `stub_dispatch` (function, [`tests/test_batch.c:24`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_batch.c#L24)) `static long stub_dispatch(uint32_t opcode)`
+- `main` (function, [`tests/test_batch.c:31`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_batch.c#L31)) `int main(void)`
 
 ## Internal vs External Edges
 
@@ -54,6 +54,6 @@ This community groups 3 file(s) rooted at `headers` with dominant language c (co
 
 ## Sources
 
-- [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h)
-- [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/batch.c)
-- [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_batch.c)
+- [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h)
+- [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/batch.c)
+- [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_batch.c)

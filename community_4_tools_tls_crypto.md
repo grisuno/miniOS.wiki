@@ -4,7 +4,7 @@
 
 ## Definition
 
-This community groups 37 file(s) rooted at `tools` with dominant language py (cohesion 0.76). Central symbols: `AddonError`, `AddonState`, `CHECK`, `Client`, `Config`, `DG_DrawFrame`, `DG_GetKey`, `DG_GetTicksMs`. Core file: [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_crypto.c) (78 symbols). Documented purpose: pure time-conversion helpers shared by the kernel clock.
+This community groups 37 file(s) rooted at `tools` with dominant language py (cohesion 0.76). Central symbols: `AddonError`, `AddonState`, `CHECK`, `Client`, `Config`, `DG_DrawFrame`, `DG_GetKey`, `DG_GetTicksMs`. Core file: [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_crypto.c) (78 symbols). Documented purpose: pure time-conversion helpers shared by the kernel clock.
 
 ## Files
 
@@ -12,107 +12,107 @@ This community groups 37 file(s) rooted at `tools` with dominant language py (co
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/boot_wl.py) | py | utility | 15 | yes |
-| [`tools/gdb_repro.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/gdb_repro.py) | py | utility | 4 | yes |
-| [`tools/minios_cli.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minios_cli.py) | py | utility | 6 | yes |
-| [`tools/minios_gui.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minios_gui.py) | py | utility | 9 | yes |
+| [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/boot_wl.py) | py | utility | 15 | yes |
+| [`tools/gdb_repro.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/gdb_repro.py) | py | utility | 4 | yes |
+| [`tools/minios_cli.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minios_cli.py) | py | utility | 6 | yes |
+| [`tools/minios_gui.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minios_gui.py) | py | utility | 9 | yes |
 
 ### `headers` (5 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h) | h | utility | 3 | yes |
-| [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h) | h | utility | 73 | yes |
-| [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls_port.h) | h | utility | 49 | yes |
+| [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h) | h | utility | 3 | yes |
+| [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h) | h | utility | 73 | yes |
+| [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls_port.h) | h | utility | 49 | yes |
 
 ### `mcp` (4 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py) | py | infrastructure | 6 | yes |
-| [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dogfood.py) | py | utility | 6 | yes |
-| [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py) | py | utility | 16 | yes |
+| [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py) | py | infrastructure | 6 | yes |
+| [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dogfood.py) | py | utility | 6 | yes |
+| [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py) | py | utility | 16 | yes |
 
 ### `net` (3 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`net/tls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls.c) | c | utility | 27 | yes |
-| [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_crypto.c) | c | utility | 78 | yes |
-| [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_x509.c) | c | utility | 23 | yes |
+| [`net/tls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls.c) | c | utility | 27 | yes |
+| [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_crypto.c) | c | utility | 78 | yes |
+| [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_x509.c) | c | utility | 23 | yes |
 
 ### `progs/tls_u` (2 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_main.c) | c | utility | 5 | yes |
-| [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_port.c) | c | utility | 15 | yes |
+| [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/tls_u/tls_u_main.c) | c | utility | 5 | yes |
+| [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/tls_u/tls_u_port.c) | c | utility | 15 | yes |
 
 ### `.` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c) | c | testing | 23 | yes |
+| [`tls_test.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tls_test.c) | c | testing | 23 | yes |
 
 ### `kernel` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c) | c | utility | 4 | yes |
+| [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c) | c | utility | 4 | yes |
 
 ### `progs/doomgeneric` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_xlib.c) | c | utility | 9 | no |
+| [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_xlib.c) | c | utility | 9 | no |
 
 ### `progs/src` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxabi.c) | c | utility | 57 | yes |
+| [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxabi.c) | c | utility | 57 | yes |
 
 ### `tests` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ktime.c) | c | testing | 2 | yes |
+| [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ktime.c) | c | testing | 2 | yes |
 
 *... and 17 more files in this community.*
 
 
 ## Key Symbols
 
-- `KTIME_H` (macro, [`headers/ktime.h:2`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h#L2)) `#define KTIME_H`
-- `ktime_us_from_delta` (function, [`headers/ktime.h:19`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h#L19)) `static inline unsigned long ktime_us_from_delta(unsigned long delta_ticks,`
-- `wall_us_from_parts` (function, [`headers/ktime.h:30`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h#L30)) `static inline unsigned long wall_us_from_parts(unsigned long base_sec,` - wall_us_from_parts: wall-clock microseconds from an RTC-anchored base. base_sec is the last seen RTC
-- `TLS_H` (macro, [`headers/tls.h:2`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L2)) `#define TLS_H`
-- `TLS_CT_CCS` (macro, [`headers/tls.h:7`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L7)) `#define TLS_CT_CCS`
-- `TLS_CT_ALERT` (macro, [`headers/tls.h:8`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L8)) `#define TLS_CT_ALERT`
-- `TLS_CT_HANDSHAKE` (macro, [`headers/tls.h:9`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L9)) `#define TLS_CT_HANDSHAKE`
-- `TLS_CT_APPDATA` (macro, [`headers/tls.h:10`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L10)) `#define TLS_CT_APPDATA`
-- `TLS_REC_HEADER` (macro, [`headers/tls.h:11`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L11)) `#define TLS_REC_HEADER`
-- `TLS_REC_MAX` (macro, [`headers/tls.h:12`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L12)) `#define TLS_REC_MAX`
-- `TLS_MSG_MAX` (macro, [`headers/tls.h:13`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L13)) `#define TLS_MSG_MAX`
-- `TLS_PLAIN_MAX` (macro, [`headers/tls.h:14`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L14)) `#define TLS_PLAIN_MAX`
-- `TLS_VERSION_TLS12` (macro, [`headers/tls.h:15`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L15)) `#define TLS_VERSION_TLS12`
-- `TLS_VERSION_TLS10` (macro, [`headers/tls.h:16`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L16)) `#define TLS_VERSION_TLS10`
-- `TLS_HS_CLIENT_HELLO` (macro, [`headers/tls.h:19`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L19)) `#define TLS_HS_CLIENT_HELLO`
-- `TLS_HS_SERVER_HELLO` (macro, [`headers/tls.h:20`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L20)) `#define TLS_HS_SERVER_HELLO`
-- `TLS_HS_CERTIFICATE` (macro, [`headers/tls.h:21`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L21)) `#define TLS_HS_CERTIFICATE`
-- `TLS_HS_SERVER_KEY_EXCHANGE` (macro, [`headers/tls.h:22`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L22)) `#define TLS_HS_SERVER_KEY_EXCHANGE`
-- `TLS_HS_SERVER_HELLO_DONE` (macro, [`headers/tls.h:23`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L23)) `#define TLS_HS_SERVER_HELLO_DONE`
-- `TLS_HS_CLIENT_KEY_EXCHANGE` (macro, [`headers/tls.h:24`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L24)) `#define TLS_HS_CLIENT_KEY_EXCHANGE`
-- `TLS_HS_FINISHED` (macro, [`headers/tls.h:25`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L25)) `#define TLS_HS_FINISHED`
-- `TLS_CSUITE_ECDHE_RSA_AES128GCM` (macro, [`headers/tls.h:28`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L28)) `#define TLS_CSUITE_ECDHE_RSA_AES128GCM`
-- `TLS_CSUITE_ECDHE_ECDSA_AES128GCM` (macro, [`headers/tls.h:29`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L29)) `#define TLS_CSUITE_ECDHE_ECDSA_AES128GCM`
-- `TLS_SIG_RSA_PKCS1_SHA256` (macro, [`headers/tls.h:32`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L32)) `#define TLS_SIG_RSA_PKCS1_SHA256`
-- `TLS_SIG_ECDSA_P256_SHA256` (macro, [`headers/tls.h:33`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L33)) `#define TLS_SIG_ECDSA_P256_SHA256`
-- `TLS_SIG_ECDSA_P384_SHA384` (macro, [`headers/tls.h:34`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L34)) `#define TLS_SIG_ECDSA_P384_SHA384`
-- `TLS_GROUP_SECP256R1` (macro, [`headers/tls.h:37`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L37)) `#define TLS_GROUP_SECP256R1`
-- `TLS_EXT_SERVER_NAME` (macro, [`headers/tls.h:40`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L40)) `#define TLS_EXT_SERVER_NAME`
-- `TLS_EXT_SUPPORTED_GROUPS` (macro, [`headers/tls.h:41`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L41)) `#define TLS_EXT_SUPPORTED_GROUPS`
-- `TLS_EXT_EC_POINT_FORMATS` (macro, [`headers/tls.h:42`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h#L42)) `#define TLS_EXT_EC_POINT_FORMATS`
+- `KTIME_H` (macro, [`headers/ktime.h:2`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h#L2)) `#define KTIME_H`
+- `ktime_us_from_delta` (function, [`headers/ktime.h:19`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h#L19)) `static inline unsigned long ktime_us_from_delta(unsigned long delta_ticks,`
+- `wall_us_from_parts` (function, [`headers/ktime.h:30`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h#L30)) `static inline unsigned long wall_us_from_parts(unsigned long base_sec,` - wall_us_from_parts: wall-clock microseconds from an RTC-anchored base. base_sec is the last seen RTC
+- `TLS_H` (macro, [`headers/tls.h:2`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L2)) `#define TLS_H`
+- `TLS_CT_CCS` (macro, [`headers/tls.h:7`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L7)) `#define TLS_CT_CCS`
+- `TLS_CT_ALERT` (macro, [`headers/tls.h:8`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L8)) `#define TLS_CT_ALERT`
+- `TLS_CT_HANDSHAKE` (macro, [`headers/tls.h:9`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L9)) `#define TLS_CT_HANDSHAKE`
+- `TLS_CT_APPDATA` (macro, [`headers/tls.h:10`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L10)) `#define TLS_CT_APPDATA`
+- `TLS_REC_HEADER` (macro, [`headers/tls.h:11`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L11)) `#define TLS_REC_HEADER`
+- `TLS_REC_MAX` (macro, [`headers/tls.h:12`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L12)) `#define TLS_REC_MAX`
+- `TLS_MSG_MAX` (macro, [`headers/tls.h:13`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L13)) `#define TLS_MSG_MAX`
+- `TLS_PLAIN_MAX` (macro, [`headers/tls.h:14`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L14)) `#define TLS_PLAIN_MAX`
+- `TLS_VERSION_TLS12` (macro, [`headers/tls.h:15`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L15)) `#define TLS_VERSION_TLS12`
+- `TLS_VERSION_TLS10` (macro, [`headers/tls.h:16`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L16)) `#define TLS_VERSION_TLS10`
+- `TLS_HS_CLIENT_HELLO` (macro, [`headers/tls.h:19`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L19)) `#define TLS_HS_CLIENT_HELLO`
+- `TLS_HS_SERVER_HELLO` (macro, [`headers/tls.h:20`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L20)) `#define TLS_HS_SERVER_HELLO`
+- `TLS_HS_CERTIFICATE` (macro, [`headers/tls.h:21`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L21)) `#define TLS_HS_CERTIFICATE`
+- `TLS_HS_SERVER_KEY_EXCHANGE` (macro, [`headers/tls.h:22`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L22)) `#define TLS_HS_SERVER_KEY_EXCHANGE`
+- `TLS_HS_SERVER_HELLO_DONE` (macro, [`headers/tls.h:23`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L23)) `#define TLS_HS_SERVER_HELLO_DONE`
+- `TLS_HS_CLIENT_KEY_EXCHANGE` (macro, [`headers/tls.h:24`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L24)) `#define TLS_HS_CLIENT_KEY_EXCHANGE`
+- `TLS_HS_FINISHED` (macro, [`headers/tls.h:25`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L25)) `#define TLS_HS_FINISHED`
+- `TLS_CSUITE_ECDHE_RSA_AES128GCM` (macro, [`headers/tls.h:28`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L28)) `#define TLS_CSUITE_ECDHE_RSA_AES128GCM`
+- `TLS_CSUITE_ECDHE_ECDSA_AES128GCM` (macro, [`headers/tls.h:29`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L29)) `#define TLS_CSUITE_ECDHE_ECDSA_AES128GCM`
+- `TLS_SIG_RSA_PKCS1_SHA256` (macro, [`headers/tls.h:32`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L32)) `#define TLS_SIG_RSA_PKCS1_SHA256`
+- `TLS_SIG_ECDSA_P256_SHA256` (macro, [`headers/tls.h:33`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L33)) `#define TLS_SIG_ECDSA_P256_SHA256`
+- `TLS_SIG_ECDSA_P384_SHA384` (macro, [`headers/tls.h:34`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L34)) `#define TLS_SIG_ECDSA_P384_SHA384`
+- `TLS_GROUP_SECP256R1` (macro, [`headers/tls.h:37`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L37)) `#define TLS_GROUP_SECP256R1`
+- `TLS_EXT_SERVER_NAME` (macro, [`headers/tls.h:40`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L40)) `#define TLS_EXT_SERVER_NAME`
+- `TLS_EXT_SUPPORTED_GROUPS` (macro, [`headers/tls.h:41`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L41)) `#define TLS_EXT_SUPPORTED_GROUPS`
+- `TLS_EXT_EC_POINT_FORMATS` (macro, [`headers/tls.h:42`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h#L42)) `#define TLS_EXT_EC_POINT_FORMATS`
 
 ## Internal vs External Edges
 
@@ -127,49 +127,49 @@ This community groups 37 file(s) rooted at `tools` with dominant language py (co
 
 ## Risks
 
-- [taint high] [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py) -> [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py) via `subprocess` (0 hops)
-- [taint high] [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c) via `subprocess` (1 hops)
-- [taint high] [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h) via `subprocess` (2 hops)
-- [taint high] [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dogfood.py) -> [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dogfood.py) via `subprocess` (0 hops)
-- [taint high] [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dogfood.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c) via `subprocess` (1 hops)
-- [taint high] [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dogfood.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h) via `subprocess` (2 hops)
-- [taint high] [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py) -> [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py) via `subprocess` (0 hops)
-- [taint high] [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c) via `subprocess` (1 hops)
-- [taint high] [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h) via `subprocess` (2 hops)
-- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_mcp.py) -> [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_mcp.py) via `subprocess` (0 hops)
-- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_mcp.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c) via `subprocess` (1 hops)
-- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_mcp.py) -> [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py) via `subprocess` (1 hops)
-- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_mcp.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h) via `subprocess` (2 hops)
-- [taint high] [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/boot_wl.py) -> [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/boot_wl.py) via `subprocess` (0 hops)
-- [taint high] [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/boot_wl.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c) via `subprocess` (1 hops)
+- [taint high] [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py) -> [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py) via `subprocess` (0 hops)
+- [taint high] [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c) via `subprocess` (1 hops)
+- [taint high] [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h) via `subprocess` (2 hops)
+- [taint high] [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dogfood.py) -> [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dogfood.py) via `subprocess` (0 hops)
+- [taint high] [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dogfood.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c) via `subprocess` (1 hops)
+- [taint high] [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dogfood.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h) via `subprocess` (2 hops)
+- [taint high] [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py) -> [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py) via `subprocess` (0 hops)
+- [taint high] [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c) via `subprocess` (1 hops)
+- [taint high] [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h) via `subprocess` (2 hops)
+- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_mcp.py) -> [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_mcp.py) via `subprocess` (0 hops)
+- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_mcp.py) -> [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py) via `subprocess` (1 hops)
+- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_mcp.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c) via `subprocess` (1 hops)
+- [taint high] [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_mcp.py) -> [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h) via `subprocess` (2 hops)
+- [taint high] [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/boot_wl.py) -> [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/boot_wl.py) via `subprocess` (0 hops)
+- [taint high] [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/boot_wl.py) -> [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c) via `subprocess` (1 hops)
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_xlib.c))? What purpose do they serve?
-- Is the dangerous import `subprocess` in [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py) still required, or can it be isolated?
+- Why do 1 file(s) lack file-level docs (e.g. [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_xlib.c))? What purpose do they serve?
+- Is the dangerous import `subprocess` in [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py) still required, or can it be isolated?
 - What would break if the most connected file in tools: tls_crypto changed?
 - Should tools: tls_crypto be split, given cohesion 0.76?
 
 ## Sources
 
-- [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h)
-- [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h)
-- [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls_port.h)
-- [`headers/tls_roots.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls_roots.h)
-- [`headers/tls_test_roots.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls_test_roots.h)
-- [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c)
-- [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py)
-- [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dogfood.py)
-- [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py)
-- [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_mcp.py)
-- [`net/tls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls.c)
-- [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_crypto.c)
-- [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_x509.c)
-- [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_xlib.c)
-- [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxabi.c)
-- [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_main.c)
-- [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_port.c)
-- [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ktime.c)
-- [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c)
-- [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/boot_wl.py)
+- [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h)
+- [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h)
+- [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls_port.h)
+- [`headers/tls_roots.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls_roots.h)
+- [`headers/tls_test_roots.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls_test_roots.h)
+- [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c)
+- [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py)
+- [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dogfood.py)
+- [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py)
+- [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_mcp.py)
+- [`net/tls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls.c)
+- [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_crypto.c)
+- [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_x509.c)
+- [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_xlib.c)
+- [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxabi.c)
+- [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/tls_u/tls_u_main.c)
+- [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/tls_u/tls_u_port.c)
+- [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ktime.c)
+- [`tls_test.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tls_test.c)
+- [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/boot_wl.py)
 - *... and 17 more*

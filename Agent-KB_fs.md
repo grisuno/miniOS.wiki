@@ -55,8 +55,8 @@
   - `EXT4_INLINE_FL` (macro, line 28) `#define EXT4_INLINE_FL`
   - `EXT4_EXT_UNINIT` (macro, line 29) `#define EXT4_EXT_UNINIT`
   - `EXT4_MBR_LINUX` (macro, line 30) `#define EXT4_MBR_LINUX`
-- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/block.h), [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ext4.h), [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fsimg.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifs.h)
-- Imported by: [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ext4.c)
+- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/block.h), [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ext4.h), [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fsimg.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifs.h)
+- Imported by: [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ext4.c)
 
 ## fs/fat32.c
 - Doc: fat_geo_t: Parsed BPB plus derived geometry. secs = total data clusters + 2 (cluster numbers 0/1...
@@ -103,8 +103,8 @@
   - `FAT_MBR_START_OFF` (macro, line 116) `#define FAT_MBR_START_OFF`
   - `FAT_MBR_COUNT_OFF` (macro, line 117) `#define FAT_MBR_COUNT_OFF`
   - `FAT_MBR_GPT_PROT` (macro, line 118) `#define FAT_MBR_GPT_PROT`
-- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/block.h), [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fat32.h), [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fsimg.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifs.h)
-- Imported by: [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_fat32.c)
+- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/block.h), [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fat32.h), [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fsimg.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifs.h)
+- Imported by: [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_fat32.c)
 
 ## fs/fsimg.c
 - Doc: fsimg_dev_read: Docstring: Sector reads off the active backend through the block layer, so a...
@@ -120,8 +120,8 @@
                unsigned long len)`
   - `fsimg_split` (function, line 112) `int fsimg_split(const char *path, char *left, unsigned llen,
                 char *right, unsigne...`
-- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/block.h), [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fsimg.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifs.h)
-- Imported by: [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ext4.c), [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_fat32.c)
+- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/block.h), [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fsimg.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifs.h)
+- Imported by: [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ext4.c), [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_fat32.c)
 
 ## fs/kfile.c
 - Doc: kpipe_pair: Docstring: Create a connected pipe pair sharing one ring.
@@ -160,7 +160,7 @@
   - `kfputs` (function, line 667) `int kfputs(const char *s, KFILE *f)`
   - `kfputc` (function, line 673) `int kfputc(int c, KFILE *f)`
   - `krewind` (function, line 678) `void krewind(KFILE *f)`
-- Depends on: [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifs.h)
+- Depends on: [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifs.h)
 
 ## fs/minifs.c
 - Doc: MiniFS: minimal Unix-like filesystem for MiniOS.
@@ -244,7 +244,7 @@ void minifs_journal_touch(unsigned int phys)`
   - `DE_NAME` (macro, line 13) `#define DE_NAME(de)`
   - `DE_NAME_W` (macro, line 14) `#define DE_NAME_W(de)`
   - `MINIFS_INODE_CRC_OFF` (macro, line 130) `#define MINIFS_INODE_CRC_OFF`
-- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/block.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ide.h), [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/lz4_kernel.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/pcache.h)
+- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/block.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ide.h), [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/lz4_kernel.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/pcache.h)
 
 ## fs/pcache.c
 - Doc: Docstring: fs/pcache.c -- page cache store for MiniFS (T5 slice 1).
@@ -270,8 +270,8 @@ int pcache_put_if(int...`
   - `pcache_invalidate_ino` (function, line 299) `void pcache_invalidate_ino(int ino)`
   - `pcache_stats` (function, line 314) `void pcache_stats(unsigned long *pages_out, unsigned long *hits_out,
         unsigned long *miss_...`
-- Depends on: [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/pcache.h)
-- Imported by: [`tests/test_pcache.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_pcache.c)
+- Depends on: [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/pcache.h)
+- Imported by: [`tests/test_pcache.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_pcache.c)
 
 ## fs/ramdisk.c
 - Doc: ramdisk_usage: int ramdisk_list(RDFile **out, int max) { if (!rd) return 0; int n =...
@@ -357,7 +357,7 @@ in...`
   - `MEM_FILES` (macro, line 457) `#define MEM_FILES`
   - `MEM_FNAME` (macro, line 458) `#define MEM_FNAME`
   - `MEM_FSIZE` (macro, line 459) `#define MEM_FSIZE`
-- Depends on: [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ext4.h), [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fat32.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifs.h)
+- Depends on: [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ext4.h), [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fat32.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifs.h)
 
 ## fs/zip.c
 - Doc: — the unzip/zip shell builtins over the miniz zip library.

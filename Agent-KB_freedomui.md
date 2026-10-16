@@ -47,8 +47,8 @@
   - `FUI_FONT_W` (macro, line 61) `#define FUI_FONT_W`
   - `FUI_FONT_H` (macro, line 62) `#define FUI_FONT_H`
   - `FUI_TITLE_MAX` (macro, line 63) `#define FUI_TITLE_MAX`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nk_palette.h)
-- Imported by: [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_freedomui.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nk_palette.h)
+- Imported by: [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_freedomui.c)
 
 ## progs/freedomui/media_unavailable.c
 - Doc: FreeDom media decoder entry points for a build
@@ -57,7 +57,7 @@
 - Symbols:
   - `write_all` (function, line 20) `static void write_all(int fd, const void *buf, size_t len)`
   - `media_decoder_run` (function, line 41) `void media_decoder_run(int out_fd, int cmd_fd)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c)
 
 ## progs/freedomui/platform_minios.c
 - Doc: MiniOS implementation of FreeDom's gui/platform.h.
@@ -109,7 +109,7 @@
   - `FREEDOM_GUI_KEY_F4` (macro, line 46) `#define FREEDOM_GUI_KEY_F4`
   - `FREEDOM_GUI_RGB_BPP` (macro, line 48) `#define FREEDOM_GUI_RGB_BPP`
   - `FREEDOM_GUI_RGB_PRESENT` (macro, line 50) `#define FREEDOM_GUI_RGB_PRESENT`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/ps2_keymap.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/ps2_keymap.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_abi.h)
 
 ## progs/freedomui/ps2_keymap.c
 - Doc: pure PS/2 set 1 scancode to keysym translator (US layout).
@@ -198,7 +198,7 @@
   - `ASCII_CR` (macro, line 86) `#define ASCII_CR`
   - `ASCII_ESC` (macro, line 87) `#define ASCII_ESC`
   - `ASCII_DEL` (macro, line 88) `#define ASCII_DEL`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/ps2_keymap.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/ps2_keymap.h)
 
 ## progs/freedomui/ps2_keymap.h
 - Doc: pure PS/2 set 1 scancode to keysym translator (US layout).
@@ -218,4 +218,4 @@
   - `PS2_CODE_EXTENDED` (macro, line 21) `#define PS2_CODE_EXTENDED`
   - `PS2_CODE_LIMIT` (macro, line 24) `#define PS2_CODE_LIMIT`
   - `PS2_TEXT_MAX` (macro, line 26) `#define PS2_TEXT_MAX`
-- Imported by: [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/platform_minios.c), [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/ps2_keymap.c), [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ps2_keymap.c)
+- Imported by: [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/platform_minios.c), [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/ps2_keymap.c), [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ps2_keymap.c)

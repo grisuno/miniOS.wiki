@@ -3,16 +3,16 @@
 > Generated offline by **readmenator**. 579 files, 12812 symbols, 2197 imports. Supports C, C++, Python, Go, Rust, JS/TS, Java, C#, Shell, PHP, Dart, GDScript, Nim, ASM, Ruby, Swift, Kotlin, Scala, Lua, Elixir.
 > No LLMs. No tokens. Pure static analysis. See more [here](https://github.com/grisuno/ReadMenator)
 
-**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
+**Start here:** Statistics Dashboard for scope, God Nodes for blast radius, Architecture Reference for per-file API. Agents: prefer [`readmenator-agent/INDEX.md`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/readmenator-agent/INDEX.md) + `SYMBOLS.md`.
 
-**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
+**Wiki:** prefer [`readmenator-wiki/index.md`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/readmenator-wiki/index.md) for progressive disclosure: one synthesis page per community, `connections.json` with EXTRACTED vs INFERRED confidence, `queries.md` log, `REPORT.md` audit.
 
-**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/readmenator-wiki/REPORT.md).
+**Confidence:** EXTRACTED = parsed from source, INFERRED = heuristic bridge, AMBIGUOUS = reported, never hidden. See [`readmenator-wiki/REPORT.md`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/readmenator-wiki/REPORT.md).
 
 **Total Files Parsed:** 579 | **Total Symbols Extracted:** 12812 | **Total Imports:** 2197
  | **Resolved Imports:** 1384
 
-<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:6329f2b | date:2026-07-18 -->
+<!-- ranking_model: v1.0 | weights: {ppr:0.45,auth:0.2,test:0.15,doc:0.1,fresh:0.1} | alpha:0.85 | commit:38764ab | date:2026-07-18 -->
 
 
 ## Table of Contents
@@ -117,7 +117,7 @@ Auto-detected from path patterns, naming conventions, and imported frameworks.
 - `ctx_sw.S` (S, 9 symbols)
 - `syscall_entry.S` (S, 4 symbols)
 - `tlb_nmi.S` (S, 1 symbols)
-- [`bootloader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/bootloader.c) (c, 2 symbols)
+- [`bootloader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/bootloader.c) (c, 2 symbols)
 - `ext4.c` (c, 38 symbols)
 - `fat32.c` (c, 31 symbols)
 - `fsimg.c` (c, 5 symbols)
@@ -254,7 +254,7 @@ Entry points are scored from `__main__` guards, `main` functions, entry-style na
 
 ### `bootloader.main`
 
-[`bootloader.c:21`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/bootloader.c#L21), score 11: `main` in a compiled-language file; entry-style name `main`.
+[`bootloader.c:21`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/bootloader.c#L21), score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -268,7 +268,7 @@ flowchart LR
 
 ### `doomedit.main`
 
-[`progs/doomedit/doomedit.c:2246`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomedit/doomedit.c#L2246), score 11: `main` in a compiled-language file; entry-style name `main`.
+[`progs/doomedit/doomedit.c:2246`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomedit/doomedit.c#L2246), score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -365,7 +365,7 @@ sequenceDiagram
 
 ### `i_main.main`
 
-[`progs/doomgeneric/i_main.c:40`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_main.c#L40), score 11: `main` in a compiled-language file; entry-style name `main`.
+[`progs/doomgeneric/i_main.c:40`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_main.c#L40), score 11: `main` in a compiled-language file; entry-style name `main`.
 
 Call tree:
 
@@ -406,7 +406,7 @@ Files ranked by composite score for the current query context. The ranking combi
 | 9 | `clip_bridge.py` | 0.1200 | 0.0000 | 0.0000 | 0.00 | 1.20 |
 | 10 | `check_mutant_anchors.py` | 0.1167 | 0.0000 | 0.0000 | 0.00 | 1.17 |
 
-**Query anchors:** progs/file/file.c, progs/nuklear/nuklear_minios.c, progs/paint/paint.c, progs/pokemon/platform_minios.c
+**Query anchors:** progs/pokemon/platform_minios.c, progs/file/file.c, progs/paint/paint.c, progs/nuklear/nuklear_minios.c
 
 ---
 
@@ -559,7 +559,7 @@ Files grouped by import-based community detection. Cohesion measures how tightly
 - `tls_u_main.c` (c, 5 symbols)
 - `tls_u_port.c` (c, 15 symbols)
 - `test_ktime.c` (c, 2 symbols)
-- [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c) (c, 23 symbols)
+- [`tls_test.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tls_test.c) (c, 23 symbols)
 - `boot_wl.py` (py, 15 symbols)
 - ... and 17 more files
 
@@ -654,7 +654,7 @@ Auto-generated exploration prompts based on graph structure:
 
 ## Force-Graph Explorer
 
-Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
+Heterogeneous explorer payload (files, communities, layers, externals) rendered with force-graph physics, stable family colors, log2 node sizing, and convex-hull community overlays. Open [`readmenator-maps/graph-force.html`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/readmenator-maps/graph-force.html) (linked from the maps gallery) or run `explorer`.
 
 - Nodes: 717 (community: 10, external: 123, file: 579, layer: 5)
 - Edges: 3262
@@ -709,10 +709,10 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: minios_addons.py -> time.c -> ktime.h
 - `minios_mcp.py` imports `subprocess` (0 hop to `minios_mcp.py`) [high]
   Path: minios_mcp.py
-- `minios_mcp.py` imports `subprocess` (1 hop to `time.c`) [high]
-  Path: minios_mcp.py -> time.c
 - `minios_mcp.py` imports `subprocess` (1 hop to `minios_addons.py`) [high]
   Path: minios_mcp.py -> minios_addons.py
+- `minios_mcp.py` imports `subprocess` (1 hop to `time.c`) [high]
+  Path: minios_mcp.py -> time.c
 - `minios_mcp.py` imports `subprocess` (2 hops to `ktime.h`) [high]
   Path: minios_mcp.py -> time.c -> ktime.h
 - `test_minios_mcp.py` imports `subprocess` (0 hop to `test_minios_mcp.py`) [high]
@@ -764,56 +764,56 @@ Procedural intra-function dataflow findings (zero tokens, regex-based heuristics
 
 | File | Function | Line | Kind | Variable | Description |
 |------|----------|------|------|----------|-------------|
-| [`boot/uefi_stub.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/boot/uefi_stub.c) | `efi_main` | 518 | `UNCHECKED_ALLOC` | `rc` | Result of allocator stored in `rc` is never checked against NULL. |
-| [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/sb16.c) | `sb16_pump` | 259 | `DEAD_STORE` | `dst` | `dst` assigned at line 259 but never read afterwards. |
-| [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/sb16.c) | `sb16_init` | 531 | `DEAD_STORE` | `major` | `major` assigned at line 531 but never read afterwards. |
-| [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/virtio_blk.c) | `vblk_desc` | 169 | `DEAD_STORE` | `d` | `d` assigned at line 169 but never read afterwards. |
-| [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/virtio_blk.c) | `vblk_avail_push` | 189 | `DEAD_STORE` | `a` | `a` assigned at line 189 but never read afterwards. |
-| [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/virtio_net.c) | `vnet_desc` | 146 | `DEAD_STORE` | `d` | `d` assigned at line 146 but never read afterwards. |
-| [`fs/kfile.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/kfile.c) | `kpipe_pair` | 103 | `DEAD_STORE` | `ref` | `ref` assigned at line 103 but never read afterwards. |
-| [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/loader.c) | `ldso_bind_into` | 932 | `UNINIT_USE` | `symname` | `symname` may be read before initialization (declared line 896). |
-| [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/loader.c) | `load_exec_elf` | 1278 | `DEAD_STORE` | `base` | `base` assigned at line 1278 but never read afterwards. |
-| [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/loader.c) | `load_exec_elf` | 1283 | `DEAD_STORE` | `max_end` | `max_end` assigned at line 1283 but never read afterwards. |
-| [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/cow.c) | `cow_rehash` | 117 | `DEAD_STORE` | `ref` | `ref` assigned at line 117 but never read afterwards. |
-| [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/paging.c) | `mm_setup_protections` | 44 | `DEAD_STORE` | `pd` | `pd` assigned at line 44 but never read afterwards. |
-| [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/paging.c) | `honest` | 686 | `DEAD_STORE` | `pt` | `pt` assigned at line 686 but never read afterwards. |
-| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c) | `irqstat_report` | 632 | `DEAD_STORE` | `txf` | `txf` assigned at line 632 but never read afterwards. |
-| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c) | `syscall` | 1399 | `DEAD_STORE` | `wheel` | `wheel` assigned at line 1399 but never read afterwards. |
-| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c) | `proc_spawn_elf_inner` | 2080 | `DEAD_STORE` | `frame` | `frame` assigned at line 2080 but never read afterwards. |
-| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c) | `schedule` | 2178 | `DEAD_STORE` | `cpu` | `cpu` assigned at line 2178 but never read afterwards. |
-| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c) | `MSR` | 2694 | `DEAD_STORE` | `frame` | `frame` assigned at line 2694 but never read afterwards. |
-| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c) | `do_clone_thread` | 2783 | `DEAD_STORE` | `frame` | `frame` assigned at line 2783 but never read afterwards. |
-| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c) | `do_execve` | 3078 | `DEAD_STORE` | `frame` | `frame` assigned at line 3078 but never read afterwards. |
-| [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/shell.c) | `context` | 1714 | `UNINIT_USE` | `buf` | `buf` may be read before initialization (declared line 1706). |
-| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls.c) | `sys_minios_gfx_zoom` | 425 | `DEAD_STORE` | `gfx_zoom_2x` | `gfx_zoom_2x` assigned at line 425 but never read afterwards. |
-| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls.c) | `sys_minios_gfx_title` | 708 | `DEAD_STORE` | `gfx_win_title` | `gfx_win_title` assigned at line 708 but never read afterwards. |
-| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls.c) | `FIONREAD` | 2459 | `DEAD_STORE` | `ws` | `ws` assigned at line 2459 but never read afterwards. |
-| [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls_proc.c) | `groups` | 227 | `DEAD_STORE` | `status` | `status` assigned at line 227 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `taskbar_render` | 2506 | `DEAD_STORE` | `lx` | `lx` assigned at line 2506 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `line` | 2876 | `DEAD_STORE` | `rows_before` | `rows_before` assigned at line 2876 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `wallpaper_ensure` | 3569 | `DEAD_STORE` | `d` | `d` assigned at line 3569 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `icon_decode` | 3694 | `DEAD_STORE` | `dst` | `dst` assigned at line 3694 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `icon_embedded_rgba` | 3713 | `DEAD_STORE` | `dst` | `dst` assigned at line 3713 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `vga_fb_mouse_tick` | 4287 | `DEAD_STORE` | `gcfg` | `gcfg` assigned at line 4287 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `vga_fb_mouse_tick` | 4288 | `DEAD_STORE` | `ecfg` | `ecfg` assigned at line 4288 but never read afterwards. |
-| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c) | `vga_fb_mouse_tick` | 4290 | `DEAD_STORE` | `win_w` | `win_w` assigned at line 4290 but never read afterwards. |
-| [`net/net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/net.c) | `net_dns_resolve` | 302 | `DEAD_STORE` | `rc` | `rc` assigned at line 302 but never read afterwards. |
-| [`net/net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/net.c) | `net_sys_socket` | 1224 | `DEAD_STORE` | `nonblock` | `nonblock` assigned at line 1224 but never read afterwards. |
-| [`net/net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/net.c) | `net_sys_socket` | 1225 | `DEAD_STORE` | `cloexec` | `cloexec` assigned at line 1225 but never read afterwards. |
-| [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_crypto.c) | `ecdsa_verify` | 1227 | `UNINIT_USE` | `gen` | `gen` may be read before initialization (declared line 1223). |
-| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomedit/doomedit.c) | `dmap_build_wad` | 1556 | `DEAD_STORE` | `side` | `side` assigned at line 1556 but never read afterwards. |
-| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomedit/doomedit.c) | `dmap_build_wad` | 1633 | `DEAD_STORE` | `dir` | `dir` assigned at line 1633 but never read afterwards. |
-| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomedit/doomedit.c) | `dmap_selftest` | 2145 | `DEAD_STORE` | `mrgb` | `mrgb` assigned at line 2145 but never read afterwards. |
-| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c) | `GetRegistryString` | 217 | `UNCHECKED_ALLOC` | `result` | Result of allocator stored in `result` is never checked against NULL. |
-| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c) | `CheckSteamGUSPatches` | 346 | `UNCHECKED_ALLOC` | `patch_path` | Result of allocator stored in `patch_path` is never checked against NULL. |
-| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c) | `CheckDirectoryHasIWAD` | 425 | `UNCHECKED_ALLOC` | `filename` | Result of allocator stored in `filename` is never checked against NULL. |
-| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c) | `D_FindAllIWADs` | 764 | `UNCHECKED_ALLOC` | `result` | Result of allocator stored in `result` is never checked against NULL. |
-| [`progs/doomgeneric/doomgeneric.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric.c) | `dg_Create` | 8 | `UNCHECKED_ALLOC` | `DG_ScreenBuffer` | Result of allocator stored in `DG_ScreenBuffer` is never checked against NULL. |
-| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_minios.c) | `DG_Init` | 235 | `UNINIT_USE` | `myargc` | `myargc` may be read before initialization (declared line 233). |
-| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_minios.c) | `DG_Init` | 235 | `UNINIT_USE` | `myargv` | `myargv` may be read before initialization (declared line 234). |
-| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_minios.c) | `DG_DrawFrame` | 251 | `DEAD_STORE` | `dst` | `dst` assigned at line 251 but never read afterwards. |
-| [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_soso.c) | `DG_Init` | 144 | `UNCHECKED_ALLOC` | `FrameBuffer` | Result of allocator stored in `FrameBuffer` is never checked against NULL. |
-| [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c) | `G_PlayerReborn` | 1082 | `DEAD_STORE` | `killcount` | `killcount` assigned at line 1082 but never read afterwards. |
+| [`boot/uefi_stub.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/boot/uefi_stub.c) | `efi_main` | 518 | `UNCHECKED_ALLOC` | `rc` | Result of allocator stored in `rc` is never checked against NULL. |
+| [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/sb16.c) | `sb16_pump` | 259 | `DEAD_STORE` | `dst` | `dst` assigned at line 259 but never read afterwards. |
+| [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/sb16.c) | `sb16_init` | 531 | `DEAD_STORE` | `major` | `major` assigned at line 531 but never read afterwards. |
+| [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_blk.c) | `vblk_desc` | 169 | `DEAD_STORE` | `d` | `d` assigned at line 169 but never read afterwards. |
+| [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_blk.c) | `vblk_avail_push` | 189 | `DEAD_STORE` | `a` | `a` assigned at line 189 but never read afterwards. |
+| [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_net.c) | `vnet_desc` | 146 | `DEAD_STORE` | `d` | `d` assigned at line 146 but never read afterwards. |
+| [`fs/kfile.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/kfile.c) | `kpipe_pair` | 103 | `DEAD_STORE` | `ref` | `ref` assigned at line 103 but never read afterwards. |
+| [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/loader.c) | `ldso_bind_into` | 932 | `UNINIT_USE` | `symname` | `symname` may be read before initialization (declared line 896). |
+| [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/loader.c) | `load_exec_elf` | 1278 | `DEAD_STORE` | `base` | `base` assigned at line 1278 but never read afterwards. |
+| [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/loader.c) | `load_exec_elf` | 1283 | `DEAD_STORE` | `max_end` | `max_end` assigned at line 1283 but never read afterwards. |
+| [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm/cow.c) | `cow_rehash` | 117 | `DEAD_STORE` | `ref` | `ref` assigned at line 117 but never read afterwards. |
+| [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm/paging.c) | `mm_setup_protections` | 44 | `DEAD_STORE` | `pd` | `pd` assigned at line 44 but never read afterwards. |
+| [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm/paging.c) | `honest` | 686 | `DEAD_STORE` | `pt` | `pt` assigned at line 686 but never read afterwards. |
+| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) | `irqstat_report` | 632 | `DEAD_STORE` | `txf` | `txf` assigned at line 632 but never read afterwards. |
+| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) | `syscall` | 1399 | `DEAD_STORE` | `wheel` | `wheel` assigned at line 1399 but never read afterwards. |
+| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) | `proc_spawn_elf_inner` | 2080 | `DEAD_STORE` | `frame` | `frame` assigned at line 2080 but never read afterwards. |
+| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) | `schedule` | 2178 | `DEAD_STORE` | `cpu` | `cpu` assigned at line 2178 but never read afterwards. |
+| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) | `MSR` | 2694 | `DEAD_STORE` | `frame` | `frame` assigned at line 2694 but never read afterwards. |
+| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) | `do_clone_thread` | 2783 | `DEAD_STORE` | `frame` | `frame` assigned at line 2783 but never read afterwards. |
+| [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) | `do_execve` | 3078 | `DEAD_STORE` | `frame` | `frame` assigned at line 3078 but never read afterwards. |
+| [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/shell.c) | `context` | 1714 | `UNINIT_USE` | `buf` | `buf` may be read before initialization (declared line 1706). |
+| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls.c) | `sys_minios_gfx_zoom` | 425 | `DEAD_STORE` | `gfx_zoom_2x` | `gfx_zoom_2x` assigned at line 425 but never read afterwards. |
+| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls.c) | `sys_minios_gfx_title` | 708 | `DEAD_STORE` | `gfx_win_title` | `gfx_win_title` assigned at line 708 but never read afterwards. |
+| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls.c) | `FIONREAD` | 2459 | `DEAD_STORE` | `ws` | `ws` assigned at line 2459 but never read afterwards. |
+| [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls_proc.c) | `groups` | 227 | `DEAD_STORE` | `status` | `status` assigned at line 227 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `taskbar_render` | 2506 | `DEAD_STORE` | `lx` | `lx` assigned at line 2506 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `line` | 2876 | `DEAD_STORE` | `rows_before` | `rows_before` assigned at line 2876 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `wallpaper_ensure` | 3569 | `DEAD_STORE` | `d` | `d` assigned at line 3569 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `icon_decode` | 3694 | `DEAD_STORE` | `dst` | `dst` assigned at line 3694 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `icon_embedded_rgba` | 3713 | `DEAD_STORE` | `dst` | `dst` assigned at line 3713 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `vga_fb_mouse_tick` | 4287 | `DEAD_STORE` | `gcfg` | `gcfg` assigned at line 4287 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `vga_fb_mouse_tick` | 4288 | `DEAD_STORE` | `ecfg` | `ecfg` assigned at line 4288 but never read afterwards. |
+| [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) | `vga_fb_mouse_tick` | 4290 | `DEAD_STORE` | `win_w` | `win_w` assigned at line 4290 but never read afterwards. |
+| [`net/net.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/net.c) | `net_dns_resolve` | 302 | `DEAD_STORE` | `rc` | `rc` assigned at line 302 but never read afterwards. |
+| [`net/net.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/net.c) | `net_sys_socket` | 1224 | `DEAD_STORE` | `nonblock` | `nonblock` assigned at line 1224 but never read afterwards. |
+| [`net/net.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/net.c) | `net_sys_socket` | 1225 | `DEAD_STORE` | `cloexec` | `cloexec` assigned at line 1225 but never read afterwards. |
+| [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_crypto.c) | `ecdsa_verify` | 1227 | `UNINIT_USE` | `gen` | `gen` may be read before initialization (declared line 1223). |
+| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomedit/doomedit.c) | `dmap_build_wad` | 1556 | `DEAD_STORE` | `side` | `side` assigned at line 1556 but never read afterwards. |
+| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomedit/doomedit.c) | `dmap_build_wad` | 1633 | `DEAD_STORE` | `dir` | `dir` assigned at line 1633 but never read afterwards. |
+| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomedit/doomedit.c) | `dmap_selftest` | 2145 | `DEAD_STORE` | `mrgb` | `mrgb` assigned at line 2145 but never read afterwards. |
+| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_iwad.c) | `GetRegistryString` | 217 | `UNCHECKED_ALLOC` | `result` | Result of allocator stored in `result` is never checked against NULL. |
+| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_iwad.c) | `CheckSteamGUSPatches` | 346 | `UNCHECKED_ALLOC` | `patch_path` | Result of allocator stored in `patch_path` is never checked against NULL. |
+| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_iwad.c) | `CheckDirectoryHasIWAD` | 425 | `UNCHECKED_ALLOC` | `filename` | Result of allocator stored in `filename` is never checked against NULL. |
+| [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_iwad.c) | `D_FindAllIWADs` | 764 | `UNCHECKED_ALLOC` | `result` | Result of allocator stored in `result` is never checked against NULL. |
+| [`progs/doomgeneric/doomgeneric.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric.c) | `dg_Create` | 8 | `UNCHECKED_ALLOC` | `DG_ScreenBuffer` | Result of allocator stored in `DG_ScreenBuffer` is never checked against NULL. |
+| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_minios.c) | `DG_Init` | 235 | `UNINIT_USE` | `myargc` | `myargc` may be read before initialization (declared line 233). |
+| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_minios.c) | `DG_Init` | 235 | `UNINIT_USE` | `myargv` | `myargv` may be read before initialization (declared line 234). |
+| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_minios.c) | `DG_DrawFrame` | 251 | `DEAD_STORE` | `dst` | `dst` assigned at line 251 but never read afterwards. |
+| [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_soso.c) | `DG_Init` | 144 | `UNCHECKED_ALLOC` | `FrameBuffer` | Result of allocator stored in `FrameBuffer` is never checked against NULL. |
+| [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/g_game.c) | `G_PlayerReborn` | 1082 | `DEAD_STORE` | `killcount` | `killcount` assigned at line 1082 but never read afterwards. |
 
 ---
 
@@ -924,19 +924,19 @@ Files sorted by how many other files would be affected if they changed. High-imp
 |------|------------------|----------------------|--------------|
 | `string.c` | 50 | 0 | 87 |
 | `d_mode.h` | 6 | 50 | 60 |
-| `minios_abi.h` | 31 | 29 | 60 |
 | `d_think.h` | 3 | 50 | 57 |
-| `info.h` | 4 | 50 | 56 |
-| `tables.h` | 6 | 50 | 56 |
+| `m_fixed.h` | 9 | 45 | 54 |
 | `v_patch.h` | 2 | 50 | 54 |
 | `i_video.h` | 18 | 35 | 53 |
-| `m_fixed.h` | 9 | 44 | 53 |
-| `p_mobj.h` | 4 | 49 | 53 |
 | `sha1.h` | 5 | 48 | 53 |
-| `doomdata.h` | 2 | 50 | 52 |
-| `doomdef.h` | 41 | 11 | 52 |
-| `net_defs.h` | 9 | 43 | 52 |
+| `tables.h` | 6 | 47 | 53 |
+| `minios_abi.h` | 31 | 22 | 53 |
+| `info.h` | 4 | 48 | 52 |
 | `d_items.h` | 2 | 49 | 51 |
+| `doomdef.h` | 41 | 10 | 51 |
+| `net_defs.h` | 9 | 42 | 51 |
+| `vma.h` | 8 | 42 | 50 |
+| `d_event.h` | 13 | 37 | 50 |
 
 ---
 
@@ -976,7 +976,7 @@ Files with no documentation or low connectivity. These are candidates for docume
 - `isr_stubs.S` (24 symbols, no doc)
 - `syscall_entry.S` (4 symbols, no doc)
 - `tlb_nmi.S` (1 symbols, no doc)
-- [`bootloader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/bootloader.c) (2 symbols, no doc)
+- [`bootloader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/bootloader.c) (2 symbols, no doc)
 - `nvme.c` (50 symbols, no doc)
 - `nvme.h` (7 symbols, no doc)
 - `lz4_kernel.h` (4 symbols, no doc)
@@ -1930,7 +1930,7 @@ graph LR
 
 Auto-generated Mermaid class diagrams from parsed class-level symbols, split into groups of at most 6 classes so each diagram stays readable. Per-module class diagrams with exact members live in `readmenator-apidocs/modules/`.
 
-#### [`boot/uefi_stub.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/boot/uefi_stub.c)
+#### [`boot/uefi_stub.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/boot/uefi_stub.c)
 
 ```mermaid
 classDiagram
@@ -2132,7 +2132,7 @@ classDiagram
   }
 ```
 
-#### [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/usbblk.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/usbhid.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/virtio_blk.c)
+#### [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/usbblk.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/usbhid.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_blk.c)
 
 ```mermaid
 classDiagram
@@ -2188,7 +2188,7 @@ classDiagram
   }
 ```
 
-#### [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/xhci.c), [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/ext4.c)
+#### [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/xhci.c), [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/ext4.c)
 
 ```mermaid
 classDiagram
@@ -2295,7 +2295,7 @@ classDiagram
   }
 ```
 
-#### [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/fat32.c), [`fs/pcache.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/pcache.c), [`fs/ramdisk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/ramdisk.c)
+#### [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/fat32.c), [`fs/pcache.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/pcache.c), [`fs/ramdisk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/ramdisk.c)
 
 ```mermaid
 classDiagram
@@ -2344,7 +2344,7 @@ int pcache_put_if(int...
   }
 ```
 
-#### [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/vfs.c), [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/arena.h), [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h)
+#### [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/vfs.c), [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/arena.h), [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h)
 
 ```mermaid
 classDiagram
@@ -2424,7 +2424,7 @@ classDiagram
   }
 ```
 
-#### [`headers/desktop_shortcuts.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/desktop_shortcuts.h), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/driver.h), [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/modifiers.h)
+#### [`headers/desktop_shortcuts.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/desktop_shortcuts.h), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/driver.h), [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/modifiers.h)
 
 ```mermaid
 classDiagram
@@ -2475,7 +2475,7 @@ classDiagram
   }
 ```
 
-#### [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/pci.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/usbblk.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/usbhid.h)
+#### [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/pci.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/usbblk.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/usbhid.h)
 
 ```mermaid
 classDiagram
@@ -2529,7 +2529,7 @@ classDiagram
   }
 ```
 
-#### [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/xhci.h), [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ext4.h), [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fat32.h)
+#### [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/xhci.h), [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ext4.h), [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fat32.h)
 
 ```mermaid
 classDiagram
@@ -2611,7 +2611,7 @@ classDiagram
   }
 ```
 
-#### [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fsimg.h), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/futex.h)
+#### [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fsimg.h), [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/futex.h)
 
 ```mermaid
 classDiagram
@@ -2652,7 +2652,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 ### C (284 files)
 
 #### `uefi_stub.c`
-**Path:** [`boot/uefi_stub.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/boot/uefi_stub.c)
+**Path:** [`boot/uefi_stub.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/boot/uefi_stub.c)
 **File Doc:** *Docstring: boot/uefi_stub.c -- Minimal MiniOS UEFI stub (Phase 1).*
 
 **Functions:**
@@ -2713,8 +2713,8 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `efi_gop` (line 98) `typedef struct efi_gop efi_gop;`
 - `efi_file` (line 279) `typedef struct efi_file efi_file;`
 
-#### [`bootloader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/bootloader.c)
-**Path:** [`bootloader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/bootloader.c)
+#### [`bootloader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/bootloader.c)
+**Path:** [`bootloader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/bootloader.c)
 
 **Functions:**
 - `main` (line 21) `void main(void)`
@@ -2723,7 +2723,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `KSECTORS` (line 19) `#define KSECTORS`
 
 #### `block.c`
-**Path:** [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/block.c)
+**Path:** [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/block.c)
 **File Doc:** *Block device layer for MiniFS.*
 
 **Functions:**
@@ -2750,7 +2750,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `BC_LINE` (line 62) `#define BC_LINE(idx)`
 
 #### `driver.c`
-**Path:** [`drivers/driver.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/driver.c)
+**Path:** [`drivers/driver.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/driver.c)
 **File Doc:** *driver.c -- Device registry for the Strategy-pattern driver layer.*
 
 **Functions:**
@@ -2764,7 +2764,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `device_count` (line 85) `int device_count(void)`
 
 #### `ide.c`
-**Path:** [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/ide.c)
+**Path:** [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/ide.c)
 **File Doc:** *IDE/ATA PIO driver for MiniOS.*
 
 **Functions:**
@@ -2789,7 +2789,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `ide_write_sector` (line 218) `int ide_write_sector(unsigned int lba, const void *buf)`
 
 #### `kbd.c`
-**Path:** [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/kbd.c)
+**Path:** [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/kbd.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -2834,7 +2834,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `KBD_RAW_LEN` (line 141) `#define KBD_RAW_LEN`
 
 #### `mouse.c`
-**Path:** [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/mouse.c)
+**Path:** [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/mouse.c)
 **File Doc:** *Docstring: PS/2 mouse device driver (drivers/mouse.c).*
 
 **Functions:**
@@ -2847,7 +2847,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `wrong` (line 83) `* later packet is framed wrong (a left press reads back as bit 1, * motion warps), permanently. */ mouse_write(HAL_MOUSE_CMD_RESET);`
 
 #### `nvme.c`
-**Path:** [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/nvme.c)
+**Path:** [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/nvme.c)
 
 **Functions:**
 - `xnv_outl` (line 48) `static void xnv_outl(unsigned short port, unsigned val)`
@@ -2906,7 +2906,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `NVME_TMO_MS` (line 39) `#define NVME_TMO_MS`
 
 #### `pcm2.c`
-**Path:** [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/pcm2.c)
+**Path:** [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/pcm2.c)
 **File Doc:** *drivers/pcm2.c -- low-latency PCM audio over SB16 single-cycle DMA.*
 
 **Functions:**
@@ -2958,7 +2958,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `PCM2_BLOCK_SLACK_MS` (line 60) `#define PCM2_BLOCK_SLACK_MS`
 
 #### `pcspk.c`
-**Path:** [`drivers/pcspk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/pcspk.c)
+**Path:** [`drivers/pcspk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/pcspk.c)
 **File Doc:** *PC speaker driver with a software master volume. The speaker has no*
 
 **Functions:**
@@ -2984,7 +2984,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `SPEAKER_ENABLE_BITS` (line 24) `#define SPEAKER_ENABLE_BITS`
 
 #### `rtc.c`
-**Path:** [`drivers/rtc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/rtc.c)
+**Path:** [`drivers/rtc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/rtc.c)
 **File Doc:** *CMOS RTC time-of-day reader. The desktop clock and the shell `date` builtin*
 
 **Functions:**
@@ -3017,7 +3017,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `RTC_UPDATE_WAIT` (line 33) `#define RTC_UPDATE_WAIT`
 
 #### `sb16.c`
-**Path:** [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/sb16.c)
+**Path:** [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/sb16.c)
 **File Doc:** *Sound Blaster 16 DMA audio driver.*
 
 **Functions:**
@@ -3089,7 +3089,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `SB16_SQ_CYCLE` (line 91) `#define SB16_SQ_CYCLE`
 
 #### `usbblk.c`
-**Path:** [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/usbblk.c)
+**Path:** [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/usbblk.c)
 **File Doc:** *usbblk.c -- USB mass storage, Bulk-Only Transport over SCSI.*
 
 **Imported by:** `test_usbblk.c`
@@ -3151,7 +3151,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `ubk_disk_t` (line 44) - *Docstring: One registered disk: its device record, the OUT and IN endpoint indices, the sector count, and the tag counter that pairs each CBW with its CSW. The transfer buffers are heap, because the controller cannot reach * .bss under KASLR.*
 
 #### `usbhid.c`
-**Path:** [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/usbhid.c)
+**Path:** [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/usbhid.c)
 **File Doc:** *usbhid.c -- USB HID boot-protocol keyboard and mouse.*
 
 **Imported by:** `test_usbhid.c`
@@ -3195,7 +3195,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `usbhid_dev_t` (line 40) - *Docstring: A claimed HID interface: the device record, the endpoint index that serves it, and the previous report so the next one can be * differenced against it.*
 
 #### `virtio_blk.c`
-**Path:** [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/virtio_blk.c)
+**Path:** [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_blk.c)
 **File Doc:** *Docstring: drivers/virtio_blk.c -- Polled legacy virtio-blk driver.*
 
 **Functions:**
@@ -3248,7 +3248,7 @@ Machine-readable Code Property Graph (CPG) in JSON-LD format. This block allows 
 - `vblk_req_t` (line 56)
 
 #### `virtio_net.c`
-**Path:** [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/virtio_net.c)
+**Path:** [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_net.c)
 **File Doc:** *Docstring: drivers/virtio_net.c -- Polled legacy virtio-net driver.*
 
 **Functions:**
@@ -3303,7 +3303,7 @@ int vnet_init(void)`
 - `VNET_ST_LINK_UP` (line 61) `#define VNET_ST_LINK_UP`
 
 #### `xhci.c`
-**Path:** [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/xhci.c)
+**Path:** [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/xhci.c)
 **File Doc:** *xhci.c -- xHCI host controller driver, polled event ring.*
 
 **Imported by:** `test_usbblk.c`, `test_usbhid.c`, `test_xhci.c`
@@ -3537,7 +3537,7 @@ int vnet_init(void)`
 - `xhc_devrec_t` (line 276) - *Docstring: One enumerated device, with its cached configuration * descriptor on the heap.*
 
 #### `ext4.c`
-**Path:** [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/ext4.c)
+**Path:** [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/ext4.c)
 **File Doc:** *================================================================*
 
 **Imported by:** `test_ext4.c`
@@ -3599,7 +3599,7 @@ int vnet_init(void)`
 - `ext_ino_t` (line 115) - *Decoded inode: kind (0 file, 1 dir), size, extent root or legacy * block list (copied, so later reads never re-parse the inode).*
 
 #### `fat32.c`
-**Path:** [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/fat32.c)
+**Path:** [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/fat32.c)
 **File Doc:** *================================================================*
 
 **Imported by:** `test_fat32.c`
@@ -3651,7 +3651,7 @@ int vnet_init(void)`
 - `fat_geo_t` (line 51) - *Parsed BPB plus derived geometry. secs = total data clusters + 2 (cluster numbers 0/1 are reserved), so a valid cluster is * 2 <= c < nclus + 2.*
 
 #### `fsimg.c`
-**Path:** [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/fsimg.c)
+**Path:** [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/fsimg.c)
 **File Doc:** *================================================================*
 
 **Imported by:** `test_ext4.c`, `test_fat32.c`
@@ -3668,7 +3668,7 @@ int vnet_init(void)`
                 char *right, unsigne...`
 
 #### `kfile.c`
-**Path:** [`fs/kfile.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/kfile.c)
+**Path:** [`fs/kfile.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/kfile.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -3706,7 +3706,7 @@ int vnet_init(void)`
 - `krewind` (line 678) `void krewind(KFILE *f)`
 
 #### `minifs.c`
-**Path:** [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/minifs.c)
+**Path:** [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/minifs.c)
 **File Doc:** *MiniFS: minimal Unix-like filesystem for MiniOS.*
 
 **Functions:**
@@ -3791,7 +3791,7 @@ void minifs_journal_touch(unsigned int phys)`
 - `MINIFS_INODE_CRC_OFF` (line 130) `#define MINIFS_INODE_CRC_OFF`
 
 #### `pcache.c`
-**Path:** [`fs/pcache.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/pcache.c)
+**Path:** [`fs/pcache.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/pcache.c)
 **File Doc:** *Docstring: fs/pcache.c -- page cache store for MiniFS (T5 slice 1).*
 
 **Imported by:** `test_pcache.c`
@@ -3820,7 +3820,7 @@ int pcache_put_if(int...`
 - `pcache_slot_t` (line 17)
 
 #### `ramdisk.c`
-**Path:** [`fs/ramdisk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/ramdisk.c)
+**Path:** [`fs/ramdisk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/ramdisk.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -3855,7 +3855,7 @@ int pcache_put_if(int...`
 - `RDSuper` (line 26)
 
 #### `vfs.c`
-**Path:** [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/vfs.c)
+**Path:** [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/vfs.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -3913,7 +3913,7 @@ in...`
 - `mem_file_t` (line 461)
 
 #### `zip.c`
-**Path:** [`fs/zip.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/fs/zip.c)
+**Path:** [`fs/zip.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/zip.c)
 **File Doc:** *zip.c — the unzip/zip shell builtins over the miniz zip library.*
 
 **Functions:**
@@ -3930,7 +3930,7 @@ static int zip_sanitize_name(con...`
 - `mz_zip_writer_mem_size` (line 19) `size_t mz_zip_writer_mem_size(mz_zip_archive *pZip);`
 
 #### `abi.c`
-**Path:** [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/abi.c)
+**Path:** [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/abi.c)
 **File Doc:** *Docstring: kernel/abi.c -- Boot-time ABI manifest gate.*
 
 **Functions:**
@@ -3939,7 +3939,7 @@ static int zip_sanitize_name(con...`
 - `abi_check_manifest` (line 74) `int abi_check_manifest(void)` - *p += 2; if (!abi_parse_num(&p, end, &c)) return ABI_BAD_FORMAT; if (p + 1 != end || *p != '\n') return ABI_BAD_FORMAT; if ((long)v != version) return ABI_VERSION_MISMATCH; if (c != checksum) return ABI_CHECKSUM_MISMATCH; return ABI_OK; } #ifndef ABI_HOST_TEST /** Docstring: Read etc/abi from the ramdisk and verify the running ABI.*
 
 #### `batch.c`
-**Path:** [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/batch.c)
+**Path:** [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/batch.c)
 **File Doc:** *Docstring: kernel/batch.c -- Ordered batch executor.*
 
 **Functions:**
@@ -3947,7 +3947,7 @@ static int zip_sanitize_name(con...`
                 int *completed, ...` - *Docstring: Run ops in order, storing one result per index.  Returns BATCH_OK when every operation dispatched without a negative result. On the first negative dispatch result, stops immediately and returns that error. completed always reports the number of successful operations, including on early refusal (zero). A null dispatch table entry for a known opcode is treated as BATCH_ERR_OPCODE, never called.*
 
 #### `clip.c`
-**Path:** [`kernel/clip.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/clip.c)
+**Path:** [`kernel/clip.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/clip.c)
 **File Doc:** *Docstring: kernel/clip.c -- Shared text clipboard.*
 
 **Functions:**
@@ -3959,7 +3959,7 @@ static int zip_sanitize_name(con...`
 - `CLIP_MAX` (line 17) `#define CLIP_MAX`
 
 #### `console.c`
-**Path:** [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/console.c)
+**Path:** [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/console.c)
 **File Doc:** *console.c -- Execution-context output: text console, capture, libc names.*
 
 **Functions:**
@@ -3995,7 +3995,7 @@ static int zip_sanitize_name(con...`
 - `REDIR_MAX_BYTES` (line 97) `#define REDIR_MAX_BYTES`
 
 #### `console_in.c`
-**Path:** [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/console_in.c)
+**Path:** [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/console_in.c)
 **File Doc:** *Docstring: Console input device (kernel/console_in.c).*
 
 **Functions:**
@@ -4036,7 +4036,7 @@ static int zip_sanitize_name(con...`
 - `SB_EXIT` (line 306) `#define SB_EXIT`
 
 #### `cvm_host.c`
-**Path:** [`kernel/cvm_host.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/cvm_host.c)
+**Path:** [`kernel/cvm_host.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/cvm_host.c)
 
 **Functions:**
 - `n_strcmp` (line 22) `static int64_t n_strcmp(void *vm, int ac, uint64_t *av)`
@@ -4086,7 +4086,7 @@ static int zip_sanitize_name(con...`
 - `cvm_main` (line 437) `int cvm_main(int argc, char **argv)`
 
 #### `ed25519.c`
-**Path:** [`kernel/ed25519.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/ed25519.c)
+**Path:** [`kernel/ed25519.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/ed25519.c)
 **File Doc:** *Docstring: kernel/ed25519.c -- Ed25519 signature verification.*
 
 **Functions:**
@@ -4134,7 +4134,7 @@ static int zip_sanitize_name(con...`
 - `ed_u64` (line 23) `typedef unsigned long long ed_u64;` - *Field elements are four little-endian 64-bit limbs. Products use __uint128_t schoolbook multiply with repeated 38-folds, and scalars reduce mod L by binary long division, so no transcription-risk prime multiple tables are needed. Point decoding recovers x by exponentiation with a sqrt(-1) adjustment computed at run time, so the only transcribed constants are the base point encoding, L, q and the SHA-512 table, all generated by script and pinned by tests/test_sign.c.  Every input to verification is public (signature, message, key), so variable-time field arithmetic is acceptable here; the scalar multiply still uses double-and-add-always out of hygiene.*
 
 #### `editor.c`
-**Path:** [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/editor.c)
+**Path:** [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/editor.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -4166,7 +4166,7 @@ static int zip_sanitize_name(con...`
 - `EditBuf` (line 29)
 
 #### `exec.c`
-**Path:** [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/exec.c)
+**Path:** [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/exec.c)
 **File Doc:** *exec.c - Process execution: setjmp/longjmp, k_exec_user, k_run_rel, kexit.*
 
 **Functions:**
@@ -4187,7 +4187,7 @@ static int zip_sanitize_name(con...`
 - `syscall_kstack` (line 116) `extern unsigned long syscall_kstack;` - *unsigned long sp = ((unsigned long)p - (unsigned long)nwords * 8) & ~15UL; unsigned long *w = (unsigned long *)sp; int idx = 0; w[idx++] = (unsigned long)argc; for (i = 0; i < argc; i++) w[idx++] = (unsigned long)argp[i]; w[idx++] = 0; w[idx++] = 0; w[idx++] = 6;  w[idx++] = 4096; w[idx++] = 25; w[idx++] = (unsigned long)randp; w[idx++] = 0;  w[idx++] = 0; return w; } /* Enter a ring-3 program via iretq.*
 
 #### `futex.c`
-**Path:** [`kernel/futex.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/futex.c)
+**Path:** [`kernel/futex.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/futex.c)
 **File Doc:** *Docstring: kernel/futex.c -- Kernel side of the futex contract.*
 
 **Functions:**
@@ -4207,7 +4207,7 @@ static int zip_sanitize_name(con...`
 - `t_cur_pid` (line 13) `extern int t_cur_pid;` - *ifdef SYNC_HOST_CURRENT_PID*
 
 #### `klog.c`
-**Path:** [`kernel/klog.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/klog.c)
+**Path:** [`kernel/klog.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/klog.c)
 **File Doc:** *klog.c - Structured kernel logging with levels and subsystems.*
 
 **Functions:**
@@ -4221,7 +4221,7 @@ static int zip_sanitize_name(con...`
                   const void *data, ...`
 
 #### `ldso_parse.c`
-**Path:** [`kernel/ldso_parse.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/ldso_parse.c)
+**Path:** [`kernel/ldso_parse.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/ldso_parse.c)
 **File Doc:** *Docstring: kernel/ldso_parse.c -- pure dynamic-table parsing (T8 ld.so).*
 
 **Imported by:** `test_ldso.c`
@@ -4262,7 +4262,7 @@ static int zip_sanitize_name(con...`
 - `LDSO_HASH_HDR` (line 16) `#define LDSO_HASH_HDR`
 
 #### `loader.c`
-**Path:** [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/loader.c)
+**Path:** [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/loader.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -4343,7 +4343,7 @@ sta...`
 - `LdsoLibEnt` (line 388)
 
 #### `lz4_kernel.c`
-**Path:** [`kernel/lz4_kernel.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/lz4_kernel.c)
+**Path:** [`kernel/lz4_kernel.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/lz4_kernel.c)
 
 **Functions:**
 - `LZ4_read32` (line 7) `static inline unsigned int LZ4_read32(const unsigned char *p)`
@@ -4360,7 +4360,7 @@ sta...`
 - `HASH_SIZE` (line 5) `#define HASH_SIZE`
 
 #### `minifetch.c`
-**Path:** [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/minifetch.c)
+**Path:** [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/minifetch.c)
 **File Doc:** *Docstring: kernel/minifetch.c -- neofetch-style system screen.*
 
 **Functions:**
@@ -4375,7 +4375,7 @@ sta...`
 - `minifetch_cfg` (line 21)
 
 #### `cow.c`
-**Path:** [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/cow.c)
+**Path:** [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm/cow.c)
 **File Doc:** *Docstring: kernel/mm/cow.c -- Copy-on-write fork support.*
 
 **Functions:**
@@ -4415,7 +4415,7 @@ unsigned long cow_fork_...`
 - `cow_entry_t` (line 58)
 
 #### `paging.c`
-**Path:** [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/paging.c)
+**Path:** [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm/paging.c)
 **File Doc:** *paging.c - Page table management for the user window and per-process KPTI.*
 
 **Functions:**
@@ -4464,7 +4464,7 @@ void ...`
 - `mm_lock` (line 696) `extern spinlock_t mm_lock;`
 
 #### `swap.c`
-**Path:** [`kernel/mm/swap.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/swap.c)
+**Path:** [`kernel/mm/swap.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm/swap.c)
 **File Doc:** *swap.c - Swap-out/swap-in for the user window (LZ4-compressed disk swap).*
 
 **Functions:**
@@ -4483,7 +4483,7 @@ void ...`
 - `SWAP_MAGIC` (line 22) `#define SWAP_MAGIC`
 
 #### `tlb.c`
-**Path:** [`kernel/mm/tlb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/tlb.c)
+**Path:** [`kernel/mm/tlb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm/tlb.c)
 **File Doc:** *tlb.c - cross-CPU TLB shootdown (docs/spec/smp-sched.md, "TLB shootdown").*
 
 **Functions:**
@@ -4496,7 +4496,7 @@ void ...`
 - `TLB_SHOOT_SPIN_MAX` (line 24) `#define TLB_SHOOT_SPIN_MAX`
 
 #### `mm.c`
-**Path:** [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm.c)
+**Path:** [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/mm.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -4515,7 +4515,7 @@ void ...`
 - `KMALLOC_REPORT_EVERY` (line 50) `#define KMALLOC_REPORT_EVERY`
 
 #### `panic.c`
-**Path:** [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/panic.c)
+**Path:** [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/panic.c)
 **File Doc:** *Docstring: kernel/panic.c -- Kernel panic screen.*
 
 **Functions:**
@@ -4526,7 +4526,7 @@ void ...`
         unsigned long rip, unsigned lo...` - *Docstring: Paint the panic screen for an unrecoverable fault and halt when asked. vector/err/rip/rsp come from the trap frame, rbp is the faulting frame pointer. halt != 0 ends in hlt (real faults); halt == 0 returns (the `panic` builtin demo). Re-entry halts * silently: the banner path itself faulted, nothing more can print.*
 
 #### `percpu_rq.c`
-**Path:** [`kernel/percpu_rq.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/percpu_rq.c)
+**Path:** [`kernel/percpu_rq.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/percpu_rq.c)
 **File Doc:** *Docstring: kernel/percpu_rq.c -- Per-CPU runqueue hints and stealing.*
 
 **Functions:**
@@ -4542,7 +4542,7 @@ void ...`
               unsigned long *d...` - *irqflags_t flags; int due = 0; if (!rq_cpu_valid(cpu)) return 1; spin_lock_irqsave(&rqueues[cpu].lock, &flags); if (rqueues[cpu].polls >= RQ_RESCAN_PERIOD) { rqueues[cpu].polls = 0; due = 1; } spin_unlock_irqrestore(&rqueues[cpu].lock, flags); return due; } /** Docstring: Snapshot hits, steals and drops for diagnostics.*
 
 #### `printf.c`
-**Path:** [`kernel/printf.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/printf.c)
+**Path:** [`kernel/printf.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/printf.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -4562,7 +4562,7 @@ void ...`
 - `snctx` (line 177)
 
 #### `proc_sec.c`
-**Path:** [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/proc_sec.c)
+**Path:** [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/proc_sec.c)
 **File Doc:** *Docstring: proc_sec.c -- per-process security state: the Linux seccomp*
 
 **Functions:**
@@ -4617,7 +4617,7 @@ void ...`
 - `ref` (line 47) `typedef struct sec_filter { int ref;` - *define ERR_ENOMEM  (-12) define ERR_EACCES  (-13) define ERR_EINVAL  (-22) define ERR_ENOSYS  (-38) define ERR_EOPNOTSUPP (-95)*
 
 #### `rcu.c`
-**Path:** [`kernel/rcu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/rcu.c)
+**Path:** [`kernel/rcu.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/rcu.c)
 **File Doc:** *Docstring: kernel/rcu.c -- Epoch grace periods over scheduler ticks.*
 
 **Functions:**
@@ -4640,7 +4640,7 @@ void ...`
 - `rcu_state_t` (line 28)
 
 #### `redirect.c`
-**Path:** [`kernel/redirect.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/redirect.c)
+**Path:** [`kernel/redirect.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/redirect.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -4649,7 +4649,7 @@ void ...`
 - `shell_take_redirect` (line 25) `int shell_take_redirect(int *argc, char **argv, char **path, int *append_mode)`
 
 #### `sched.c`
-**Path:** [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c)
+**Path:** [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c)
 
 **Functions:**
 - `sched_tick_audio` (line 26) `static void sched_tick_audio(void *ctx)` - *#include "rcu.h" #include "proc_sec.h" #include "bootdefs.h" #include "vga_fb.h" #include "sb16.h" #include "pcm2.h" #include "tick.h" #include "arch/x86/hal_io.h" #include "arch/x86/msr.h" #include "drivers/mouse.h" #include "drivers/xhci.h" #include "tlb.h" /** Docstring: Audio tick adapter, forwards the bus dispatch to sb16_poll.*
@@ -4813,7 +4813,7 @@ void ...`
 - `mm_lock` (line 882) `extern spinlock_t mm_lock;` - *Guards the shared g_brk/g_brk_limit/user_mmap_cur view and the VMA trees against concurrent brk/mmap/munmap syscalls from threads on different CPUs.  Defined in kernel/syscalls.c; always taken INSIDE sched_lock (lock order: sched_lock -> mm_lock), never alone in the * scheduler paths.*
 
 #### `scrollback.c`
-**Path:** [`kernel/scrollback.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/scrollback.c)
+**Path:** [`kernel/scrollback.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/scrollback.c)
 **File Doc:** *scrollback.c - Console scrollback ring buffer.*
 
 **Functions:**
@@ -4829,7 +4829,7 @@ void ...`
 - `SCROLLBACK_ROWS` (line 12) `#define SCROLLBACK_ROWS`
 
 #### `seccomp_bpf.c`
-**Path:** [`kernel/seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/seccomp_bpf.c)
+**Path:** [`kernel/seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/seccomp_bpf.c)
 **File Doc:** *Docstring: seccomp_bpf.c -- classic BPF checker and interpreter for Linux*
 
 **Functions:**
@@ -4849,7 +4849,7 @@ void ...`
 - `SBPF_MEM_ALL` (line 14) `#define SBPF_MEM_ALL`
 
 #### `serial.c`
-**Path:** [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/serial.c)
+**Path:** [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/serial.c)
 **File Doc:** *serial.c -- COM1 16550 UART driver.*
 
 **Functions:**
@@ -4866,7 +4866,7 @@ void ...`
 - `COM1` (line 18) `#define COM1`
 
 #### `shell.c`
-**Path:** [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/shell.c)
+**Path:** [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/shell.c)
 
 **Functions:**
 - `shell_queue_launch` (line 87) `void shell_queue_launch(const char *cmd)` - *Queue a desktop-icon command to run after the current user program exits. Overwrites any earlier pending launch; safe to call from the ISR (it only * copies into a kernel buffer).*
@@ -4988,7 +4988,7 @@ static void shell_cmd_trac...`
 - `ShellRunDir` (line 61) - *Runnable-file lookup: a bare name is mapped to a toolchain directory by its suffix, so `ld.o` finds objects/ld.o, `fib.elf` finds bin/fib.elf and `w1.cvm` finds cvm/w1.cvm. A bare name with no recognised suffix (cp, freedom, ...) resolves through bin/, the command path. Every candidate is checked for existence before it is run, so a name can never be truncated * into a path it does not own.*
 
 #### `spawn.c`
-**Path:** [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/spawn.c)
+**Path:** [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/spawn.c)
 **File Doc:** *Docstring: Save the caller shared-window view into ctx.*
 
 **Functions:**
@@ -5006,7 +5006,7 @@ static void shell_cmd_trac...`
                   unsigned char *da...` - *do_kill(pid); do_waitpid(pid); rc = 130; break; } yield(); } } if (did_redirect && redirect_commit(redirect, 0) != 0) kprintf("SPAWN: redirect to %s failed, output dropped", redirect); return rc; } /** Docstring: Run a loaded image by ELF type, return child status.*
 
 #### `string.c`
-**Path:** [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c)
+**Path:** [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c)
 **File Doc:** *string.c -- Kernel string and memory functions.*
 
 **Functions:**
@@ -5025,7 +5025,7 @@ static void shell_cmd_trac...`
 - `katol` (line 95) `long katol(const char *s)`
 
 #### `symtab.c`
-**Path:** [`kernel/symtab.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/symtab.c)
+**Path:** [`kernel/symtab.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/symtab.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -5038,7 +5038,7 @@ static void shell_cmd_trac...`
 - `k_spawn` (line 65) `int k_spawn(const char *name, int argc, char **argv)`
 
 #### `sync.c`
-**Path:** [`kernel/sync.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sync.c)
+**Path:** [`kernel/sync.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sync.c)
 **File Doc:** *sync.c -- Blocking synchronization primitives (roadmap Phase 3.1).*
 
 **Functions:**
@@ -5072,7 +5072,7 @@ static void shell_cmd_trac...`
 - `t_cur_pid` (line 24) `extern int t_cur_pid;` - *Host unit-test hook (tests/test_sync.c, `make test-sync`): current_pid * is mapped to this test global by -Dcurrent_pid=t_cur_pid.*
 
 #### `syscalls.c`
-**Path:** [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls.c)
+**Path:** [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls.c)
 **File Doc:** *syscalls.c - Linux x86-64 syscall dispatcher and SYS_SPAWN.*
 
 **Functions:**
@@ -5334,7 +5334,7 @@ static long sys_linux_clock_nanosleep(long a1, long a2, long a3, lon...`
 - `gfx_win_title` (line 702) `extern const char *gfx_win_title;`
 
 #### `syscalls_proc.c`
-**Path:** [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls_proc.c)
+**Path:** [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls_proc.c)
 **File Doc:** *syscalls_proc.c - Process-management syscall handlers.*
 
 **Functions:**
@@ -5368,7 +5368,7 @@ long sys_linux_wait4(long a...`
 - `LINUX_ESRCH` (line 199) `#define LINUX_ESRCH`
 
 #### `tick.c`
-**Path:** [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/tick.c)
+**Path:** [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/tick.c)
 **File Doc:** *Docstring: Tick listener bus implementation.*
 
 **Functions:**
@@ -5387,7 +5387,7 @@ long sys_linux_wait4(long a...`
 - `tick_slot_t` (line 15) - *Docstring: Tick listener bus implementation.  Owns two fixed listener tables behind the tick.h contract. Tables are static storage, cleared by tick_reset, appended by the register calls and read by the run calls. No allocation, no locks, no user pointers. Registration is boot-time only; dispatch is ISR-safe because it only reads entries written before sti.  #include "tick.h" #include <stddef.h> /** Docstring: Single registered listener slot.*
 
 #### `time.c`
-**Path:** [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c)
+**Path:** [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/time.c)
 **File Doc:** *================================================================*
 
 **Functions:**
@@ -5397,7 +5397,7 @@ long sys_linux_wait4(long a...`
 - `ktime_us` (line 41) `unsigned long ktime_us(void)` - *Microsecond resolution over the same calibrated ratio (Phase 0.2/0.3: clock_gettime nsec and gettimeofday usec both derive from here, so the * two clocks share one source and never disagree about ordering).*
 
 #### `vga_cursor.c`
-**Path:** [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_cursor.c)
+**Path:** [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_cursor.c)
 **File Doc:** *Docstring: Hardware pointer sprite layer (kernel/vga_cursor.c).*
 
 **Functions:**
@@ -5418,7 +5418,7 @@ long sys_linux_wait4(long a...`
 - `CURSOR_TIP_Y` (line 29) `#define CURSOR_TIP_Y`
 
 #### `vga_fb.c`
-**Path:** [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c)
+**Path:** [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c)
 
 **Functions:**
 - `wm_geom_cfg` (line 49) `static wm_geom_config_t wm_geom_cfg(void)` - */** Docstring: Focus ids share one space across terminals and graphics. _Static_assert(WM_FOCUS_GFX == WM_WINDOW_GFX_ID, "gfx focus id drifted from unified window contract"); /** Docstring: File-scope drag state shared by the tick and focus paths. static int wm_dragging; static int wm_grab_cx; static int wm_skip_drag; static int wm_gdrag; static int wm_ggx; static int wm_ggy; /** Docstring: Geometry config derived once from the font layout.*
@@ -5645,7 +5645,7 @@ void term_clear(void)`
 - `termwin_t` (line 941)
 
 #### `vga_fx.c`
-**Path:** [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fx.c)
+**Path:** [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fx.c)
 **File Doc:** *DOOM-melt desktop effects (see headers/vga_fx.h for the contract).*
 
 **Functions:**
@@ -5661,8 +5661,8 @@ void term_clear(void)`
     const unsigned int *oldb, const unsigned in...` - *Drive one old->new melt. The framebuffer must show the old rect on entry * and shows the new rect on return.*
 - `vga_fx_melt_from_black` (line 159) `void vga_fx_melt_from_black(int x, int y, int w, int h, const unsigned int *newb)` - *Boot melt: the framebuffer is already cleared to black on entry, so no * old snapshot is needed; the new frame scrolls down over black.*
 
-#### [`kernel.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel.c)
-**Path:** [`kernel.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel.c)
+#### [`kernel.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel.c)
+**Path:** [`kernel.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel.c)
 **File Doc:** *kernel.c -- Mediator: boot orchestration and the syscall trampoline.*
 
 **Functions:**
@@ -5689,7 +5689,7 @@ void kmain(void)`
 - `ramdisk_end` (line 180) `extern char ramdisk_end[];`
 
 #### `net.c`
-**Path:** [`net/net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/net.c)
+**Path:** [`net/net.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/net.c)
 **File Doc:** *MiniOS network stack: virtio-net preferred, rtl8139 fallback, under*
 
 **Functions:**
@@ -5867,7 +5867,7 @@ int net_accept(int fd, uns...`
 - `net_udp_sock` (line 445) - *int           so_error;   /* pending error for SO_ERROR (positive errno) unsigned long syn_deadline; unsigned long syn_retry; }; /* One received datagram. struct net_udp_dgram { unsigned short len; unsigned short sport; unsigned char  sip[4]; unsigned char  data[NET_UDP_DGRAM_MAX]; }; /* Datagram socket: a bounded ring of received datagrams.*
 
 #### `rtl8139.c`
-**Path:** [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/rtl8139.c)
+**Path:** [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/rtl8139.c)
 
 **Functions:**
 - `outl_port` (line 29) `static void outl_port(unsigned short port, unsigned int val)` - *Byte/word port I/O comes from kernel.h (outb/inb/outw/inw, same asm). * Only the dword pair stays local: the shared header has no outl/inl.*
@@ -5904,7 +5904,7 @@ int net_accept(int fd, uns...`
 - `RTL_TX_YIELD_EVERY` (line 166) `#define RTL_TX_YIELD_EVERY`
 
 #### `tls.c`
-**Path:** [`net/tls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls.c)
+**Path:** [`net/tls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls.c)
 **File Doc:** *tls.c - TLS 1.2 client sessions for MiniOS.*
 
 **Functions:**
@@ -5946,7 +5946,7 @@ int net_accept(int fd, uns...`
 - `PORT_IO_DEFINED` (line 809) `#define PORT_IO_DEFINED`
 
 #### `tls_crypto.c`
-**Path:** [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_crypto.c)
+**Path:** [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_crypto.c)
 **File Doc:** *tls_crypto.c - the crypto behind the kernel TLS 1.2 client.*
 
 **Functions:**
@@ -6072,7 +6072,7 @@ int net_accept(int fd, uns...`
 - `gf128` (line 316)
 
 #### `tls_x509.c`
-**Path:** [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_x509.c)
+**Path:** [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/net/tls_x509.c)
 **File Doc:** *tls_x509.c - minimal X.509 DER parsing and chain verification.*
 
 **Functions:**
@@ -6117,7 +6117,7 @@ int net_accept(int fd, uns...`
 - `x509_cert` (line 265)
 
 #### `doomedit.c`
-**Path:** [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomedit/doomedit.c)
+**Path:** [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomedit/doomedit.c)
 **File Doc:** *doomedit.c - tile map editor that builds playable Doom PWADs.*
 
 **Functions:**
@@ -6233,7 +6233,7 @@ int net_accept(int fd, uns...`
 - `DMAP_BRUSH_COUNT` (line 230) `#define DMAP_BRUSH_COUNT`
 
 #### `am_map.c`
-**Path:** [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/am_map.c)
+**Path:** [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/am_map.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   DESCRIPTION:  the automap code*
 
 **Functions:**
@@ -6356,7 +6356,7 @@ AM_drawThings
 - `islope_t` (line 131)
 
 #### `d_event.c`
-**Path:** [`progs/doomgeneric/d_event.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_event.c)
+**Path:** [`progs/doomgeneric/d_event.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_event.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   DESCRIPTION: Event handling.  Events are asynchronous inputs generally generated by the game user. Events can be discarded if no responder claims them*
 
 **Functions:**
@@ -6367,13 +6367,13 @@ AM_drawThings
 - `MAXEVENTS` (line 25) `#define MAXEVENTS`
 
 #### `d_items.c`
-**Path:** [`progs/doomgeneric/d_items.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_items.c)
+**Path:** [`progs/doomgeneric/d_items.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_items.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:    We are referring to sprite numbers.     PSPRITE ACTIONS for waepons. This struct controls the weapon animations.  Each entry is: ammo/amunition type*
 
 *No symbols extracted*
 
 #### `d_iwad.c`
-**Path:** [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c)
+**Path:** [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_iwad.c)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Search for and locate an IWAD file, and initialize according to the IWAD type.*
 
 **Functions:**
@@ -6410,7 +6410,7 @@ AM_drawThings
 - `registry_value_t` (line 83)
 
 #### `d_loop.c`
-**Path:** [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_loop.c)
+**Path:** [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_loop.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Main loop code.*
 
 **Functions:**
@@ -6438,7 +6438,7 @@ AM_drawThings
 - `ticcmd_set_t` (line 45)
 
 #### `d_main.c`
-**Path:** [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c)
+**Path:** [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_main.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: DOOM main program (D_DoomMain) and game loop (D_DoomLoop), plus functions to determine game mode (shareware, registered), parse command line parameters, configure game parameters (turbo), and call the startup functions.*
 
 **Functions:**
@@ -6475,7 +6475,7 @@ AM_drawThings
 - `sidemove` (line 1352) `extern int sidemove[2];`
 
 #### `d_mode.c`
-**Path:** [`progs/doomgeneric/d_mode.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_mode.c)
+**Path:** [`progs/doomgeneric/d_mode.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_mode.c)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   DESCRIPTION: Functions and definitions relating to the game type and operational mode.    Valid game mode/mission combinations, with the number of episodes/maps for each.*
 
 **Functions:**
@@ -6488,7 +6488,7 @@ AM_drawThings
 - `D_GameMissionString` (line 182) `char *D_GameMissionString(GameMission_t mission)`
 
 #### `d_net.c`
-**Path:** [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_net.c)
+**Path:** [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_net.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: DOOM Network game communication and protocol, all OS independend parts.*
 
 **Functions:**
@@ -6504,19 +6504,19 @@ AM_drawThings
 - `advancedemo` (line 73) `extern boolean advancedemo;`
 
 #### `doomdef.c`
-**Path:** [`progs/doomgeneric/doomdef.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomdef.c)
+**Path:** [`progs/doomgeneric/doomdef.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomdef.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: DoomDef - basic defines for DOOM, e.g. Version, game mode and skill level, and display parameters.      Location for any defines turned variables.  None.*
 
 *No symbols extracted*
 
 #### `doomgeneric.c`
-**Path:** [`progs/doomgeneric/doomgeneric.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric.c)
+**Path:** [`progs/doomgeneric/doomgeneric.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric.c)
 
 **Functions:**
 - `dg_Create` (line 6) `void dg_Create()`
 
 #### `doomgeneric_minios.c`
-**Path:** [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_minios.c)
+**Path:** [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_minios.c)
 **File Doc:** *doomgeneric_minios.c - MiniOS platform layer for doomgeneric.*
 
 **Functions:**
@@ -6557,7 +6557,7 @@ AM_drawThings
 - `myargv` (line 234) `extern char **myargv;`
 
 #### `doomgeneric_sdl.c`
-**Path:** [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_sdl.c)
+**Path:** [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_sdl.c)
 **File Doc:** *doomgeneric for soso os*
 
 **Functions:**
@@ -6575,7 +6575,7 @@ AM_drawThings
 - `KEYQUEUE_SIZE` (line 17) `#define KEYQUEUE_SIZE`
 
 #### `doomgeneric_soso.c`
-**Path:** [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_soso.c)
+**Path:** [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_soso.c)
 **File Doc:** *doomgeneric for soso os*
 
 **Enums:**
@@ -6598,7 +6598,7 @@ AM_drawThings
 - `KEYQUEUE_SIZE` (line 24) `#define KEYQUEUE_SIZE`
 
 #### `doomgeneric_sosox.c`
-**Path:** [`progs/doomgeneric/doomgeneric_sosox.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_sosox.c)
+**Path:** [`progs/doomgeneric/doomgeneric_sosox.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_sosox.c)
 **File Doc:** *doomgeneric for soso os (nano-x version) TODO: get keys from X, not using direct keyboard access!*
 
 **Functions:**
@@ -6618,7 +6618,7 @@ AM_drawThings
 - `KEYQUEUE_SIZE` (line 24) `#define KEYQUEUE_SIZE`
 
 #### `doomgeneric_win.c`
-**Path:** [`progs/doomgeneric/doomgeneric_win.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_win.c)
+**Path:** [`progs/doomgeneric/doomgeneric_win.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_win.c)
 
 **Functions:**
 - `convertToDoomKey` (line 20) `static unsigned char convertToDoomKey(unsigned char key)`
@@ -6635,7 +6635,7 @@ AM_drawThings
 - `KEYQUEUE_SIZE` (line 14) `#define KEYQUEUE_SIZE`
 
 #### `doomgeneric_xlib.c`
-**Path:** [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_xlib.c)
+**Path:** [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric_xlib.c)
 
 **Functions:**
 - `convertToDoomKey` (line 27) `static unsigned char convertToDoomKey(unsigned int key)`
@@ -6651,25 +6651,25 @@ AM_drawThings
 - `KEYQUEUE_SIZE` (line 21) `#define KEYQUEUE_SIZE`
 
 #### `doomstat.c`
-**Path:** [`progs/doomgeneric/doomstat.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomstat.c)
+**Path:** [`progs/doomgeneric/doomstat.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomstat.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Put all global tate variables here.      Game Mode - identify IWAD as shareware, retail etc.*
 
 *No symbols extracted*
 
 #### `dstrings.c`
-**Path:** [`progs/doomgeneric/dstrings.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/dstrings.c)
+**Path:** [`progs/doomgeneric/dstrings.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/dstrings.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Globally defined strings.*
 
 *No symbols extracted*
 
 #### `dummy.c`
-**Path:** [`progs/doomgeneric/dummy.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/dummy.c)
+**Path:** [`progs/doomgeneric/dummy.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/dummy.c)
 
 **Functions:**
 - `I_InitTimidityConfig` (line 43) `void I_InitTimidityConfig(void)`
 
 #### `f_finale.c`
-**Path:** [`progs/doomgeneric/f_finale.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/f_finale.c)
+**Path:** [`progs/doomgeneric/f_finale.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/f_finale.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Game completion, final screen animation.     Functions.*
 
 **Functions:**
@@ -6703,7 +6703,7 @@ F_DrawPatchCol
 - `hu_font` (line 224) `extern patch_t *hu_font[HU_FONTSIZE];` - *include "hu_stuff.h"*
 
 #### `f_wipe.c`
-**Path:** [`progs/doomgeneric/f_wipe.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/f_wipe.c)
+**Path:** [`progs/doomgeneric/f_wipe.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/f_wipe.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Mission begin melt/wipe screen special effect.*
 
 **Functions:**
@@ -6764,7 +6764,7 @@ wipe_ScreenWipe
   int	ticks )`
 
 #### `g_game.c`
-**Path:** [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c)
+**Path:** [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/g_game.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  none*
 
 **Functions:**
@@ -6842,7 +6842,7 @@ G_InitNew
 - `setsizeneeded` (line 1534) `extern boolean setsizeneeded;` - *G_InitFromSavegame Can be called by the startup code or the menu task.*
 
 #### `gusconf.c`
-**Path:** [`progs/doomgeneric/gusconf.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/gusconf.c)
+**Path:** [`progs/doomgeneric/gusconf.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/gusconf.c)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: GUS emulation code.  Actually emulating a GUS is far too much work; fortunately GUS "emulation" already exists in the form of Timidity, which supports GUS patch files. This code therefore converts Doom's DMXGUS lump into an equivalent Timidity configuration file.*
 
 **Functions:**
@@ -6862,7 +6862,7 @@ G_InitNew
 - `gus_config_t` (line 34)
 
 #### `hu_lib.c`
-**Path:** [`progs/doomgeneric/hu_lib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/hu_lib.c)
+**Path:** [`progs/doomgeneric/hu_lib.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/hu_lib.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  heads-up text and input code*
 
 **Functions:**
@@ -6930,7 +6930,7 @@ HUlib_keyInIText
 - `automapactive` (line 34) `extern boolean automapactive;`
 
 #### `hu_stuff.c`
-**Path:** [`progs/doomgeneric/hu_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/hu_stuff.c)
+**Path:** [`progs/doomgeneric/hu_stuff.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/hu_stuff.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  Heads-up displays*
 
 **Functions:**
@@ -6964,7 +6964,7 @@ HUlib_keyInIText
 - `showMessages` (line 103) `extern int showMessages;`
 
 #### `i_cdmus.c`
-**Path:** [`progs/doomgeneric/i_cdmus.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_cdmus.c)
+**Path:** [`progs/doomgeneric/i_cdmus.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_cdmus.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   SDL implementation of the Hexen CD interface.*
 
 **Functions:**
@@ -6979,7 +6979,7 @@ HUlib_keyInIText
 - `I_CDMusTrackLength` (line 219) `int I_CDMusTrackLength(int track_num)`
 
 #### `i_endoom.c`
-**Path:** [`progs/doomgeneric/i_endoom.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_endoom.c)
+**Path:** [`progs/doomgeneric/i_endoom.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_endoom.c)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Exit text-mode ENDOOM screen.*
 
 **Functions:**
@@ -6990,7 +6990,7 @@ HUlib_keyInIText
 - `ENDOOM_H` (line 30) `#define ENDOOM_H`
 
 #### `i_input.c`
-**Path:** [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_input.c)
+**Path:** [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_input.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.*
 
 **Functions:**
@@ -7001,7 +7001,7 @@ HUlib_keyInIText
 - `I_InitInput` (line 338) `void I_InitInput(void)`
 
 #### `i_joystick.c`
-**Path:** [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_joystick.c)
+**Path:** [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_joystick.c)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: SDL Joystick code.*
 
 **Functions:**
@@ -7019,7 +7019,7 @@ HUlib_keyInIText
 - `DEAD_ZONE` (line 38) `#define DEAD_ZONE`
 
 #### `i_main.c`
-**Path:** [`progs/doomgeneric/i_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_main.c)
+**Path:** [`progs/doomgeneric/i_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_main.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Main program, simply calls D_DoomMain high level loop.   #include "config.h"   #include "doomtype.h" #include "i_system.h"   D_DoomMain() Not a globally visible function, just included for source reference, calls all startup code, parses command line options.*
 
 **Functions:**
@@ -7029,7 +7029,7 @@ HUlib_keyInIText
 - `dg_Create` (line 37) `void dg_Create();`
 
 #### `i_minios_sound.c`
-**Path:** [`progs/doomgeneric/i_minios_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_minios_sound.c)
+**Path:** [`progs/doomgeneric/i_minios_sound.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_minios_sound.c)
 
 **Functions:**
 - `sys_tone_hw` (line 32) `static long sys_tone_hw(unsigned f)`
@@ -7092,7 +7092,7 @@ HUlib_keyInIText
 - `mus_player_t` (line 146)
 
 #### `i_scale.c`
-**Path:** [`progs/doomgeneric/i_scale.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c)
+**Path:** [`progs/doomgeneric/i_scale.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_scale.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Screen scale-up code: 1x,2x,3x,4x pixel doubling Aspect ratio-correcting stretch functions*
 
 **Functions:**
@@ -7143,7 +7143,7 @@ HUlib_keyInIText
 - `DRAW_PIXEL5` (line 1387) `#define DRAW_PIXEL5`
 
 #### `i_sound.c`
-**Path:** [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c)
+**Path:** [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_sound.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  none*
 
 **Functions:**
@@ -7186,7 +7186,7 @@ HUlib_keyInIText
 - `libsamplerate_scale` (line 444) `extern float libsamplerate_scale;`
 
 #### `i_system.c`
-**Path:** [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c)
+**Path:** [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_system.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:*
 
 **Functions:**
@@ -7219,7 +7219,7 @@ HUlib_keyInIText
 - `atexit_listentry_t` (line 60) `typedef struct atexit_listentry_s atexit_listentry_t;` - *#include "i_timer.h" #include "i_video.h" #include "i_system.h" #include "w_wad.h" #include "z_zone.h" #ifdef __MACOSX__ #include <CoreFoundation/CFUserNotification.h> #endif #define DEFAULT_RAM 6 /* MiB #define MIN_RAM     6  /* MiB*
 
 #### `i_timer.c`
-**Path:** [`progs/doomgeneric/i_timer.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c)
+**Path:** [`progs/doomgeneric/i_timer.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_timer.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Timer functions.     #include <sys/time.h> #include <unistd.h>    I_GetTime*
 
 **Functions:**
@@ -7231,7 +7231,7 @@ HUlib_keyInIText
 - `I_InitTimer` (line 89) `void I_InitTimer(void)`
 
 #### `i_video.c`
-**Path:** [`progs/doomgeneric/i_video.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c)
+**Path:** [`progs/doomgeneric/i_video.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_video.c)
 **File Doc:** *Emacs style mode select   -*- C++ -*- -----------------------------------------------------------------------------  $Id:$  Copyright (C) 1993-1996 by id Software, Inc.  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  $Log:$  DESCRIPTION: DOOM graphics stuff for X11, UNIX.  -----------------------------------------------------------------------------*
 
 **Functions:**
@@ -7274,12 +7274,12 @@ HUlib_keyInIText
 - `minios_palette_dirty` (line 52) `extern volatile int minios_palette_dirty;`
 
 #### `icon.c`
-**Path:** [`progs/doomgeneric/icon.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/icon.c)
+**Path:** [`progs/doomgeneric/icon.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/icon.c)
 
 *No symbols extracted*
 
 #### `info.c`
-**Path:** [`progs/doomgeneric/info.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c)
+**Path:** [`progs/doomgeneric/info.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/info.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Thing frame/state LUT, generated by multigen utilitiy. This one is the original DOOM version, preserved.    Data.*
 
 **Functions:**
@@ -7359,7 +7359,7 @@ HUlib_keyInIText
 - `A_BrainExplode` (line 124) `void A_BrainExplode();`
 
 #### `m_argv.c`
-**Path:** [`progs/doomgeneric/m_argv.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c)
+**Path:** [`progs/doomgeneric/m_argv.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_argv.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:*
 
 **Functions:**
@@ -7374,7 +7374,7 @@ HUlib_keyInIText
 - `MAXARGVS` (line 73) `#define MAXARGVS`
 
 #### `m_bbox.c`
-**Path:** [`progs/doomgeneric/m_bbox.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.c)
+**Path:** [`progs/doomgeneric/m_bbox.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_bbox.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Main loop menu stuff. Random number LUT. Default Config File. PCX Screenshots.*
 
 **Functions:**
@@ -7386,7 +7386,7 @@ M_AddToBox
   fixed_t	y )`
 
 #### `m_cheat.c`
-**Path:** [`progs/doomgeneric/m_cheat.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.c)
+**Path:** [`progs/doomgeneric/m_cheat.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_cheat.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Cheat sequence checking.        CHEAT SEQUENCE PACKAGE*
 
 **Functions:**
@@ -7400,7 +7400,7 @@ cht_GetParam
   char*		buffer )`
 
 #### `m_config.c`
-**Path:** [`progs/doomgeneric/m_config.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c)
+**Path:** [`progs/doomgeneric/m_config.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_config.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Configuration file interface.*
 
 **Functions:**
@@ -7436,7 +7436,7 @@ cht_GetParam
 - `default_collection_t` (line 88)
 
 #### `m_controls.c`
-**Path:** [`progs/doomgeneric/m_controls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c)
+**Path:** [`progs/doomgeneric/m_controls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_controls.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.       Keyboard controls*
 
 **Functions:**
@@ -7451,7 +7451,7 @@ cht_GetParam
 - `M_ApplyPlatformDefaults` (line 394) `void M_ApplyPlatformDefaults(void)`
 
 #### `m_fixed.c`
-**Path:** [`progs/doomgeneric/m_fixed.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.c)
+**Path:** [`progs/doomgeneric/m_fixed.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_fixed.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Fixed point implementation.*
 
 **Functions:**
@@ -7462,7 +7462,7 @@ FixedMul
 - `FixedDiv` (line 47) `fixed_t FixedDiv(fixed_t a, fixed_t b)`
 
 #### `m_menu.c`
-**Path:** [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c)
+**Path:** [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_menu.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: DOOM selection menu, options, episode etc. Sliders and icons. Kinda widget stuff.*
 
 **Functions:**
@@ -7563,7 +7563,7 @@ M_WriteText
 - `sendpause` (line 123) `extern boolean sendpause;`
 
 #### `m_misc.c`
-**Path:** [`progs/doomgeneric/m_misc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.c)
+**Path:** [`progs/doomgeneric/m_misc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_misc.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Miscellaneous.*
 
 **Functions:**
@@ -7594,7 +7594,7 @@ M_WriteText
 - `vsnprintf` (line 476) `#define vsnprintf`
 
 #### `m_random.c`
-**Path:** [`progs/doomgeneric/m_random.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_random.c)
+**Path:** [`progs/doomgeneric/m_random.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_random.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Random number LUT.    M_Random Returns a 0-255 number*
 
 **Functions:**
@@ -7603,7 +7603,7 @@ M_WriteText
 - `M_ClearRandom` (line 62) `void M_ClearRandom (void)`
 
 #### `memio.c`
-**Path:** [`progs/doomgeneric/memio.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/memio.c)
+**Path:** [`progs/doomgeneric/memio.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/memio.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  Emulates the IO functions in C stdio.h reading and writing to memory.*
 
 **Functions:**
@@ -7620,7 +7620,7 @@ M_WriteText
 - `_MEMFILE` (line 32)
 
 #### `p_ceilng.c`
-**Path:** [`progs/doomgeneric/p_ceilng.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_ceilng.c)
+**Path:** [`progs/doomgeneric/p_ceilng.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_ceilng.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  Ceiling aninmation (lowering, crushing, raising)       State.  Data.*
 
 **Functions:**
@@ -7635,7 +7635,7 @@ EV_DoCeiling
 - `EV_CeilingCrushStop` (line 303) `int	EV_CeilingCrushStop(line_t	*line)` - *EV_CeilingCrushStop Stop a ceiling from crushing!*
 
 #### `p_doors.c`
-**Path:** [`progs/doomgeneric/p_doors.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_doors.c)
+**Path:** [`progs/doomgeneric/p_doors.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_doors.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Door animation code (opening/closing)        State.*
 
 **Functions:**
@@ -7667,7 +7667,7 @@ EV_SlidingDoor
   mobj_t*	thing )`
 
 #### `p_enemy.c`
-**Path:** [`progs/doomgeneric/p_enemy.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_enemy.c)
+**Path:** [`progs/doomgeneric/p_enemy.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_enemy.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Enemy thinking, AI. Action Pointer Functions that are associated with states/frames.*
 
 **Functions:**
@@ -7764,7 +7764,7 @@ A_CloseShotgun2
 - `SKULLSPEED` (line 1413) `#define	SKULLSPEED`
 
 #### `p_floor.c`
-**Path:** [`progs/doomgeneric/p_floor.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_floor.c)
+**Path:** [`progs/doomgeneric/p_floor.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_floor.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Floor animation: raising stairs.       State. Data.*
 
 **Functions:**
@@ -7786,7 +7786,7 @@ EV_BuildStairs
   stair_e	type )`
 
 #### `p_inter.c`
-**Path:** [`progs/doomgeneric/p_inter.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_inter.c)
+**Path:** [`progs/doomgeneric/p_inter.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_inter.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Handling interactions (i.e., collisions).      Data.*
 
 **Functions:**
@@ -7835,7 +7835,7 @@ P_DamageMobj
 - `BONUSADD` (line 43) `#define BONUSADD`
 
 #### `p_lights.c`
-**Path:** [`progs/doomgeneric/p_lights.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_lights.c)
+**Path:** [`progs/doomgeneric/p_lights.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_lights.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Handle Sector base lighting effects. Muzzle flash?        State.*
 
 **Functions:**
@@ -7859,7 +7859,7 @@ EV_LightTurnOn
 - `P_SpawnGlowingLight` (line 334) `void P_SpawnGlowingLight(sector_t*	sector)`
 
 #### `p_map.c`
-**Path:** [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_map.c)
+**Path:** [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_map.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard, Andrey Budko  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Movement, collision handling. Shooting and aiming.*
 
 **Functions:**
@@ -7923,7 +7923,7 @@ P_ChangeSector
 - `bottomslope` (line 835) `extern fixed_t bottomslope;`
 
 #### `p_maputl.c`
-**Path:** [`progs/doomgeneric/p_maputl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_maputl.c)
+**Path:** [`progs/doomgeneric/p_maputl.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_maputl.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard Copyright(C) 2005, 2006 Andrey Budko  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Movement/collision utility functions, as used by function in p_map.c. BLOCKMAP Iterator functions, and some PIT_* functions to use for iteration.*
 
 **Functions:**
@@ -7991,7 +7991,7 @@ P_PathTraverse
 - `bulletslope` (line 731) `extern fixed_t bulletslope;`
 
 #### `p_mobj.c`
-**Path:** [`progs/doomgeneric/p_mobj.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_mobj.c)
+**Path:** [`progs/doomgeneric/p_mobj.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_mobj.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Moving object handling. Spawn functions.*
 
 **Functions:**
@@ -8047,7 +8047,7 @@ P_SpawnPlayerMissile
 - `attackrange` (line 848) `extern fixed_t attackrange;` - *P_SpawnPuff*
 
 #### `p_plats.c`
-**Path:** [`progs/doomgeneric/p_plats.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_plats.c)
+**Path:** [`progs/doomgeneric/p_plats.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_plats.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Plats (i.e. elevator platforms) code, raising/lowering.       State.*
 
 **Functions:**
@@ -8063,7 +8063,7 @@ EV_DoPlat
 - `P_RemoveActivePlat` (line 291) `void P_RemoveActivePlat(plat_t* plat)`
 
 #### `p_pspr.c`
-**Path:** [`progs/doomgeneric/p_pspr.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_pspr.c)
+**Path:** [`progs/doomgeneric/p_pspr.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_pspr.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Weapon sprite animation, weapon objects. Action functions for weapons.       State.*
 
 **Functions:**
@@ -8160,7 +8160,7 @@ A_BFGsound
 - `WEAPONTOP` (line 42) `#define WEAPONTOP`
 
 #### `p_saveg.c`
-**Path:** [`progs/doomgeneric/p_saveg.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_saveg.c)
+**Path:** [`progs/doomgeneric/p_saveg.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_saveg.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Archiving: SaveGame I/O.      State.*
 
 **Functions:**
@@ -8226,7 +8226,7 @@ A_BFGsound
 - `saveg_write_think_t` (line 267) `#define saveg_write_think_t`
 
 #### `p_setup.c`
-**Path:** [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_setup.c)
+**Path:** [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_setup.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Do all the WAD I/O, get map description, set up initial state and misc. LUTs.*
 
 **Functions:**
@@ -8256,7 +8256,7 @@ P_SetupLevel
 - `MAX_DEATHMATCH_STARTS` (line 105) `#define MAX_DEATHMATCH_STARTS`
 
 #### `p_sight.c`
-**Path:** [`progs/doomgeneric/p_sight.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_sight.c)
+**Path:** [`progs/doomgeneric/p_sight.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_sight.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: LineOfSight/Visibility checks, uses REJECT Lookup Table.       State.   P_CheckSight*
 
 **Functions:**
@@ -8277,7 +8277,7 @@ P_CheckSight
   mobj_t*	t2 )`
 
 #### `p_spec.c`
-**Path:** [`progs/doomgeneric/p_spec.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_spec.c)
+**Path:** [`progs/doomgeneric/p_spec.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_spec.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Implements special effects: Texture animation, height or lighting changes according to adjacent sectors, respective utility functions, etc. Line Tag handling. Line and Sector triggers.*
 
 **Functions:**
@@ -8352,7 +8352,7 @@ P_ShootSpecialLine
 - `numflats` (line 1185) `extern int numflats;`
 
 #### `p_switch.c`
-**Path:** [`progs/doomgeneric/p_switch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_switch.c)
+**Path:** [`progs/doomgeneric/p_switch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_switch.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   DESCRIPTION: Switches, buttons. Two-state animation. Exits.*
 
 **Functions:**
@@ -8374,7 +8374,7 @@ P_UseSpecialLine
   int		side )`
 
 #### `p_telept.c`
-**Path:** [`progs/doomgeneric/p_telept.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_telept.c)
+**Path:** [`progs/doomgeneric/p_telept.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_telept.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Teleportation.          Data.*
 
 **Functions:**
@@ -8385,7 +8385,7 @@ EV_Teleport
   mobj_t*	thing )`
 
 #### `p_tick.c`
-**Path:** [`progs/doomgeneric/p_tick.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_tick.c)
+**Path:** [`progs/doomgeneric/p_tick.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_tick.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Archiving: SaveGame I/O. Thinker, Ticker.*
 
 **Functions:**
@@ -8397,7 +8397,7 @@ EV_Teleport
 - `P_Ticker` (line 123) `void P_Ticker (void)`
 
 #### `p_user.c`
-**Path:** [`progs/doomgeneric/p_user.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_user.c)
+**Path:** [`progs/doomgeneric/p_user.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_user.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Player related stuff. Bobbing POV/weapon, movement. Pending weapon.*
 
 **Functions:**
@@ -8417,7 +8417,7 @@ P_Thrust
 - `ANG5` (line 173) `#define ANG5`
 
 #### `r_bsp.c`
-**Path:** [`progs/doomgeneric/r_bsp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_bsp.c)
+**Path:** [`progs/doomgeneric/r_bsp.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_bsp.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: BSP traversal, handling of LineSegs for rendering.*
 
 **Functions:**
@@ -8444,7 +8444,7 @@ R_ClipPassWallSegment
 - `cliprange_t` (line 73) - *ClipWallSegment Clips the given range of columns and includes it in the new clip list.*
 
 #### `r_data.c`
-**Path:** [`progs/doomgeneric/r_data.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_data.c)
+**Path:** [`progs/doomgeneric/r_data.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_data.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Preparation of data for rendering, generation of lookups, caching, retrieval by name.*
 
 **Functions:**
@@ -8479,7 +8479,7 @@ R_GetColumn
 - `texture_t` (line 103) `typedef struct texture_s texture_t;` - *A maptexturedef_t describes a rectangular texture, which is composed of one or more mappatch_t structures that arrange graphic patches.*
 
 #### `r_draw.c`
-**Path:** [`progs/doomgeneric/r_draw.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_draw.c)
+**Path:** [`progs/doomgeneric/r_draw.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_draw.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: The actual span/column drawing functions. Here find the main potential for optimization, e.g. inline assembly, different algorithms.*
 
 **Functions:**
@@ -8513,7 +8513,7 @@ R_VideoErase
 - `FUZZOFF` (line 258) `#define FUZZOFF`
 
 #### `r_main.c`
-**Path:** [`progs/doomgeneric/r_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_main.c)
+**Path:** [`progs/doomgeneric/r_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_main.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Rendering main loop and setup functions, utility functions (BSP, geometry, trigonometry). See tables.c, too.*
 
 **Functions:**
@@ -8572,7 +8572,7 @@ R_PointInSubsector
 - `walllights` (line 54) `extern lighttable_t** walllights;`
 
 #### `r_plane.c`
-**Path:** [`progs/doomgeneric/r_plane.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_plane.c)
+**Path:** [`progs/doomgeneric/r_plane.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_plane.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Here is a core component: drawing the floors and ceilings, while maintaining a per column clipping list only. Moreover, the sky areas have to be determined.*
 
 **Functions:**
@@ -8607,7 +8607,7 @@ R_MakeSpans
 - `MAXOPENINGS` (line 52) `#define MAXOPENINGS`
 
 #### `r_segs.c`
-**Path:** [`progs/doomgeneric/r_segs.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_segs.c)
+**Path:** [`progs/doomgeneric/r_segs.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_segs.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: All the clipping: columns, horizontal spans, sky columns.*
 
 **Functions:**
@@ -8627,14 +8627,14 @@ R_StoreWallRange
 - `HEIGHTUNIT` (line 197) `#define HEIGHTUNIT`
 
 #### `r_sky.c`
-**Path:** [`progs/doomgeneric/r_sky.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_sky.c)
+**Path:** [`progs/doomgeneric/r_sky.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_sky.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Sky rendering. The DOOM sky is a texture map like any wall, wrapping around. A 1024 columns equal 360 degrees. The default sky map is 256 columns and repeats 4 times on a 320 screen?      Needed for FRACUNIT.  Needed for Flat retrieval.*
 
 **Functions:**
 - `R_InitSkyMap` (line 47) `void R_InitSkyMap (void)` - *R_InitSkyMap Called whenever the view size changes.*
 
 #### `r_things.c`
-**Path:** [`progs/doomgeneric/r_things.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_things.c)
+**Path:** [`progs/doomgeneric/r_things.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_things.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh of things, i.e. objects represented by sprites.*
 
 **Functions:**
@@ -8670,7 +8670,7 @@ R_DrawVisSprite
 - `maskdraw_t` (line 48)
 
 #### `s_sound.c`
-**Path:** [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/s_sound.c)
+**Path:** [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/s_sound.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  none*
 
 **Functions:**
@@ -8706,7 +8706,7 @@ R_DrawVisSprite
 - `channel_t` (line 66)
 
 #### `sha1.c`
-**Path:** [`progs/doomgeneric/sha1.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/sha1.c)
+**Path:** [`progs/doomgeneric/sha1.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/sha1.c)
 **File Doc:** *sha1.c - SHA1 hash function*
 
 **Functions:**
@@ -8733,7 +8733,7 @@ R_DrawVisSprite
 - `X` (line 290) `#define X(a)`
 
 #### `sounds.c`
-**Path:** [`progs/doomgeneric/sounds.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/sounds.c)
+**Path:** [`progs/doomgeneric/sounds.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/sounds.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Created by a sound utility. Kept as a sample, DOOM2 sounds.        Information about all the music*
 
 **Macros:**
@@ -8742,7 +8742,7 @@ R_DrawVisSprite
 - `SOUND_LINK` (line 113) `#define SOUND_LINK(name, priority, link_id, pitch, volume)`
 
 #### `st_lib.c`
-**Path:** [`progs/doomgeneric/st_lib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_lib.c)
+**Path:** [`progs/doomgeneric/st_lib.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/st_lib.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: The status bar widget code.*
 
 **Functions:**
@@ -8803,7 +8803,7 @@ STlib_updateBinIcon
 - `automapactive` (line 40) `extern boolean automapactive;` - *in AM_map.c*
 
 #### `st_stuff.c`
-**Path:** [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_stuff.c)
+**Path:** [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/st_stuff.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Status bar code. Does the face/direction indicator animatin. Does palette indicators as well (red pain/berserk, bright pickup)*
 
 **Functions:**
@@ -8949,7 +8949,7 @@ ST_Responder (event_t* ev)`
 - `ST_MAPHEIGHT` (line 260) `#define ST_MAPHEIGHT`
 
 #### `statdump.c`
-**Path:** [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/statdump.c)
+**Path:** [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/statdump.c)
 
 **Functions:**
 - `DiscoverGamemode` (line 71) `static void DiscoverGamemode(wbstartstruct_t *stats, int num_stats)`
@@ -8968,14 +8968,14 @@ ST_Responder (event_t* ev)`
 - `MAX_CAPTURES` (line 56) `#define MAX_CAPTURES`
 
 #### `tables.c`
-**Path:** [`progs/doomgeneric/tables.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/tables.c)
+**Path:** [`progs/doomgeneric/tables.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/tables.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Lookup tables. Do not try to look them up :-). In the order of appearance:  int finetangent[4096]	- Tangens LUT. Should work with BAM fairly well (12 of 16bit, effectively, by shifting).  int finesine[10240]		- Sine lookup. Guess what, serves as cosine, too. Remarkable thing is, how to use BAMs with this?  int tantoangle[2049]	- ArcTan LUT, maps tan(angle) to angle fast. Gotta search.*
 
 **Functions:**
 - `SlopeDiv` (line 41) `int SlopeDiv(unsigned int num, unsigned int den)`
 
 #### `v_video.c`
-**Path:** [`progs/doomgeneric/v_video.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_video.c)
+**Path:** [`progs/doomgeneric/v_video.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/v_video.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Gamma correction LUT stuff. Functions to draw patches (by post) directly to screen. Functions to blit a block to the screen.*
 
 **Functions:**
@@ -9023,7 +9023,7 @@ ST_Responder (event_t* ev)`
 - `usemouse` (line 848) `extern int usemouse;`
 
 #### `w_checksum.c`
-**Path:** [`progs/doomgeneric/w_checksum.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_checksum.c)
+**Path:** [`progs/doomgeneric/w_checksum.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_checksum.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Generate a checksum of the WAD directory.*
 
 **Functions:**
@@ -9032,7 +9032,7 @@ ST_Responder (event_t* ev)`
 - `W_Checksum` (line 68) `void W_Checksum(sha1_digest_t digest)`
 
 #### `w_file.c`
-**Path:** [`progs/doomgeneric/w_file.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_file.c)
+**Path:** [`progs/doomgeneric/w_file.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_file.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: WAD I/O functions.*
 
 **Functions:**
@@ -9047,7 +9047,7 @@ ST_Responder (event_t* ev)`
 - `posix_wad_file` (line 37) `extern wad_file_class_t posix_wad_file;` - *ifdef HAVE_MMAP*
 
 #### `w_file_stdc.c`
-**Path:** [`progs/doomgeneric/w_file_stdc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_file_stdc.c)
+**Path:** [`progs/doomgeneric/w_file_stdc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_file_stdc.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: WAD I/O functions.*
 
 **Functions:**
@@ -9063,14 +9063,14 @@ ST_Responder (event_t* ev)`
 - `stdc_wad_file` (line 31) `extern wad_file_class_t stdc_wad_file;`
 
 #### `w_main.c`
-**Path:** [`progs/doomgeneric/w_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_main.c)
+**Path:** [`progs/doomgeneric/w_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_main.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Common code to parse command line, identifying WAD files to load.    Parse the command line, merging WAD files that are sppecified. Returns true if at least one file was added.*
 
 **Functions:**
 - `W_ParseCommandLine` (line 30) `boolean W_ParseCommandLine(void)`
 
 #### `w_wad.c`
-**Path:** [`progs/doomgeneric/w_wad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_wad.c)
+**Path:** [`progs/doomgeneric/w_wad.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_wad.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Handles WAD file header, directory, lump I/O.*
 
 **Functions:**
@@ -9092,7 +9092,7 @@ ST_Responder (event_t* ev)`
 - `I_EndRead` (line 39) `void I_EndRead (void);`
 
 #### `wi_stuff.c`
-**Path:** [`progs/doomgeneric/wi_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/wi_stuff.c)
+**Path:** [`progs/doomgeneric/wi_stuff.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/wi_stuff.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Intermission screens.*
 
 **Functions:**
@@ -9186,7 +9186,7 @@ WI_drawTime
 - `anim_t` (line 129) - *Animation. There is another anim_t used in p_spec.*
 
 #### `z_zone.c`
-**Path:** [`progs/doomgeneric/z_zone.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.c)
+**Path:** [`progs/doomgeneric/z_zone.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/z_zone.c)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Zone Memory Allocation. Neat.       ZONE MEMORY ALLOCATION  There is never any space between memblocks, and there will never be two contiguous free memblocks. The rover can be left pointing at a non-empty block.*
 
 **Functions:**
@@ -9226,7 +9226,7 @@ Z_DumpHeap
 - `size` (line 38) `typedef struct memblock_s { int size;` - *define MEM_ALIGN sizeof(void *) define ZONEID	0x1d4a11*
 
 #### `file.c`
-**Path:** [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/file/file.c)
+**Path:** [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/file/file.c)
 **File Doc:** *Docstring: MiniOS file browser (Nuklear ring-3 app, MiniFS: file/file.elf).*
 
 **Functions:**
@@ -9303,7 +9303,7 @@ Z_DumpHeap
 - `file_assoc` (line 76)
 
 #### `freedomui_minios.c`
-**Path:** [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/freedomui_minios.c)
+**Path:** [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/freedomui_minios.c)
 **File Doc:** *freedomui_minios - Real FreeDom browser on MiniOS, DOOM/Q2G pattern.*
 
 **Functions:**
@@ -9357,7 +9357,7 @@ Z_DumpHeap
 - `present_buf` (line 69) `typedef struct FreedomUiConfig { long present_buf;` - *#define FUI_NET_BUF 768L #define FUI_REQ_MAX 768L #define FUI_HOST_MAX 64L #define FUI_PATH_MAX 128L #define FUI_URL_MAX 512L #define FUI_HOPS_MAX 3L #define FUI_FONT_W 8L #define FUI_FONT_H 8L #define FUI_TITLE_MAX 31L /** Shared 8x8 bitmap font, one copy in progs/nuklear/font8x8.c. extern const uint8_t nk_font8x8[96][8]; /** Centralized configuration for the MiniOS backend.*
 
 #### `media_unavailable.c`
-**Path:** [`progs/freedomui/media_unavailable.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/media_unavailable.c)
+**Path:** [`progs/freedomui/media_unavailable.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/media_unavailable.c)
 **File Doc:** *media_unavailable.c - FreeDom media decoder entry points for a build*
 
 **Functions:**
@@ -9365,7 +9365,7 @@ Z_DumpHeap
 - `media_decoder_run` (line 41) `void media_decoder_run(int out_fd, int cmd_fd)` - *Refuses to start a decoder: the caller reports the failure and stays * responsive (browser_ui video_play already handles a failed spawn). int media_decoder_spawn(pid_t *pid, int *out_fd, int *cmd_fd) { (void)pid; (void)out_fd; (void)cmd_fd; errno = ENOSYS; return -1; } /** --media-decoder entry: one non-fatal MD_ERROR, then exit.*
 
 #### `platform_minios.c`
-**Path:** [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/platform_minios.c)
+**Path:** [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/platform_minios.c)
 **File Doc:** *platform_minios.c - MiniOS implementation of FreeDom's gui/platform.h.*
 
 **Functions:**
@@ -9420,7 +9420,7 @@ Z_DumpHeap
 - `minios_process_note` (line 124) - *Run as a process, never in the shell's pid-0 exec frame: the browser's fetch threads, renderer fork and /proc/self/exe tab workers need real * process semantics (minios_abi.h, process note).*
 
 #### `ps2_keymap.c`
-**Path:** [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/ps2_keymap.c)
+**Path:** [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/ps2_keymap.c)
 **File Doc:** *ps2_keymap.c - pure PS/2 set 1 scancode to keysym translator (US layout).*
 
 **Functions:**
@@ -9514,7 +9514,7 @@ Z_DumpHeap
 - `num_sym` (line 122) `typedef struct ps2_keypad { uint32_t num_sym;` - *[0x07] = '^', [0x08] = '&', [0x09] = '*', [0x0A] = '(', [0x0B] = ')', [0x0C] = '_', [0x0D] = '+', [0x10] = 'Q', [0x11] = 'W', [0x12] = 'E', [0x13] = 'R', [0x14] = 'T', [0x15] = 'Y', [0x16] = 'U', [0x17] = 'I', [0x18] = 'O', [0x19] = 'P', [0x1A] = '{', [0x1B] = '}', [0x1E] = 'A', [0x1F] = 'S', [0x20] = 'D', [0x21] = 'F', [0x22] = 'G', [0x23] = 'H', [0x24] = 'J', [0x25] = 'K', [0x26] = 'L', [0x27] = ':', [0x28] = '"', [0x29] = '~', [0x2B] = '|', [0x2C] = 'Z', [0x2D] = 'X', [0x2E] = 'C', [0x2F] = 'V', [0x30] = 'B', [0x31] = 'N', [0x32] = 'M', [0x33] = '<', [0x34] = '>', [0x35] = '?', [0x39] = ' ', }; /* Keypad 0x47..0x53: keysym and text with Num Lock on, keysym with it off.*
 
 #### `lisp.c`
-**Path:** [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/lisp/lisp.c)
+**Path:** [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/lisp/lisp.c)
 
 **Enums:**
 - `LispConfig` (line 41) - *Central configuration for every bound in the interpreter.  No other literal below controls a limit, a port, a syscall number or a user-visible string twice; edits happen here. Every array sized by one of these constants below (open_files[], argv[], message[]) MUST spell the constant, not the number, so this enum stays the single source of truth it claims to be.*
@@ -9633,13 +9633,13 @@ Z_DumpHeap
 - `AllocTracker` (line 70) `typedef struct AllocTracker AllocTracker;`
 
 #### `tin.c`
-**Path:** [`progs/lisp/tin.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/lisp/tin.c)
+**Path:** [`progs/lisp/tin.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/lisp/tin.c)
 
 **Functions:**
 - `main` (line 1) `int main()`
 
 #### `lua_main.c`
-**Path:** [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/lua/lua_main.c)
+**Path:** [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/lua/lua_main.c)
 
 **Functions:**
 - `luaL_require_global` (line 22) `static void luaL_require_global(lua_State *L, const char *name,
@@ -9652,7 +9652,7 @@ Z_DumpHeap
 - `module` (line 5) `* C module (minios.c) can be registered globally before any script runs: * `minios.run(...)`, `minios.time_ms()`, etc. are available as a plain global * table, exactly like `import minios` in MicroPyt`
 
 #### `minios.c`
-**Path:** [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/lua/minios.c)
+**Path:** [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/lua/minios.c)
 
 **Functions:**
 - `msys5` (line 37) `static long msys5(long n, long a1, long a2, long a3, long a4, long a5)` - */* ── raw syscall helpers (x86-64 Linux ABI) ─────────────────────────── static long msys(long n, long a1, long a2, long a3) { long ret; __asm__ volatile( "syscall" : "=a"(ret) : "a"(n), "D"(a1), "S"(a2), "d"(a3) : "rcx", "r11", "memory" ); return ret; } /* 5-argument syscall (SYS_SPAWN needs path, redirect, argc, argv).*
@@ -9676,7 +9676,7 @@ Z_DumpHeap
 - `SYS_SPAWN` (line 59) `#define SYS_SPAWN`
 
 #### `minios_module.c`
-**Path:** [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/micropython/variants/minios/minios_module.c)
+**Path:** [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/micropython/variants/minios/minios_module.c)
 
 **Functions:**
 - `msys5` (line 26) `static long msys5(long n, long a1, long a2, long a3, long a4, long a5)` - */* ── raw syscall helper (x86-64 Linux ABI) ─────────────────────────── static long msys(long n, long a1, long a2, long a3) { long ret; __asm__ volatile( "syscall" : "=a"(ret) : "a"(n), "D"(a1), "S"(a2), "d"(a3) : "rcx", "r11", "memory" ); return ret; } /* 5-argument syscall (SYS_SPAWN needs path, redirect, argc, argv, status).*
@@ -9704,7 +9704,7 @@ Z_DumpHeap
 - `SYS_SPAWN` (line 48) `#define SYS_SPAWN`
 
 #### `minicraft.c`
-**Path:** [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minicraft/minicraft.c)
+**Path:** [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minicraft/minicraft.c)
 **File Doc:** *minicraft.c - Minecraft-like voxel walker for MiniOS (ring 3, static ELF).*
 
 **Functions:**
@@ -9956,7 +9956,7 @@ Z_DumpHeap
 - `ChunkHeader` (line 2907)
 
 #### `cvm_emit.c`
-**Path:** [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/cvm_emit.c)
+**Path:** [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/cvm_emit.c)
 **File Doc:** *cvm_emit.c — node-graph to CVM bytecode compiler.*
 
 **Functions:**
@@ -10026,13 +10026,13 @@ Z_DumpHeap
 - `codebuf` (line 73)
 
 #### `font8x8.c`
-**Path:** [`progs/nuklear/font8x8.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/font8x8.c)
+**Path:** [`progs/nuklear/font8x8.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/font8x8.c)
 **File Doc:** *font8x8 - shared 8x8 bitmap font for MiniOS ring-3 graphics programs.*
 
 *No symbols extracted*
 
 #### `node_editor.c`
-**Path:** [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/node_editor.c)
+**Path:** [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/node_editor.c)
 **File Doc:** *node_editor.c — visual low-code editor that compiles to CVM bytecode.*
 
 **Functions:**
@@ -10077,7 +10077,7 @@ Z_DumpHeap
 - `nodedef` (line 55) - *G_COUNT }; struct gnode { int kind; long long ival; char sval[STR_MAX]; int in[3]; long long lit[3]; int use_lit[3]; float x, y; }; /* Single registry: name, text-format word, inputs, outputs, color.*
 
 #### `nuklear_minios.c`
-**Path:** [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/nuklear_minios.c)
+**Path:** [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/nuklear_minios.c)
 **File Doc:** *nuklear_minios.c — MiniOS platform layer for Nuklear.*
 
 **Functions:**
@@ -10143,7 +10143,7 @@ Z_DumpHeap
 - `program_invocation_short_name` (line 27) `extern char *program_invocation_short_name;` - *wheel. All MiniOS-specific syscalls go through the Linux syscall ABI, so this compiles into a normal static ring-3 ELF.  #define NK_IMPLEMENTATION #include "nuklear.h" #include <string.h> #include <stdio.h> #include <math.h> #include "nuklear_minios.h" /* glibc program name for the mailbox box (GNU extension).*
 
 #### `nuklear_theme.c`
-**Path:** [`progs/nuklear/nuklear_theme.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/nuklear_theme.c)
+**Path:** [`progs/nuklear/nuklear_theme.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/nuklear_theme.c)
 **File Doc:** *Docstring: shared Nuklear theme loader, linked by every NK app.*
 
 **Functions:**
@@ -10161,7 +10161,7 @@ Z_DumpHeap
 - `nk_theme_slot` (line 15)
 
 #### `paint.c`
-**Path:** [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/paint/paint.c)
+**Path:** [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/paint/paint.c)
 **File Doc:** *Docstring: MiniOS paint program (Nuklear ring-3 app, MiniFS: paint/paint.elf).*
 
 **Functions:**
@@ -10233,7 +10233,7 @@ Z_DumpHeap
 - `PAINT_TOOL_ERASER` (line 57) `#define PAINT_TOOL_ERASER`
 
 #### `piano.c`
-**Path:** [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/piano/piano.c)
+**Path:** [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/piano/piano.c)
 **File Doc:** *piano.c — a Nuklear piano that plays FM sound through the SB16 driver.*
 
 **Functions:**
@@ -10307,7 +10307,7 @@ Z_DumpHeap
 - `NCTRLS` (line 561) `#define NCTRLS`
 
 #### `platform_minios.c`
-**Path:** [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/pokemon/platform_minios.c)
+**Path:** [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/pokemon/platform_minios.c)
 
 **Functions:**
 - `audible` (line 36) `* voice is audible (noise SFX, sweep zaps), the raw mix estimate plays.
@@ -10445,7 +10445,7 @@ Z_DumpHeap
 - `gb_voice_t` (line 301)
 
 #### `q2generic_minios.c`
-**Path:** [`progs/quake2generic/q2generic_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/quake2generic/q2generic_minios.c)
+**Path:** [`progs/quake2generic/q2generic_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/quake2generic/q2generic_minios.c)
 **File Doc:** *q2generic_minios.c - MiniOS platform layer for quake2generic.*
 
 **Functions:**
@@ -10488,7 +10488,7 @@ Z_DumpHeap
 - `Q2G_BACKBUF` (line 78) `#define Q2G_BACKBUF`
 
 #### `snddma_minios.c`
-**Path:** [`progs/quake2generic/snddma_minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/quake2generic/snddma_minios.c)
+**Path:** [`progs/quake2generic/snddma_minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/quake2generic/snddma_minios.c)
 **File Doc:** *snddma_minios.c - Quake 2 DMA sound backend over the MiniOS pcm2 path.*
 
 **Functions:**
@@ -10512,7 +10512,7 @@ Z_DumpHeap
 - `Q2SND_BUF_BYTES` (line 56) `#define Q2SND_BUF_BYTES`
 
 #### `aes.c`
-**Path:** [`progs/src/aes.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/aes.c)
+**Path:** [`progs/src/aes.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/aes.c)
 **File Doc:** *aes.c - command path AES-256-CTR encryption tools: aes and unaes.*
 
 **Functions:**
@@ -10575,7 +10575,7 @@ Z_DumpHeap
 - `AES_EXIT_FAIL` (line 61) `#define AES_EXIT_FAIL`
 
 #### `apsse.c`
-**Path:** [`progs/src/apsse.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/apsse.c)
+**Path:** [`progs/src/apsse.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/apsse.c)
 **File Doc:** *apsse.c - SSE in glibc threads on every CPU (docs/spec/smp-sched.md,*
 
 **Functions:**
@@ -10600,7 +10600,7 @@ Z_DumpHeap
 - `apsse_job` (line 42)
 
 #### `aslr.c`
-**Path:** [`progs/src/aslr.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/aslr.c)
+**Path:** [`progs/src/aslr.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/aslr.c)
 **File Doc:** *aslr -- userspace ASLR probe (self-exec chain).*
 
 **Functions:**
@@ -10616,7 +10616,7 @@ Z_DumpHeap
 - `lmain` (line 82) `int lmain(long argc, char **argv)`
 
 #### `audio.c`
-**Path:** [`progs/src/audio.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/audio.c)
+**Path:** [`progs/src/audio.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/audio.c)
 
 **Functions:**
 - `syscall1` (line 3) `static long syscall1(long n, long a1)`
@@ -10638,7 +10638,7 @@ Z_DumpHeap
 - `audio_stream_volume` (line 76) `void audio_stream_volume(int id, unsigned char vol)`
 
 #### `burn.c`
-**Path:** [`progs/src/burn.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/burn.c)
+**Path:** [`progs/src/burn.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/burn.c)
 **File Doc:** *burn -- SMP mixed-workload probe: brk plus mmap plus CPU burn with*
 
 **Functions:**
@@ -10651,7 +10651,7 @@ Z_DumpHeap
 - `lmain` (line 53) `int lmain(void)`
 
 #### `cp.c`
-**Path:** [`progs/src/cp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/cp.c)
+**Path:** [`progs/src/cp.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/cp.c)
 
 **Functions:**
 - `main` (line 10) `int main(int argc, char **argv)`
@@ -10666,7 +10666,7 @@ Z_DumpHeap
 - `CP_EXIT_FAIL` (line 8) `#define CP_EXIT_FAIL`
 
 #### `cpl.c`
-**Path:** [`progs/src/cpl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/cpl.c)
+**Path:** [`progs/src/cpl.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/cpl.c)
 **File Doc:** *Ring-3 privilege probe. Reads the CS selector at runtime and exits with*
 
 **Functions:**
@@ -10675,7 +10675,7 @@ Z_DumpHeap
 - `_start` (line 16) `void _start(void)`
 
 #### `execho.c`
-**Path:** [`progs/src/execho.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/execho.c)
+**Path:** [`progs/src/execho.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/execho.c)
 **File Doc:** *execho -- fork(57) + execve(59) + wait4(61) probe.*
 
 **Functions:**
@@ -10688,7 +10688,7 @@ Z_DumpHeap
 - `program` (line 5) `* * Proves the UNIX process composition the kernel lacked: a child * produced by fork replaces its image with execve and the parent * reaps the REPLACED program (not a clone). First child execs * bin/`
 
 #### `execthr.c`
-**Path:** [`progs/src/execthr.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/execthr.c)
+**Path:** [`progs/src/execthr.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/execthr.c)
 **File Doc:** *execthr -- execve kills sibling threads (Linux semantics).*
 
 **Functions:**
@@ -10698,14 +10698,14 @@ Z_DumpHeap
 - `lmain` (line 33) `int lmain(void)`
 
 #### `fib.c`
-**Path:** [`progs/src/fib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/fib.c)
+**Path:** [`progs/src/fib.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/fib.c)
 
 **Functions:**
 - `fib` (line 1) `int fib(int n)`
 - `main` (line 6) `int main(void)`
 
 #### `forktest.c`
-**Path:** [`progs/src/forktest.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/forktest.c)
+**Path:** [`progs/src/forktest.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/forktest.c)
 
 **Functions:**
 - `fx_syscall6` (line 17) `static long fx_syscall6(long n, long a1, long a2, long a3, long a4, long a5, long a6)`
@@ -10726,7 +10726,7 @@ Z_DumpHeap
 - `SYS_wait4` (line 37) `#define SYS_wait4`
 
 #### `fptest.c`
-**Path:** [`progs/src/fptest.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/fptest.c)
+**Path:** [`progs/src/fptest.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/fptest.c)
 **File Doc:** *fptest.c -- FPU/SSE context-switch probe (Phase 0.1, ADR-0014).*
 
 **Functions:**
@@ -10745,7 +10745,7 @@ Z_DumpHeap
 - `fp_slot_t` (line 56)
 
 #### `freedom.c`
-**Path:** [`progs/src/freedom.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/freedom.c)
+**Path:** [`progs/src/freedom.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/freedom.c)
 **File Doc:** *freedom - a headless text browser for MiniOS.*
 
 **Functions:**
@@ -10814,7 +10814,7 @@ Z_DumpHeap
 - `FREEDOM_LINE_MAX` (line 82) `#define FREEDOM_LINE_MAX`
 
 #### `freedom_wl.c`
-**Path:** [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/freedom_wl.c)
+**Path:** [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/freedom_wl.c)
 **File Doc:** *freedom_wl - Wayland to MiniOS intermediate layer for FreeDom.*
 
 **Functions:**
@@ -10888,7 +10888,7 @@ Z_DumpHeap
 - `present_buf` (line 76) `typedef struct FreedomWlConfig { long present_buf;` - *#define WL_FONT_W 8L #define WL_FONT_H 8L #define WL_TAG_MAX 16L #define WL_ENT_MAX 10L /** Shared 8x8 bitmap font, one copy in progs/nuklear/font8x8.c. extern const uint8_t nk_font8x8[96][8]; /** Well-known network endpoints. static const char WL_SEARCH_HOST[] = "html.duckduckgo.com"; static const char WL_SEARCH_PREFIX[] = "/html/?q="; static const char WL_USER_AGENT[] = "freedom_wl/1.0 (MiniOS)"; /** Centralized configuration for the Wayland to MiniOS mapping.*
 
 #### `ftest.c`
-**Path:** [`progs/src/ftest.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/ftest.c)
+**Path:** [`progs/src/ftest.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/ftest.c)
 **File Doc:** *Exercises the kernel libc surface used by loaded .o programs:*
 
 **Functions:**
@@ -10905,7 +10905,7 @@ Z_DumpHeap
 - `errno` (line 10) `extern int errno;`
 
 #### `hello.c`
-**Path:** [`progs/src/hello.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/hello.c)
+**Path:** [`progs/src/hello.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/hello.c)
 **File Doc:** *MiniOS test program — compiled as relocatable .o, loaded by kernel ELF loader*
 
 **Functions:**
@@ -10913,7 +10913,7 @@ Z_DumpHeap
 - `printf` (line 2) `extern int printf(const char *fmt, ...);` - */* MiniOS test program — compiled as relocatable .o, loaded by kernel ELF loader*
 
 #### `http.c`
-**Path:** [`progs/src/http.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/http.c)
+**Path:** [`progs/src/http.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/http.c)
 **File Doc:** *Minimal HTTP/1.0 GET through the Linux socket syscalls.*
 
 **Functions:**
@@ -10932,7 +10932,7 @@ Z_DumpHeap
 - `putchar` (line 15) `int putchar(int c);`
 
 #### `json.c`
-**Path:** [`progs/src/json.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/json.c)
+**Path:** [`progs/src/json.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/json.c)
 **File Doc:** *json.c - command path JSON tool: validate, pretty-print and query.*
 
 **Functions:**
@@ -10981,7 +10981,7 @@ Z_DumpHeap
 - `JS_EXIT_FAIL` (line 39) `#define JS_EXIT_FAIL`
 
 #### `kmem.c`
-**Path:** [`progs/src/kmem.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/kmem.c)
+**Path:** [`progs/src/kmem.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/kmem.c)
 **File Doc:** *Kernel-pointer rejection probe. Passes a supervisor-only address*
 
 **Functions:**
@@ -10990,13 +10990,13 @@ Z_DumpHeap
 - `_start` (line 18) `void _start(void)`
 
 #### `ldhello.c`
-**Path:** [`progs/src/ldhello.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/ldhello.c)
+**Path:** [`progs/src/ldhello.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/ldhello.c)
 
 **Functions:**
 - `main` (line 1) `int main(void)`
 
 #### `lxabi.c`
-**Path:** [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxabi.c)
+**Path:** [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxabi.c)
 **File Doc:** *lxabi.c - Linux process, thread and descriptor ABI probe (FreeDom*
 
 **Functions:**
@@ -11066,7 +11066,7 @@ Z_DumpHeap
 - `tls_seen` (line 193) `typedef struct thread_result { long tls_seen;`
 
 #### `lxhello.c`
-**Path:** [`progs/src/lxhello.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxhello.c)
+**Path:** [`progs/src/lxhello.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxhello.c)
 
 **Functions:**
 - `lx_syscall3` (line 11) `static long lx_syscall3(long n, long a1, long a2, long a3)`
@@ -11080,7 +11080,7 @@ Z_DumpHeap
 - `SYS_exit` (line 21) `#define SYS_exit`
 
 #### `lxnet.c`
-**Path:** [`progs/src/lxnet.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxnet.c)
+**Path:** [`progs/src/lxnet.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxnet.c)
 **File Doc:** *lxnet.c - Linux socket ABI probe (FreeDom readiness step 6,*
 
 **Functions:**
@@ -11104,7 +11104,7 @@ Z_DumpHeap
 - `LXNET_IP_UNKNOWN` (line 45) `#define LXNET_IP_UNKNOWN`
 
 #### `lxproc.c`
-**Path:** [`progs/src/lxproc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxproc.c)
+**Path:** [`progs/src/lxproc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxproc.c)
 **File Doc:** *lxproc.c - foreground process-note probe (docs/spec/shell-fs.md, "Process*
 
 **Functions:**
@@ -11123,7 +11123,7 @@ Z_DumpHeap
 - `lxproc_note` (line 35) - *#include <sys/wait.h> #include <unistd.h> #include "minios_abi.h" /** Bytes kept from the /proc/self/exe answer. #define LXPROC_EXE_MAX 128 /** Exit status the forked child reports, so the reap proves it ran. #define LXPROC_CHILD_CODE 7 #define LXPROC_OK 0 #define LXPROC_BAD 1 #ifdef LXPROC_PROCESS_NOTE /** MiniOS process note: name, 4-byte descriptor, both 4-byte padded.*
 
 #### `lxsecc.c`
-**Path:** [`progs/src/lxsecc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxsecc.c)
+**Path:** [`progs/src/lxsecc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxsecc.c)
 **File Doc:** *lxsecc.c - Linux seccomp-bpf, prctl and /proc/self/exe probe (FreeDom*
 
 **Functions:**
@@ -11161,7 +11161,7 @@ Z_DumpHeap
 - `LXSECC_STATUS_BYTE` (line 40) `#define LXSECC_STATUS_BYTE`
 
 #### `lxtls.c`
-**Path:** [`progs/src/lxtls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lxtls.c)
+**Path:** [`progs/src/lxtls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lxtls.c)
 **File Doc:** *lxtls.c - libcurl/OpenSSL fetch probe (FreeDom readiness step 6,*
 
 **Functions:**
@@ -11179,7 +11179,7 @@ Z_DumpHeap
 - `LXTLS_RAND_BYTES` (line 35) `#define LXTLS_RAND_BYTES`
 
 #### `lz4.c`
-**Path:** [`progs/src/lz4.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lz4.c)
+**Path:** [`progs/src/lz4.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lz4.c)
 **File Doc:** *lz4.c - command path LZ4 (de)compression tools: lz4 and unlz4.*
 
 **Functions:**
@@ -11213,7 +11213,7 @@ Z_DumpHeap
 - `LZ4_EXIT_FAIL` (line 37) `#define LZ4_EXIT_FAIL`
 
 #### `lzss.c`
-**Path:** [`progs/src/lzss.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/lzss.c)
+**Path:** [`progs/src/lzss.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/lzss.c)
 **File Doc:** *lzss.c - command path LZSS (de)compression tools: lzss and unlzss.*
 
 **Functions:**
@@ -11269,7 +11269,7 @@ Z_DumpHeap
 - `LZSS_EXIT_FAIL` (line 48) `#define LZSS_EXIT_FAIL`
 
 #### `mmreuse.c`
-**Path:** [`progs/src/mmreuse.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mmreuse.c)
+**Path:** [`progs/src/mmreuse.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/mmreuse.c)
 **File Doc:** *mmap/munmap reclaim stress test.  Repeatedly maps and unmaps a large*
 
 **Functions:**
@@ -11280,7 +11280,7 @@ Z_DumpHeap
 - `ENOMEM` (line 3) `* downward mmap cursor drains until a map fails with ENOMEM (-12);`
 
 #### `mprot.c`
-**Path:** [`progs/src/mprot.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mprot.c)
+**Path:** [`progs/src/mprot.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/mprot.c)
 **File Doc:** *mprotect probe. Maps two anonymous regions and walks the protection*
 
 **Functions:**
@@ -11291,7 +11291,7 @@ Z_DumpHeap
 - `_start` (line 48) `void _start(void)`
 
 #### `mtop.c`
-**Path:** [`progs/src/mtop.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mtop.c)
+**Path:** [`progs/src/mtop.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/mtop.c)
 **File Doc:** *mtop.c - ASCII real-time system monitor for MiniOS.*
 
 **Functions:**
@@ -11338,7 +11338,7 @@ Z_DumpHeap
 - `MTOP_MINFO` (line 49) `#define MTOP_MINFO`
 
 #### `mvrn.c`
-**Path:** [`progs/src/mvrn.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mvrn.c)
+**Path:** [`progs/src/mvrn.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/mvrn.c)
 **File Doc:** *mvrn -- rename(82) syscall probe.*
 
 **Functions:**
@@ -11349,7 +11349,7 @@ Z_DumpHeap
 - `lmain` (line 32) `int lmain(void)`
 
 #### `nx.c`
-**Path:** [`progs/src/nx.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/nx.c)
+**Path:** [`progs/src/nx.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/nx.c)
 **File Doc:** *NX probe. Under the isolation contract every user page starts*
 
 **Functions:**
@@ -11358,7 +11358,7 @@ Z_DumpHeap
 - `_start` (line 23) `void _start(void)`
 
 #### `opl3.c`
-**Path:** [`progs/src/opl3.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/opl3.c)
+**Path:** [`progs/src/opl3.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/opl3.c)
 
 **Functions:**
 - `sys_time` (line 36) `static long sys_time(void)`
@@ -11385,7 +11385,7 @@ Z_DumpHeap
 - `note_t` (line 102)
 
 #### `pcmap.c`
-**Path:** [`progs/src/pcmap.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/pcmap.c)
+**Path:** [`progs/src/pcmap.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/pcmap.c)
 **File Doc:** *pcmap probe: file-backed MAP_PRIVATE mmap shares text.*
 
 **Functions:**
@@ -11399,7 +11399,7 @@ Z_DumpHeap
 - `_start` (line 75) `void _start(void)`
 
 #### `pollready.c`
-**Path:** [`progs/src/pollready.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/pollready.c)
+**Path:** [`progs/src/pollready.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/pollready.c)
 
 **Functions:**
 - `p_write` (line 26) `static long p_write(long fd, const char *s, long n)`
@@ -11410,7 +11410,7 @@ Z_DumpHeap
 - `lmain` (line 63) `int lmain(long argc, char **argv)` - *int v = 0; int digits = 0; while (*s >= '0' && *s <= '9') { v = v * 10 + (*s - '0'); s++; digits++; } if (!digits || v > 255) return -1; out[i] = (unsigned char)v; if (i < 3) { if (*s != '.') return -1; s++; } } return *s ? -1 : 0; } /* Entry called by _start with argc/argv off the initial stack.*
 
 #### `sbtone.c`
-**Path:** [`progs/src/sbtone.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/sbtone.c)
+**Path:** [`progs/src/sbtone.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/sbtone.c)
 **File Doc:** *sbtone.c — headless SB16 diagnostic (ring-3, no GUI).*
 
 **Functions:**
@@ -11430,7 +11430,7 @@ Z_DumpHeap
 - `WINDOW_MS` (line 27) `#define WINDOW_MS`
 
 #### `scfuzz.c`
-**Path:** [`progs/src/scfuzz.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/scfuzz.c)
+**Path:** [`progs/src/scfuzz.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/scfuzz.c)
 **File Doc:** *scfuzz: deterministic syscall fuzzer (syzkaller spirit, BDD scale).*
 
 **Functions:**
@@ -11458,7 +11458,7 @@ Z_DumpHeap
 - `SC_T1_N` (line 22) `#define SC_T1_N`
 
 #### `sign.c`
-**Path:** [`progs/src/sign.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/sign.c)
+**Path:** [`progs/src/sign.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/sign.c)
 **File Doc:** *sign.c - in-OS Ed25519 code signer for MiniOS secure boot.*
 
 **Functions:**
@@ -11552,7 +11552,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SIGN_SEEK_END` (line 57) `#define SIGN_SEEK_END`
 
 #### `spin.c`
-**Path:** [`progs/src/spin.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/spin.c)
+**Path:** [`progs/src/spin.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/spin.c)
 
 **Functions:**
 - `lx_syscall3` (line 11) `static long lx_syscall3(long n, long a1, long a2, long a3)`
@@ -11580,14 +11580,14 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SPIN_WLB` (line 59) `#define SPIN_WLB`
 
 #### `test.c`
-**Path:** [`progs/src/test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/test.c)
+**Path:** [`progs/src/test.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/test.c)
 
 **Functions:**
 - `add` (line 1) `int add(int a, int b)`
 - `main` (line 2) `int main(void)`
 
 #### `thdemo.c`
-**Path:** [`progs/src/thdemo.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/thdemo.c)
+**Path:** [`progs/src/thdemo.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/thdemo.c)
 **File Doc:** *thdemo.c -- Producer-consumer over mthreads (roadmap Phase 1, M1).*
 
 **Functions:**
@@ -11605,14 +11605,14 @@ static void sign_rotr(unsigned int *lo, un...`
 - `EXPECTED_SUM` (line 27) `#define EXPECTED_SUM`
 
 #### `w1.c`
-**Path:** [`progs/src/w1.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/w1.c)
+**Path:** [`progs/src/w1.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/w1.c)
 
 **Functions:**
 - `main` (line 3) `int main(void)`
 - `write` (line 1) `int write(int fd, char *buf, int n);`
 
 #### `tls_u_main.c`
-**Path:** [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_main.c)
+**Path:** [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/tls_u/tls_u_main.c)
 **File Doc:** *tlsget - minimal HTTPS GET over the ring-3 TLS stack.*
 
 **Functions:**
@@ -11626,7 +11626,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `_DEFAULT_SOURCE` (line 15) `#define _DEFAULT_SOURCE`
 
 #### `tls_u_port.c`
-**Path:** [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_port.c)
+**Path:** [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/tls_u/tls_u_port.c)
 **File Doc:** *tls_u_port.c - ring-3 transport for the shared TLS stack (TLS_RING3).*
 
 **Functions:**
@@ -11650,7 +11650,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `_DEFAULT_SOURCE` (line 13) `#define _DEFAULT_SOURCE`
 
 #### `topogpt3.c`
-**Path:** [`progs/topogpt3/topogpt3.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/topogpt3/topogpt3.c)
+**Path:** [`progs/topogpt3/topogpt3.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/topogpt3/topogpt3.c)
 
 **Functions:**
 - `tg_exp` (line 114) `static float tg_exp(float x)`
@@ -11804,7 +11804,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `stderr` (line 27) `extern FILE *stderr;`
 
 #### `vedit.c`
-**Path:** [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/vedit/vedit.c)
+**Path:** [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/vedit/vedit.c)
 **File Doc:** *vedit IDE build and run contract.*
 
 **Functions:**
@@ -12070,7 +12070,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `VEDIT_CLIP_MAX` (line 3278) `#define VEDIT_CLIP_MAX`
 
 #### `wlcomp.c`
-**Path:** [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/wl/wlcomp.c)
+**Path:** [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/wl/wlcomp.c)
 **File Doc:** *wlcomp - Wayland-mini ring-3 compositor (ADR-0024, ADR-0026).*
 
 **Functions:**
@@ -12129,8 +12129,8 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wlserv_t` (line 406)
 - `wlclient_pat_t` (line 995) - *wlserv_drop(s, idx); s->rw[idx] = w; s->rh[idx] = h; } s->raw_dirty[idx] = 1; } changed = 1; } if (changed) wlserv_recolor(&s->comp); return changed; } /** Client pattern table, one row per attachable demo client.*
 
-#### [`qga.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/qga.c)
-**Path:** [`qga.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/qga.c)
+#### [`qga.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/qga.c)
+**Path:** [`qga.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/qga.c)
 **File Doc:** *MiniOS QEMU guest agent (QGA).*
 
 **Functions:**
@@ -12165,8 +12165,8 @@ static void sign_rotr(unsigned int *lo, un...`
 **Structs:**
 - `qga_pair` (line 49)
 
-#### [`smp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/smp.c)
-**Path:** [`smp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/smp.c)
+#### [`smp.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/smp.c)
+**Path:** [`smp.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/smp.c)
 **File Doc:** *SMP application-processor bring-up.*
 
 **Functions:**
@@ -12217,7 +12217,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `LAPIC_PD_IDX` (line 72) `#define LAPIC_PD_IDX`
 
 #### `test_abi.c`
-**Path:** [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_abi.c)
+**Path:** [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_abi.c)
 **File Doc:** *Docstring: tests/test_abi.c -- Host test for the ABI manifest gate.*
 
 **Functions:**
@@ -12225,7 +12225,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `main` (line 25) `int main(void)`
 
 #### `test_arena.c`
-**Path:** [`tests/test_arena.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_arena.c)
+**Path:** [`tests/test_arena.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_arena.c)
 **File Doc:** *Docstring: host test for the bump arena (make test-arena).*
 
 **Functions:**
@@ -12235,7 +12235,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 14) `#define CHECK(cond, msg)`
 
 #### `test_batch.c`
-**Path:** [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_batch.c)
+**Path:** [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_batch.c)
 **File Doc:** *Docstring: Host test for kernel/batch.c (make test-batch).*
 
 **Functions:**
@@ -12246,7 +12246,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 17) `#define CHECK(cond, msg)`
 
 #### `test_driver.c`
-**Path:** [`tests/test_driver.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_driver.c)
+**Path:** [`tests/test_driver.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_driver.c)
 **File Doc:** *test_driver.c -- Host test for the Strategy-pattern device registry.*
 
 **Functions:**
@@ -12257,7 +12257,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `main` (line 65) `int main(void)`
 
 #### `test_ext4.c`
-**Path:** [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ext4.c)
+**Path:** [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ext4.c)
 **File Doc:** *Docstring: Host test for the ext4 loopback driver (make test-ext4).*
 
 **Functions:**
@@ -12299,7 +12299,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 135) `#define CHECK(cond)`
 
 #### `test_fat32.c`
-**Path:** [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_fat32.c)
+**Path:** [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_fat32.c)
 **File Doc:** *Docstring: Host test for the FAT32 loopback driver (make test-fat).*
 
 **Functions:**
@@ -12336,7 +12336,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 137) `#define CHECK(cond)`
 
 #### `test_fault.c`
-**Path:** [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_fault.c)
+**Path:** [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_fault.c)
 **File Doc:** *test_fault.c -- fault-injection suite (boyscout gap #10).*
 
 **Functions:**
@@ -12356,7 +12356,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `TRUSTED_LEN` (line 82) `#define TRUSTED_LEN`
 
 #### `test_file_assoc.c`
-**Path:** [`tests/test_file_assoc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_file_assoc.c)
+**Path:** [`tests/test_file_assoc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_file_assoc.c)
 **File Doc:** *Docstring: host test for the file browser assoc contract (make test-file).*
 
 **Functions:**
@@ -12374,7 +12374,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `T_ICON_BIG` (line 93) `#define T_ICON_BIG`
 
 #### `test_freedom_wl.c`
-**Path:** [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_freedom_wl.c)
+**Path:** [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_freedom_wl.c)
 **File Doc:** *test_freedom_wl - host suite for the Wayland to MiniOS mapping.*
 
 **Functions:**
@@ -12385,7 +12385,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `FREEDOM_WL_HOST_TEST` (line 8) `#define FREEDOM_WL_HOST_TEST`
 
 #### `test_freedomui.c`
-**Path:** [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_freedomui.c)
+**Path:** [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_freedomui.c)
 **File Doc:** *test_freedomui - host suite for the real FreeDom MiniOS backend.*
 
 **Functions:**
@@ -12395,7 +12395,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `FREEDOMUI_HOST_TEST` (line 10) `#define FREEDOMUI_HOST_TEST`
 
 #### `test_futex.c`
-**Path:** [`tests/test_futex.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_futex.c)
+**Path:** [`tests/test_futex.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_futex.c)
 **File Doc:** *Docstring: Host test for kernel/futex.c (make test-futex).*
 
 **Functions:**
@@ -12410,7 +12410,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 32) `#define CHECK(cond, msg)`
 
 #### `test_fx.c`
-**Path:** [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_fx.c)
+**Path:** [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_fx.c)
 **File Doc:** *Docstring: Host test for headers/vga_fx.h (make test-fx).*
 
 **Functions:**
@@ -12420,7 +12420,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 16) `#define CHECK(cond, msg)`
 
 #### `test_hal_io.c`
-**Path:** [`tests/test_hal_io.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_hal_io.c)
+**Path:** [`tests/test_hal_io.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_hal_io.c)
 **File Doc:** *Docstring: Host test for arch/x86/hal_io.h (make test-hal).*
 
 **Functions:**
@@ -12431,7 +12431,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 23) `#define CHECK(cond, msg)`
 
 #### `test_httpd.c`
-**Path:** [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_httpd.c)
+**Path:** [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_httpd.c)
 **File Doc:** *Docstring: Host test for headers/httpd.h (make test-httpd).*
 
 **Functions:**
@@ -12441,7 +12441,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 18) `#define CHECK(cond, msg)`
 
 #### `test_ktime.c`
-**Path:** [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ktime.c)
+**Path:** [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ktime.c)
 **File Doc:** *test_ktime.c -- host test for the pure conversion math in ktime.h*
 
 **Functions:**
@@ -12451,7 +12451,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 14) `#define CHECK(c, m)`
 
 #### `test_ldso.c`
-**Path:** [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ldso.c)
+**Path:** [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ldso.c)
 **File Doc:** *Docstring: host test for the ld.so pure parser (make test-ldso).*
 
 **Functions:**
@@ -12471,7 +12471,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `RELA_OFF` (line 58) `#define RELA_OFF`
 
 #### `test_leakcheck.c`
-**Path:** [`tests/test_leakcheck.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_leakcheck.c)
+**Path:** [`tests/test_leakcheck.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_leakcheck.c)
 **File Doc:** *Docstring: host test for the leak tracker (make test-leakcheck).*
 
 **Functions:**
@@ -12483,7 +12483,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 20) `#define CHECK(cond, msg)`
 
 #### `test_minios_png.c`
-**Path:** [`tests/test_minios_png.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_minios_png.c)
+**Path:** [`tests/test_minios_png.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_minios_png.c)
 **File Doc:** *Docstring: host test for the shared ring-3 PNG helpers (make test-png).*
 
 **Functions:**
@@ -12501,7 +12501,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 16) `#define CHECK(cond, msg)`
 
 #### `test_modifiers.c`
-**Path:** [`tests/test_modifiers.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_modifiers.c)
+**Path:** [`tests/test_modifiers.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_modifiers.c)
 **File Doc:** *Docstring: Designated initializers, so adding a member cannot silently*
 
 **Functions:**
@@ -12511,7 +12511,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 17) `#define CHECK(cond, msg)`
 
 #### `test_notify.c`
-**Path:** [`tests/test_notify.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_notify.c)
+**Path:** [`tests/test_notify.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_notify.c)
 
 **Functions:**
 - `probe_handler` (line 16) `static void probe_handler(const wm_notify_event_t *e)`
@@ -12521,7 +12521,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 9) `#define CHECK(cond, msg)`
 
 #### `test_paint.c`
-**Path:** [`tests/test_paint.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_paint.c)
+**Path:** [`tests/test_paint.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_paint.c)
 **File Doc:** *Docstring: host test for the paint canvas/PNG contract (make test-paint).*
 
 **Functions:**
@@ -12554,7 +12554,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `T_PATH_MAX` (line 26) `#define T_PATH_MAX`
 
 #### `test_panic.c`
-**Path:** [`tests/test_panic.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_panic.c)
+**Path:** [`tests/test_panic.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_panic.c)
 **File Doc:** *Docstring: Host test for headers/panic.h (make test-panic).*
 
 **Functions:**
@@ -12567,7 +12567,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 16) `#define CHECK(cond, msg)`
 
 #### `test_pcache.c`
-**Path:** [`tests/test_pcache.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_pcache.c)
+**Path:** [`tests/test_pcache.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_pcache.c)
 **File Doc:** *Docstring: host test for the page cache store (make test-pcache).*
 
 **Functions:**
@@ -12580,7 +12580,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 36) `#define CHECK(cond, msg)`
 
 #### `test_pci.c`
-**Path:** [`tests/test_pci.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_pci.c)
+**Path:** [`tests/test_pci.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_pci.c)
 **File Doc:** *Docstring: Host test for headers/drivers/pci.h (make test-pci).*
 
 **Functions:**
@@ -12596,7 +12596,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `FAKE_REGS` (line 34) `#define FAKE_REGS`
 
 #### `test_pcm.c`
-**Path:** [`tests/test_pcm.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_pcm.c)
+**Path:** [`tests/test_pcm.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_pcm.c)
 **File Doc:** *Host-side unit test for the PCM ring buffer (headers/pcm_ring.h).*
 
 **Functions:**
@@ -12613,7 +12613,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 21) `#define CHECK(cond, msg)`
 
 #### `test_percpu_rq.c`
-**Path:** [`tests/test_percpu_rq.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_percpu_rq.c)
+**Path:** [`tests/test_percpu_rq.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_percpu_rq.c)
 **File Doc:** *Docstring: Host test for kernel/percpu_rq.c (make test-percpu-rq).*
 
 **Functions:**
@@ -12623,7 +12623,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 17) `#define CHECK(cond, msg)`
 
 #### `test_pipe.c`
-**Path:** [`tests/test_pipe.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_pipe.c)
+**Path:** [`tests/test_pipe.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_pipe.c)
 **File Doc:** *Docstring: Host test for headers/pipe.h (make test-pipe).*
 
 **Functions:**
@@ -12633,7 +12633,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 16) `#define CHECK(cond, msg)`
 
 #### `test_ps2_keymap.c`
-**Path:** [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_ps2_keymap.c)
+**Path:** [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_ps2_keymap.c)
 **File Doc:** *test_ps2_keymap - host suite for the PS/2 set 1 to keysym translator.*
 
 **Functions:**
@@ -12654,7 +12654,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `main` (line 293) `int main(void)` - *static void test_fail_closed(void) { ps2_state s; ps2_key k; ps2_init(&s); check(ps2_feed(NULL, 0x1E, &k) == PS2_EV_NONE, "null state"); check(ps2_feed(&s, 0x1E, NULL) == PS2_EV_NONE, "null out"); check(ps2_feed(&s, 0x00, &k) == PS2_EV_NONE, "code zero ignored"); check(ps2_feed(&s, 0x7F, &k) == PS2_EV_NONE, "unmapped code ignored"); check(ps2_feed(&s, 0xFA, &k) == PS2_EV_NONE, "controller ack ignored"); check(press(&s, 0x1E, &k) == PS2_EV_PRESS && k.sym == XKB_KEY_a, "stream usable after junk"); } /** Entry point running all translator checks.*
 
 #### `test_randmix.c`
-**Path:** [`tests/test_randmix.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_randmix.c)
+**Path:** [`tests/test_randmix.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_randmix.c)
 **File Doc:** *test_randmix.c -- host test for the getrandom mixer in randmix.h*
 
 **Functions:**
@@ -12665,7 +12665,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 16) `#define CHECK(c, m)`
 
 #### `test_rcu.c`
-**Path:** [`tests/test_rcu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_rcu.c)
+**Path:** [`tests/test_rcu.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_rcu.c)
 **File Doc:** *Docstring: Host test for kernel/rcu.c (make test-rcu).*
 
 **Functions:**
@@ -12677,7 +12677,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 30) `#define CHECK(cond, msg)`
 
 #### `test_rtc.c`
-**Path:** [`tests/test_rtc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_rtc.c)
+**Path:** [`tests/test_rtc.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_rtc.c)
 **File Doc:** *test_rtc.c -- host test for the pure date math in drivers/rtc.c*
 
 **Functions:**
@@ -12687,7 +12687,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 16) `#define CHECK(c, m)`
 
 #### `test_sanitize.c`
-**Path:** [`tests/test_sanitize.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_sanitize.c)
+**Path:** [`tests/test_sanitize.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_sanitize.c)
 **File Doc:** *Docstring: Host test for sanitize.h (make test-sanitize).*
 
 **Functions:**
@@ -12704,7 +12704,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 41) `#define CHECK(cond, msg)`
 
 #### `test_seccomp_bpf.c`
-**Path:** [`tests/test_seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_seccomp_bpf.c)
+**Path:** [`tests/test_seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_seccomp_bpf.c)
 **File Doc:** *Docstring: Host test for kernel/seccomp_bpf.c (make test-seccomp-bpf).*
 
 **Functions:**
@@ -12729,7 +12729,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ARGS2_OFF` (line 30) `#define ARGS2_OFF`
 
 #### `test_sign.c`
-**Path:** [`tests/test_sign.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_sign.c)
+**Path:** [`tests/test_sign.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_sign.c)
 **File Doc:** *Docstring: Host test for kernel/ed25519.c plus headers/sign.h.*
 
 **Functions:**
@@ -12741,7 +12741,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 20) `#define CHECK(cond, msg)`
 
 #### `test_sync.c`
-**Path:** [`tests/test_sync.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_sync.c)
+**Path:** [`tests/test_sync.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_sync.c)
 **File Doc:** *Host-side unit test for the blocking sync primitives (kernel/sync.c).*
 
 **Functions:**
@@ -12755,7 +12755,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 37) `#define CHECK(cond, msg)`
 
 #### `test_theme.c`
-**Path:** [`tests/test_theme.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_theme.c)
+**Path:** [`tests/test_theme.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_theme.c)
 **File Doc:** *Docstring: host test for the shared Nuklear theme contract.*
 
 **Functions:**
@@ -12773,7 +12773,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `tslot` (line 23)
 
 #### `test_tick.c`
-**Path:** [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_tick.c)
+**Path:** [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_tick.c)
 **File Doc:** *Docstring: Host test for kernel/tick.c (make test-tick).*
 
 **Functions:**
@@ -12787,7 +12787,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 17) `#define CHECK(cond, msg)`
 
 #### `test_usbblk.c`
-**Path:** [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_usbblk.c)
+**Path:** [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_usbblk.c)
 **File Doc:** *Docstring: Host test for the USB mass-storage driver (make test-usbblk).*
 
 **Functions:**
@@ -12799,7 +12799,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 36) `#define CHECK(cond, msg)`
 
 #### `test_usbhid.c`
-**Path:** [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_usbhid.c)
+**Path:** [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_usbhid.c)
 **File Doc:** *Docstring: Host test for the USB HID driver (make test-usbhid).*
 
 **Functions:**
@@ -12813,7 +12813,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 41) `#define CHECK(cond, msg)`
 
 #### `test_vedit_build.c`
-**Path:** [`tests/test_vedit_build.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_vedit_build.c)
+**Path:** [`tests/test_vedit_build.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_vedit_build.c)
 **File Doc:** *Docstring: Host test for the vedit IDE build contract (make test-vedit).*
 
 **Functions:**
@@ -12838,7 +12838,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 33) `#define CHECK(cond, msg)`
 
 #### `test_vma.c`
-**Path:** [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_vma.c)
+**Path:** [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_vma.c)
 **File Doc:** *Host-side unit test for the VMA red-black tree (vma.c).*
 
 **Functions:**
@@ -12856,7 +12856,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 20) `#define CHECK(cond, msg)`
 
 #### `test_vma_bench.c`
-**Path:** [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_vma_bench.c)
+**Path:** [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_vma_bench.c)
 **File Doc:** *test_vma_bench.c -- RB-tree vs sorted-list benchmark (boyscout gap #9).*
 
 **Functions:**
@@ -12870,7 +12870,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `LIST_MAX` (line 20) `#define LIST_MAX`
 
 #### `test_wl.c`
-**Path:** [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_wl.c)
+**Path:** [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_wl.c)
 **File Doc:** *Host test for progs/wl/wl_mini.h (make test-wl).*
 
 **Functions:**
@@ -12880,7 +12880,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 20) `#define CHECK(cond, msg)`
 
 #### `test_wm.c`
-**Path:** [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_wm.c)
+**Path:** [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_wm.c)
 **File Doc:** *Docstring: Host test for wm_geom.h and wm_events.h (make test-wm).*
 
 **Functions:**
@@ -12890,7 +12890,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 22) `#define CHECK(cond, msg)`
 
 #### `test_xhci.c`
-**Path:** [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_xhci.c)
+**Path:** [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_xhci.c)
 **File Doc:** *Docstring: Host test for the xHCI controller driver (make test-xhci).*
 
 **Functions:**
@@ -12899,8 +12899,8 @@ static void sign_rotr(unsigned int *lo, un...`
 **Macros:**
 - `CHECK` (line 23) `#define CHECK(cond, msg)`
 
-#### [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c)
-**Path:** [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c)
+#### [`tls_test.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tls_test.c)
+**Path:** [`tls_test.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tls_test.c)
 **File Doc:** *tls_test.c - host-side tests for the kernel TLS stack.*
 
 **Functions:**
@@ -12931,14 +12931,14 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CHECK` (line 62) `#define CHECK(name, cond)`
 
 #### `abi_stamp.c`
-**Path:** [`tools/abi_stamp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/abi_stamp.c)
+**Path:** [`tools/abi_stamp.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/abi_stamp.c)
 **File Doc:** *Docstring: tools/abi_stamp.c -- Build-time ABI manifest generator.*
 
 **Functions:**
 - `main` (line 14) `int main(void)`
 
-#### [`vma.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/vma.c)
-**Path:** [`vma.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/vma.c)
+#### [`vma.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/vma.c)
+**Path:** [`vma.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/vma.c)
 
 **Functions:**
 - `vma_ctx_init` (line 37) `void vma_ctx_init(vma_ctx_t *c, vma_node_t *pool)`
@@ -12963,7 +12963,7 @@ static void sign_rotr(unsigned int *lo, un...`
 ### H (196 files)
 
 #### `abi.h`
-**Path:** [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/abi.h)
+**Path:** [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/abi.h)
 **File Doc:** *Docstring: abi.h -- Boot-time ABI manifest gate contract.*
 
 **Functions:**
@@ -12981,13 +12981,13 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ABI_MANIFEST_MAX` (line 23) `#define ABI_MANIFEST_MAX`
 
 #### `ap_stub.h`
-**Path:** [`headers/ap_stub.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ap_stub.h)
+**Path:** [`headers/ap_stub.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ap_stub.h)
 **File Doc:** *generated from ap_stub.bin - do not edit*
 
 *No symbols extracted*
 
 #### `bootdefs.h`
-**Path:** [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/arch/x86/boot/bootdefs.h)
+**Path:** [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/arch/x86/boot/bootdefs.h)
 **File Doc:** *bootdefs.h - centralized configuration for the MiniOS two-stage boot path.*
 
 **Functions:**
@@ -13152,7 +13152,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CMOS_REG_HOURS` (line 302) `#define CMOS_REG_HOURS`
 
 #### `cpu_setup.h`
-**Path:** [`headers/arch/x86/cpu_setup.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/arch/x86/cpu_setup.h)
+**Path:** [`headers/arch/x86/cpu_setup.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/arch/x86/cpu_setup.h)
 **File Doc:** *cpu_setup.h - per-CPU control-register setup shared by the BSP (kmain)*
 
 **Functions:**
@@ -13162,7 +13162,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ARCH_X86_CPU_SETUP_H` (line 10) `#define ARCH_X86_CPU_SETUP_H`
 
 #### `hal_io.h`
-**Path:** [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/arch/x86/hal_io.h)
+**Path:** [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/arch/x86/hal_io.h)
 **File Doc:** *Docstring: x86 port I/O hardware abstraction contract.*
 
 **Functions:**
@@ -13244,7 +13244,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `hal_io_stub_read_val` (line 186) `extern unsigned char hal_io_stub_read_val;` - *__asm__ volatile("mfence" ::: "memory"); } #ifdef HAL_IO_HOST_TEST /** Docstring: Stub log for host tests, counts port writes. extern unsigned hal_io_stub_writes; /** Docstring: Stub log for host tests, last port written. extern unsigned hal_io_stub_last_port; /** Docstring: Stub log for host tests, last value written. extern unsigned hal_io_stub_last_val; /** Docstring: Stub log for host tests, counts LAPIC EOI calls. extern unsigned hal_io_stub_lapic_eois; /** Docstring: Canned byte returned by stub port reads.*
 
 #### `msr.h`
-**Path:** [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/arch/x86/msr.h)
+**Path:** [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/arch/x86/msr.h)
 **File Doc:** *Model-Specific Register access for x86-64.*
 
 **Functions:**
@@ -13261,7 +13261,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MSR_KERNEL_GS_BASE` (line 24) `#define MSR_KERNEL_GS_BASE`
 
 #### `arena.h`
-**Path:** [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/arena.h)
+**Path:** [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/arena.h)
 **File Doc:** *Docstring: bump arena for MiniOS, kernel and ring-3 alike.*
 
 **Functions:**
@@ -13286,7 +13286,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `minios_arena` (line 41) - *Alignment defaults to 8 bytes when the caller passes 0. Every size sum is overflow checked and fails closed with a null return, never a wrap. Arenas are not thread safe; one arena per CPU or per syscall scope.  #ifndef MINIOS_ARENA_H #define MINIOS_ARENA_H #include <stddef.h> /** Docstring: default borrow alignment when the caller passes align 0. #define ARENA_DEFAULT_ALIGN 8u /** Docstring: one bump scope over a caller-owned backing block.*
 
 #### `audio.h`
-**Path:** [`headers/audio.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/audio.h)
+**Path:** [`headers/audio.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/audio.h)
 **File Doc:** *Unified audio API for MiniOS.*
 
 **Functions:**
@@ -13312,7 +13312,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `AUDIO_FORMAT_S16` (line 18) `#define AUDIO_FORMAT_S16`
 
 #### `batch.h`
-**Path:** [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/batch.h)
+**Path:** [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/batch.h)
 **File Doc:** *Docstring: batch.h -- Batched synchronous syscall submission.*
 
 **Functions:**
@@ -13334,7 +13334,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `batch_op_t` (line 53)
 
 #### `block.h`
-**Path:** [`headers/block.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/block.h)
+**Path:** [`headers/block.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/block.h)
 **File Doc:** *Block device abstraction for MiniFS. Maps 4096-byte logical blocks to 512-byte IDE sectors.*
 
 **Functions:**
@@ -13356,7 +13356,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SECTORS_PER_BLOCK` (line 9) `#define SECTORS_PER_BLOCK`
 
 #### `desktop_icons.h`
-**Path:** [`headers/desktop_icons.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/desktop_icons.h)
+**Path:** [`headers/desktop_icons.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/desktop_icons.h)
 **File Doc:** *desktop_icons.h -- embedded icon pixel data for desktop shortcuts.*
 
 **Macros:**
@@ -13365,7 +13365,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ICON_EMBEDDED_H` (line 13) `#define ICON_EMBEDDED_H`
 
 #### `desktop_shortcuts.h`
-**Path:** [`headers/desktop_shortcuts.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/desktop_shortcuts.h)
+**Path:** [`headers/desktop_shortcuts.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/desktop_shortcuts.h)
 **File Doc:** *desktop_shortcuts.h -- configurable desktop icon shortcuts.*
 
 **Functions:**
@@ -13402,7 +13402,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `desktop_shortcut` (line 72) - *A decoded+cached desktop shortcut. Pixels are raw RGBA bytes (ICON_W*ICON_H*4): the PNG's own colors, alpha below 128 transparent. Embedded fallback icons arrive as palette indices and are expanded to * RGBA at load time, so the renderer has a single code path.*
 
 #### `driver.h`
-**Path:** [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/driver.h)
+**Path:** [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/driver.h)
 **File Doc:** *driver.h -- Strategy pattern for hardware drivers (thesis correction 2).*
 
 **Functions:**
@@ -13430,7 +13430,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `device_t` (line 25) `typedef struct device device_t;` - *define DEV_TYPE_BLOCK 1 define DEV_TYPE_AUDIO 2 define DEV_TYPE_NET   3 define DEV_TYPE_CHAR  4*
 
 #### `kbd.h`
-**Path:** [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/kbd.h)
+**Path:** [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/kbd.h)
 **File Doc:** *Keyboard layout: US qwerty (default) or Spanish (Spain) qwerty. Toggled from the taskbar widget or the `kbd` shell builtin.*
 
 **Functions:**
@@ -13462,7 +13462,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `KBD_LAYOUT_ES` (line 7) `#define KBD_LAYOUT_ES`
 
 #### `modifiers.h`
-**Path:** [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/modifiers.h)
+**Path:** [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/modifiers.h)
 **File Doc:** *Docstring: Unified modifier tracking for cooked and raw paths.*
 
 **Functions:**
@@ -13484,7 +13484,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `modifier_keys_t` (line 19) - *Docstring: Key codes feeding the tracker, one config per layout.  The right-hand members are only recognised when the event carries the 0xE0 prefix, which is how scancode set 1 disambiguates the two halves of each pair. Right Alt is the exception that proves the rule: on a Spanish * layout it is AltGr, so it feeds the separate altgr bit rather than alt.*
 
 #### `mouse.h`
-**Path:** [`headers/drivers/mouse.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/mouse.h)
+**Path:** [`headers/drivers/mouse.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/mouse.h)
 **File Doc:** *Docstring: mouse.h -- boundary of the PS/2 mouse device driver*
 
 **Functions:**
@@ -13496,7 +13496,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MOUSE_H` (line 2) `#define MOUSE_H`
 
 #### `nvme.h`
-**Path:** [`headers/drivers/nvme.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/nvme.h)
+**Path:** [`headers/drivers/nvme.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/nvme.h)
 
 **Functions:**
 - `nvme_init` (line 4) `int nvme_init(void);`
@@ -13510,7 +13510,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `DRIVERS_NVME_H` (line 2) `#define DRIVERS_NVME_H`
 
 #### `pci.h`
-**Path:** [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/pci.h)
+**Path:** [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/pci.h)
 **File Doc:** *Docstring: drivers/pci.h -- PCI configuration-space access.*
 
 **Functions:**
@@ -13591,7 +13591,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `pci_bdf_t` (line 71) - *Docstring: Sweeps of the bus walk before it gives up. One sweep visits every bus number, so a second sweep only happens when a bridge led to a bus numbered below the bridge itself; four covers any real topology with * room to spare and keeps the walk finite. #define PCI_CLASS_MAX_PASSES 4u /** Docstring: Address of a device on the bus, as found by the walk.*
 
 #### `usbblk.h`
-**Path:** [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/usbblk.h)
+**Path:** [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/usbblk.h)
 **File Doc:** *Docstring: drivers/usbblk.h -- boundary of the USB mass-storage driver.*
 
 **Functions:**
@@ -13614,7 +13614,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ubk_counters_t` (line 37) - *Docstring: Counters, so a disk that is absent is distinguishable from a * driver that is broken.*
 
 #### `usbhid.h`
-**Path:** [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/usbhid.h)
+**Path:** [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/usbhid.h)
 **File Doc:** *Docstring: drivers/usbhid.h -- boundary of the USB HID boot-protocol driver.*
 
 **Functions:**
@@ -13657,7 +13657,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `usbhid_counters_t` (line 108) - *Docstring: Counters, so a device that is absent is distinguishable from a * driver that is broken.*
 
 #### `virtio_blk.h`
-**Path:** [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/virtio_blk.h)
+**Path:** [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/virtio_blk.h)
 **File Doc:** *Docstring: drivers/virtio_blk.h -- virtio-blk boundary.*
 
 **Functions:**
@@ -13672,7 +13672,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `DRIVERS_VIRTIO_BLK_H` (line 9) `#define DRIVERS_VIRTIO_BLK_H`
 
 #### `virtio_net.h`
-**Path:** [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/virtio_net.h)
+**Path:** [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/virtio_net.h)
 **File Doc:** *Docstring: drivers/virtio_net.h -- virtio-net boundary.*
 
 **Functions:**
@@ -13689,7 +13689,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `DRIVERS_VIRTIO_NET_H` (line 10) `#define DRIVERS_VIRTIO_NET_H`
 
 #### `xhci.h`
-**Path:** [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/xhci.h)
+**Path:** [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/xhci.h)
 **File Doc:** *Docstring: drivers/xhci.h -- boundary of the xHCI host controller driver.*
 
 **Functions:**
@@ -13750,7 +13750,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `xhc_counters_t` (line 124) - *Docstring: Counters, so a zero is attributable rather than mysterious. * Every field is incremented by the code path that did the work.*
 
 #### `editor.h`
-**Path:** [`headers/editor.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/editor.h)
+**Path:** [`headers/editor.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/editor.h)
 **File Doc:** *editor.h -- the built-in line editor contract.*
 
 **Functions:**
@@ -13760,7 +13760,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `EDITOR_H` (line 2) `#define EDITOR_H`
 
 #### `ext4.h`
-**Path:** [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ext4.h)
+**Path:** [`headers/ext4.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ext4.h)
 **File Doc:** *ext4.h -- Read-only ext4 loopback/device driver.*
 
 **Functions:**
@@ -13787,7 +13787,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ext4_vfs_ops` (line 55) `extern const vfs_ops_t ext4_vfs_ops;`
 
 #### `fat32.h`
-**Path:** [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fat32.h)
+**Path:** [`headers/fat32.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fat32.h)
 **File Doc:** *fat32.h -- Read-only FAT32 loopback driver over ramdisk/MiniFS images.*
 
 **Functions:**
@@ -13815,7 +13815,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `fat32_vfs_ops` (line 67) `extern const vfs_ops_t fat32_vfs_ops;`
 
 #### `fsimg.h`
-**Path:** [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/fsimg.h)
+**Path:** [`headers/fsimg.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/fsimg.h)
 **File Doc:** *fsimg.h -- One image backend for read-only filesystem drivers.*
 
 **Functions:**
@@ -13831,7 +13831,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `fsimg_t` (line 13)
 
 #### `futex.h`
-**Path:** [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/futex.h)
+**Path:** [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/futex.h)
 **File Doc:** *Docstring: futex.h -- Fast userspace mutex sleep/wake contract.*
 
 **Functions:**
@@ -13869,7 +13869,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `futex_bucket_t` (line 80)
 
 #### `httpd.h`
-**Path:** [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/httpd.h)
+**Path:** [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/httpd.h)
 **File Doc:** *Docstring: httpd.h -- Minimal static HTTP/1.0 server contract.*
 
 **Functions:**
@@ -13888,7 +13888,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `HTTPD_ERR_VERSION` (line 24) `#define HTTPD_ERR_VERSION`
 
 #### `ide.h`
-**Path:** [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ide.h)
+**Path:** [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ide.h)
 **File Doc:** *IDE/ATA PIO driver for MiniOS.*
 
 **Functions:**
@@ -13931,7 +13931,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `IDE_SECTOR_SIZE` (line 46) `#define IDE_SECTOR_SIZE`
 
 #### `console_in.h`
-**Path:** [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/kernel/console_in.h)
+**Path:** [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/kernel/console_in.h)
 **File Doc:** *Docstring: console_in.h -- boundary of the console input device*
 
 **Functions:**
@@ -13950,7 +13950,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CONSOLE_IN_H` (line 2) `#define CONSOLE_IN_H`
 
 #### `vga_cursor.h`
-**Path:** [`headers/kernel/vga_cursor.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/kernel/vga_cursor.h)
+**Path:** [`headers/kernel/vga_cursor.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/kernel/vga_cursor.h)
 **File Doc:** *Docstring: vga_cursor.h -- boundary of the pointer sprite layer*
 
 **Functions:**
@@ -13967,7 +13967,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CURSOR_H` (line 13) `#define CURSOR_H`
 
 #### `kernel.h`
-**Path:** [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/kernel.h)
+**Path:** [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/kernel.h)
 **File Doc:** *The user-window memory layout (load base, stack, brk cap, graphics*
 
 **Functions:**
@@ -14396,7 +14396,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ramdisk_size` (line 881) `extern char ramdisk_size[];`
 
 #### `ktime.h`
-**Path:** [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ktime.h)
+**Path:** [`headers/ktime.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ktime.h)
 **File Doc:** *ktime.h -- pure time-conversion helpers shared by the kernel clock*
 
 **Functions:**
@@ -14409,7 +14409,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `KTIME_H` (line 2) `#define KTIME_H`
 
 #### `ldso.h`
-**Path:** [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/ldso.h)
+**Path:** [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/ldso.h)
 **File Doc:** *Docstring: headers/ldso.h -- minimal dynamic-linking (T8 ld.so) contract.*
 
 **Functions:**
@@ -14464,7 +14464,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `LdsoRelaRow` (line 77)
 
 #### `leakcheck.h`
-**Path:** [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/leakcheck.h)
+**Path:** [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/leakcheck.h)
 **File Doc:** *Docstring: allocation tracker for MiniOS, STB leakcheck lineage.*
 
 **Functions:**
@@ -14500,7 +14500,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `lk_block_t` (line 49) `typedef struct lk_block lk_block_t;` - *#ifndef MINIOS_LK_KERNEL #include <stdlib.h> #include <stdio.h> #endif #ifndef MINIOS_LK_PIPE #ifdef MINIOS_LK_KERNEL #define MINIOS_LK_PIPE 0 #else #define MINIOS_LK_PIPE stdout #endif #endif /** Docstring: one live allocation record, intrusive list node.*
 
 #### `lz4_kernel.h`
-**Path:** [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/lz4_kernel.h)
+**Path:** [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/lz4_kernel.h)
 
 **Functions:**
 - `LZ4_compress_default` (line 4) `int LZ4_compress_default(const char *src, char *dst, int srcSize, int dstCapacity);`
@@ -14511,7 +14511,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `LZ4_KERNEL_H` (line 2) `#define LZ4_KERNEL_H`
 
 #### `minifetch.h`
-**Path:** [`headers/minifetch.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifetch.h)
+**Path:** [`headers/minifetch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifetch.h)
 **File Doc:** *Docstring: minifetch.h -- neofetch-style system screen contract.*
 
 **Functions:**
@@ -14521,7 +14521,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MINIFETCH_H` (line 12) `#define MINIFETCH_H`
 
 #### `minifs.h`
-**Path:** [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/minifs.h)
+**Path:** [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/minifs.h)
 **File Doc:** *MiniFS: a minimal Unix-like filesystem for MiniOS.*
 
 **Functions:**
@@ -14608,7 +14608,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MiniFSFile` (line 110)
 
 #### `rtl8139.h`
-**Path:** [`headers/net/rtl8139.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/net/rtl8139.h)
+**Path:** [`headers/net/rtl8139.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/net/rtl8139.h)
 
 **Functions:**
 - `rtl_present` (line 18) `int rtl_present(void);` - *rtl8139 NIC driver interface.  This header is the boundary between the polled rtl8139 driver (rtl8139.c) and the protocol stack (net.c).  The driver owns the port I/O, PCI probe, TX/RX rings, the NIC MAC and the PIT-calibrated clock; the stack owns addressing, sockets and the demux that the driver reaches through rtl_poll.  All frame sizes and MAC constants come from net.h.  #include "net.h" /* Nonzero when the rtl8139 was found and initialized.*
@@ -14623,7 +14623,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `RTL8139_H` (line 2) `#define RTL8139_H`
 
 #### `net.h`
-**Path:** [`headers/net.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/net.h)
+**Path:** [`headers/net.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/net.h)
 **File Doc:** *========== Fixed slirp configuration (QEMU -nic user) ==========*
 
 **Functions:**
@@ -14736,7 +14736,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `net6_rx_dropped` (line 164) `extern unsigned int net6_rx_dropped;`
 
 #### `panic.h`
-**Path:** [`headers/panic.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/panic.h)
+**Path:** [`headers/panic.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/panic.h)
 **File Doc:** *Docstring: panic.h -- Kernel panic backtrace contract (header-only).*
 
 **Functions:**
@@ -14748,7 +14748,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `PANIC_BT_MAX` (line 17) `#define PANIC_BT_MAX`
 
 #### `pcache.h`
-**Path:** [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/pcache.h)
+**Path:** [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/pcache.h)
 **File Doc:** *Docstring: pcache.h -- page cache for MiniFS, slice 1 (store only).*
 
 **Functions:**
@@ -14773,7 +14773,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `PCACHE_PAGE` (line 23) `#define PCACHE_PAGE`
 
 #### `pcm2.h`
-**Path:** [`headers/pcm2.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/pcm2.h)
+**Path:** [`headers/pcm2.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/pcm2.h)
 **File Doc:** *pcm2.h -- low-latency PCM audio path over SB16 single-cycle DMA.*
 
 **Functions:**
@@ -14804,7 +14804,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `pcm2_counters_t` (line 67)
 
 #### `pcm_ring.h`
-**Path:** [`headers/pcm_ring.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/pcm_ring.h)
+**Path:** [`headers/pcm_ring.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/pcm_ring.h)
 **File Doc:** *pcm_ring.h -- single-producer/single-consumer byte ring for PCM audio.*
 
 **Functions:**
@@ -14824,7 +14824,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `pcm_ring_t` (line 26)
 
 #### `pcspk.h`
-**Path:** [`headers/pcspk.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/pcspk.h)
+**Path:** [`headers/pcspk.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/pcspk.h)
 
 **Functions:**
 - `pcspk_init` (line 8) `void pcspk_init(void);`
@@ -14840,7 +14840,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `PCSPK_VOL_DEFAULT` (line 6) `#define PCSPK_VOL_DEFAULT`
 
 #### `percpu_rq.h`
-**Path:** [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/percpu_rq.h)
+**Path:** [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/percpu_rq.h)
 **File Doc:** *Docstring: percpu_rq.h -- Per-CPU runqueues with work stealing.*
 
 **Functions:**
@@ -14864,7 +14864,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `percpu_rq_t` (line 50)
 
 #### `pipe.h`
-**Path:** [`headers/pipe.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/pipe.h)
+**Path:** [`headers/pipe.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/pipe.h)
 **File Doc:** *Docstring: pipe.h -- Kernel pipe ring contract (header-only).*
 
 **Functions:**
@@ -14893,7 +14893,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `pipe_cfg_t` (line 37)
 
 #### `proc_sec.h`
-**Path:** [`headers/proc_sec.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/proc_sec.h)
+**Path:** [`headers/proc_sec.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/proc_sec.h)
 **File Doc:** *Docstring: proc_sec.h -- per-process security state behind the Linux*
 
 **Functions:**
@@ -14913,7 +14913,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SECCOMP_KILL_EXIT` (line 20) `#define SECCOMP_KILL_EXIT`
 
 #### `qga.h`
-**Path:** [`headers/qga.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/qga.h)
+**Path:** [`headers/qga.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/qga.h)
 **File Doc:** *========== QEMU guest agent channel (COM2, ISA 16550) ==========*
 
 **Functions:**
@@ -14950,7 +14950,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `QGA_FILE_MAX` (line 46) `#define QGA_FILE_MAX`
 
 #### `randmix.h`
-**Path:** [`headers/randmix.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/randmix.h)
+**Path:** [`headers/randmix.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/randmix.h)
 **File Doc:** *randmix.h -- entropy mixer for getrandom (318).*
 
 **Functions:**
@@ -14961,7 +14961,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `RANDMIX_H` (line 2) `#define RANDMIX_H`
 
 #### `rcu.h`
-**Path:** [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/rcu.h)
+**Path:** [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/rcu.h)
 **File Doc:** *Docstring: rcu.h -- Read-copy-update, lite epoch edition.*
 
 **Functions:**
@@ -14986,7 +14986,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `RCU_ERR_TIMEOUT` (line 47) `#define RCU_ERR_TIMEOUT`
 
 #### `rtc.h`
-**Path:** [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/rtc.h)
+**Path:** [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/rtc.h)
 
 **Functions:**
 - `rtc_days_from_civil` (line 18) `static inline long rtc_days_from_civil(long y, long m, long d)` - *Days since 1970-01-01 for a civil date (Howard Hinnant's algorithm, pure integer arithmetic, no tables). Powers rtc_wall_seconds and the host suite (tests/test_rtc.c); valid for the full 2000..2099 CMOS window and far beyond. Lives here (not in rtc.c) so the host test can * compile it without the port-I/O half of the driver.*
@@ -14999,7 +14999,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `RTC_H` (line 2) `#define RTC_H`
 
 #### `sanitize.h`
-**Path:** [`headers/sanitize.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/sanitize.h)
+**Path:** [`headers/sanitize.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/sanitize.h)
 **File Doc:** *Docstring: sanitize.h -- Single choke point for syscall argument checks.*
 
 **Macros:**
@@ -15010,7 +15010,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SANITIZE_COPY_IN` (line 49) `#define SANITIZE_COPY_IN(kbuf, uptr, count, elemsz)`
 
 #### `sb16.h`
-**Path:** [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/sb16.h)
+**Path:** [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/sb16.h)
 **File Doc:** *Sound Blaster 16 DMA audio driver contract.*
 
 **Functions:**
@@ -15048,7 +15048,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `sb16_counters_t` (line 55)
 
 #### `sched.h`
-**Path:** [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/sched.h)
+**Path:** [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/sched.h)
 **File Doc:** *Forward: full view lives in kernel.h (needs KFILE first); the PCB*
 
 **Functions:**
@@ -15220,7 +15220,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `isr_cnt_sb16` (line 387) `extern volatile unsigned long isr_cnt_sb16;`
 
 #### `seccomp_bpf.h`
-**Path:** [`headers/seccomp_bpf.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/seccomp_bpf.h)
+**Path:** [`headers/seccomp_bpf.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/seccomp_bpf.h)
 **File Doc:** *Docstring: seccomp_bpf.h -- classic BPF checker and interpreter for*
 
 **Functions:**
@@ -15288,7 +15288,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `sbpf_data` (line 23) - *Linux ABI ones (struct sock_filter, struct seccomp_data).  #ifndef SECCOMP_BPF_H #define SECCOMP_BPF_H /* struct sock_filter: 8 bytes. typedef struct { unsigned short code; unsigned char  jt; unsigned char  jf; unsigned int   k; } sbpf_insn; /* struct seccomp_data: 64 bytes.*
 
 #### `shell.h`
-**Path:** [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/shell.h)
+**Path:** [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/shell.h)
 **File Doc:** *shell.h -- shared shell constants and the line reader/parser reused by*
 
 **Functions:**
@@ -15304,7 +15304,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MAX_ARGS` (line 14) `#define MAX_ARGS`
 
 #### `sign.h`
-**Path:** [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/sign.h)
+**Path:** [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/sign.h)
 **File Doc:** *Docstring: sign.h -- MiniOS binary signing contract.*
 
 **Functions:**
@@ -15328,7 +15328,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ed_sha` (line 61)
 
 #### `smp.h`
-**Path:** [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/smp.h)
+**Path:** [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/smp.h)
 **File Doc:** *SMP bring-up: wake the application processors (APs) via the LAPIC INIT/SIPI*
 
 **Functions:**
@@ -15350,7 +15350,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `lapic_cal_valid` (line 39) `extern int lapic_cal_valid;`
 
 #### `spawn.h`
-**Path:** [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/spawn.h)
+**Path:** [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/spawn.h)
 **File Doc:** *Docstring: Scalar shared-window view saved across a child run.*
 
 **Functions:**
@@ -15369,7 +15369,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `spawn_ctx_t` (line 9) - *#ifndef SPAWN_H #define SPAWN_H #include "kernel.h" #include "vma.h" #include "sched.h" /** Docstring: Scalar shared-window view saved across a child run.*
 
 #### `spinlock.h`
-**Path:** [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/spinlock.h)
+**Path:** [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/spinlock.h)
 **File Doc:** *spinlock.h -- Lightweight spinlock for MiniOS kernel.*
 
 **Functions:**
@@ -15400,7 +15400,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `irqflags_t` (line 41) `typedef unsigned long irqflags_t;`
 
 #### `sync.h`
-**Path:** [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/sync.h)
+**Path:** [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/sync.h)
 **File Doc:** *sync.h -- Blocking synchronization primitives (roadmap Phase 3.1).*
 
 **Functions:**
@@ -15446,7 +15446,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `rwlock_t` (line 109) - *sleeps, and re-acquires it before returning (Mesa semantics: re-check * the predicate in a loop). typedef struct { wait_queue_t waiters; } cond_t; #define COND_INIT { WAIT_QUEUE_INIT } void cond_init(cond_t *c); void cond_wait(cond_t *c, mutex_t *m); void cond_signal(cond_t *c); void cond_broadcast(cond_t *c); /* ---- Read-write lock (writer-preferring, no recursion) ----*
 
 #### `syscall_asm.h`
-**Path:** [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/syscall_asm.h)
+**Path:** [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/syscall_asm.h)
 **File Doc:** *syscall_asm.h -- numeric contract for arch/x86/syscall_entry.S.*
 
 **Macros:**
@@ -15465,7 +15465,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SYSCALL_FRAME_WORDS` (line 29) `#define SYSCALL_FRAME_WORDS`
 
 #### `syscalls_proc.h`
-**Path:** [`headers/syscalls_proc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/syscalls_proc.h)
+**Path:** [`headers/syscalls_proc.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/syscalls_proc.h)
 **File Doc:** *syscalls_proc.h -- process-management syscall handlers shared with the*
 
 **Functions:**
@@ -15493,7 +15493,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `LINUX_EXIT_STATUS_MASK` (line 30) `#define LINUX_EXIT_STATUS_MASK`
 
 #### `tick.h`
-**Path:** [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tick.h)
+**Path:** [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tick.h)
 **File Doc:** *Docstring: Tick listener bus contract.*
 
 **Functions:**
@@ -15519,7 +15519,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `tick_config_t` (line 22) - *gating predicate for the desktop tick.  Design: fixed-size tables, no heap, no locks. Registration happens at boot before sti, dispatch happens in ISR context and only reads. A failed registration returns a negative code and changes nothing. A null entry is never dispatched. Dispatch order equals registration order. Behavior of existing listeners is unchanged; only the call path moves.  #ifndef TICK_H #define TICK_H /** Docstring: Centralized bounds for the tick listener bus.*
 
 #### `tlb.h`
-**Path:** [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tlb.h)
+**Path:** [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tlb.h)
 **File Doc:** *tlb.h - cross-CPU TLB shootdown (docs/spec/smp-sched.md, "TLB shootdown").*
 
 **Functions:**
@@ -15536,7 +15536,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `tlb_shoot_acks` (line 27) `extern volatile unsigned int tlb_shoot_acks;`
 
 #### `tls.h`
-**Path:** [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls.h)
+**Path:** [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls.h)
 **File Doc:** *========== TLS 1.2 client (RFC 5246) ==========*
 
 **Functions:**
@@ -15621,7 +15621,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `tls_roots` (line 75) `extern const struct tls_root tls_roots[TLS_ROOT_COUNT];`
 
 #### `tls_port.h`
-**Path:** [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls_port.h)
+**Path:** [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls_port.h)
 **File Doc:** *Portability shim between the MiniOS kernel and the host-side test*
 
 **Functions:**
@@ -15678,19 +15678,19 @@ static void sign_rotr(unsigned int *lo, un...`
 - `TLS_FD_MAX` (line 115) `#define TLS_FD_MAX`
 
 #### `tls_roots.h`
-**Path:** [`headers/tls_roots.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls_roots.h)
+**Path:** [`headers/tls_roots.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls_roots.h)
 **File Doc:** *tls_roots.h - embedded CA roots (DER), generated by mkroots.sh.*
 
 *No symbols extracted*
 
 #### `tls_test_roots.h`
-**Path:** [`headers/tls_test_roots.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/tls_test_roots.h)
+**Path:** [`headers/tls_test_roots.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/tls_test_roots.h)
 **File Doc:** *tls_test_roots.h - generated by tls_test.py; never built into the kernel. The test root replaces the production table.*
 
 *No symbols extracted*
 
 #### `vga_fb.h`
-**Path:** [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/vga_fb.h)
+**Path:** [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/vga_fb.h)
 **File Doc:** *Framebuffer geometry. The boot loader probes VESA BIOS Extensions for a*
 
 **Functions:**
@@ -15852,7 +15852,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `vga_fb_active` (line 286) `extern int vga_fb_active;`
 
 #### `vga_fx.h`
-**Path:** [`headers/vga_fx.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/vga_fx.h)
+**Path:** [`headers/vga_fx.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/vga_fx.h)
 **File Doc:** *Docstring: DOOM-melt desktop effect contract for MiniOS.*
 
 **Functions:**
@@ -15871,7 +15871,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `vga_fx_config_t` (line 16) - *Single-file header-only contract owning the melt transition logic the desktop plays when windows appear or disappear and on first boot. The algorithm mirrors progs/doomgeneric/f_wipe.c wipe_initMelt/wipe_doMelt: per-column fronts start with staggered negative delays, then scroll the new frame down over the old one column by column. Pure integer logic over caller-owned arrays, so it stays host-testable; the kernel keeps owning the framebuffer, heap and pacing and only consumes the fronts. All functions fail closed on degenerate input.  #ifndef VGA_FX_H #define VGA_FX_H /** Docstring: Centralized effect configuration, no magic numbers.*
 
 #### `vma.h`
-**Path:** [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/vma.h)
+**Path:** [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/vma.h)
 
 **Functions:**
 - `vma_tree_init` (line 64) `void vma_tree_init(void);`
@@ -15910,7 +15910,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `vma_legacy` (line 62) `extern vma_ctx_t vma_legacy;`
 
 #### `wm_events.h`
-**Path:** [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_events.h)
+**Path:** [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_events.h)
 **File Doc:** *Docstring: Window event contract for the MiniOS desktop.*
 
 **Functions:**
@@ -15959,7 +15959,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_combo_t` (line 158) - *WM_COMBO_FOCUS_NEXT = 1, WM_COMBO_TILE_ALL = 2, WM_COMBO_FULLSCREEN = 3, WM_COMBO_MINIMIZE = 4, WM_COMBO_CLOSE = 5, WM_COMBO_SNAP = 6, WM_COMBO_RESIZE_DEC_W = 7, WM_COMBO_RESIZE_INC_W = 8, WM_COMBO_RESIZE_DEC_BOTH = 9, WM_COMBO_RESIZE_INC_BOTH = 10, WM_COMBO_RESET = 11 } wm_combo_action_t; /** Docstring: One row of the shared Alt/Super combo table.*
 
 #### `wm_focus.h`
-**Path:** [`headers/wm_focus.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_focus.h)
+**Path:** [`headers/wm_focus.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_focus.h)
 **File Doc:** *Docstring: Focus manager contract for the MiniOS desktop.*
 
 **Functions:**
@@ -15974,7 +15974,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_focus_state_t` (line 15) - *Docstring: Focus manager contract for the MiniOS desktop.  Single-file header-only contract owning focus state transitions. Focus ids share one space across terminals and the graphics window; every transition validates against present flags and the graphics mode so an invalid id can never steal the keyboard. The state struct carries no kernel dependency, keeping all transitions host-testable.  #ifndef WM_FOCUS_H #define WM_FOCUS_H #include "wm_window.h" /** Docstring: Focus state snapshot consumed by every transition.*
 
 #### `wm_geom.h`
-**Path:** [`headers/wm_geom.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_geom.h)
+**Path:** [`headers/wm_geom.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_geom.h)
 **File Doc:** *Docstring: Window geometry contract for the MiniOS desktop.*
 
 **Functions:**
@@ -15995,7 +15995,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_rect_t` (line 25) - *#define WM_GEOM_H /** Docstring: Centralized geometry configuration for one WM layout engine. typedef struct { int font_w; int font_h; int scrollbar_w; int title_h; } wm_geom_config_t; /** Docstring: Default geometry matching the kernel 8x8 font layout. #define WM_GEOM_CONFIG_DEFAULT { 8, 8, 8, 8 } /** Docstring: Axis-aligned rectangle in framebuffer pixels.*
 
 #### `wm_gfxview.h`
-**Path:** [`headers/wm_gfxview.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_gfxview.h)
+**Path:** [`headers/wm_gfxview.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_gfxview.h)
 **File Doc:** *Docstring: Graphics-window view contract for the MiniOS desktop.*
 
 **Functions:**
@@ -16024,7 +16024,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_gfxview_t` (line 56) - *Docstring: One computed view: frame (chrome plus content area), * title strip height (0 in fullscreen) and the scaled content rect.*
 
 #### `wm_layout.h`
-**Path:** [`headers/wm_layout.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_layout.h)
+**Path:** [`headers/wm_layout.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_layout.h)
 **File Doc:** *Docstring: Unified layout contract for the MiniOS desktop.*
 
 **Functions:**
@@ -16050,7 +16050,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_layout_cell_t` (line 48) - */** Docstring: Centralized layout configuration for one engine. typedef struct { int gap; int cascade_dx; int cascade_dy; int fib_num; int fib_den; } wm_layout_config_t; /** Docstring: Default layout matching the legacy two terminal split. #define WM_LAYOUT_CONFIG_DEFAULT { 0, 4, 2, 618, 1000 } /** Docstring: One computed cell in character units.*
 
 #### `wm_notify.h`
-**Path:** [`headers/wm_notify.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_notify.h)
+**Path:** [`headers/wm_notify.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_notify.h)
 **File Doc:** *Docstring: Focus event bus for the MiniOS desktop.*
 
 **Functions:**
@@ -16072,7 +16072,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_notify_bus_t` (line 43)
 
 #### `wm_render.h`
-**Path:** [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_render.h)
+**Path:** [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_render.h)
 **File Doc:** *Docstring: Render pipeline contract for the MiniOS desktop.*
 
 **Functions:**
@@ -16087,7 +16087,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_render_config_t` (line 31) - *WM_LAYER_WALLPAPER = 0, WM_LAYER_SHORTCUTS = 1, WM_LAYER_TASKBAR = 2, WM_LAYER_TERMINAL = 3, WM_LAYER_GRAPHICS = 4 } wm_layer_t; /** Docstring: One composited item in back-to-front order. typedef struct { wm_layer_t layer; int id; } wm_render_item_t; /** Docstring: Centralized render pipeline configuration.*
 
 #### `wm_tiling.h`
-**Path:** [`headers/wm_tiling.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_tiling.h)
+**Path:** [`headers/wm_tiling.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_tiling.h)
 **File Doc:** *Docstring: Tiling layout contract for the MiniOS desktop.*
 
 **Functions:**
@@ -16100,7 +16100,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_tile_cell_t` (line 13) - *Docstring: Tiling layout contract for the MiniOS desktop.  Single-file header-only contract owning terminal cell layout. Given the usable grid and which windows exist, it computes one cell per terminal in character units so no caller hardcodes half splits or stack math. Graphics placement stays in the kernel; this contract only reserves its half by narrowing the terminals. All functions fail closed.  #ifndef WM_TILING_H #define WM_TILING_H /** Docstring: Terminal cell in character units.*
 
 #### `wm_window.h`
-**Path:** [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_window.h)
+**Path:** [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_window.h)
 **File Doc:** *Docstring: Unified window contract for the MiniOS desktop.*
 
 **Functions:**
@@ -16120,7 +16120,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wm_window_t` (line 29) - */** Docstring: Window kinds sharing one focus space. typedef enum { WM_WIN_NONE = 0, WM_WIN_TERMINAL = 1, WM_WIN_GRAPHICS = 2 } wm_window_kind_t; /** Docstring: Focus id for the graphics window in the shared focus space. #define WM_WINDOW_GFX_ID 2 /** Docstring: Maximum terminal windows sharing the focus space. #define WM_WINDOW_MAX_TERMS 2 /** Docstring: Unified window descriptor in framebuffer pixels.*
 
 #### `zip.h`
-**Path:** [`headers/zip.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/zip.h)
+**Path:** [`headers/zip.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/zip.h)
 **File Doc:** *zip.h — MiniOS integration API for the miniz zip library.*
 
 **Functions:**
@@ -16131,7 +16131,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ZIP_H` (line 2) `#define ZIP_H`
 
 #### `am_map.h`
-**Path:** [`progs/doomgeneric/am_map.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/am_map.h)
+**Path:** [`progs/doomgeneric/am_map.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/am_map.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: AutoMap module.     Used by ST StatusBar stuff.*
 
 **Functions:**
@@ -16149,7 +16149,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `cheat_amap` (line 46) `extern cheatseq_t cheat_amap;`
 
 #### `config.h`
-**Path:** [`progs/doomgeneric/config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/config.h)
+**Path:** [`progs/doomgeneric/config.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/config.h)
 **File Doc:** *config.hin.  Generated from configure.ac by autoheader.*
 
 **Macros:**
@@ -16171,7 +16171,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `FILES_DIR` (line 100) `#define FILES_DIR`
 
 #### `d_englsh.h`
-**Path:** [`progs/doomgeneric/d_englsh.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_englsh.h)
+**Path:** [`progs/doomgeneric/d_englsh.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_englsh.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Printed strings for translation. English language support (default).     Printed strings for translation    D_Main.C*
 
 **Macros:**
@@ -16463,7 +16463,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `CC_HERO` (line 690) `#define CC_HERO`
 
 #### `d_event.h`
-**Path:** [`progs/doomgeneric/d_event.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_event.h)
+**Path:** [`progs/doomgeneric/d_event.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_event.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:          Event handling.*
 
 **Functions:**
@@ -16477,7 +16477,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `event_t` (line 42) - *Event structure.*
 
 #### `d_items.h`
-**Path:** [`progs/doomgeneric/d_items.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_items.h)
+**Path:** [`progs/doomgeneric/d_items.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_items.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Items: key cards, artifacts, weapon, ammunition.        Weapon info: sprite frames, ammunition use.*
 
 **Macros:**
@@ -16490,7 +16490,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `weaponinfo` (line 39) `extern weaponinfo_t weaponinfo[NUMWEAPONS];`
 
 #### `d_iwad.h`
-**Path:** [`progs/doomgeneric/d_iwad.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.h)
+**Path:** [`progs/doomgeneric/d_iwad.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_iwad.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Find IWAD and initialize according to IWAD type.*
 
 **Functions:**
@@ -16514,7 +16514,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `iwad_t` (line 34)
 
 #### `d_loop.h`
-**Path:** [`progs/doomgeneric/d_loop.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_loop.h)
+**Path:** [`progs/doomgeneric/d_loop.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_loop.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Main loop stuff.     Callback function invoked while waiting for the netgame to start. The callback is invoked when new players are ready. The callback should return true, or return false to abort startup.*
 
 **Functions:**
@@ -16536,7 +16536,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ticdup` (line 78) `extern int gametic, ticdup;`
 
 #### `d_main.h`
-**Path:** [`progs/doomgeneric/d_main.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.h)
+**Path:** [`progs/doomgeneric/d_main.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_main.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System specific interface stuff.         Read events from all input devices*
 
 **Functions:**
@@ -16554,7 +16554,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `gameaction` (line 46) `extern gameaction_t gameaction;`
 
 #### `d_mode.h`
-**Path:** [`progs/doomgeneric/d_mode.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_mode.h)
+**Path:** [`progs/doomgeneric/d_mode.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_mode.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Functions and definitions relating to the game type and operational mode.     The "mission" controls what game we are playing.*
 
 **Functions:**
@@ -16565,7 +16565,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__D_MODE__` (line 21) `#define __D_MODE__`
 
 #### `d_player.h`
-**Path:** [`progs/doomgeneric/d_player.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_player.h)
+**Path:** [`progs/doomgeneric/d_player.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_player.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:       The player data structure depends on a number of other structs: items (internal inventory), animation states (closely tied to the sprites used to represent them, unfortunately).*
 
 **Macros:**
@@ -16580,7 +16580,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `mo` (line 78) `typedef struct player_s { mobj_t* mo;` - *Extended player object info: player_t*
 
 #### `d_textur.h`
-**Path:** [`progs/doomgeneric/d_textur.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_textur.h)
+**Path:** [`progs/doomgeneric/d_textur.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_textur.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Typedefs related to to textures etc., isolated here to make it easier separating modules.          Flats?*
 
 **Macros:**
@@ -16590,7 +16590,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `pic_t` (line 33) - *Flats?  a pic is an unmasked block of pixels*
 
 #### `d_think.h`
-**Path:** [`progs/doomgeneric/d_think.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_think.h)
+**Path:** [`progs/doomgeneric/d_think.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_think.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: MapObj data. Map Objects or mobjs are actors, entities, thinker, take-your-pick... anything that moves, acts, or suffers state changes of more or less violent nature.          Experimental stuff.*
 
 **Macros:**
@@ -16604,7 +16604,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `prev` (line 58) `typedef struct thinker_s { struct thinker_s* prev;` - *Doubly linked list of actors.*
 
 #### `d_ticcmd.h`
-**Path:** [`progs/doomgeneric/d_ticcmd.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_ticcmd.h)
+**Path:** [`progs/doomgeneric/d_ticcmd.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_ticcmd.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System specific interface stuff.       The data sampled per tick (single player) and transmitted to other peers (multiplayer). Mainly movements/button commands per game tick, plus a checksum for internal state consistency.*
 
 **Macros:**
@@ -16614,7 +16614,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ticcmd_t` (line 32)
 
 #### `deh_main.h`
-**Path:** [`progs/doomgeneric/deh_main.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/deh_main.h)
+**Path:** [`progs/doomgeneric/deh_main.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/deh_main.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   Dehacked entrypoint and common code     These are the limits that dehacked uses (from dheinit.h in the dehacked source).  If these limits are exceeded, it does not generate an error, but a warning is displayed.*
 
 **Functions:**
@@ -16636,7 +16636,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `deh_apply_cheats` (line 45) `extern boolean deh_apply_cheats;`
 
 #### `deh_misc.h`
-**Path:** [`progs/doomgeneric/deh_misc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/deh_misc.h)
+**Path:** [`progs/doomgeneric/deh_misc.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/deh_misc.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   Parses "Misc" sections in dehacked files*
 
 **Macros:**
@@ -16693,7 +16693,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `deh_species_infighting` (line 57) `extern int deh_species_infighting;`
 
 #### `deh_str.h`
-**Path:** [`progs/doomgeneric/deh_str.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/deh_str.h)
+**Path:** [`progs/doomgeneric/deh_str.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/deh_str.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   Dehacked string replacements      Used to do dehacked text substitutions throughout the program*
 
 **Functions:**
@@ -16712,7 +16712,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `DEH_AddStringReplacement` (line 42) `#define DEH_AddStringReplacement(x, y)`
 
 #### `doom.h`
-**Path:** [`progs/doomgeneric/doom.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doom.h)
+**Path:** [`progs/doomgeneric/doom.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doom.h)
 
 **Functions:**
 - `D_DoomMain` (line 28) `void D_DoomMain (void);`
@@ -16721,7 +16721,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SRC_CHOCDOOM_DOOM_H_` (line 10) `#define SRC_CHOCDOOM_DOOM_H_`
 
 #### `doomdata.h`
-**Path:** [`progs/doomgeneric/doomdata.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomdata.h)
+**Path:** [`progs/doomgeneric/doomdata.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomdata.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: all external data is defined here most of the data is loaded into different structures at run time some internal structures shared by many modules are here    The most basic types we use, portability.  Some global defines, that configure the game.*
 
 **Macros:**
@@ -16738,7 +16738,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `NF_SUBSECTOR` (line 175) `#define	NF_SUBSECTOR`
 
 #### `doomdef.h`
-**Path:** [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomdef.h)
+**Path:** [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomdef.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Internally used data structures for virtually everything, lots of other stuff.*
 
 **Macros:**
@@ -16753,7 +16753,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MTF_AMBUSH` (line 82) `#define	MTF_AMBUSH`
 
 #### `doomfeatures.h`
-**Path:** [`progs/doomgeneric/doomfeatures.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomfeatures.h)
+**Path:** [`progs/doomgeneric/doomfeatures.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomfeatures.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: List of features which can be enabled/disabled to slim down the program.    Enables wad merging (the '-merge' command line parameter)   Enables dehacked support ('-deh')   Enables multiplayer support (network games)*
 
 **Macros:**
@@ -16761,7 +16761,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `FEATURE_SOUND` (line 36) `#define FEATURE_SOUND`
 
 #### `doomgeneric.h`
-**Path:** [`progs/doomgeneric/doomgeneric.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric.h)
+**Path:** [`progs/doomgeneric/doomgeneric.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomgeneric.h)
 
 **Functions:**
 - `DG_Init` (line 14) `void DG_Init();`
@@ -16780,7 +16780,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `DG_ScreenBuffer` (line 11) `extern uint32_t* DG_ScreenBuffer;`
 
 #### `doomkeys.h`
-**Path:** [`progs/doomgeneric/doomkeys.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomkeys.h)
+**Path:** [`progs/doomgeneric/doomkeys.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomkeys.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Key definitions     DOOM keyboard definition. This is the stuff configured by Setup.Exe. Most key data are simple ascii (uppercased).*
 
 **Macros:**
@@ -16845,7 +16845,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `KEYP_ENTER` (line 94) `#define KEYP_ENTER`
 
 #### `doomstat.h`
-**Path:** [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomstat.h)
+**Path:** [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomstat.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: All the global variables that store the internal state. Theoretically speaking, the internal state of the engine should be found by looking at the variables collected here, and every relevant module will have to include this header file. In practice, things are a bit messy.     We need globally shared data structures, for defining the global state variables.*
 
 **Macros:**
@@ -16921,7 +16921,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `netcmds` (line 278) `extern ticcmd_t *netcmds;`
 
 #### `doomtype.h`
-**Path:** [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h)
+**Path:** [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomtype.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Simple basic typedefs, isolated here to make it easier separating modules.     #define macros to provide functions missing in Windows. Outside Windows, we use strings.h for str[n]casecmp.*
 
 **Macros:**
@@ -16943,7 +16943,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `byte` (line 81) `typedef uint8_t byte;` - *endif*
 
 #### `dstrings.h`
-**Path:** [`progs/doomgeneric/dstrings.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/dstrings.h)
+**Path:** [`progs/doomgeneric/dstrings.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/dstrings.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   DESCRIPTION: DOOM strings, by language.      All important printed strings.   Misc. other strings.*
 
 **Macros:**
@@ -16956,7 +16956,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `doom2_endmsg` (line 38) `extern char *doom2_endmsg[];`
 
 #### `f_finale.h`
-**Path:** [`progs/doomgeneric/f_finale.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/f_finale.h)
+**Path:** [`progs/doomgeneric/f_finale.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/f_finale.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:        FINALE   Called by main loop.*
 
 **Functions:**
@@ -16968,7 +16968,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__F_FINALE__` (line 21) `#define __F_FINALE__`
 
 #### `f_wipe.h`
-**Path:** [`progs/doomgeneric/f_wipe.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/f_wipe.h)
+**Path:** [`progs/doomgeneric/f_wipe.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/f_wipe.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Mission start screen wipe/melt, special effects.      SCREEN WIPE PACKAGE*
 
 **Functions:**
@@ -16980,7 +16980,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__F_WIPE_H__` (line 21) `#define __F_WIPE_H__`
 
 #### `g_game.h`
-**Path:** [`progs/doomgeneric/g_game.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.h)
+**Path:** [`progs/doomgeneric/g_game.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/g_game.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Duh.        GAME*
 
 **Functions:**
@@ -17012,7 +17012,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `vanilla_demo_limit` (line 78) `extern int vanilla_demo_limit;`
 
 #### `gusconf.h`
-**Path:** [`progs/doomgeneric/gusconf.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/gusconf.h)
+**Path:** [`progs/doomgeneric/gusconf.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/gusconf.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: GUS emulation code.*
 
 **Macros:**
@@ -17023,7 +17023,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `gus_ram_kb` (line 24) `extern unsigned int gus_ram_kb;`
 
 #### `hu_lib.h`
-**Path:** [`progs/doomgeneric/hu_lib.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/hu_lib.h)
+**Path:** [`progs/doomgeneric/hu_lib.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/hu_lib.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  none    We are referring to patches.  font stuff*
 
 **Functions:**
@@ -17057,7 +17057,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `hu_itext_t` (line 72) - *Input Text Line widget (child of Text Line widget)*
 
 #### `hu_stuff.h`
-**Path:** [`progs/doomgeneric/hu_stuff.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/hu_stuff.h)
+**Path:** [`progs/doomgeneric/hu_stuff.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/hu_stuff.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  Head up display       Globally visible constants.   Calculate # of glyphs in font.*
 
 **Functions:**
@@ -17084,7 +17084,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `chat_macros` (line 56) `extern char *chat_macros[10];`
 
 #### `i_cdmus.h`
-**Path:** [`progs/doomgeneric/i_cdmus.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_cdmus.h)
+**Path:** [`progs/doomgeneric/i_cdmus.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_cdmus.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   i_cdmus.h*
 
 **Functions:**
@@ -17112,7 +17112,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `cd_Error` (line 29) `extern int cd_Error;`
 
 #### `i_endoom.h`
-**Path:** [`progs/doomgeneric/i_endoom.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_endoom.h)
+**Path:** [`progs/doomgeneric/i_endoom.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_endoom.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Exit text-mode ENDOOM screen.     Display the Endoom screen on shutdown.  Pass a pointer to the ENDOOM lump.*
 
 **Functions:**
@@ -17122,7 +17122,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__I_ENDOOM__` (line 21) `#define __I_ENDOOM__`
 
 #### `i_joystick.h`
-**Path:** [`progs/doomgeneric/i_joystick.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_joystick.h)
+**Path:** [`progs/doomgeneric/i_joystick.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_joystick.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System-specific joystick interface.     Number of "virtual" joystick buttons defined in configuration files. This needs to be at least as large as the number of different key bindings supported by the higher-level game code (joyb* variables).  If this bit is set in a configuration file axis value, the axis is not actually a joystick axis, but instead is a "button axis". This means that instead of reading an SDL joystick axis, we read the state of two buttons to get the axis value. This is needed for eg.*
 
 **Functions:**
@@ -17148,7 +17148,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `HAT_AXIS_VERTICAL` (line 61) `#define HAT_AXIS_VERTICAL`
 
 #### `i_scale.h`
-**Path:** [`progs/doomgeneric/i_scale.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.h)
+**Path:** [`progs/doomgeneric/i_scale.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_scale.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Pixel-doubling scale up functions.*
 
 **Functions:**
@@ -17176,7 +17176,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `mode_squash_5x` (line 50) `extern screen_mode_t mode_squash_5x;`
 
 #### `i_sound.h`
-**Path:** [`progs/doomgeneric/i_sound.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h)
+**Path:** [`progs/doomgeneric/i_sound.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_sound.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: The not so system specific sound interface.        SoundFX struct.*
 
 **Functions:**
@@ -17220,7 +17220,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `snd_musiccmd` (line 233) `extern char *snd_musiccmd;`
 
 #### `i_swap.h`
-**Path:** [`progs/doomgeneric/i_swap.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_swap.h)
+**Path:** [`progs/doomgeneric/i_swap.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_swap.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Endianess handling, swapping 16bit and 32bit.      Endianess handling. WAD files are stored little endian.  Just use SDL's endianness swapping functions.*
 
 **Macros:**
@@ -17234,7 +17234,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `SYS_LITTLE_ENDIAN` (line 50) `#define SYS_LITTLE_ENDIAN`
 
 #### `i_system.h`
-**Path:** [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h)
+**Path:** [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_system.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System specific interface stuff.*
 
 **Functions:**
@@ -17254,7 +17254,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__I_SYSTEM__` (line 21) `#define __I_SYSTEM__`
 
 #### `i_timer.h`
-**Path:** [`progs/doomgeneric/i_timer.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h)
+**Path:** [`progs/doomgeneric/i_timer.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_timer.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System-specific timer interface      Called by D_DoomLoop, returns current time in tics.*
 
 **Functions:**
@@ -17269,7 +17269,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `TICRATE` (line 23) `#define TICRATE`
 
 #### `i_video.h`
-**Path:** [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h)
+**Path:** [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_video.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System specific interface stuff.      Screen width and height.   Screen width used for "squash" scale functions*
 
 **Functions:**
@@ -17322,7 +17322,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `diskicon_readbytes` (line 156) `extern int diskicon_readbytes;`
 
 #### `info.h`
-**Path:** [`progs/doomgeneric/info.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.h)
+**Path:** [`progs/doomgeneric/info.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/info.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Thing frame/state LUT, generated by multigen utilitiy. This one is the original DOOM version, preserved.    Needed for action function pointer handling.*
 
 **Macros:**
@@ -17338,7 +17338,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `mobjinfo` (line 1329) `extern mobjinfo_t mobjinfo[NUMMOBJTYPES];`
 
 #### `m_argv.h`
-**Path:** [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h)
+**Path:** [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_argv.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Nil.       MISC*
 
 **Functions:**
@@ -17355,7 +17355,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `myargv` (line 29) `extern char** myargv;`
 
 #### `m_bbox.h`
-**Path:** [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.h)
+**Path:** [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_bbox.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Nil.        Bounding box coordinate storage.*
 
 **Functions:**
@@ -17366,7 +17366,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__M_BBOX__` (line 21) `#define __M_BBOX__`
 
 #### `m_cheat.h`
-**Path:** [`progs/doomgeneric/m_cheat.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.h)
+**Path:** [`progs/doomgeneric/m_cheat.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_cheat.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Cheat code checking.      CHEAT SEQUENCE PACKAGE   declaring a cheat*
 
 **Functions:**
@@ -17383,7 +17383,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `cheatseq_t` (line 35)
 
 #### `m_config.h`
-**Path:** [`progs/doomgeneric/m_config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h)
+**Path:** [`progs/doomgeneric/m_config.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_config.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Configuration file interface.*
 
 **Functions:**
@@ -17405,7 +17405,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `configdir` (line 37) `extern char *configdir;`
 
 #### `m_controls.h`
-**Path:** [`progs/doomgeneric/m_controls.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h)
+**Path:** [`progs/doomgeneric/m_controls.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_controls.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.*
 
 **Functions:**
@@ -17534,7 +17534,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `dclick_use` (line 154) `extern int dclick_use;`
 
 #### `m_fixed.h`
-**Path:** [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.h)
+**Path:** [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_fixed.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Fixed point arithemtics, implementation.         Fixed point, 32bit as 16.16.*
 
 **Functions:**
@@ -17550,7 +17550,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `fixed_t` (line 31) `typedef int fixed_t;` - *Fixed point, 32bit as 16.16.  define FRACBITS		16 define FRACUNIT		(1<<FRACBITS)*
 
 #### `m_menu.h`
-**Path:** [`progs/doomgeneric/m_menu.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.h)
+**Path:** [`progs/doomgeneric/m_menu.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_menu.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Menu widget stuff, episode selection and such.         MENUS  Called by main loop,*
 
 **Functions:**
@@ -17567,7 +17567,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `screenblocks` (line 57) `extern int screenblocks;`
 
 #### `m_misc.h`
-**Path:** [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.h)
+**Path:** [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_misc.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Miscellaneous.*
 
 **Functions:**
@@ -17589,7 +17589,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__M_MISC__` (line 21) `#define __M_MISC__`
 
 #### `m_random.h`
-**Path:** [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_random.h)
+**Path:** [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_random.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:          Returns a number from 0 to 255, from a lookup table.*
 
 **Functions:**
@@ -17601,7 +17601,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__M_RANDOM__` (line 21) `#define __M_RANDOM__`
 
 #### `memio.h`
-**Path:** [`progs/doomgeneric/memio.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/memio.h)
+**Path:** [`progs/doomgeneric/memio.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/memio.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.*
 
 **Functions:**
@@ -17621,7 +17621,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MEMFILE` (line 18) `typedef struct _MEMFILE MEMFILE;` - *ifndef MEMIO_H define MEMIO_H*
 
 #### `net_client.h`
-**Path:** [`progs/doomgeneric/net_client.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_client.h)
+**Path:** [`progs/doomgeneric/net_client.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_client.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  Network client code*
 
 **Functions:**
@@ -17652,7 +17652,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `drone` (line 50) `extern boolean drone;`
 
 #### `net_dedicated.h`
-**Path:** [`progs/doomgeneric/net_dedicated.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_dedicated.h)
+**Path:** [`progs/doomgeneric/net_dedicated.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_dedicated.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.   Dedicated server code.*
 
 **Functions:**
@@ -17662,7 +17662,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `NET_DEDICATED_H` (line 19) `#define NET_DEDICATED_H`
 
 #### `net_defs.h`
-**Path:** [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_defs.h)
+**Path:** [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_defs.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Definitions for use in networking code.      Absolute maximum number of "nodes" in the game.  This is different to NET_MAXPLAYERS, as there may be observers that are not participating (eg. left/right monitors)*
 
 **Macros:**
@@ -17700,7 +17700,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `net_context_t` (line 50) `typedef struct _net_context_s net_context_t;`
 
 #### `net_gui.h`
-**Path:** [`progs/doomgeneric/net_gui.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_gui.h)
+**Path:** [`progs/doomgeneric/net_gui.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_gui.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  Graphical stuff related to the networking code:  * The client waiting screen when we are waiting for the server to start the game.*
 
 **Functions:**
@@ -17710,7 +17710,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `NET_GUI_H` (line 22) `#define NET_GUI_H`
 
 #### `net_io.h`
-**Path:** [`progs/doomgeneric/net_io.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_io.h)
+**Path:** [`progs/doomgeneric/net_io.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_io.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Network packet manipulation (net_packet_t)*
 
 **Functions:**
@@ -17729,7 +17729,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `net_broadcast_addr` (line 23) `extern net_addr_t net_broadcast_addr;`
 
 #### `net_loop.h`
-**Path:** [`progs/doomgeneric/net_loop.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_loop.h)
+**Path:** [`progs/doomgeneric/net_loop.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_loop.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Loopback network module for server compiled into the client*
 
 **Macros:**
@@ -17740,7 +17740,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `net_loop_server_module` (line 24) `extern net_module_t net_loop_server_module;`
 
 #### `net_packet.h`
-**Path:** [`progs/doomgeneric/net_packet.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_packet.h)
+**Path:** [`progs/doomgeneric/net_packet.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_packet.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Definitions for use in networking code.*
 
 **Functions:**
@@ -17757,7 +17757,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `NET_PACKET_H` (line 19) `#define NET_PACKET_H`
 
 #### `net_query.h`
-**Path:** [`progs/doomgeneric/net_query.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_query.h)
+**Path:** [`progs/doomgeneric/net_query.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_query.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Querying servers to find their current status.*
 
 **Functions:**
@@ -17777,7 +17777,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `NET_QUERY_H` (line 19) `#define NET_QUERY_H`
 
 #### `net_sdl.h`
-**Path:** [`progs/doomgeneric/net_sdl.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_sdl.h)
+**Path:** [`progs/doomgeneric/net_sdl.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_sdl.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Networking module which uses SDL_net*
 
 **Macros:**
@@ -17787,7 +17787,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `net_sdl_module` (line 23) `extern net_module_t net_sdl_module;`
 
 #### `net_server.h`
-**Path:** [`progs/doomgeneric/net_server.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/net_server.h)
+**Path:** [`progs/doomgeneric/net_server.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/net_server.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  Network server code    initialize server and wait for connections*
 
 **Functions:**
@@ -17801,14 +17801,14 @@ static void sign_rotr(unsigned int *lo, un...`
 - `NET_SERVER_H` (line 18) `#define NET_SERVER_H`
 
 #### `p_inter.h`
-**Path:** [`progs/doomgeneric/p_inter.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_inter.h)
+**Path:** [`progs/doomgeneric/p_inter.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_inter.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:*
 
 **Macros:**
 - `__P_INTER__` (line 21) `#define __P_INTER__`
 
 #### `p_local.h`
-**Path:** [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_local.h)
+**Path:** [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_local.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Play functions, animation, global header.*
 
 **Functions:**
@@ -17911,7 +17911,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `clipammo` (line 276) `extern int clipammo[NUMAMMO];`
 
 #### `p_mobj.h`
-**Path:** [`progs/doomgeneric/p_mobj.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_mobj.h)
+**Path:** [`progs/doomgeneric/p_mobj.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_mobj.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Map Objects, MObj, definition and handling.     Basics.  We need the thinker_t stuff.  We need the WAD data structure for Map things,*
 
 **Macros:**
@@ -17924,7 +17924,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `thinker` (line 201) `typedef struct mobj_s { // List: thinker links. thinker_t thinker;` - *Map Object definition.*
 
 #### `p_pspr.h`
-**Path:** [`progs/doomgeneric/p_pspr.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_pspr.h)
+**Path:** [`progs/doomgeneric/p_pspr.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_pspr.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Sprite animation.     Basic data types. Needs fixed point, and BAM angles.    Needs to include the precompiled*
 
 **Macros:**
@@ -17936,7 +17936,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `pspdef_t` (line 62)
 
 #### `p_saveg.h`
-**Path:** [`progs/doomgeneric/p_saveg.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_saveg.h)
+**Path:** [`progs/doomgeneric/p_saveg.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_saveg.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Savegame I/O, archiving, persistence.      maximum size of a savegame description   temporary filename to use while saving.*
 
 **Functions:**
@@ -17962,7 +17962,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `savegame_error` (line 59) `extern boolean savegame_error;`
 
 #### `p_setup.h`
-**Path:** [`progs/doomgeneric/p_setup.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_setup.h)
+**Path:** [`progs/doomgeneric/p_setup.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_setup.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Setup a game, startup stuff.        NOT called by W_Ticker. Fixme.*
 
 **Functions:**
@@ -17973,7 +17973,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__P_SETUP__` (line 21) `#define __P_SETUP__`
 
 #### `p_spec.h`
-**Path:** [`progs/doomgeneric/p_spec.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_spec.h)
+**Path:** [`progs/doomgeneric/p_spec.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_spec.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION:  none Implements special effects: Texture animation, height or lighting changes according to adjacent sectors, respective utility functions, etc.       End-level timer (-TIMER option)*
 
 **Functions:**
@@ -18079,7 +18079,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `activeceilings` (line 517) `extern ceiling_t* activeceilings[MAXCEILINGS];`
 
 #### `p_tick.h`
-**Path:** [`progs/doomgeneric/p_tick.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_tick.h)
+**Path:** [`progs/doomgeneric/p_tick.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/p_tick.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: ?        Called by C_Ticker, can call G_PlayerExited. Carries out all thinking of monsters and players.*
 
 **Functions:**
@@ -18089,7 +18089,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__P_TICK__` (line 21) `#define __P_TICK__`
 
 #### `r_bsp.h`
-**Path:** [`progs/doomgeneric/r_bsp.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_bsp.h)
+**Path:** [`progs/doomgeneric/r_bsp.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_bsp.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh module, BSP traversal and handling.*
 
 **Functions:**
@@ -18119,7 +18119,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `dscalelight` (line 47) `extern lighttable_t** dscalelight;`
 
 #### `r_data.h`
-**Path:** [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_data.h)
+**Path:** [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_data.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh module, data I/O, caching, retrieval of graphics by name.       Retrieve column data for span blitting.*
 
 **Functions:**
@@ -18134,7 +18134,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__R_DATA__` (line 22) `#define __R_DATA__`
 
 #### `r_defs.h`
-**Path:** [`progs/doomgeneric/r_defs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_defs.h)
+**Path:** [`progs/doomgeneric/r_defs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_defs.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh/rendering module, shared data struct definitions.      Screenwidth.  Some more or less basic data types we depend on.*
 
 **Macros:**
@@ -18169,7 +18169,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `prev` (line 338) `typedef struct vissprite_s { // Doubly linked list. struct vissprite_s* prev;` - *A vissprite_t is a thing that will be drawn during a refresh. I.e. a sprite object that is partly visible.*
 
 #### `r_draw.h`
-**Path:** [`progs/doomgeneric/r_draw.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_draw.h)
+**Path:** [`progs/doomgeneric/r_draw.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_draw.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System specific interface stuff.*
 
 **Functions:**
@@ -18211,14 +18211,14 @@ static void sign_rotr(unsigned int *lo, un...`
 - `dc_translation` (line 73) `extern byte* dc_translation;`
 
 #### `r_local.h`
-**Path:** [`progs/doomgeneric/r_local.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_local.h)
+**Path:** [`progs/doomgeneric/r_local.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_local.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh (R_*) module, global header. All the rendering/drawing stuff is here.    Binary Angles, sine/cosine/atan lookups.  Screen size related parameters.  Include the refresh/render data structs.*
 
 **Macros:**
 - `__R_LOCAL__` (line 21) `#define __R_LOCAL__`
 
 #### `r_main.h`
-**Path:** [`progs/doomgeneric/r_main.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_main.h)
+**Path:** [`progs/doomgeneric/r_main.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_main.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: System specific interface stuff.          POV related.*
 
 **Functions:**
@@ -18264,7 +18264,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `detailshift` (line 85) `extern int detailshift;` - *Blocky/low detail mode. B remove this? 0 = high, 1 = low*
 
 #### `r_plane.h`
-**Path:** [`progs/doomgeneric/r_plane.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_plane.h)
+**Path:** [`progs/doomgeneric/r_plane.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_plane.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh, visplane stuff (floor, ceilings).         Visplane related.*
 
 **Functions:**
@@ -18289,7 +18289,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `distscale` (line 41) `extern fixed_t distscale[SCREENWIDTH];`
 
 #### `r_segs.h`
-**Path:** [`progs/doomgeneric/r_segs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_segs.h)
+**Path:** [`progs/doomgeneric/r_segs.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_segs.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh module, drawing LineSegs from BSP.*
 
 **Functions:**
@@ -18299,7 +18299,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__R_SEGS__` (line 21) `#define __R_SEGS__`
 
 #### `r_sky.h`
-**Path:** [`progs/doomgeneric/r_sky.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_sky.h)
+**Path:** [`progs/doomgeneric/r_sky.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_sky.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Sky rendering.       SKY, store the number for name.  The sky map is 256*128*4 maps.*
 
 **Functions:**
@@ -18315,7 +18315,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `skytexturemid` (line 32) `extern int skytexturemid;`
 
 #### `r_state.h`
-**Path:** [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_state.h)
+**Path:** [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_state.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh/render internal state variables (global).     Need data structure definitions.*
 
 **Macros:**
@@ -18368,7 +18368,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `ceilingplane` (line 124) `extern visplane_t* ceilingplane;`
 
 #### `r_things.h`
-**Path:** [`progs/doomgeneric/r_things.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_things.h)
+**Path:** [`progs/doomgeneric/r_things.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_things.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Rendering of moving objects, sprites.*
 
 **Functions:**
@@ -18400,7 +18400,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `pspriteiscale` (line 43) `extern fixed_t pspriteiscale;`
 
 #### `s_sound.h`
-**Path:** [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/s_sound.h)
+**Path:** [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/s_sound.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: The not so system specific sound interface.       Initializes sound stuff, including volume Sets channels, SFX and music volume, allocates channel buffer, sets S_sfx lookup.*
 
 **Functions:**
@@ -18425,7 +18425,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `snd_channels` (line 86) `extern int snd_channels;`
 
 #### `sha1.h`
-**Path:** [`progs/doomgeneric/sha1.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/sha1.h)
+**Path:** [`progs/doomgeneric/sha1.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/sha1.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: SHA-1 digest.*
 
 **Functions:**
@@ -18446,7 +18446,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `sha1_digest_t` (line 24) `typedef byte sha1_digest_t[20];`
 
 #### `sounds.h`
-**Path:** [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/sounds.h)
+**Path:** [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/sounds.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Created by the sound utility written by Dave Taylor. Kept as a sample, DOOM2  sounds. Frozen.     the complete set of sound effects*
 
 **Macros:**
@@ -18457,7 +18457,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `S_music` (line 29) `extern musicinfo_t S_music[];` - *the complete set of music*
 
 #### `st_lib.h`
-**Path:** [`progs/doomgeneric/st_lib.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_lib.h)
+**Path:** [`progs/doomgeneric/st_lib.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/st_lib.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: The status bar widget code.     We are referring to patches.   Typedefs of widgets   Number widget*
 
 **Functions:**
@@ -18481,7 +18481,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `st_binicon_t` (line 106)
 
 #### `st_stuff.h`
-**Path:** [`progs/doomgeneric/st_stuff.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_stuff.h)
+**Path:** [`progs/doomgeneric/st_stuff.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/st_stuff.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Status bar code. Does the face/direction indicator animatin. Does palette indicators as well (red pain/berserk, bright pickup)     Size of statusbar. Now sensitive for scaling.*
 
 **Functions:**
@@ -18510,7 +18510,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `cheat_mypos` (line 86) `extern cheatseq_t cheat_mypos;`
 
 #### `statdump.h`
-**Path:** [`progs/doomgeneric/statdump.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/statdump.h)
+**Path:** [`progs/doomgeneric/statdump.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/statdump.h)
 
 **Functions:**
 - `StatCopy` (line 20) `void StatCopy(wbstartstruct_t *stats);`
@@ -18520,7 +18520,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `DOOM_STATDUMP_H` (line 18) `#define DOOM_STATDUMP_H`
 
 #### `tables.h`
-**Path:** [`progs/doomgeneric/tables.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/tables.h)
+**Path:** [`progs/doomgeneric/tables.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/tables.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 1993-2008 Raven Software Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Lookup tables. Do not try to look them up :-). In the order of appearance:  int finetangent[4096]	- Tangens LUT. Should work with BAM fairly well (12 of 16bit, effectively, by shifting).  int finesine[10240]		- Sine lookup. Guess what, serves as cosine, too. Remarkable thing is, how to use BAMs with this?  int tantoangle[2049]	- ArcTan LUT, maps tan(angle) to angle fast. Gotta search.*
 
 **Functions:**
@@ -18553,7 +18553,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `tantoangle` (line 87) `extern const angle_t tantoangle[SLOPERANGE+1];` - *Effective size is 2049; The +1 size is to handle the case when x==y without additional checking.*
 
 #### `v_patch.h`
-**Path:** [`progs/doomgeneric/v_patch.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_patch.h)
+**Path:** [`progs/doomgeneric/v_patch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/v_patch.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Refresh/rendering module, shared data struct definitions.     Patches. A patch holds one or more columns. Patches are used for sprites and all masked pictures, and we compose textures from the TEXTURE1/2 lists of patches.*
 
 **Macros:**
@@ -18563,7 +18563,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `column_t` (line 47) `typedef post_t column_t;` - *column_t is a list of 0 or more post_t, (byte)-1 terminated*
 
 #### `v_video.h`
-**Path:** [`progs/doomgeneric/v_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_video.h)
+**Path:** [`progs/doomgeneric/v_video.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/v_video.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Gamma correction LUT. Functions to draw patches (by post) directly to screen. Functions to blit a block to the screen.      Needed because we are refering to patches.*
 
 **Functions:**
@@ -18600,7 +18600,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `tinttable` (line 39) `extern byte *tinttable;`
 
 #### `w_checksum.h`
-**Path:** [`progs/doomgeneric/w_checksum.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_checksum.h)
+**Path:** [`progs/doomgeneric/w_checksum.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_checksum.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Generate a checksum of the WAD directory.*
 
 **Functions:**
@@ -18610,7 +18610,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `W_CHECKSUM_H` (line 20) `#define W_CHECKSUM_H`
 
 #### `w_file.h`
-**Path:** [`progs/doomgeneric/w_file.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_file.h)
+**Path:** [`progs/doomgeneric/w_file.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_file.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: WAD I/O functions.*
 
 **Functions:**
@@ -18629,14 +18629,14 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wad_file_t` (line 25) `typedef struct _wad_file_s wad_file_t;` - *include <stdio.h> include "doomtype.h"*
 
 #### `w_main.h`
-**Path:** [`progs/doomgeneric/w_main.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_main.h)
+**Path:** [`progs/doomgeneric/w_main.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_main.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Common code to parse command line, identifying WAD files to load.*
 
 **Macros:**
 - `W_MAIN_H` (line 19) `#define W_MAIN_H`
 
 #### `w_merge.h`
-**Path:** [`progs/doomgeneric/w_merge.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_merge.h)
+**Path:** [`progs/doomgeneric/w_merge.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_merge.h)
 **File Doc:** *Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Handles merging of PWADs, similar to deutex's -merge option  Ideally this should work exactly the same as in deutex, but trying to read the deutex source code made my brain hurt.     Add a new WAD and merge it into the main directory*
 
 **Functions:**
@@ -18651,7 +18651,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `W_NWT_MERGE_FLATS` (line 25) `#define W_NWT_MERGE_FLATS`
 
 #### `w_wad.h`
-**Path:** [`progs/doomgeneric/w_wad.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_wad.h)
+**Path:** [`progs/doomgeneric/w_wad.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/w_wad.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: WAD I/O functions.*
 
 **Functions:**
@@ -18682,7 +18682,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `numlumps` (line 56) `extern unsigned int numlumps;`
 
 #### `wi_stuff.h`
-**Path:** [`progs/doomgeneric/wi_stuff.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/wi_stuff.h)
+**Path:** [`progs/doomgeneric/wi_stuff.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/wi_stuff.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Intermission.    #include "v_video.h"   States for the intermission*
 
 **Functions:**
@@ -18695,7 +18695,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `__WI_STUFF__` (line 20) `#define __WI_STUFF__`
 
 #### `z_zone.h`
-**Path:** [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.h)
+**Path:** [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/z_zone.h)
 **File Doc:** *Copyright(C) 1993-1996 Id Software, Inc. Copyright(C) 2005-2014 Simon Howard  This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.  This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.  DESCRIPTION: Zone Memory Allocation, perhaps NeXT ObjectiveC inspired. Remark: this was the only stuff that, according to John Carmack, might have been useful for Quake.        ZONE MEMORY*
 
 **Functions:**
@@ -18716,7 +18716,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `Z_ChangeTag` (line 69) `#define Z_ChangeTag(p,t)`
 
 #### `file_assoc.h`
-**Path:** [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/file/file_assoc.h)
+**Path:** [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/file/file_assoc.h)
 **File Doc:** *Docstring: dynamic association table for the MiniOS file browser.*
 
 **Imported by:** `test_file_assoc.c`, `test_leakcheck.c`
@@ -18745,7 +18745,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `fassoc_table` (line 52) - *#define FASSOC_GROW_NUM 2 #endif #ifndef FASSOC_GROW_DEN #define FASSOC_GROW_DEN 1 #endif /** Docstring: one validated association entry, ext without dot. struct fassoc_entry { char ext[FASSOC_EXT_MAX + 1]; char prog[FASSOC_PROG_MAX + 1]; }; /** Docstring: dynamic table state, zero init is valid.*
 
 #### `ps2_keymap.h`
-**Path:** [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/freedomui/ps2_keymap.h)
+**Path:** [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/freedomui/ps2_keymap.h)
 **File Doc:** *ps2_keymap.h - pure PS/2 set 1 scancode to keysym translator (US layout).*
 
 **Functions:**
@@ -18770,7 +18770,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `sym` (line 38) `typedef struct ps2_key { uint32_t sym;` - *#define PS2_CODE_LIMIT 0x200u #define PS2_TEXT_MAX 8 /** Translator state: held modifiers, lock toggles and pending prefixes. typedef struct ps2_state { unsigned held;      /* PS2_HELD_* bits int      caps_lock; int      num_lock; int      extended;  /* an E0 prefix is pending int      skip;      /* bytes of an E1 sequence still to swallow } ps2_state; /** One translated key event.*
 
 #### `mpconfigvariant.h`
-**Path:** [`progs/micropython/variants/minios/mpconfigvariant.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/micropython/variants/minios/mpconfigvariant.h)
+**Path:** [`progs/micropython/variants/minios/mpconfigvariant.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/micropython/variants/minios/mpconfigvariant.h)
 
 **Macros:**
 - `MICROPY_CONFIG_ROM_LEVEL` (line 11) `#define MICROPY_CONFIG_ROM_LEVEL`
@@ -18813,7 +18813,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MICROPY_VFS_ROM_IOCTL` (line 82) `#define MICROPY_VFS_ROM_IOCTL`
 
 #### `minios_abi.h`
-**Path:** [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
+**Path:** [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_abi.h)
 **File Doc:** *minios_abi.h -- Single source of truth for the MiniOS user-kernel ABI.*
 
 **Imported by:** `abi_stamp.c`, `test_abi.c`, `test_wl.c`
@@ -18979,7 +18979,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MINIOS_NOTE_SIGN` (line 451) `#define MINIOS_NOTE_SIGN`
 
 #### `minios_png.h`
-**Path:** [`progs/minios_png.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_png.h)
+**Path:** [`progs/minios_png.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_png.h)
 **File Doc:** *Docstring: shared ring-3 PNG helpers for MiniOS apps (progs/minios_png.h).*
 
 **Imported by:** `test_minios_png.c`
@@ -19016,7 +19016,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `MPNG_ERR_EMPTY` (line 41) `#define MPNG_ERR_EMPTY`
 
 #### `nk_palette.h`
-**Path:** [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nk_palette.h)
+**Path:** [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nk_palette.h)
 **File Doc:** *nk_palette.h - one shared hybrid palette for every NK-window app.*
 
 **Imported by:** `test_wl.c`
@@ -19035,7 +19035,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `NK_PAL_ERR_BOUND` (line 20) `#define NK_PAL_ERR_BOUND`
 
 #### `cvm_emit.h`
-**Path:** [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/cvm_emit.h)
+**Path:** [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/cvm_emit.h)
 **File Doc:** *cvm_emit.h — node-graph compiler for CVM (cvm2 module format v2).*
 
 **Enums:**
@@ -19053,7 +19053,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `cvm_node` (line 56) - *One node in the graph. Inputs are indices of other nodes; a negative input means open, in which case the per-input literal is used when use_lit[k] is set, otherwise compilation fails with a node-context diagnostic. Output nodes (PRINT/PRINTS/EXIT) terminate the compiled program and can never be * used as an input source.*
 
 #### `nuklear_minios.h`
-**Path:** [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/nuklear_minios.h)
+**Path:** [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/nuklear_minios.h)
 **File Doc:** *nuklear_minios.h — MiniOS platform layer for Nuklear.*
 
 **Functions:**
@@ -19092,7 +19092,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `nk_minios_img` (line 74) - *Caller-owned image for NK_COMMAND_IMAGE: palette-indexed pixels plus a 0/1 alpha mask (mask 0 skips the pixel, so icons keep transparency). The app keeps the buffers alive while the image is used; the backend only reads. Bounds are fail closed: a null descriptor, a null plane or * a non-positive/excessive extent draws nothing. define NK_MINIOS_IMG_MAX 64*
 
 #### `nuklear_theme.h`
-**Path:** [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nuklear/nuklear_theme.h)
+**Path:** [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/nuklear/nuklear_theme.h)
 **File Doc:** *Docstring: shared Nuklear theme contract for every MiniOS NK app.*
 
 **Functions:**
@@ -19115,7 +19115,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `nk_context` (line 59)
 
 #### `SDL.h`
-**Path:** [`progs/pokemon/minios_stubs/SDL.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/pokemon/minios_stubs/SDL.h)
+**Path:** [`progs/pokemon/minios_stubs/SDL.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/pokemon/minios_stubs/SDL.h)
 **File Doc:** *SDL.h stub for MiniOS cross-compilation*
 
 **Functions:**
@@ -19135,7 +19135,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `Uint8` (line 9) `typedef uint8_t Uint8;`
 
 #### `mthreads.h`
-**Path:** [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mthreads.h)
+**Path:** [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/mthreads.h)
 **File Doc:** *mthreads.h -- Minimal pthread-like threads for MiniOS ELFs (roadmap*
 
 **Functions:**
@@ -19167,7 +19167,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `mthread_t` (line 35) `typedef int mthread_t;` - *define MMUTEX_FREE 0 define MMUTEX_HELD 1 define MMUTEX_CONTENDED 2 define MMUTEX_SPINS 100*
 
 #### `wl_client.h`
-**Path:** [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/wl/wl_client.h)
+**Path:** [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/wl/wl_client.h)
 **File Doc:** *wl_client.h - Thin mailbox client for Wayland-mini (ADR-0026).*
 
 **Functions:**
@@ -19183,7 +19183,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `WL_CLIENT_MSGS` (line 18) `#define WL_CLIENT_MSGS`
 
 #### `wl_mbox.h`
-**Path:** [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/wl/wl_mbox.h)
+**Path:** [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/wl/wl_mbox.h)
 **File Doc:** *wl_mbox.h - Mailbox file transport for Wayland-mini (ADR-0026).*
 
 **Imported by:** `test_wl.c`
@@ -19228,7 +19228,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wl_mbox_box_t` (line 30)
 
 #### `wl_mini.h`
-**Path:** [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/wl/wl_mini.h)
+**Path:** [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/wl/wl_mini.h)
 **File Doc:** *wl_mini.h - Wayland-mini subset contract (header-only, ADR-0024).*
 
 **Imported by:** `test_wl.c`
@@ -19375,7 +19375,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wl_iface_t` (line 1179) - *Interface descriptor table, the hand-written wl_interface subset. request and event counts name what wl_dispatch answers, nothing * more; a scanner earns its place only if the subset grows.*
 
 #### `wl_pixbuf.h`
-**Path:** [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/wl/wl_pixbuf.h)
+**Path:** [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/wl/wl_pixbuf.h)
 **File Doc:** *Docstring: heap pixel store for the Wayland-mini server.*
 
 **Imported by:** `test_wl.c`
@@ -19405,7 +19405,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `wpix_store` (line 55) - *#endif #ifndef WPIX_BUDGET_MAX #define WPIX_BUDGET_MAX (WL_MAX_SURFACES * WL_POOL_MAX) #endif /** Docstring: one slot cache, empty when p is null or w*h is zero. struct wpix_slot { unsigned char *p; int w; int h; }; /** Docstring: slot caches plus one reusable raw/decode scratch pair.*
 
 #### `kernel.h`
-**Path:** [`tests/stubs/kernel.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/stubs/kernel.h)
+**Path:** [`tests/stubs/kernel.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/stubs/kernel.h)
 **File Doc:** *Docstring: Host-test stand-in for headers/kernel.h (tests/stubs first on*
 
 **Functions:**
@@ -19436,7 +19436,7 @@ static void sign_rotr(unsigned int *lo, un...`
 ### LUA (1 files)
 
 #### `test.lua`
-**Path:** [`progs/src/test.lua`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/test.lua)
+**Path:** [`progs/src/test.lua`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/test.lua)
 
 **Functions:**
 - `check` (line 12)
@@ -19463,12 +19463,12 @@ static void sign_rotr(unsigned int *lo, un...`
 ### PY (62 files)
 
 #### `__init__.py`
-**Path:** [`mcp/__init__.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/__init__.py)
+**Path:** [`mcp/__init__.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/__init__.py)
 
 *No symbols extracted*
 
 #### `mcp_dbg_driver.py`
-**Path:** [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dbg_driver.py)
+**Path:** [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dbg_driver.py)
 **File Doc:** *Debug driver: boot MiniOS through the MCP bridge and run freedom.*
 
 **Classes:**
@@ -19484,7 +19484,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `close` (line 54) `def close(self)`
 
 #### `mcp_dogfood.py`
-**Path:** [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mcp_dogfood.py)
+**Path:** [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mcp_dogfood.py)
 **File Doc:** *Dogfood: drive minios_mcp.py over stdio JSON-RPC and install the freedom addon from a git repo, then browse with the installed binary.  Stdlib only. Usage: python3 mcp_dogfood.py <addons-dir>*
 
 **Classes:**
@@ -19500,7 +19500,7 @@ static void sign_rotr(unsigned int *lo, un...`
 - `close` (line 68) `def close(self)`
 
 #### `minios_addons.py`
-**Path:** [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_addons.py)
+**Path:** [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_addons.py)
 **File Doc:** *MiniOS addon marketplace (lazyaddons-style).  Addons are YAML files that say where a program's source lives on GitHub and how it is built. Two flavors share one dialect:  - kind `guest` (default): built *inside* the OS. This module parses that YAML with a strict stdlib-only subset parser (no PyYAML) and installs the addon into a running MiniOS session: clone the repo, upload each source through the editor in bounded chunks, reassemble with `cat`, build and verify inside the OS. - kind `host`: built on the host with the ordinary gcc toolchain and packed into the image by `make` (every sibling checkout and every vendored tree). `minios_install` refuses these with a diagnostic that names the make target instead of half-installing them. - kind `reference`: source-only reference checkouts (never vendored, never linked, never built). Same refusal as `host`.  The host shell is never invoked; the only commands run are the addon's own build/verify lines, driven line by line through the MiniOS shell.*
 
 **Classes:**
@@ -19537,7 +19537,7 @@ nothing is recorded, so a half-installed package is never reported.*
 - `save` (line 393) `def save(self, addons)`
 
 #### `minios_mcp.py`
-**Path:** [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/minios_mcp.py)
+**Path:** [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/minios_mcp.py)
 **File Doc:** *MiniOS MCP bridge.  Exposes a running MiniOS instance as tools over the MCP stdio protocol. The server boots os.img in QEMU, owns a pty-backed serial console, and lets a client write, compile, link and run software inside the OS.  Python 3 standard library only. One QEMU child per server, terminated on every exit path. The host shell is never invoked.*
 
 **Classes:**
@@ -19614,7 +19614,7 @@ single trailing newline are stripped.*
 - `_reply` (line 884) `def _reply(self, msg)`
 
 #### `test_minios_mcp.py`
-**Path:** [`mcp/test_minios_mcp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/test_minios_mcp.py)
+**Path:** [`mcp/test_minios_mcp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/test_minios_mcp.py)
 **File Doc:** *Unit and BDD suite for the MiniOS MCP bridge.  Unit tests exercise protocol dispatch, input validation and buffer/cursor semantics without QEMU. BDD scenarios boot the real os.img and drive the edit/compile/link/run loop over JSON-RPC; they skip when QEMU or the image is absent.  Environment overrides: MINIOS_MCP (server path), MINIOS_IMAGE, QEMU, MINIOS_SKIP_BDD=1 forces the QEMU scenarios to skip.*
 
 **Classes:**
@@ -19734,30 +19734,30 @@ they are skipped instead.*
 - `test_install_unknown_addon_fails` (line 909) `def test_install_unknown_addon_fails(self)`
 
 #### `__init__.py`
-**Path:** [`progs/micropython/variants/minios/lib/__init__.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/micropython/variants/minios/lib/__init__.py)
+**Path:** [`progs/micropython/variants/minios/lib/__init__.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/micropython/variants/minios/lib/__init__.py)
 **File Doc:** *MiniOS frozen library package.*
 
 *No symbols extracted*
 
 #### `hello.py`
-**Path:** [`progs/micropython/variants/minios/lib/hello.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/micropython/variants/minios/lib/hello.py)
+**Path:** [`progs/micropython/variants/minios/lib/hello.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/micropython/variants/minios/lib/hello.py)
 **File Doc:** *hello.py -- frozen demo: runs at import time as a smoke test.*
 
 *No symbols extracted*
 
 #### `manifest.py`
-**Path:** [`progs/micropython/variants/minios/manifest.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/micropython/variants/minios/manifest.py)
+**Path:** [`progs/micropython/variants/minios/manifest.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/micropython/variants/minios/manifest.py)
 **File Doc:** *manifest.py -- frozen modules for the MiniOS MicroPython variant. Scripts listed here are compiled to .mpy by mpy-cross and embedded in the firmware binary, so they are available as frozen imports without touching the filesystem.*
 
 *No symbols extracted*
 
 #### `hello.py`
-**Path:** [`progs/src/hello.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/hello.py)
+**Path:** [`progs/src/hello.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/hello.py)
 
 *No symbols extracted*
 
 #### `shell.py`
-**Path:** [`progs/src/shell.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/shell.py)
+**Path:** [`progs/src/shell.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/shell.py)
 **File Doc:** *shell.py -- pybash: a Python shell layer on top of MiniOS's C shell.  The C shell is untouched. This is an additional capability layer that gives MiniOS pipelines, variables and control flow in Python, so new behaviour no longer requires recompiling kernel.c. The core primitive is minios.run(), which invokes any ramdisk program through SYS_SPAWN while preserving the interpreter, and minios.run(..., redirect=file) to capture a program's console output for composition.  Usage (inside MiniOS): micropython src/shell.py*
 
 **Functions:**
@@ -19766,7 +19766,7 @@ they are skipped instead.*
 - `main` (line 36) `def main()`
 
 #### `test.py`
-**Path:** [`progs/src/test.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/test.py)
+**Path:** [`progs/src/test.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/test.py)
 **File Doc:** *test.py -- in-OS test suite for MiniOS, driven by MicroPython.  Tests every available binary sorted by size (smallest first). Graphical programs excluded: DOOM, Quake2, Nuklear, Piano, TopoGPT.  Usage (inside MiniOS): micropython src/test.py*
 
 **Functions:**
@@ -19792,7 +19792,7 @@ they are skipped instead.*
 - `main` (line 261) `def main()`
 
 #### `test_doom_pwad.py`
-**Path:** [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_doom_pwad.py)
+**Path:** [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_doom_pwad.py)
 **File Doc:** *test_doom_pwad.py - host contract suite for tools/doom_pwad.py.  Runs the grid compiler and the PWAD checker against fixed vectors: a known room builds to a pinned byte layout, the output passes the checker, and every malformed input or mutated file is refused with a diagnostic instead of a partial artifact.*
 
 **Classes:**
@@ -19846,7 +19846,7 @@ they are skipped instead.*
 - `test_exit_tagged_dies` (line 433) `def test_exit_tagged_dies(self)` - *The exit switch must stay untagged like the writer emits it.*
 
 #### `test_minifs_tools.py`
-**Path:** [`tests/test_minifs_tools.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_minifs_tools.py)
+**Path:** [`tests/test_minifs_tools.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_minifs_tools.py)
 **File Doc:** *Host suite for the MiniFS image tools (docs/spec/shell-fs.md).  tools/mkfs.minifs.py builds the MiniFS image the kernel mounts and tools/minifs_fsck.py gates it in the build. These cases pin the two contracts the kernel cannot see at boot:  - the superblock free counters equal the bitmaps, and fsck rejects an image whose counters drift; - same-named directories from several roots merge into one, and any other duplicate name is a build error.  Usage: python3 tests/test_minifs_tools.py -v*
 
 **Classes:**
@@ -19868,7 +19868,7 @@ they are skipped instead.*
 - `test_duplicate_file_is_an_error` (line 107) `def test_duplicate_file_is_an_error(self)`
 
 #### `boot_wl.py`
-**Path:** [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/boot_wl.py)
+**Path:** [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/boot_wl.py)
 **File Doc:** *boot_wl.py - boot the miniOS Wayland-mini desktop in one step.  Builds nothing; `make wl` owns the build. Boots os.img, waits for the shell prompt over a pty serial console, types the desktop setup (mailbox clean, mirror flag, three real app frames via their selftests run strictly sequentially, one terminal-pattern client, server in background) with paced bytes and an echo backstop, then either proxies the user terminal to the guest for interactive use or, with WL_HEADLESS=1, screendumps the framebuffer over QMP, powers off and reports the shot path. Setup steps never overlap: each program runs alone and the harness waits for the shell prompt before the next starts, which is the reliable configuration while concurrent heavyweights are under diagnosis (see the honest-limits note in CLAUDE.md).  Usage: python3 tools/boot_wl.py WL_HEADLESS=1 WL_SHOT=/tmp/wl.png python3 tools/boot_wl.py  Every tunable lives in WlBootConfig; no host assumption beyond the QEMU binary name, which WL_QEMU overrides. Failure paths report and release the child; a stuck prompt fails after WL_BOOT_TIMEOUT instead of hanging the make run.*
 
 **Classes:**
@@ -19893,7 +19893,7 @@ they are skipped instead.*
 - `proxy` (line 195) `def proxy(self)`
 
 #### `check_abi_numbers.py`
-**Path:** [`tools/check_abi_numbers.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_abi_numbers.py)
+**Path:** [`tools/check_abi_numbers.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_abi_numbers.py)
 **File Doc:** *check_abi_numbers.py -- MiniOS syscall numbers vs Linux x86-64 truth.  Phase 0.6 of the FreeDom readiness plan: a browser is the first program that depends on syscalls telling the truth, and several MiniOS numbers drifted from the Linux table (the class that bit us at [74] = flock while Linux x86-64 74 = fsync, 73 = flock). A static host-compiled ELF traps the Linux number and gets whatever MiniOS registered there.  Ground truth is Linux arch/x86/entry/syscalls/syscall_64.tbl (x86-64 common range), frozen here so the gate needs no kernel headers. Two checks, both fail-closed (exit 1) on undocumented drift:  Rule A -- compat claims in progs/minios_abi.h: a MINIOS_SYS_FOO whose normalized name exists in the Linux table and whose value is < 200 must equal the Linux number exactly. Rule B -- MiniOS-wins shadows: a MiniOS number that collides with a *different* Linux syscall must be listed in DEVIATIONS with the ADR that justifies it (fix or documented deviation, never silence). Rule C -- dispatch site in kernel/syscalls.c: every `[N] = { fn, "name" }` entry of linux_syscall_table and every `case N:` fall-through in ksyscall_dispatch must resolve N to the Linux number for "name".  Usage: python3 tools/check_abi_numbers.py [--abi PATH] [--syscalls PATH] Exits 0 printing "abi: ok" when every number is either exact or listed.*
 
 **Functions:**
@@ -19903,7 +19903,7 @@ they are skipped instead.*
 - `main` (line 159) `def main()`
 
 #### `check_addons.py`
-**Path:** [`tools/check_addons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_addons.py)
+**Path:** [`tools/check_addons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_addons.py)
 **File Doc:** *check_addons.py -- validate the MiniOS addon marketplace index.  Loads every addons/*.yaml through the strict stdlib-only parser in mcp/minios_addons.py (no PyYAML) and reports each addon's kind. Any unparseable file, failed validation or installer refusal for a guest addon fails closed with a diagnostic and a nonzero exit, so the index can never drift from the dialect the MCP server speaks.  Usage: python3 tools/check_addons.py [--addons-dir DIR]  Exit status: 0 when every file validates, 1 otherwise.*
 
 **Functions:**
@@ -19911,7 +19911,7 @@ they are skipped instead.*
 - `main` (line 31) `def main()`
 
 #### `check_cohesion.py`
-**Path:** [`tools/check_cohesion.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_cohesion.py)
+**Path:** [`tools/check_cohesion.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_cohesion.py)
 **File Doc:** *check_cohesion.py -- Architectural cohesion gate for MiniOS CI.  Parses the CPG JSON-LD output from readmenator and fails the build if any root community's cohesion drops below the configured threshold.  Usage: python3 tools/check_cohesion.py [cpg.jsonld] [--threshold 0.25]  Exit codes: 0 -- all communities above threshold 1 -- cohesion regression detected 2 -- input file missing or malformed*
 
 **Functions:**
@@ -19921,7 +19921,7 @@ they are skipped instead.*
 - `main` (line 58) `def main()`
 
 #### `check_complexity.py`
-**Path:** [`tools/check_complexity.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_complexity.py)
+**Path:** [`tools/check_complexity.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_complexity.py)
 **File Doc:** *check_complexity.py -- Kernel complexity gate for MiniOS CI.  Validates that kernel.c does not exceed the configured symbol count threshold without explicit approval in ARCH_POLICY.yaml.  Usage: python3 tools/check_complexity.py [--threshold 350] [--policy ARCH_POLICY.yaml]  Exit codes: 0 -- within threshold or explicitly approved 1 -- complexity exceeded without approval 2 -- input files missing*
 
 **Functions:**
@@ -19930,7 +19930,7 @@ they are skipped instead.*
 - `main` (line 61) `def main()`
 
 #### `check_fork_stubs.py`
-**Path:** [`tools/check_fork_stubs.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_fork_stubs.py)
+**Path:** [`tools/check_fork_stubs.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_fork_stubs.py)
 **File Doc:** *Fail-closed stub gate for unimplemented process syscalls.  vfork has no implementation in this kernel. A stub that answers success lets userland believe a child exists when none does, so it must answer Linux ENOSYS. execve used to be in this set; it is implemented now (do_execve in kernel/sched.c, fork+exec proven by the execho BDD scenario), so the gate no longer scans it: a stub regression there fails the execho scenario instead of this gate. fork() is implemented (do_fork with copy-on-write pages, kernel/sched.c) and is checked by the fork BDD scenario instead. The check scans the handler definitions and fails on any success return.*
 
 **Classes:**
@@ -19942,7 +19942,7 @@ they are skipped instead.*
 - `main` (line 52) `def main()` - *Entry point used by lint and CI.*
 
 #### `check_kb_sync.py`
-**Path:** [`tools/check_kb_sync.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_kb_sync.py)
+**Path:** [`tools/check_kb_sync.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_kb_sync.py)
 **File Doc:** *check_kb_sync.py -- Verify KNOWLEDGE_BASE.md is in sync with code.  Runs readmenator to regenerate the knowledge base, then checks if the output differs from the committed version.  Used in CI to prevent drift.  Usage: python3 tools/check_kb_sync.py [--kb KNOWLEDGE_BASE.md] [--regenerate]  Exit codes: 0 -- KB is in sync 1 -- KB is out of sync 2 -- readmenator not available*
 
 **Functions:**
@@ -19950,7 +19950,7 @@ they are skipped instead.*
 - `main` (line 43) `def main()`
 
 #### `check_mutant_anchors.py`
-**Path:** [`tools/check_mutant_anchors.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_mutant_anchors.py)
+**Path:** [`tools/check_mutant_anchors.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_mutant_anchors.py)
 **File Doc:** *Verify every mutate.sh mutant anchor matches its target file.  A mutant whose sed expression matches nothing is reported BROKEN by mutate.sh instead of killed, so a stale anchor silently weakens the mutation gate. Ground truth is sed itself: each expression is applied to a scratch copy of its target and a no-change result is breakage.  Usage: python3 tools/check_mutant_anchors.py*
 
 **Classes:**
@@ -19971,7 +19971,7 @@ adding a mutant cannot silently push rows out of the checked range.*
 - `main` (line 105) `def main()` - *Entry point: report anchors that change nothing and exit nonzero.*
 
 #### `check_spin_discipline.py`
-**Path:** [`tools/check_spin_discipline.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_spin_discipline.py)
+**Path:** [`tools/check_spin_discipline.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_spin_discipline.py)
 **File Doc:** *Check spinlock call-site discipline across kernel C sources.  Rules, derived from the headers/spinlock.h contract: S1  No orphaned acquire or release: a function using spin_lock must reach a spin_unlock on some path (and vice versa); same for the irqsave/irqrestore pair. Early-return style (one acquire, many releases) is idiomatic here, so exact counts are not enforced. Functions using spin_trylock follow the conditional-unlock idiom and are exempt from pairing. S2  No plain spin_lock inside interrupt context: isr_dispatch and any function whose name carries isr/irq may only use the irqsave form, because spin_unlock re-enables interrupts unconditionally.  Usage: python3 tools/check_spin_discipline.py [dir ...] Exit 1 with a diagnostic on the first violation, else prints ok.*
 
 **Classes:**
@@ -19983,7 +19983,7 @@ adding a mutant cannot silently push rows out of the checked range.*
 - `main` (line 99) `def main(argv)` - *Walk the configured roots and fail closed on any violation.*
 
 #### `check_surprising.py`
-**Path:** [`tools/check_surprising.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_surprising.py)
+**Path:** [`tools/check_surprising.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_surprising.py)
 **File Doc:** *check_surprising.py -- Detect surprising architectural connections.  Parses the CPG JSON-LD output from readmenator and flags new connections of N or more hops between distinct communities.  These represent coupling debt that should be visible and prioritizable.  Usage: python3 tools/check_surprising.py [cpg.jsonld] [--min-hops 5]  Exit codes: 0 -- no surprising connections 1 -- new surprising connections detected 2 -- input file missing or malformed*
 
 **Functions:**
@@ -19994,7 +19994,7 @@ adding a mutant cannot silently push rows out of the checked range.*
 - `main` (line 118) `def main()`
 
 #### `check_syscall_sanitize.py`
-**Path:** [`tools/check_syscall_sanitize.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/check_syscall_sanitize.py)
+**Path:** [`tools/check_syscall_sanitize.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/check_syscall_sanitize.py)
 **File Doc:** *Scoped audit gate for syscall user-pointer sanitization.  Every ring-3 pointer that reaches a syscall handler as a1..a6 must pass a SANITIZE_* macro or user_range_ok/user_str_ok check before its first dereference. The discipline allows one delegation shape: an unchecked pointer may flow only into a callee that sanitizes internally (Config.delegated_callees); anything else is a fail-closed violation.  The analysis is textual and conservative: it over-reports, and Config records each triaged outcome, so a new unsanitized dereference fails the build instead of shipping silently.*
 
 **Classes:**
@@ -20010,7 +20010,7 @@ adding a mutant cannot silently push rows out of the checked range.*
 - `main` (line 228) `def main()` - *Entry point used by lint and CI.*
 
 #### `clip_bridge.py`
-**Path:** [`tools/clip_bridge.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/clip_bridge.py)
+**Path:** [`tools/clip_bridge.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/clip_bridge.py)
 **File Doc:** *Host to MiniOS clipboard bridge plan builder.  Builds the exact shell lines that carry a host text file into the guest through the shared 4 KB clipboard slot (syscalls 249/250) or, for multi-line input, through the kernel line editor upload path the MCP ``minios_write`` tool already drives. This module never talks to QEMU itself: it prints a plan the operator pastes into a live serial session or feeds to ``minios_send`` line by line, so there is no host assumption beyond the serial console both paths already require.  Single-line printable input within the clipboard cap travels as one ``clip <text>`` line and lands ready to paste with Ctrl+V at any prompt or in vedit. Anything else (embedded newlines, overlong lines, non-printable bytes) travels as an editor script (``edit <dst>`` plus one ``a <line>`` per line plus ``x``), which is the only guest path that preserves newlines: the ``clip`` builtin joins argv with spaces.  Every bound is fail-closed. A destination outside the character whitelist, a line the kernel readline cannot carry, or content past the clipboard cap is refused before a single plan line is printed, never silently truncated.*
 
 **Classes:**
@@ -20023,7 +20023,7 @@ adding a mutant cannot silently push rows out of the checked range.*
 - `main` (line 84) `def main(argv)` - *Entry point: clip_bridge.py <src-file> <dst-name>.*
 
 #### `doom_pwad.py`
-**Path:** [`tools/doom_pwad.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/doom_pwad.py)
+**Path:** [`tools/doom_pwad.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/doom_pwad.py)
 **File Doc:** *doom_pwad.py - grid map to vanilla Doom PWAD writer and checker.  Converts a text grid map into a single-level PWAD that replaces E1M1 in the shareware IWAD, and validates PWAD files produced by any tool. The generated level is multi-sector: each same-style floor region and each door block is its own sector, so rooms can differ in light, floor height and flats, and doors genuinely open. The BSP stays trivially correct: every linedef becomes one seg, all segs form one subsector, and the root node points at that same subsector on both children. One subsector needs no ordering, so no external node builder is required; sight, collision and clipping all work off the line/sector lists.  Usage: doom_pwad.py build <grid.txt> <out.wad> doom_pwad.py check <file.wad> doom_pwad.py info <file.wad>  Grid legend: '#' wall, '.' floor, 'P' player 1 start, 'E' exit switch marker, '+' door cell, ',' dark floor, '~' nukage pit, enemies 'i' imp, 'd' demon, 'z' zombieman, 'g' shotgun guy, 'v' spectre, 'b' baron, weapons 's' shotgun, 'h' chaingun, 'r' rocket launcher, 'w' chainsaw, ammo 'a' shells, 'u' clip, 'o' bullet box, 'k' rockets, 'x' rocket box, 'T' shell box, health 'm' medikit, 'q' stimpack, 'y' soulsphere, 'n' health bonus, armor 'f' armor bonus, 'G' green armor, 'U' blue armor, keys '1' blue, '2' red, '3' yellow, powerups 'V' invisibility, 'R' radiation suit, 'C' computer map, 'L' light amp, gear 'D' backpack, 'B' barrel, decor '0' pillar. A '+' cell is its own door sector (low ceiling, tagged) whose edges to neighbouring rooms are two-sided D1 open-door lines, usable from either side. A ',' region is the same room at low light; a '~' region is a*
 
 **Classes:**
@@ -20061,13 +20061,13 @@ edges are two-sided with the front on the cell being compiled.*
 - `check_multiple` (line 655) `def check_multiple(name, fmt)` - *Require the lump length to hold whole records only.*
 
 #### `extract_shell.py`
-**Path:** [`tools/extract_shell.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/extract_shell.py)
+**Path:** [`tools/extract_shell.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/extract_shell.py)
 **File Doc:** *tools/extract_shell.py -- Plan for Phase 6.1 shell extraction.  This script documents the shell extraction plan. The actual extraction requires careful handling of cross-dependencies between shell code and kernel internals.  DEPENDENCIES (shell -> kernel): VFS:       kfopen, kfclose, kfread, kfwrite, kfgets, kfputs, kfseek, kftell FS:        fs_resolve, fs_dir_exists, fs_is_dir Ramdisk:   ramdisk_open, ramdisk_read, ramdisk_list, ramdisk_create MiniFS:    minifs_resolve_path, minifs_stat, minifs_read, minifs_mkdir_p, minifs_create, minifs_write, minifs_sync, minifs_is_mounted, minifs_list Process:   k_exec_user, k_run_rel, k_spawn, k_register_program, k_register_process, k_register_symbol, elf_load, load_exec_elf Audio:     pcspk_tone, pcspk_set_volume, pcspk_get_volume Graphics:  vga_fb_* functions (desktop, WM, GFX_SET_TITLE syscall) Hashing:   xxh64_* functions Network:   net_*, tls_* functions Compress:  lzss_*, lz4_*, zip_* functions Crypto:    aes_* functions Editor:    edit_* functions Other:     kprintf, kmemset, kmemcpy, kstrlen, kstrcmp, kstrncmp, kstrcpy, kstrncpy, kstrchr, kstrstr, kstrncat, redirect_begin, redirect_commit, redirect_suspend, redirect_resume  FUNCTIONS TO EXTRACT (38 functions, ~2070 lines): Shell core:    shell_init, shell_run, shell_prompt, shell_parse, shell_exec_builtin, shell_report_exit, shell_report Line editing:  shell_readline, shell_readline_buf, shell_readline_hist,*
 
 *No symbols extracted*
 
 #### `gdb_repro.py`
-**Path:** [`tools/gdb_repro.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/gdb_repro.py)
+**Path:** [`tools/gdb_repro.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/gdb_repro.py)
 **File Doc:** *gdb_repro.py — drive a graphics-program sequence under the GDB stub.  Boots MiniOS with the gdb server (-s), a QMP socket for keyboard/mouse injection and a pty serial console, attaches gdb with a conditional breakpoint on the page-fault handler (isr_dispatch, vector 14), then drives a sequence of graphics programs. When a page fault fires, gdb dumps the trap frame (rip/rsp/cr2 = faulting address = FS base + offset) and exits.*
 
 **Functions:**
@@ -20077,7 +20077,7 @@ edges are two-sided with the front on the cell being compiled.*
 - `quit_doom` (line 70) `def quit_doom()`
 
 #### `gen_desktop_pngs.py`
-**Path:** [`tools/gen_desktop_pngs.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/gen_desktop_pngs.py)
+**Path:** [`tools/gen_desktop_pngs.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/gen_desktop_pngs.py)
 **File Doc:** *gen_desktop_pngs.py -- build MiniOS desktop art from user-supplied PNGs.  Sources (images/ by default, overridable with --src-dir): paint.png              paint icon source cgoblin.png            wallpaper source (any size, RGB/RGBA) doom.png               DOOM icon source doomedit.png           doomedit map-editor icon source quake2.png             Quake 2 icon source piano.png              piano icon source nuklear.png            Nuklear icon source vedit.png              vedit editor icon source pokemon.png            Pokemon icon source (Pikachu art, not pixel art) freedom.png            FreeDom browser icon source  Outputs (under the MiniOS repo): progs/icons/doom.png, doomedit.png, quake2.png, piano.png, nuklear.png, vedit.png, pokemon.png, file.png, shell.png, paint.png, minicraft.png, freedom.png, folder.png, files.png, image.png, object.png  32x32 RGBA (folder/files/image/object are the file-browser kind icons). progs/wall/wallpaper.png                                   800x600 RGB  The kernel runs in an 8-bit palette mode, so it maps icon pixels to the 16-entry icon palette and wallpaper pixels to a fixed 6x6x6 colour cube at boot; these files only need the right dimensions. Icons keep alpha (the kernel treats fully transparent pixels as transparent). The wallpaper is cover-scaled (aspect-preserving fill + centre crop) so a square source like cgoblin.png never looks stretched.  Fail-closed: a missing source aborts with a diagnostic and nonzero exit*
 
 **Functions:**
@@ -20085,7 +20085,7 @@ edges are two-sided with the front on the cell being compiled.*
 - `main` (line 77) `def main()`
 
 #### `gen_icons.py`
-**Path:** [`tools/gen_icons.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/gen_icons.py)
+**Path:** [`tools/gen_icons.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/gen_icons.py)
 **File Doc:** *gen_icons.py -- generate 32x32 RGBA PNG icon files for the MiniOS desktop.  Each icon is defined as a 32-line string of hex characters (0-F), where each char maps to a colour in the icon palette.  The script writes minimal valid PNG files (no zlib import needed -- raw deflate via the stored method).  Usage:  python3 tools/gen_icons.py progs/icons/*
 
 **Functions:**
@@ -20094,13 +20094,13 @@ edges are two-sided with the front on the cell being compiled.*
 - `main` (line 214) `def main()`
 
 #### `gen_minifs.py`
-**Path:** [`tools/gen_minifs.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/gen_minifs.py)
+**Path:** [`tools/gen_minifs.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/gen_minifs.py)
 **File Doc:** *Generate minifs.c for MiniOS.*
 
 *No symbols extracted*
 
 #### `gen_zip_fixtures.py`
-**Path:** [`tools/gen_zip_fixtures.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/gen_zip_fixtures.py)
+**Path:** [`tools/gen_zip_fixtures.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/gen_zip_fixtures.py)
 **File Doc:** *gen_zip_fixtures.py -- generate the zip test fixtures shipped on the ramdisk.  Two small ZIP archives, built with the host's standard zipfile so the in-OS extractor is tested against bytes produced by a reference implementation, not just by its own writer:  host.zip    a well-formed archive with a directory and two files, proving the in-OS extractor interops with host-produced ZIPs.  hostile.zip an archive whose entry names try to escape the extraction root: a traversal ("../escape.txt"), an absolute path ("/abs.txt") and a directory marker ("dir/") beside one plain file.  The in-OS extractor must create only good.txt, dir/ and abs.txt (the absolute name is sanitized to relative) and must never create escape.txt.  Timestamps are fixed so the build is reproducible.*
 
 **Functions:**
@@ -20108,7 +20108,7 @@ edges are two-sided with the front on the cell being compiled.*
 - `main` (line 42) `def main()`
 
 #### `kernel_feature_survey.py`
-**Path:** [`tools/kernel_feature_survey.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/kernel_feature_survey.py)
+**Path:** [`tools/kernel_feature_survey.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/kernel_feature_survey.py)
 **File Doc:** *kernel_feature_survey.py - verify which C features the MiniOS kernel needs.  Scans kernel and ring-3 sources for constructs miniGCC must support before it can compile them: function pointers, extended-asm constraints, wide calls, unions, long long, bitfields, privileged mnemonics and section attributes. Every claim the SDD specs make about a gap must reproduce through this tool first, so plans never rest on hallucinated file paths.  Usage: kernel_feature_survey.py [root] [--format text|md] Exit 0 always; findings print to stdout.*
 
 **Classes:**
@@ -20124,7 +20124,7 @@ edges are two-sided with the front on the cell being compiled.*
 - `main` (line 122) `def main(argv)` - *Entry point for the survey tool.*
 
 #### `minifs_dump.py`
-**Path:** [`tools/minifs_dump.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minifs_dump.py)
+**Path:** [`tools/minifs_dump.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minifs_dump.py)
 **File Doc:** *minifs_dump.py - Dump/inspect a MiniFS filesystem image.*
 
 **Classes:**
@@ -20146,7 +20146,7 @@ edges are two-sided with the front on the cell being compiled.*
 - `ls` (line 86) `def ls(self, ino, prefix)`
 
 #### `minifs_fsck.py`
-**Path:** [`tools/minifs_fsck.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minifs_fsck.py)
+**Path:** [`tools/minifs_fsck.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minifs_fsck.py)
 **File Doc:** *minifs_fsck.py - Check MiniFS filesystem consistency.*
 
 **Classes:**
@@ -20176,7 +20176,7 @@ free-space report (and the kernel's own decrement) starts wrong.*
 - `run` (line 161) `def run(self)`
 
 #### `minifs_saves.py`
-**Path:** [`tools/minifs_saves.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minifs_saves.py)
+**Path:** [`tools/minifs_saves.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minifs_saves.py)
 **File Doc:** *minifs_saves.py - preserve the guest's saves/ dir across image rebuilds.  Regenerating minifs.bin from scratch wipes everything the guest wrote at runtime (Pokemon battery .sav/.rtc and .state savestates live in saves/ on MiniFS). Before mkfs runs, this tool extracts the live saves/ tree out of the previous os.img into a staging dir; the Makefile then passes that dir back into mkfs, so a rebuild carries the saves forward instead of wiping them. Only doom maps and Pokemon saves persist (PERSIST_SUFFIXES); minicraft chunks are skipped with a log line, never packed.  Usage: minifs_saves.py backup <os.img|minifs.bin> <stagedir>  The saves land in <stagedir>/saves/... (nothing is created when the image is missing or carries no saves/ dir). Guest files are written raw by minifs_write, never compressed, so extraction is byte-exact; a file found with the compressed flag set or with double-indirect blocks (both outside what the guest write path produces) aborts with a nonzero exit instead of backing up corrupt data.*
 
 **Classes:**
@@ -20211,7 +20211,7 @@ aligned after it); falls back to a magic scan.*
 - `resolve` (line 197) `def resolve(self, path)`
 
 #### `minios_cli.py`
-**Path:** [`tools/minios_cli.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minios_cli.py)
+**Path:** [`tools/minios_cli.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minios_cli.py)
 **File Doc:** *minios_cli.py — drive MiniOS through the MCP bridge, not by hand.  Starts mcp/minios_mcp.py (which owns the QEMU child and the serial console) over stdio JSON-RPC and executes a sequence of actions in one session, then powers the machine off. This is the hammer the minios skill wants: never boot QEMU by hand; every shell interaction goes through the bridge.  Usage: python3 tools/minios_cli.py ACTION [ARG] [ACTION [ARG] ...]  Actions: boot             boot the image, wait for the shell prompt status           {booted, pid, log_bytes} send LINE        send one shell line, wait for the next prompt, print output cat PATH         print a ramdisk file snapshot         print the unconsumed console tail expect MARKER    wait for a marker; print matched: true/false write PATH       send lines from stdin through minios_write poweroff         power off and assert QEMU exit  Example: python3 tools/minios_cli.py boot send "help" send "ls etc/" poweroff*
 
 **Classes:**
@@ -20227,7 +20227,7 @@ aligned after it); falls back to a magic scan.*
 - `close` (line 87) `def close(self)`
 
 #### `minios_gui.py`
-**Path:** [`tools/minios_gui.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minios_gui.py)
+**Path:** [`tools/minios_gui.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minios_gui.py)
 **File Doc:** *minios_gui.py — inject VGA-mode input and capture the framebuffer.  Boots MiniOS with the emulated std VGA device (the linear framebuffer the kernel's desktop renders into), a QMP socket to inject PS/2 mouse motion, clicks and keyboard, and a pty serial console to drive the shell. After each action it saves the current VGA framebuffer to a PNG via QMP `screendump`, so a desktop crash, a vanished mouse cursor or a corrupted window is visible without a physical display.  This is the tool for the VGA-mode bugs (mouse cursor vanishing, desktop crash after a ring-3 program): it triggers real input events in the VGA desktop and captures what the guest drew.  Usage: python3 tools/minios_gui.py [actions...]  Environment: MEM       guest RAM (default 1G, like boot_run.sh: the kernel heap alone ends at 384 MB, so a smaller guest never reaches the prompt) DISPLAY   X display for the SDL window (run under xvfb-run to stay headless)  Actions: send  LINE         send a shell line, wait for prompt mouse DX DY        inject relative mouse motion click              inject a left-button press+release key QCODE [up]     inject a keyboard key (qemu keycode, e.g. esc, return) dump NAME          screendump the VGA to $TMPDIR/gui_*/NAME.png sleep SECS         pause*
 
 **Classes:**
@@ -20246,7 +20246,7 @@ aligned after it); falls back to a magic scan.*
 - `screendump` (line 114) `def screendump(self, path)`
 
 #### `minios_hyper.py`
-**Path:** [`tools/minios_hyper.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/minios_hyper.py)
+**Path:** [`tools/minios_hyper.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/minios_hyper.py)
 **File Doc:** *minios_hyper.py -- host-side ring-minus-one debugger for MiniOS.  QEMU already runs in host root mode above the guest kernel, so this tool does not implement a hypervisor. It fuses the three introspection channels QEMU exposes into one console: the serial shell, the QMP control socket and the gdb remote stub. From the host it can drive shell commands, trace syscalls, snapshot the VGA framebuffer and peek guest memory without any guest cooperation beyond the existing builtins.  Purpose: debug the whole system (VGA desktop, syscalls, hangs) from the host where qemu runs, with reproducible scripted checks instead of eyeballs.  Usage: python3 tools/minios_hyper.py --selftest python3 tools/minios_hyper.py --boot --check vga_idle [--check vga_cursor] [--check gfx_frames] [--check pixel_oob] [--shell "trace verbose"] [--hold] python3 tools/minios_hyper.py --boot --interactive  Inputs: --boot runs os.img from the repository root with display none. --check names one scripted VGA/syscall probe; repeatable. --shell sends one extra guest line after boot. --selftest runs host-only unit vectors, no QEMU needed. --interactive drops into a tiny repl (help lists commands).  Outputs: PASS/FAIL lines on stdout plus screendump PNGs in a mkdtemp work dir.*
 
 **Classes:**
@@ -20307,7 +20307,7 @@ aligned after it); falls back to a magic scan.*
 - `_last_frames` (line 476) `def _last_frames(self)`
 
 #### `mkfs.minifs.py`
-**Path:** [`tools/mkfs.minifs.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/mkfs.minifs.py)
+**Path:** [`tools/mkfs.minifs.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/mkfs.minifs.py)
 **File Doc:** *mkfs.minifs.py - Create a MiniFS filesystem image for MiniOS.  Usage: python3 mkfs.minifs.py <output_file> <total_blocks> [files...] python3 mkfs.minifs.py minifs.bin 32768 python3 mkfs.minifs.py minifs.bin 32768 -d files/*
 
 **Classes:**
@@ -20345,14 +20345,14 @@ is a build error, never a duplicate entry that shadows a file.*
 - `serialize` (line 230) `def serialize(self)`
 
 #### `mkpak1.py`
-**Path:** [`tools/mkpak1.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/mkpak1.py)
+**Path:** [`tools/mkpak1.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/mkpak1.py)
 **File Doc:** *Build baseq2/pak1.pak carrying the player model.  The Quake 2 shareware pak0.pak omits the player model (players/male/tris.md2, grunt.pcx, weapon.md2, grunt_i.pcx are loose files in the retail game).  The q2generic client must find them in a pak, so this script packages the loose player model (from the Quake 2 install, held under progs/quake2generic/players) into a small second pak the game loads after pak0.pak.  Quake 2 pak format: 4-byte "PACK", u32 directory offset, u32 directory length, then 64-byte directory entries (56-byte NUL-padded name, u32 filepos, u32 filelen), then the concatenated file data.*
 
 **Functions:**
 - `main` (line 29) `def main()`
 
 #### `mkramdisk.py`
-**Path:** [`tools/mkramdisk.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/mkramdisk.py)
+**Path:** [`tools/mkramdisk.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/mkramdisk.py)
 **File Doc:** *Build a MiniOS ramdisk image from files in a directory tree.  Each packed file is named by its path relative to the shared parent of all inputs, so progs/src/cp.c ships as src/cp.c and directories are carried as slashes inside flat names. Names longer than NAME_MAX or two inputs mapping to the same name are hard errors: a silently truncated or overwritten name would make every later lookup miss.  Payloads are deflate compressed (a zlib stream, exactly what the kernel miniz mz_uncompress consumes). The kernel decompresses every entry once at boot into its working ramdisk area, so runtime reads and writes see plain bytes and lose no performance; only the on-disk/embedded image shrinks. A payload that does not compress (tiny or incompressible) is stored raw and flagged so.  Layout (little endian): u32 magic, u32 count count * { char name[64]; u32 raw_size; u32 stored_size; u32 data_offset; u32 flags } payload area (concatenated, offsets relative to its start) flags bit 0: stored_size bytes are a zlib stream, else raw.*
 
 **Functions:**
@@ -20360,7 +20360,7 @@ is a build error, never a duplicate entry that shadows a file.*
 - `main` (line 48) `def main()`
 
 #### `mkvocab.py`
-**Path:** [`tools/mkvocab.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/mkvocab.py)
+**Path:** [`tools/mkvocab.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/mkvocab.py)
 **File Doc:** *Build progs/topogpt3/vocab.bin from the GPT-2 encoder.json.  Output format (little-endian, read by load_vocab in topogpt3.c): magic "VOCB", u32 token count, then per token: u16 byte length followed by the raw token bytes.  GPT-2 encoder keys are unicode strings using the bytes_to_unicode mapping, so each token is decoded back to raw bytes through the inverse map. Token 0-255 become the single bytes 0x00-0xFF.*
 
 **Functions:**
@@ -20372,7 +20372,7 @@ Args:
     vocab_path: Destination path for the vocab.bin file.*
 
 #### `probe_compute_vga.py`
-**Path:** [`tools/probe_compute_vga.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/probe_compute_vga.py)
+**Path:** [`tools/probe_compute_vga.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/probe_compute_vga.py)
 **File Doc:** *Docstring: VGA liveness probe during CPU-bound ring-3 compute. Boots os.img headless, runs a command, moves the PS/2 mouse through QMP mid-run and screendumps. A live guest repaints cursor and clock even while a ring-3 loop never blocks: consecutive dumps must differ. Usage: tools/probe_compute_vga.py "<guest cmd>" [settle_secs]*
 
 **Functions:**
@@ -20384,7 +20384,7 @@ Args:
 - `dump` (line 104) `def dump(name)`
 
 #### `probe_minicraft.py`
-**Path:** [`tools/probe_minicraft.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/probe_minicraft.py)
+**Path:** [`tools/probe_minicraft.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/probe_minicraft.py)
 **File Doc:** *probe_minicraft.py -- numeric minicraft probe without any PNG.  Boots os.img headless (display none), runs minicraft in the background so the shell stays usable, and verifies rendering + movement purely through serial-observable numbers:  - `gfx frames` must climb (real compositing, like DOOM autoframes) - `wm list` gives the gfx window rect; `gfx rect` over the upper and lower content halves reports histograms (sky vs ground orientation) - QMP holds `w` for 2s, then the `P` key tap makes minicraft print `minicraft: pos X Y Z ... wood N`; X must have advanced vs before  No PIL, no screendump, no PNG: everything is parsed serial text.  Usage: python3 tools/probe_minicraft.py [--hold SECS]*
 
 **Functions:**
@@ -20396,7 +20396,7 @@ Args:
 - `pos` (line 154) `def pos(tag)`
 
 #### `qga_client.py`
-**Path:** [`tools/qga_client.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/qga_client.py)
+**Path:** [`tools/qga_client.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/qga_client.py)
 **File Doc:** *Minimal QEMU guest agent client for MiniOS.  Connects to the guest agent socket (a QEMU chardev mapped to the kernel's COM2 agent port), sends one QGA JSON request per line, and prints the JSON reply. Also drives the same protocol QEMU's own QMP guest-agent-command uses, because the framing is whitespace-delimited.  Usage: qga_client.py <command> [arguments_json] qga_client.py --sock <path> <command> [arguments_json]  Examples: qga_client.py guest-ping qga_client.py guest-exec '{"path":"echo hi > /tmp/x"}' qga_client.py guest-file-read '{"handle":0,"count":100}'  The socket path defaults to /tmp/minios-ga.sock and can be overridden with --sock or the MINIOS_GA_SOCK environment variable.*
 
 **Functions:**
@@ -20406,7 +20406,7 @@ Args:
 - `main` (line 74) `def main(argv)`
 
 #### `repro_gui.py`
-**Path:** [`tools/repro_gui.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/repro_gui.py)
+**Path:** [`tools/repro_gui.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/repro_gui.py)
 **File Doc:** *repro_gui.py — reproduce the VGA/mouse state bug after ring-3 programs.  Boots MiniOS with a QMP socket (to inject PS/2 mouse motion into the guest) and a pty serial console (to drive the shell), then runs a sequence of shell commands and reports the mouse_state visible through `gfx` plus any kernel EXCEPTION dump on the serial line. This is how the GUI-only bug (mouse cursor vanishing / VGA crash after DOOM, SYS_SPAWN, etc.) is observed without a physical display: the kernel desktop tick runs on the guest framebuffer, and its failures surface on serial.  Usage: python3 tools/repro_gui.py send "micropython src/test.py" [send ...]*
 
 **Classes:**
@@ -20426,7 +20426,7 @@ Args:
 - `key` (line 87) `def key(self, qcode, down)`
 
 #### `sign_elf.py`
-**Path:** [`tools/sign_elf.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/sign_elf.py)
+**Path:** [`tools/sign_elf.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/sign_elf.py)
 **File Doc:** *Sign MiniOS user binaries with Ed25519 (development key). . Usage: python3 tools/sign_elf.py [--check] [--key-id N] FILE [FILE ...] python3 tools/sign_elf.py [--check] [--key-id N] --walk DIR [DIR ...] . Inputs: ET_EXEC/ET_DYN ELF files. Other files are skipped, never modified. Outputs: the same files with a signature note carrying one key id byte plus the 64-byte signature, either patched into an existing PT_NOTE/SHT_NOTE slot or appended as a new non-allocated .note.minios.sign section. With --check nothing is written; unsigned or badly signed images are reported and the exit status is 1. . Failure modes: non-ELF input skips silently; truncated headers, missing section tables on images without a note slot, and unknown key ids fail loudly with a non-zero exit. Signing is idempotent: an image whose current bytes already verify under the requested key is left untouched, so rebuilds stay mtime-stable. . The development seed below is a published test key for dogfood builds only (docs/spec/kernel.md). Production images use key id 1 with a key file passed through MINIOS_SIGN_KEY.*
 
 **Classes:**
@@ -20462,7 +20462,7 @@ digest covering it would invalidate its own signature.*
 - `main` (line 454) `def main(argv)` - *Drive signing or checking over files and directory walks.*
 
 #### `test_call_align.py`
-**Path:** [`tools/test_call_align.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_call_align.py)
+**Path:** [`tools/test_call_align.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_call_align.py)
 **File Doc:** *test_call_align.py - verify stack alignment at call sites, both parities.  Compiles a probe with miniGCC whose callees read %rsp in their body and report rsp & 15. A System V callee entered with a correct call sequence sees (entry_rsp - 8 - frame) where frame is a multiple of 16, so the reported value is always 8 regardless of arity. An inverted spill pad or a missing align dance shows up as 0. No gcc reference is needed: the assertion is the ABI constant itself, which makes this probe immune to the host compiler's frame choices.  Covers 6-arg (no spill, even), 7-arg (spill, odd) and 8-arg (spill, even) callees through direct and indirect calls.  Usage: test_call_align.py [--minigcc DIR] [--keep] Exit 0 when every probe reports 0.*
 
 **Classes:**
@@ -20474,7 +20474,7 @@ digest covering it would invalidate its own signature.*
 - `main` (line 79) `def main(argv)` - *Build the probe with miniGCC and assert every report is eight.*
 
 #### `test_gui_fashion.py`
-**Path:** [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_gui_fashion.py)
+**Path:** [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_gui_fashion.py)
 **File Doc:** *test_gui_fashion.py -- GUI proof for the cursor/flicker/quit fixes.  Boots the real image and judges pixels over QMP screendumps:  1. `run file &` (bg): two dumps 3s apart with zero input must be identical above the taskbar (single cursor owner: no trails, no present-vs-tick flicker). 2. Jiggle the mouse across the window, then idle: frames converge again (no stranded cursor sprites on hitboxes). 3. `run file` (fg) + QMP ESC: the shell prompt returns (ESC quit, no title-bar X needed). 4. `wm state` reports the active theme (`wm: theme dark`).  Fails loudly (exit 1) with the mean-abs-diff numbers. Dumps stay in the printed work dir for eyeballing.*
 
 **Classes:**
@@ -20504,7 +20504,7 @@ A single owner paints exactly 1; a cursor race strands 2+.*
 - `stop` (line 175) `def stop(self)`
 
 #### `test_gui_freedom.py`
-**Path:** [`tools/test_gui_freedom.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_gui_freedom.py)
+**Path:** [`tools/test_gui_freedom.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_gui_freedom.py)
 **File Doc:** *test_gui_freedom.py -- GUI proof that freedom-gui takes real input.  The BDD scenario proves the full FreeDom GUI presents a frame; it cannot prove that keys, chords, the clipboard and the mouse reach the browser through the MiniOS platform layer (progs/freedomui/platform_minios.c and ps2_keymap.c, docs/spec/network.md). This boots the real image headless (-display none), drives the shell over a unix-socket serial, injects PS/2 through QMP and judges pixels with PIL plus the kernel clipboard:  0. foreground run, the way a user (or the dock) starts it: the pointer parks on the wallpaper, bare `freedom-gui` runs as a process (process note), then the pointer moves over the idle browser -> the arrow follows (the desktop tick moves it while the app presents nothing) -> no dead arrow stays where it was parked serial Ctrl+C                          -> `exit code: 130`, prompt back 1. `clip abc`, then `run freedom-gui &` until `freedom: frame ok` 2. type `x` into the focused URL bar      -> URL bar pixels change 3. Ctrl+V pastes the kernel clipboard     -> bar holds `xabc` Ctrl+C copies the bar back             -> `clip` prints `xabc` 4. click the toolbar menu button          -> the menu panel paints  Usage: python3 tools/test_gui_freedom.py  Inputs: os.img in the repository root (built with freedom-gui on MiniFS). Outputs: PASS/FAIL lines, the work dir with every dump, exit 0 when all*
 
 **Classes:**
@@ -20545,7 +20545,7 @@ pointer ends at the screen centre, where move_to expects it.*
 - `stop` (line 213) `def stop(self)`
 
 #### `test_gui_gfxview.py`
-**Path:** [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_gui_gfxview.py)
+**Path:** [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_gui_gfxview.py)
 **File Doc:** *test_gui_gfxview.py -- pixel + serial proof of the graphics view contract.  Purpose Proves that the tiling WM governs graphics apps (headers/wm_gfxview.h, kernel/vga_fb.c): DOOM starts in true fullscreen (scaled to the whole display, aspect kept, taskbar hidden), Alt+Enter returns it to a floating window, `wm tile` places it in a layout cell scaled to fit beside the terminal, `wm minimize` hides it to the taskbar while it keeps running, `wm focus 2` restores it, and the title-bar close request still ends it with exit code 130.  Usage python3 tools/test_gui_gfxview.py Needs qemu-system-x86_64, Pillow and a built os.img (make).  Inputs os.img next to tools/, driven through the Guest harness of tools/test_gui_wm.py (QMP screendumps, unix-socket serial console).  Outputs PASS/FAIL lines per assertion, then GFXVIEW OK (exit 0) or GFXVIEW FAIL (exit 1). Screendumps land in the harness temp dir.  Failure modes No boot prompt, DOOM never composites, a `wm list` view that does not match the requested mode, or pixels that contradict it (a fullscreen frame that still shows the taskbar row, a floating frame that shows no desktop around the window).*
 
 **Classes:**
@@ -20560,7 +20560,7 @@ pointer ends at the screen centre, where move_to expects it.*
 - `main` (line 109) `def main()`
 
 #### `test_gui_icon_cwd.py`
-**Path:** [`tools/test_gui_icon_cwd.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_gui_icon_cwd.py)
+**Path:** [`tools/test_gui_icon_cwd.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_gui_icon_cwd.py)
 **File Doc:** *test_gui_icon_cwd.py -- GUI proof that dock launches ignore shell cwd.  Boots the real image, `cd cvm` over serial (the exact trap from the bug report: `+set basedir .` resolving against the shell cwd), then clicks the Quake 2 dock icon with a real relative-mouse walk. The icon target is found by template-matching progs/icons/quake2.png in the dock strip of a screendump, so no layout math can drift.  PASS: serial shows the engine loading (ref_soft / Map:) with no `colormap.pcx` error. FAIL: the old `Couldn't load pics/colormap.pcx`. Dumps stay in the printed work dir for eyeballing.*
 
 **Classes:**
@@ -20587,14 +20587,14 @@ pointer ends at the screen centre, where move_to expects it.*
 - `stop` (line 162) `def stop(self)`
 
 #### `test_gui_menu.py`
-**Path:** [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_gui_menu.py)
+**Path:** [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_gui_menu.py)
 **File Doc:** *test_gui_menu.py -- serial proof that the minicraft pause menu works.  ESC must open the pause menu even when QMP delivers down+up inside one guest frame (the old esc_prev edge dropped those); navigating to CREEPS and pressing right must print "creeps 4" via mobs_sync; ESC, up-wrap to QUIT and Enter must return to the shell prompt.  Usage: python3 tools/test_gui_menu.py Exits 0 printing MENU OK, 1 otherwise.*
 
 **Functions:**
 - `main` (line 20) `def main()`
 
 #### `test_gui_wm.py`
-**Path:** [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_gui_wm.py)
+**Path:** [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_gui_wm.py)
 **File Doc:** *test_gui_wm.py -- GUI proof that graphics windows survive the WM.  Serial `wm` commands call the same functions as the real paths, but they cannot prove what the user sees: a program blocked in read (vedit) stops compositing, so any desktop redraw used to bury it until the next keypress. This boots the real image headless (-display none), drives the shell over stdio pipes, injects PS/2 through QMP and judges pixels with PIL. Work dir (sockets, dumps) is a mkdtemp, printed at start for eyeballing.  1. split terminals, run vedit (foreground, shell blocked) 2. Alt+Tab -> vedit still painted (was: wiped until next key) 3. Super+Tab -> vedit still painted after tiling 4. quit, run vedit in background, click its taskbar button -> serial `wm state` reports focus 2 (the buried app comes back)  Fails loudly (exit 1) with the mean-abs-diff numbers. Dumps stay in the printed work dir for eyeballing.*
 
 **Classes:**
@@ -20621,14 +20621,14 @@ pointer ends at the screen centre, where move_to expects it.*
 - `stop` (line 183) `def stop(self)`
 
 #### `test_gui_zoom.py`
-**Path:** [`tools/test_gui_zoom.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_gui_zoom.py)
+**Path:** [`tools/test_gui_zoom.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_gui_zoom.py)
 **File Doc:** *test_gui_zoom.py -- pixel proof that GFX_ZOOM doubles the game window.  Boots MiniOS headless (display none, QMP screendump), runs minicraft in the foreground with a fresh seed, dumps the 1:1 window, presses F11, dumps again and diffs the two frames. A working 2x zoom changes a ~648x416 bounding box; a dead toggle only moves pigs/the clock.  Usage: python3 tools/test_gui_zoom.py Exits 0 printing ZOOM OK, 1 otherwise.*
 
 **Functions:**
 - `main` (line 22) `def main()`
 
 #### `test_http_server.py`
-**Path:** [`tools/test_http_server.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_http_server.py)
+**Path:** [`tools/test_http_server.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_http_server.py)
 **File Doc:** *Host-side HTTP fixture for the freedom BDD scenarios.  Serves behaviours that python -m http.server cannot produce:  /chunked      Transfer-Encoding: chunked body split into three chunks /redirect302  302 with Location: /final (absolute-path redirect) /final        200 with Content-Length; the connection is then held open far beyond the BDD timeout, so a client that waits for EOF instead of honouring Content-Length stalls the scenario.  Usage: python3 test_http_server.py <port>*
 
 **Classes:**
@@ -20639,7 +20639,7 @@ pointer ends at the screen centre, where move_to expects it.*
 - `log_message` (line 114) `def log_message(self, fmt)`
 
 #### `test_lisp.py`
-**Path:** [`tools/test_lisp.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_lisp.py)
+**Path:** [`tools/test_lisp.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_lisp.py)
 **File Doc:** *Host test suite for the MiniOS Lisp interpreter.  Builds progs/lisp/lisp.c with the host toolchain and drives the resulting binary through assertion vectors covering arithmetic, fail-closed errors, closures, strings, files, predicates, CLI flags and the in-OS suite file in language-only mode. Kernel-backed primitives (minios-run, time-ms, vol) are exercised for shape only: without a kernel they fail closed instead of crashing.  Usage: python3 tools/test_lisp.py [--binary PATH] [--lisp SRC]*
 
 **Classes:**
@@ -20670,7 +20670,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `report` (line 300) `def report(self)` - *Print the totals and return the process exit status.*
 
 #### `test_net_fixture.py`
-**Path:** [`tools/test_net_fixture.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_net_fixture.py)
+**Path:** [`tools/test_net_fixture.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_net_fixture.py)
 **File Doc:** *test_net_fixture.py -- host-side UDP and TCP echo fixture for lxnet.  The lxnet probe (progs/src/lxnet.c, docs/spec/network.md "Linux socket ABI") proves the guest's datagram and stream sockets against something the guest can reach through QEMU slirp (10.0.2.2 is the host). python -m http.server cannot echo datagrams or hold a raw stream, so this fixture serves both:  UDP <port>   echoes every datagram back to its sender, byte for byte TCP <port>   echoes every byte back on each accepted connection until the peer closes  Usage: python3 tools/test_net_fixture.py <port>  Inputs: one port number, used for both the UDP and the TCP listener. Outputs: none on success; runs until killed (the BDD harness stops it). Failure modes: exits 2 on a bad argument and 1 when either port cannot be bound (already in use).*
 
 **Classes:**
@@ -20683,7 +20683,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `main` (line 64) `def main()`
 
 #### `tls_test.py`
-**Path:** [`tools/tls_test.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/tls_test.py)
+**Path:** [`tools/tls_test.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/tls_test.py)
 **File Doc:** *Host-side TLS test driver for the MiniOS kernel TLS client.  Generates a throwaway CA and server certificates with openssl (bounded, offline), emits tls_test_roots.h (test CA DER + RSA/ECDSA verify vectors), then runs the compiled tls_test binary against python ssl servers: positive handshakes (RSA chain, ECDSA P-256 leaf over a P-384 CA) and the negative set (wrong hostname, unknown CA, expired cert).*
 
 **Classes:**
@@ -20709,7 +20709,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `run` (line 248) `def run(self)`
 
 #### `wm_layout_sync.py`
-**Path:** [`tools/wm_layout_sync.py`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/wm_layout_sync.py)
+**Path:** [`tools/wm_layout_sync.py`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/wm_layout_sync.py)
 **File Doc:** *Docstring: Synchronize the WM layout manifest from source truth.  I read wm_layout.h and tests/test_wm.c and regenerate docs/wm_layout_manifest.md so documentation never drifts from code. I fail closed with nonzero exit on missing contracts or mode gaps.*
 
 **Classes:**
@@ -20738,7 +20738,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 ### S (19 files)
 
 #### `ap_entry.S`
-**Path:** [`arch/x86/ap_entry.S`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/arch/x86/ap_entry.S)
+**Path:** [`arch/x86/ap_entry.S`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/arch/x86/ap_entry.S)
 **File Doc:** *ap_entry.S - SMP application-processor bootstrap stub.*
 
 **Functions:**
@@ -20753,7 +20753,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `ap_stub_end` (line 98)
 
 #### `stage1.S`
-**Path:** [`arch/x86/boot/stage1.S`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/arch/x86/boot/stage1.S)
+**Path:** [`arch/x86/boot/stage1.S`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/arch/x86/boot/stage1.S)
 **File Doc:** *stage1.S - MiniOS boot sector.*
 
 **Functions:**
@@ -20770,7 +20770,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `msg_read` (line 109)
 
 #### `stage2.S`
-**Path:** [`arch/x86/boot/stage2.S`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/arch/x86/boot/stage2.S)
+**Path:** [`arch/x86/boot/stage2.S`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/arch/x86/boot/stage2.S)
 **File Doc:** *stage2.S - MiniOS second-stage loader.*
 
 **Functions:**
@@ -20816,7 +20816,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `kaslr_dest` (line 508)
 
 #### `ctx_sw.S`
-**Path:** [`arch/x86/ctx_sw.S`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/arch/x86/ctx_sw.S)
+**Path:** [`arch/x86/ctx_sw.S`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/arch/x86/ctx_sw.S)
 
 **Functions:**
 - `sched_park_capture` (line 70) - *captured the rest. Offsets mirror CTX_*_OFF in headers/sched.h (asserted in C). Requires frame pointers (CFLAGS_KERN carries -fno-omit-frame-pointer; without it %rbp is meaningless here).  rip MUST be 8(%rbp) -- the return into schedule()'s CALLER (yield / do_waitpid / do_exit) -- never (%rsp), the return into schedule() itself. A resume into schedule's tail re-runs the publish/unlock/ switch sequence a second time (double unlock of sched_lock plus a switch to the stale nxt), which hangs the machine; a resume into the caller simply continues it (callees restore rsp from rbp with `leave`, so the parked rsp=rbp+16 is exact). This mirrors what GCC lowers __builtin_return_address(0) to (*(rbp+8)) and is the reason the old comment insists the tail must never run twice.*
@@ -20830,7 +20830,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `k_run_on_stack` (line 342)
 
 #### `isr_stubs.S`
-**Path:** [`arch/x86/isr_stubs.S`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/arch/x86/isr_stubs.S)
+**Path:** [`arch/x86/isr_stubs.S`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/arch/x86/isr_stubs.S)
 
 **Functions:**
 - `tf_rax` (line 67)
@@ -20859,7 +20859,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `isr_stub_table` (line 195)
 
 #### `syscall_entry.S`
-**Path:** [`arch/x86/syscall_entry.S`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/arch/x86/syscall_entry.S)
+**Path:** [`arch/x86/syscall_entry.S`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/arch/x86/syscall_entry.S)
 
 **Functions:**
 - `syscall_kstack` (line 49)
@@ -20868,13 +20868,13 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `syscall_entry` (line 65)
 
 #### `tlb_nmi.S`
-**Path:** [`arch/x86/tlb_nmi.S`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/arch/x86/tlb_nmi.S)
+**Path:** [`arch/x86/tlb_nmi.S`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/arch/x86/tlb_nmi.S)
 
 **Functions:**
 - `tlb_nmi_entry` (line 21)
 
 #### `aes.s`
-**Path:** [`progs/asm/aes.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/aes.s)
+**Path:** [`progs/asm/aes.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/aes.s)
 
 **Functions:**
 - `aes_rk` (line 3)
@@ -20909,14 +20909,14 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 4113)
 
 #### `cp.s`
-**Path:** [`progs/asm/cp.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/cp.s)
+**Path:** [`progs/asm/cp.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/cp.s)
 
 **Functions:**
 - `main` (line 3)
 - `_start` (line 322)
 
 #### `fib.s`
-**Path:** [`progs/asm/fib.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/fib.s)
+**Path:** [`progs/asm/fib.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/fib.s)
 
 **Functions:**
 - `fib` (line 3)
@@ -20924,7 +20924,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 82)
 
 #### `freedom.s`
-**Path:** [`progs/asm/freedom.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/freedom.s)
+**Path:** [`progs/asm/freedom.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/freedom.s)
 
 **Functions:**
 - `tls_close` (line 3)
@@ -21021,7 +21021,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 11761)
 
 #### `http.s`
-**Path:** [`progs/asm/http.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/http.s)
+**Path:** [`progs/asm/http.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/http.s)
 
 **Functions:**
 - `atoi` (line 3)
@@ -21029,7 +21029,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 709)
 
 #### `json.s`
-**Path:** [`progs/asm/json.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/json.s)
+**Path:** [`progs/asm/json.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/json.s)
 
 **Functions:**
 - `js_key` (line 3)
@@ -21066,14 +21066,14 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 4169)
 
 #### `ldhello.s`
-**Path:** [`progs/asm/ldhello.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/ldhello.s)
+**Path:** [`progs/asm/ldhello.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/ldhello.s)
 
 **Functions:**
 - `main` (line 3)
 - `_start` (line 14)
 
 #### `lz4.s`
-**Path:** [`progs/asm/lz4.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/lz4.s)
+**Path:** [`progs/asm/lz4.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/lz4.s)
 
 **Functions:**
 - `lz4_has` (line 3)
@@ -21085,7 +21085,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 1535)
 
 #### `lzss.s`
-**Path:** [`progs/asm/lzss.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/lzss.s)
+**Path:** [`progs/asm/lzss.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/lzss.s)
 
 **Functions:**
 - `lz_win` (line 3)
@@ -21120,7 +21120,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 3497)
 
 #### `mtop.s`
-**Path:** [`progs/asm/mtop.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/mtop.s)
+**Path:** [`progs/asm/mtop.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/mtop.s)
 
 **Functions:**
 - `h_cpu` (line 3)
@@ -21161,7 +21161,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 4781)
 
 #### `sign.s`
-**Path:** [`progs/asm/sign.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/sign.s)
+**Path:** [`progs/asm/sign.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/sign.s)
 
 **Functions:**
 - `sign_k0` (line 3)
@@ -21251,7 +21251,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `_start` (line 14926)
 
 #### `w1.s`
-**Path:** [`progs/asm/w1.s`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/asm/w1.s)
+**Path:** [`progs/asm/w1.s`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/asm/w1.s)
 
 **Functions:**
 - `main` (line 3)
@@ -21260,26 +21260,26 @@ when the host lacks them; the fail-closed vectors need no linker.*
 ### SH (17 files)
 
 #### `mutate_mcp.sh`
-**Path:** [`mcp/mutate_mcp.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/mcp/mutate_mcp.sh)
+**Path:** [`mcp/mutate_mcp.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/mcp/mutate_mcp.sh)
 **File Doc:** *Mutation testing for the MiniOS MCP bridge. Every mutant is injected into a private copy of minios_mcp.py and run against the unit and BDD suite. A mutant that survives (suite fully green) exposes a test gap.  Suites run in parallel (one worker per core, MUTATE_JOBS to override); each mutant gets its own pid file and addon state so the runs stay independent.  Mutation format: "name | sed -i expression | file"*
 
 **Functions:**
 - `run_one` (line 116) - *Each mutant runs the suite in its own directory with its own pid file and addon state, so the runs are independent and may execute in parallel. The worker writes the exit code; the loop below maps it onto the verdict.*
 
 #### `fetch.sh`
-**Path:** [`progs/pokemon/fetch.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/pokemon/fetch.sh)
+**Path:** [`progs/pokemon/fetch.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/pokemon/fetch.sh)
 **File Doc:** *fetch.sh - clone the gb-recompiled tool into progs/pokemon/upstream.  The upstream project ships the recompiler + runtime, but no ROMs and no pre-generated game code (see its README). You generate a project from a ROM you legally own, then point the MiniOS build at it. See README.md.  Usage: ./fetch.sh   (safe to re-run; never touches an existing checkout)*
 
 *No symbols extracted*
 
 #### `test_all.sh`
-**Path:** [`progs/src/test_all.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/test_all.sh)
+**Path:** [`progs/src/test_all.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/test_all.sh)
 **File Doc:** *test_all.sh -- comprehensive non-interactive test suite for MiniOS.  Run with:  sh src/test_all.sh  Every test prints a PASS: or FAIL: marker.  The host-side runner greps the QEMU serial log for these markers. No interactive commands, no external server dependencies.  === HELP & CLEAR ===*
 
 *No symbols extracted*
 
 #### `host_aes.sh`
-**Path:** [`tests/host_aes.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/host_aes.sh)
+**Path:** [`tests/host_aes.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/host_aes.sh)
 **File Doc:** *host_aes.sh - host-side verification for the AES-256-CTR command tools.  The miniGCC-built tools are static Linux ELFs, so they run on the host. This script checks the cipher core against two independent references (NIST SP 800-38A F.5.5 CTR-AES256 and OpenSSL) plus roundtrip, dispatch, empty input and the fail-closed rejection paths.  Usage: tests/host_aes.sh <progs_dir>*
 
 **Functions:**
@@ -21288,7 +21288,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `rd` (line 25)
 
 #### `host_codecs.sh`
-**Path:** [`tests/host_codecs.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/host_codecs.sh)
+**Path:** [`tests/host_codecs.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/host_codecs.sh)
 **File Doc:** *host_codecs.sh - reusable host-side verification for the in-OS codec tools.  The miniGCC-compiled tools are static Linux ELFs (the kernel runs Linux binaries unmodified), so they execute on the host too.  This script drives them with a host file: roundtrip, fail-closed rejection, and (for lzss) bidirectional interop against the reference Okumura codec in $LZSS_REF_SRC.  LZ4 cannot interop on the host because it goes through MiniOS syscalls 216/217, so only its lzss-style roundtrip + reject paths are exercised here; the kernel LZ4 roundtrip is covered by test_lz4_kernel.  Usage: host_codecs.sh <progs_dir> <progs_dir>  the miniOS progs/ dir containing bin/lzss, bin/unlzss, ... Environment: LZSS_REF_SRC (default ../../CompressLoader/lzss.c)*
 
 **Functions:**
@@ -21299,18 +21299,18 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `reject` (line 40)
 
 #### `boot_run.sh`
-**Path:** [`tools/boot_run.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/boot_run.sh)
+**Path:** [`tools/boot_run.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/boot_run.sh)
 **File Doc:** *boot_run.sh -- boot the MiniOS image in QEMU and drive the shell over the serial console with a list of commands, capturing the full transcript.  This is the reusable harness behind the one-shot manual checks (lua in-OS suite, DOOM/Quake 2 autoquit render tests, toolchain compile/link/run) so a future run does not hand-roll a QEMU launch.  The guest powers itself off through the ACPI port; the timeout is only a safety net for hangs.  Usage: tools/boot_run.sh "cmd1" "cmd2" ... [--timeout N] [--log FILE]  - every non-option argument is a shell command sent to the guest in order - --timeout N   per-run timeout in seconds (default 200) - --log FILE    write the console transcript to FILE (default ./boot_run.log)  Examples: tools/boot_run.sh "lua src/test.lua" tools/boot_run.sh "gfx frames" "run doomgeneric.elf mini_autoframes 150" \ "gfx frames" --timeout 200 tools/boot_run.sh "gfx frames" \ "run bin/quake2generic.elf +set basedir . +set minios_autoframes 400" \ "gfx frames" --timeout 300*
 
 *No symbols extracted*
 
 #### `install.sh`
-**Path:** [`tools/install.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/install.sh)
+**Path:** [`tools/install.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/install.sh)
 
 *No symbols extracted*
 
 #### `lisp_scoped.sh`
-**Path:** [`tools/lisp_scoped.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/lisp_scoped.sh)
+**Path:** [`tools/lisp_scoped.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/lisp_scoped.sh)
 **File Doc:** *Docstring: Scoped Lisp validation for the MiniOS interpreter contract. Builds the ring-3 static ELF with zero warnings, runs the host suite, and asserts each scoped mutant dies. Fails closed on first gap.*
 
 **Functions:**
@@ -21321,7 +21321,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `mut_usage` (line 63)
 
 #### `make_usb.sh`
-**Path:** [`tools/make_usb.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/make_usb.sh)
+**Path:** [`tools/make_usb.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/make_usb.sh)
 **File Doc:** *Build the MiniOS bootable USB image and optionally write it to a device.  Wraps the Makefile targets so there is a single source of truth for the layout (os.usb.img), the distribution copy (os.iso) and the write safety checks (make usb): this script only orchestrates, it never writes bytes itself.  Usage: tools/make_usb.sh [--list] [--device /dev/sdX] [--yes] [--vdi]  With no arguments and a terminal on stdin, runs an interactive wizard that asks for every needed value step by step and ends with a bootable USB stick. With no arguments and no terminal (pipe, CI), builds the image, lists candidate devices and exits without writing anything.  Inputs: --list            print candidate target devices and exit. --device DEV      write the image to DEV after building it. --yes             answer the Makefile YES confirmation non-interactively. System-disk and size refusals still apply, they are never skipped. --vdi             also build os.vdi for VirtualBox (hard disk attach). --help            print this help and exit. USB=/dev/sdX      environment fallback for --device.  Outputs: os.usb.img, os.iso (and os.vdi with --vdi) in the repository root.  Failure modes:*
 
 **Functions:**
@@ -21329,13 +21329,13 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `wizard` (line 56)
 
 #### `mkroots.sh`
-**Path:** [`tools/mkroots.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/mkroots.sh)
+**Path:** [`tools/mkroots.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/mkroots.sh)
 **File Doc:** *mkroots.sh - regenerate tls_roots.h from the DER files in tls_roots_src/.  Provenance of each root (2026 web PKI reality; everything a real site chains to is one of these):  isrg_root_x1.der          Let's Encrypt ISRG Root X1 (RSA, older chains) https://letsencrypt.org/certs/isrg-root-x1.pem isrg_root_x2.der          Let's Encrypt ISRG Root X2 (ECDSA P-384, current) https://letsencrypt.org/certs/isrg-root-x2.pem digicert_global_root_g2.der  DigiCert Global Root G2 (RSA) https://cacerts.digicert.com/DigiCertGlobalRootG2.crt globalsign_root_r3.der    GlobalSign Root CA R3 (RSA) https://secure.globalsign.com/cacert/root-r3.crt gts_root_r4.der           Google Trust Services Root R4 (ECDSA P-384) https://pki.goog/repo/certs/gtsr4.pem sslcom_ecc_2022.der       SSL.com TLS ECC Root CA 2022 (Cloudflare ECC chains) sslcom_rsa_2022.der       SSL.com TLS RSA Root CA 2022 (Cloudflare RSA chains)  The two SSL.com roots have no stable public URL; they are extracted from the certificate chain example.com serves (openssl s_client -showcerts, ECDHE-ECDSA and ECDHE-RSA respectively). The build never runs this script: tls_roots.h is a committed input, regenerated only when the root set changes.*
 
 *No symbols extracted*
 
 #### `mutate.sh`
-**Path:** [`tools/mutate.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/mutate.sh)
+**Path:** [`tools/mutate.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/mutate.sh)
 **File Doc:** *Mutation testing for MiniOS.  Each mutation is applied to the source in place, the disk image is rebuilt and the behavioural suite is run in fail-fast mode. A mutant that survives a full green suite exposes a gap that must be closed by adding a scenario, never by deleting the mutant.  The sources are backed up before the first mutation and restored on every exit path, including interrupts. A mutation whose expression matches nothing is reported as broken rather than surviving: `sed -i` exits zero when it changes nothing, which would otherwise rebuild pristine sources and look like a test gap.  Progress is persisted to a state file (default .mutate-state in the repo root, overridable with --state or MINIOS_MUTATE_STATE). A run therefore RESUMES where it left off: mutants already recorded are skipped, so a timed-out run can be picked up without re-running the finished ones. The state file is just a list of "name outcome" lines and can be edited by hand to re-target work.  Usage: mutate.sh                     full run, resuming from the first mutant not yet recorded in the state file mutate.sh --from NAME         force-run from the mutant NAME onward, ignoring recorded state for those mutants mutate.sh --match REGEX       only run mutants whose name matches REGEX mutate.sh --limit N           run at most N mutants this invocation mutate.sh --state FILE        use FILE as the progress file mutate.sh --reset             clear the state file and run the full suite*
 
 **Functions:**
@@ -21346,7 +21346,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `find_index` (line 512) - *Locate a mutant by name.*
 
 #### `qga_test.sh`
-**Path:** [`tools/qga_test.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/qga_test.sh)
+**Path:** [`tools/qga_test.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/qga_test.sh)
 **File Doc:** *Quick standalone smoke test for the QEMU guest agent: boots os.img once with the agent socket chardev, waits for the shell prompt, drives qga_client.py against the socket, and asserts the replies. Exits nonzero on any failure.  This is the low-cost (single boot) check used during development; the full end-to-end coverage lives as a scenario in test_bdd.sh.  Env overrides: QEMU, IMAGE, MEM, TMO, MINIOS_GA_SOCK.*
 
 **Functions:**
@@ -21355,7 +21355,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `expect_in` (line 43)
 
 #### `test_bdd.sh`
-**Path:** [`tools/test_bdd.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_bdd.sh)
+**Path:** [`tools/test_bdd.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_bdd.sh)
 **File Doc:** *BDD suite for MiniOS: boots the disk image in QEMU and drives the shell over the serial console (COM1). Every scenario sends a script of shell commands, then asserts that the expected markers appear in the console log.  The guest powers itself off through the ACPI port at the end of each scenario, which makes QEMU exit; the timeout is only a safety net for hangs. A stale-qemu guard prevents image-lock cascades between runs.  Environment overrides: QEMU, TMO (per-scenario timeout), KEEP_LOG=1 to keep the console log of the last scenario for inspection.*
 
 **Functions:**
@@ -21375,20 +21375,20 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `net_fixture_stop` (line 1388)
 
 #### `test_codecs.sh`
-**Path:** [`tools/test_codecs.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_codecs.sh)
+**Path:** [`tools/test_codecs.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_codecs.sh)
 **File Doc:** *test_codecs.sh -- exercise the lzss/lz4/aes command-pair tools inside the OS.  The interpreter in-OS suites (test.lua / test.py) cannot run these ET_EXEC tools: SYS_SPAWN of an ET_EXEC child from inside an interpreter must save the parent's user window, which cannot fit the heap (a pre-existing limitation), so minios.run() returns nil and those tests report FAIL.  The shell CAN run ET_EXEC binaries, so this harness drives the real compress/decompress and encrypt/decrypt roundtrips through the serial console instead.  Usage: tools/test_codecs.sh  Exits 0 when every roundtrip checks out, 1 otherwise.*
 
 *No symbols extracted*
 
 #### `test_sb16.sh`
-**Path:** [`tools/test_sb16.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/test_sb16.sh)
+**Path:** [`tools/test_sb16.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/test_sb16.sh)
 **File Doc:** *test_sb16.sh — targeted BDD harness for the SB16 audio path.  Boots the disk image once with the SB16 device attached (headless, null audio backend) and drives the shell over the serial console:  run sbtone    streams 440 Hz PCM and reports how many buffers the ring actually accepted over a 3 s guest window; sb16          prints the driver's re-arm and submit/drop counters.  A healthy driver must drain the 7-slot ring via the timer watchdog (the null backend never raises a completion IRQ), so sbtone must accept ~32 of ~33 buffers and the counters must show poll arms > 0 and drops of 0.  This is the regression test for the wedge where the ring filled once and every later submit was refused.  Exits nonzero on any failed assertion.*
 
 **Functions:**
 - `fail_msg` (line 45)
 
 #### `wl_scoped.sh`
-**Path:** [`tools/wl_scoped.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/wl_scoped.sh)
+**Path:** [`tools/wl_scoped.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/wl_scoped.sh)
 **File Doc:** *Docstring: Scoped Wayland-mini validation for the tiled ring-3 compositor. Runs host wire, mailbox and palette tests, rebuilds the guest wlcomp binary with zero warnings, and asserts scoped mutants die. Fails closed.*
 
 **Functions:**
@@ -21398,7 +21398,7 @@ when the host lacks them; the fail-closed vectors need no linker.*
 - `mutm` (line 84)
 
 #### `wm_scoped.sh`
-**Path:** [`tools/wm_scoped.sh`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tools/wm_scoped.sh)
+**Path:** [`tools/wm_scoped.sh`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tools/wm_scoped.sh)
 **File Doc:** *Docstring: Scoped WM validation for Alt-Tab and tile across all windows. Runs host WM unit tests, rebuilds touched kernel objects with zero warnings, and asserts scoped mutants die. Fails closed on first gap.*
 
 **Functions:**
