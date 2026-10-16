@@ -62,6 +62,28 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `AES_SEEK_END` (macro, line 59) `#define AES_SEEK_END`
   - `AES_EXIT_FAIL` (macro, line 61) `#define AES_EXIT_FAIL`
 
+## progs/src/apsse.c
+- Doc: SSE in glibc threads on every CPU (docs/spec/smp-sched.md,
+- Layer: utility
+- Language: c
+- Symbols:
+  - `apsse_job` (struct, line 42)
+  - `apsse_grind` (function, line 49) `static uint64_t apsse_grind(int id)`
+  - `apsse_worker` (function, line 75) `static void *apsse_worker(void *arg)`
+  - `main` (function, line 81) `int main(void)`
+  - `_GNU_SOURCE` (macro, line 23) `#define _GNU_SOURCE`
+  - `APSSE_THREADS` (macro, line 31) `#define APSSE_THREADS`
+  - `APSSE_ROUNDS` (macro, line 32) `#define APSSE_ROUNDS`
+  - `APSSE_SEED` (macro, line 33) `#define APSSE_SEED`
+  - `APSSE_BUF` (macro, line 34) `#define APSSE_BUF`
+  - `APSSE_NEEDLE` (macro, line 35) `#define APSSE_NEEDLE`
+  - `APSSE_MAP_ROUNDS` (macro, line 36) `#define APSSE_MAP_ROUNDS`
+  - `APSSE_MAP_BYTES` (macro, line 37) `#define APSSE_MAP_BYTES`
+  - `APSSE_MAP_FILL` (macro, line 38) `#define APSSE_MAP_FILL`
+  - `APSSE_OK` (macro, line 39) `#define APSSE_OK`
+  - `APSSE_BAD` (macro, line 40) `#define APSSE_BAD`
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c)
+
 ## progs/src/aslr.c
 - Doc: aslr -- userspace ASLR probe (self-exec chain).
 - Layer: utility
@@ -99,7 +121,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `audio_stream_close` (function, line 68) `void audio_stream_close(int id)`
   - `audio_stream_submit` (function, line 72) `int audio_stream_submit(int id, const void *buf, unsigned len)`
   - `audio_stream_volume` (function, line 76) `void audio_stream_volume(int id, unsigned char vol)`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
 
 ## progs/src/burn.c
 - Doc: burn -- SMP mixed-workload probe: brk plus mmap plus CPU burn with
@@ -199,7 +221,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `main` (function, line 148) `int main(void)`
   - `gettid` (function, line 21) `* * The same run smokes gettid (Phase 0.4: the two workers must observe * distinct tids, never the constant 1) and...`
   - `FP_ITERS` (macro, line 38) `#define FP_ITERS`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/src/mthreads.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mthreads.h)
 
 ## progs/src/freedom.c
 - Doc: freedom - a headless text browser for MiniOS.
@@ -267,7 +289,7 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `FREEDOM_DOM_BUF` (macro, line 80) `#define FREEDOM_DOM_BUF`
   - `FREEDOM_ATTR_MAX` (macro, line 81) `#define FREEDOM_ATTR_MAX`
   - `FREEDOM_LINE_MAX` (macro, line 82) `#define FREEDOM_LINE_MAX`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c)
 
 ## progs/src/freedom_wl.c
 - Doc: freedom_wl - Wayland to MiniOS intermediate layer for FreeDom.
@@ -336,8 +358,8 @@ Pages: [KB_src.md](Agent-KB_src), [KB_src_p2.md](Agent-KB_src_p2), [KB_src_p3.md
   - `WL_FONT_H` (macro, line 63) `#define WL_FONT_H`
   - `WL_TAG_MAX` (macro, line 64) `#define WL_TAG_MAX`
   - `WL_ENT_MAX` (macro, line 65) `#define WL_ENT_MAX`
-- Depends on: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/vga_fb.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/nk_palette.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/wl/wl_mini.h)
-- Imported by: [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_freedom_wl.c)
+- Depends on: [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/vga_fb.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/nk_palette.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/wl/wl_mini.h)
+- Imported by: [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_freedom_wl.c)
 
 ## progs/src/ftest.c
 - Doc: Exercises the kernel libc surface used by loaded .o programs:

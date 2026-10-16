@@ -64,7 +64,7 @@ Previous: [KB_src.md](Agent-KB_src)
   - `LXABI_CLOSE_RANGE_NR` (macro, line 58) `#define LXABI_CLOSE_RANGE_NR`
   - `LXABI_PAGE` (macro, line 59) `#define LXABI_PAGE`
   - `LXABI_COW_WORD` (macro, line 60) `#define LXABI_COW_WORD`
-- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/sched.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/time.c)
+- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/sched.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c)
 
 ## progs/src/lxhello.c
 - Doc: lmain: static void lx_write_int(long v) { char buf[24]; int i = (int)sizeof(buf); int neg = 0...
@@ -100,7 +100,23 @@ Previous: [KB_src.md](Agent-KB_src)
   - `LXNET_TCP_MSG` (macro, line 43) `#define LXNET_TCP_MSG`
   - `LXNET_LOOPBACK` (macro, line 44) `#define LXNET_LOOPBACK`
   - `LXNET_IP_UNKNOWN` (macro, line 45) `#define LXNET_IP_UNKNOWN`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c)
+
+## progs/src/lxproc.c
+- Doc: foreground process-note probe (docs/spec/shell-fs.md, "Process
+- Layer: utility
+- Language: c
+- Symbols:
+  - `lxproc_note` (struct, line 35)
+  - `report_exe` (function, line 50) `static int report_exe(void)`
+  - `report_fork` (function, line 64) `static int report_fork(void)`
+  - `main` (function, line 91) `int main(void)`
+  - `_GNU_SOURCE` (macro, line 17) `#define _GNU_SOURCE`
+  - `LXPROC_EXE_MAX` (macro, line 27) `#define LXPROC_EXE_MAX`
+  - `LXPROC_CHILD_CODE` (macro, line 29) `#define LXPROC_CHILD_CODE`
+  - `LXPROC_OK` (macro, line 30) `#define LXPROC_OK`
+  - `LXPROC_BAD` (macro, line 31) `#define LXPROC_BAD`
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
 
 ## progs/src/lxsecc.c
 - Doc: Linux seccomp-bpf, prctl and /proc/self/exe probe (FreeDom
@@ -137,7 +153,7 @@ Previous: [KB_src.md](Agent-KB_src)
   - `LXSECC_STATUS_MASK` (macro, line 38) `#define LXSECC_STATUS_MASK`
   - `LXSECC_STATUS_SHIFT` (macro, line 39) `#define LXSECC_STATUS_SHIFT`
   - `LXSECC_STATUS_BYTE` (macro, line 40) `#define LXSECC_STATUS_BYTE`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c)
 
 ## progs/src/lxtls.c
 - Doc: libcurl/OpenSSL fetch probe (FreeDom readiness step 6,
@@ -154,7 +170,7 @@ Previous: [KB_src.md](Agent-KB_src)
   - `LXTLS_MAX_REDIRECTS` (macro, line 33) `#define LXTLS_MAX_REDIRECTS`
   - `LXTLS_CA_BUNDLE` (macro, line 34) `#define LXTLS_CA_BUNDLE`
   - `LXTLS_RAND_BYTES` (macro, line 35) `#define LXTLS_RAND_BYTES`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c)
 
 ## progs/src/lz4.c
 - Doc: command path LZ4 (de)compression tools: lz4 and unlz4.
@@ -289,8 +305,8 @@ Previous: [KB_src.md](Agent-KB_src)
   - `MMUTEX_HELD` (macro, line 32) `#define MMUTEX_HELD`
   - `MMUTEX_CONTENDED` (macro, line 33) `#define MMUTEX_CONTENDED`
   - `MMUTEX_SPINS` (macro, line 34) `#define MMUTEX_SPINS`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h)
-- Imported by: [`progs/src/fptest.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/src/fptest.c), [`progs/src/scfuzz.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/src/scfuzz.c), [`progs/src/thdemo.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/src/thdemo.c)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
+- Imported by: [`progs/src/fptest.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/fptest.c), [`progs/src/scfuzz.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/scfuzz.c), [`progs/src/thdemo.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/thdemo.c)
 
 ## progs/src/mtop.c
 - Doc: ASCII real-time system monitor for MiniOS.
@@ -380,8 +396,8 @@ Previous: [KB_src.md](Agent-KB_src)
   - `MONO_BYTES` (macro, line 30) `#define MONO_BYTES`
   - `BUF_MS` (macro, line 32) `#define BUF_MS`
   - `F_NUM_FACTOR` (macro, line 34) `#define F_NUM_FACTOR`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h)
-- Imported by: [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/piano/piano.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
+- Imported by: [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/piano/piano.c)
 
 ## progs/src/pcmap.c
 - Doc: pcmap probe: file-backed MAP_PRIVATE mmap shares text.
@@ -426,7 +442,7 @@ Previous: [KB_src.md](Agent-KB_src)
   - `RATE` (macro, line 25) `#define RATE`
   - `BUF` (macro, line 26) `#define BUF`
   - `WINDOW_MS` (macro, line 27) `#define WINDOW_MS`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
 
 ## progs/src/scfuzz.c
 - Doc: scfuzz: deterministic syscall fuzzer (syzkaller spirit, BDD scale).
@@ -453,7 +469,7 @@ Previous: [KB_src.md](Agent-KB_src)
   - `SC_T0_N` (macro, line 20) `#define SC_T0_N`
   - `SC_T1_BASE` (macro, line 21) `#define SC_T1_BASE`
   - `SC_T1_N` (macro, line 22) `#define SC_T1_N`
-- Depends on: [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/src/mthreads.h)
+- Depends on: [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/mthreads.h)
 
 ## progs/src/shell.py
 - Doc: pybash: a Python shell layer on top of MiniOS's C shell.
@@ -463,33 +479,7 @@ Previous: [KB_src.md](Agent-KB_src)
   - `run_capture` (function, line 20) `def run_capture(cmd, args)`
   - `expand` (function, line 30) `def expand(line, env)`
   - `main` (function, line 36) `def main()`
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/lua/minios.c)
-
-## progs/src/spin.c
-- Layer: utility
-- Language: c
-- Symbols:
-  - `lx_syscall3` (function, line 11) `static long lx_syscall3(long n, long a1, long a2, long a3)`
-  - `lx_strlen` (function, line 20) `static unsigned long lx_strlen(const char *s)`
-  - `lx_write` (function, line 26) `static void lx_write(const char *s)`
-  - `lx_write_int` (function, line 30) `static void lx_write_int(long v)`
-  - `lx_atoi` (function, line 42) `static long lx_atoi(const char *s)`
-  - `spin_u32` (function, line 66) `static void spin_u32(unsigned char *d, unsigned long v)`
-  - `spin_hdr` (function, line 73) `static void spin_hdr(unsigned char *d, unsigned long id, unsigned long op,
-        unsigned long ...`
-  - `spin_box_ok` (function, line 82) `static int spin_box_ok(const char *box)`
-  - `spin_hex8` (function, line 95) `static void spin_hex8(unsigned int v, char *dst)`
-  - `spin_write_all` (function, line 104) `static long spin_write_all(long fd, const unsigned char *buf, long len)`
-  - `spin_emit` (function, line 114) `static int spin_emit(const char *box, unsigned int seq,
-        const unsigned char *msg, long mlen)`
-  - `spin_raw_file` (function, line 145) `static int spin_raw_file(const char *box)`
-  - `spin_pixels` (function, line 169) `static void spin_pixels(long off)`
-  - `spin_wl` (function, line 181) `static int spin_wl(const char *box, const char *narg)`
-  - `lmain` (function, line 225) `int lmain(long argc, char **argv)`
-  - `SPIN_WLW` (macro, line 56) `#define SPIN_WLW`
-  - `SPIN_WLH` (macro, line 57) `#define SPIN_WLH`
-  - `SPIN_WLA` (macro, line 58) `#define SPIN_WLA`
-  - `SPIN_WLB` (macro, line 59) `#define SPIN_WLB`
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/lua/minios.c)
 
 
 Next: [KB_src_p3.md](Agent-KB_src_p3)

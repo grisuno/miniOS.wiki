@@ -1,6 +1,20 @@
 # Subsystem: headers (page 5 of 6)
 Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
 
+## headers/tlb.h
+- Doc: cross-CPU TLB shootdown (docs/spec/smp-sched.md, "TLB shootdown").
+- Layer: utility
+- Language: h
+- Symbols:
+  - `space` (function, line 4) `* while that CPU keeps running the same address space (CLONE_VM threads on * an AP). Callers clear the PTEs, flush...`
+  - `tlb_shootdown_count` (function, line 22) `unsigned long tlb_shootdown_count(void);`
+  - `tlb_shootdown_timeouts` (function, line 23) `unsigned long tlb_shootdown_timeouts(void);`
+  - `tlb_nmi_entry` (function, line 26) `void tlb_nmi_entry(void);`
+  - `tlb_shoot_acks` (variable, line 27) `extern volatile unsigned int tlb_shoot_acks;`
+  - `TLB_H` (macro, line 10) `#define TLB_H`
+  - `TLB_RELEASE_BATCH` (macro, line 13) `#define TLB_RELEASE_BATCH`
+- Imported by: [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/paging.c), [`kernel/mm/tlb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/tlb.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls.c)
+
 ## headers/tls.h
 - Doc: tls_free_fd: Kernel built without the TLS engine (net/tls*.c unlinked): no session can ever...
 - Layer: utility
@@ -79,7 +93,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `TLS_BN_4096_WORDS` (macro, line 62) `#define TLS_BN_4096_WORDS`
   - `TLS_BN_384_WORDS` (macro, line 63) `#define TLS_BN_384_WORDS`
   - `TLS_ROOT_COUNT` (macro, line 68) `#define TLS_ROOT_COUNT`
-- Imported by: [`net/net.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/net.c), [`net/tls.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tls_test.c)
+- Imported by: [`net/net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/net.c), [`net/tls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c)
 
 ## headers/tls_port.h
 - Doc: Portability shim between the MiniOS kernel and the host-side test
@@ -135,20 +149,20 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `TLS_RECV_TIMEOUT` (macro, line 113) `#define TLS_RECV_TIMEOUT`
   - `TLS_CLOSE` (macro, line 114) `#define TLS_CLOSE`
   - `TLS_FD_MAX` (macro, line 115) `#define TLS_FD_MAX`
-- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/kernel.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/net.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/time.c)
-- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tls_test.c)
+- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/kernel.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/net.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/time.c)
+- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c)
 
 ## headers/tls_roots.h
 - Doc: embedded CA roots (DER), generated by mkroots.sh.
 - Layer: utility
 - Language: h
-- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/net/tls.c)
+- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/net/tls.c)
 
 ## headers/tls_test_roots.h
 - Doc: generated by tls_test.py; never built into the kernel.
 - Layer: testing
 - Language: h
-- Imported by: [`tls_test.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tls_test.c)
+- Imported by: [`tls_test.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tls_test.c)
 
 ## headers/vga_fb.h
 - Doc: Framebuffer geometry.
@@ -217,18 +231,19 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `wm_clear_close` (function, line 247) `void wm_clear_close(void);`
   - `wm_gfx_mode_active` (function, line 248) `int wm_gfx_mode_active(void);`
   - `vga_fb_mouse_tick` (function, line 249) `void vga_fb_mouse_tick(void);`
-  - `vga_fb_mouse_init` (function, line 250) `void vga_fb_mouse_init(void);`
-  - `dock_bounce_counts` (function, line 253) `void dock_bounce_counts(unsigned long *kicks, unsigned long *paints);`
-  - `dock_click_count` (function, line 254) `void dock_click_count(unsigned long *edges);`
-  - `dock_pending_active` (function, line 255) `int dock_pending_active(void);`
-  - `pixels` (function, line 259) `* are heap buffers of packed pixels (fb_read_packed order), 0 on OOM or a * degenerate rect. A disabled effect or a...`
-  - `vga_fx_enabled` (function, line 263) `int vga_fx_enabled(void);`
-  - `vga_fx_snap_rect` (function, line 264) `unsigned int *vga_fx_snap_rect(int x, int y, int w, int h);`
-  - `vga_fx_restore_rect` (function, line 265) `void vga_fx_restore_rect(int x, int y, int w, int h, const unsigned int *buf);`
-  - `vga_fx_free` (function, line 266) `void vga_fx_free(unsigned int *buf);`
-  - `vga_fx_melt_rect` (function, line 267) `void vga_fx_melt_rect(int x, int y, int w, int h, const unsigned int *oldb, const unsigned int *newb);`
-  - `vga_fx_melt_from_black` (function, line 269) `void vga_fx_melt_from_black(int x, int y, int w, int h, const unsigned int *newb);`
-  - `vga_fb_set_gfx_mode` (function, line 280) `void vga_fb_set_gfx_mode(int on);`
+  - `vga_fb_wait_tick` (function, line 253) `void vga_fb_wait_tick(void);`
+  - `vga_fb_mouse_init` (function, line 254) `void vga_fb_mouse_init(void);`
+  - `dock_bounce_counts` (function, line 257) `void dock_bounce_counts(unsigned long *kicks, unsigned long *paints);`
+  - `dock_click_count` (function, line 258) `void dock_click_count(unsigned long *edges);`
+  - `dock_pending_active` (function, line 259) `int dock_pending_active(void);`
+  - `pixels` (function, line 263) `* are heap buffers of packed pixels (fb_read_packed order), 0 on OOM or a * degenerate rect. A disabled effect or a...`
+  - `vga_fx_enabled` (function, line 267) `int vga_fx_enabled(void);`
+  - `vga_fx_snap_rect` (function, line 268) `unsigned int *vga_fx_snap_rect(int x, int y, int w, int h);`
+  - `vga_fx_restore_rect` (function, line 269) `void vga_fx_restore_rect(int x, int y, int w, int h, const unsigned int *buf);`
+  - `vga_fx_free` (function, line 270) `void vga_fx_free(unsigned int *buf);`
+  - `vga_fx_melt_rect` (function, line 271) `void vga_fx_melt_rect(int x, int y, int w, int h, const unsigned int *oldb, const unsigned int *newb);`
+  - `vga_fx_melt_from_black` (function, line 273) `void vga_fx_melt_from_black(int x, int y, int w, int h, const unsigned int *newb);`
+  - `vga_fb_set_gfx_mode` (function, line 284) `void vga_fb_set_gfx_mode(int on);`
   - `fb_width` (variable, line 23) `extern int fb_width;`
   - `fb_height` (variable, line 24) `extern int fb_height;`
   - `fb_pitch` (variable, line 25) `extern int fb_pitch;`
@@ -239,8 +254,8 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `nk_win_y` (variable, line 79) `extern int nk_win_x, nk_win_y;`
   - `term_rows` (variable, line 156) `extern int term_x, term_y, term_cols, term_rows;`
   - `mouse_state` (variable, line 167) `extern mouse_state_t mouse_state;`
-  - `fx_melts_completed` (variable, line 273) `extern unsigned long fx_melts_completed;`
-  - `vga_fb_active` (variable, line 282) `extern int vga_fb_active;`
+  - `fx_melts_completed` (variable, line 277) `extern unsigned long fx_melts_completed;`
+  - `vga_fb_active` (variable, line 286) `extern int vga_fb_active;`
   - `VGA_FB_H` (macro, line 2) `#define VGA_FB_H`
   - `FB_ADDR` (macro, line 22) `#define FB_ADDR`
   - `DOOM_W` (macro, line 46) `#define DOOM_W`
@@ -304,8 +319,8 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `SB_MAX_LINES` (macro, line 173) `#define SB_MAX_LINES`
   - `SB_LINE_MAX` (macro, line 174) `#define SB_LINE_MAX`
   - `WM_FOCUS_GFX` (macro, line 222) `#define WM_FOCUS_GFX`
-- Depends on: [`headers/wm_notify.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_notify.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/minios_abi.h)
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/usbhid.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel.c), [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/console.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/console_in.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/exec.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/loader.c), [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/minifetch.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/mm/paging.c), [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/panic.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/shell.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/syscalls.c), [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fx.c), [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/src/freedom_wl.c)
+- Depends on: [`headers/wm_notify.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_notify.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/minios_abi.h)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/usbhid.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel.c), [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/console.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/console_in.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/exec.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/loader.c), [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/minifetch.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/mm/paging.c), [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/panic.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/shell.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/syscalls.c), [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fx.c), [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/src/freedom_wl.c)
 
 ## headers/vga_fx.h
 - Doc: Docstring: DOOM-melt desktop effect contract for MiniOS.
@@ -321,7 +336,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `VGA_FX_H` (macro, line 13) `#define VGA_FX_H`
   - `VGA_FX_CONFIG_DEFAULT` (macro, line 24) `#define VGA_FX_CONFIG_DEFAULT`
   - `VGA_FX_COLS_MAX` (macro, line 27) `#define VGA_FX_COLS_MAX`
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fx.c), [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_fx.c)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fx.c), [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_fx.c)
 
 ## headers/vma.h
 - Doc: vma_ctx_t: Per-process VMA context (multitask foundation): every non-CLONE_VM process owns its...
@@ -354,7 +369,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `vma_legacy` (variable, line 62) `extern vma_ctx_t vma_legacy;`
   - `VMA_H` (macro, line 2) `#define VMA_H`
   - `VMA_MAX` (macro, line 31) `#define VMA_MAX`
-- Imported by: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/kernel.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/sched.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/spawn.h), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/spawn.c), [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_fault.c), [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_vma.c), [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_vma_bench.c), [`vma.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/vma.c)
+- Imported by: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/kernel.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/sched.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/spawn.h), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/spawn.c), [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_fault.c), [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_vma.c), [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_vma_bench.c), [`vma.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/vma.c)
 
 ## headers/wm_events.h
 - Doc: Docstring: Window event contract for the MiniOS desktop.
@@ -400,8 +415,8 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `WM_PATH_COOKED` (macro, line 138) `#define WM_PATH_COOKED`
   - `WM_PATH_RAW` (macro, line 139) `#define WM_PATH_RAW`
   - `WM_COMBOS_N` (macro, line 198) `#define WM_COMBOS_N`
-- Depends on: [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/drivers/modifiers.h)
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/drivers/kbd.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_wm.c)
+- Depends on: [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/drivers/modifiers.h)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/drivers/kbd.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_wm.c)
 
 ## headers/wm_focus.h
 - Doc: Docstring: Focus manager contract for the MiniOS desktop.
@@ -413,8 +428,8 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `wm_focus_next` (function, line 38) `static inline int wm_focus_next(const wm_focus_state_t *st)`
   - `wm_focus_set` (function, line 55) `static inline int wm_focus_set(const wm_focus_state_t *st, int id)`
   - `WM_FOCUS_H` (macro, line 10) `#define WM_FOCUS_H`
-- Depends on: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_window.h)
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_wm.c)
+- Depends on: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_window.h)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_wm.c)
 
 ## headers/wm_geom.h
 - Doc: Docstring: Window geometry contract for the MiniOS desktop.
@@ -432,7 +447,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `wm_clamp_point` (function, line 91) `static inline void wm_clamp_point(int *px, int *py, int fb_w, int fb_h)`
   - `WM_GEOM_H` (macro, line 11) `#define WM_GEOM_H`
   - `WM_GEOM_CONFIG_DEFAULT` (macro, line 22) `#define WM_GEOM_CONFIG_DEFAULT`
-- Imported by: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/headers/wm_window.h), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_wm.c)
+- Imported by: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/headers/wm_window.h), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_wm.c)
 
 ## headers/wm_gfxview.h
 - Doc: Docstring: Graphics-window view contract for the MiniOS desktop.
@@ -458,30 +473,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `WM_GFXVIEW_H` (macro, line 21) `#define WM_GFXVIEW_H`
   - `WM_GFXVIEW_CONFIG_DEFAULT` (macro, line 41) `#define WM_GFXVIEW_CONFIG_DEFAULT`
   - `WM_GFXVIEW_DIM_MAX` (macro, line 44) `#define WM_GFXVIEW_DIM_MAX`
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_wm.c)
-
-## headers/wm_layout.h
-- Doc: Docstring: Unified layout contract for the MiniOS desktop.
-- Layer: presentation
-- Language: h
-- Symbols:
-  - `wm_layout_window_t` (struct, line 27)
-  - `wm_layout_config_t` (struct, line 36)
-  - `wm_layout_cell_t` (struct, line 48)
-  - `wm_layout_mode_name` (function, line 57) `static inline const char *wm_layout_mode_name(int mode)`
-  - `wm_layout_mode_valid` (function, line 76) `static inline int wm_layout_mode_valid(int mode)`
-  - `wm_layout_clamp_cell` (function, line 82) `static inline int wm_layout_clamp_cell(wm_layout_cell_t *cell, int max_cols, int max_rows)`
-  - `wm_layout_fullscreen_cell` (function, line 118) `static inline int wm_layout_fullscreen_cell(int max_cols, int max_rows, wm_layout_cell_t *out)`
-  - `wm_layout_compute_tile` (function, line 135) `static inline int wm_layout_compute_tile(const wm_layout_window_t *wins, int nwin, int max_cols, ...`
-  - `wm_layout_compute_bsp` (function, line 182) `static inline int wm_layout_compute_bsp(const wm_layout_window_t *wins, int nwin, int max_cols, i...`
-  - `wm_layout_compute_cascade` (function, line 250) `static inline int wm_layout_compute_cascade(const wm_layout_config_t *cfg, const wm_layout_window...`
-  - `wm_layout_compute_fibonacci` (function, line 285) `static inline int wm_layout_compute_fibonacci(const wm_layout_config_t *cfg, const wm_layout_wind...`
-  - `wm_layout_compute` (function, line 361) `static inline int wm_layout_compute(const wm_layout_config_t *cfg, const wm_layout_window_t *wins...`
-  - `wm_layout_same` (function, line 443) `static inline int wm_layout_same(const wm_layout_cell_t *a, const wm_layout_cell_t *b, int n)`
-  - `WM_LAYOUT_H` (macro, line 12) `#define WM_LAYOUT_H`
-  - `WM_LAYOUT_MODE_COUNT` (macro, line 24) `#define WM_LAYOUT_MODE_COUNT`
-  - `WM_LAYOUT_CONFIG_DEFAULT` (macro, line 45) `#define WM_LAYOUT_CONFIG_DEFAULT`
-- Imported by: [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/shell.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/tests/test_wm.c)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/tests/test_wm.c)
 
 
 Next: [KB_headers_p6.md](Agent-KB_headers_p6)

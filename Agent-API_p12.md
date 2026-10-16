@@ -1,482 +1,486 @@
-# API (page 12 of 19)
+# API (page 12 of 21)
 Previous: [API_p11.md](Agent-API_p11)
 
-## progs/doomgeneric/net_dedicated.h
-Imported by: [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/d_main.c)
-- `NET_DedicatedServer` (function) [`progs/doomgeneric/net_dedicated.h:21`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_dedicated.h#L21) `void NET_DedicatedServer(void);`
+## progs/doomgeneric/i_scale.c
+Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.h)
+- `I_InitScale` (function) [`progs/doomgeneric/i_scale.c:61`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L61) `void I_InitScale(byte *_src_buffer, byte *_dest_buffer, int _dest_pitch)`
+- `I_Scale1x` (function) [`progs/doomgeneric/i_scale.c:75`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L75) `static boolean I_Scale1x(int x1, int y1, int x2, int y2)`
+- `I_Scale2x` (function) [`progs/doomgeneric/i_scale.c:105`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L105) `static boolean I_Scale2x(int x1, int y1, int x2, int y2)`
+- `I_Scale3x` (function) [`progs/doomgeneric/i_scale.c:146`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L146) `static boolean I_Scale3x(int x1, int y1, int x2, int y2)`
+- `I_Scale4x` (function) [`progs/doomgeneric/i_scale.c:191`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L191) `static boolean I_Scale4x(int x1, int y1, int x2, int y2)`
+- `I_Scale5x` (function) [`progs/doomgeneric/i_scale.c:240`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L240) `static boolean I_Scale5x(int x1, int y1, int x2, int y2)`
+- `FindNearestColor` (function) [`progs/doomgeneric/i_scale.c:295`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L295) `static int FindNearestColor(byte *palette, int r, int g, int b)`
+- `GenerateStretchTable` (function) [`progs/doomgeneric/i_scale.c:332`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L332) `static byte *GenerateStretchTable(byte *palette, int pct)`
+- `I_InitStretchTables` (function) [`progs/doomgeneric/i_scale.c:361`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L361) `static void I_InitStretchTables(byte *palette)`
+- `I_InitSquashTable` (function) [`progs/doomgeneric/i_scale.c:387`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L387) `static void I_InitSquashTable(byte *palette)`
+- `I_ResetScaleTables` (function) [`progs/doomgeneric/i_scale.c:404`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L404) `void I_ResetScaleTables(byte *palette)`
+- `WriteBlendedLine1x` (function) [`progs/doomgeneric/i_scale.c:434`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L434) `static inline void WriteBlendedLine1x(byte *dest, byte *src1, byte *src2, 
+                      ...`
+- `I_Stretch1x` (function) [`progs/doomgeneric/i_scale.c:450`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L450) `static boolean I_Stretch1x(int x1, int y1, int x2, int y2)`
+- `WriteLine2x` (function) [`progs/doomgeneric/i_scale.c:507`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L507) `static inline void WriteLine2x(byte *dest, byte *src)`
+- `WriteBlendedLine2x` (function) [`progs/doomgeneric/i_scale.c:520`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L520) `static inline void WriteBlendedLine2x(byte *dest, byte *src1, byte *src2, 
+                      ...`
+- `I_Stretch2x` (function) [`progs/doomgeneric/i_scale.c:539`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L539) `static boolean I_Stretch2x(int x1, int y1, int x2, int y2)`
+- `WriteLine3x` (function) [`progs/doomgeneric/i_scale.c:620`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L620) `static inline void WriteLine3x(byte *dest, byte *src)`
+- `WriteBlendedLine3x` (function) [`progs/doomgeneric/i_scale.c:634`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L634) `static inline void WriteBlendedLine3x(byte *dest, byte *src1, byte *src2, 
+                      ...`
+- `I_Stretch3x` (function) [`progs/doomgeneric/i_scale.c:654`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L654) `static boolean I_Stretch3x(int x1, int y1, int x2, int y2)`
+- `WriteLine4x` (function) [`progs/doomgeneric/i_scale.c:759`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L759) `static inline void WriteLine4x(byte *dest, byte *src)`
+- `WriteBlendedLine4x` (function) [`progs/doomgeneric/i_scale.c:774`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L774) `static inline void WriteBlendedLine4x(byte *dest, byte *src1, byte *src2, 
+                      ...`
+- `I_Stretch4x` (function) [`progs/doomgeneric/i_scale.c:795`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L795) `static boolean I_Stretch4x(int x1, int y1, int x2, int y2)`
+- `WriteLine5x` (function) [`progs/doomgeneric/i_scale.c:924`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L924) `static inline void WriteLine5x(byte *dest, byte *src)`
+- `I_Stretch5x` (function) [`progs/doomgeneric/i_scale.c:942`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L942) `static boolean I_Stretch5x(int x1, int y1, int x2, int y2)`
+- `WriteSquashedLine1x` (function) [`progs/doomgeneric/i_scale.c:1030`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1030) `static inline void WriteSquashedLine1x(byte *dest, byte *src)`
+- `I_Squash1x` (function) [`progs/doomgeneric/i_scale.c:1061`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1061) `static boolean I_Squash1x(int x1, int y1, int x2, int y2)`
+- `WriteSquashedLine2x` (function) [`progs/doomgeneric/i_scale.c:1102`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1102) `static inline void WriteSquashedLine2x(byte *dest, byte *src)`
+- `I_Squash2x` (function) [`progs/doomgeneric/i_scale.c:1160`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1160) `static boolean I_Squash2x(int x1, int y1, int x2, int y2)`
+- `WriteSquashedLine3x` (function) [`progs/doomgeneric/i_scale.c:1197`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1197) `static inline void WriteSquashedLine3x(byte *dest, byte *src)`
+- `I_Squash3x` (function) [`progs/doomgeneric/i_scale.c:1243`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1243) `static boolean I_Squash3x(int x1, int y1, int x2, int y2)`
+- `WriteSquashedLine4x` (function) [`progs/doomgeneric/i_scale.c:1279`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1279) `static inline void WriteSquashedLine4x(byte *dest, byte *src)`
+- `I_Squash4x` (function) [`progs/doomgeneric/i_scale.c:1354`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1354) `static boolean I_Squash4x(int x1, int y1, int x2, int y2)`
+- `WriteSquashedLine5x` (function) [`progs/doomgeneric/i_scale.c:1390`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1390) `static inline void WriteSquashedLine5x(byte *dest, byte *src)`
+- `I_Squash5x` (function) [`progs/doomgeneric/i_scale.c:1419`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c#L1419) `static boolean I_Squash5x(int x1, int y1, int x2, int y2)`
 
-## progs/doomgeneric/net_gui.h
-Depends on: [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomtype.h)
-Imported by: [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/d_loop.c)
-- `NET_WaitForLaunch` (function) [`progs/doomgeneric/net_gui.h:26`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_gui.h#L26) `extern void NET_WaitForLaunch(void);`
+## progs/doomgeneric/i_scale.h
+Depends on: [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h)
+Imported by: [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_input.c)
+- `I_InitScale` (function) [`progs/doomgeneric/i_scale.h:25`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.h#L25) `void I_InitScale(byte *_src_buffer, byte *_dest_buffer, int _dest_pitch);`
+- `I_ResetScaleTables` (function) [`progs/doomgeneric/i_scale.h:26`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.h#L26) `void I_ResetScaleTables(byte *palette);`
 
-## progs/doomgeneric/net_io.h
-Depends on: [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_defs.h)
-Imported by: [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/d_loop.c)
-- `NET_NewContext` (function) [`progs/doomgeneric/net_io.h:25`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_io.h#L25) `net_context_t *NET_NewContext(void);`
-- `NET_AddModule` (function) [`progs/doomgeneric/net_io.h:26`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_io.h#L26) `void NET_AddModule(net_context_t *context, net_module_t *module);`
-- `NET_SendPacket` (function) [`progs/doomgeneric/net_io.h:27`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_io.h#L27) `void NET_SendPacket(net_addr_t *addr, net_packet_t *packet);`
-- `NET_SendBroadcast` (function) [`progs/doomgeneric/net_io.h:28`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_io.h#L28) `void NET_SendBroadcast(net_context_t *context, net_packet_t *packet);`
-- `NET_AddrToString` (function) [`progs/doomgeneric/net_io.h:31`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_io.h#L31) `char *NET_AddrToString(net_addr_t *addr);`
-- `NET_FreeAddress` (function) [`progs/doomgeneric/net_io.h:32`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_io.h#L32) `void NET_FreeAddress(net_addr_t *addr);`
-- `NET_ResolveAddress` (function) [`progs/doomgeneric/net_io.h:33`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_io.h#L33) `net_addr_t *NET_ResolveAddress(net_context_t *context, char *address);`
+## progs/doomgeneric/i_sound.c
+Depends on: [`progs/doomgeneric/config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/config.h), [`progs/doomgeneric/doomfeatures.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomfeatures.h), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/gusconf.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/gusconf.h), [`progs/doomgeneric/i_sound.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h), [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/m_config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h)
+- `I_InitTimidityConfig` (function) [`progs/doomgeneric/i_sound.c:65`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L65) `extern void I_InitTimidityConfig(void);`
+- `SndDeviceInList` (function) [`progs/doomgeneric/i_sound.c:116`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L116) `static boolean SndDeviceInList(snddevice_t device, snddevice_t *list,
+                           ...`
+- `InitSfxModule` (function) [`progs/doomgeneric/i_sound.c:135`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L135) `static void InitSfxModule(boolean use_sfx_prefix)`
+- `InitMusicModule` (function) [`progs/doomgeneric/i_sound.c:163`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L163) `static void InitMusicModule(void)`
+- `I_InitSound` (function) [`progs/doomgeneric/i_sound.c:195`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L195) `void I_InitSound(boolean use_sfx_prefix)`
+- `I_ShutdownSound` (function) [`progs/doomgeneric/i_sound.c:250`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L250) `void I_ShutdownSound(void)`
+- `I_GetSfxLumpNum` (function) [`progs/doomgeneric/i_sound.c:263`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L263) `int I_GetSfxLumpNum(sfxinfo_t *sfxinfo)`
+- `I_UpdateSound` (function) [`progs/doomgeneric/i_sound.c:275`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L275) `void I_UpdateSound(void)`
+- `CheckVolumeSeparation` (function) [`progs/doomgeneric/i_sound.c:288`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L288) `static void CheckVolumeSeparation(int *vol, int *sep)`
+- `I_UpdateSoundParams` (function) [`progs/doomgeneric/i_sound.c:309`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L309) `void I_UpdateSoundParams(int channel, int vol, int sep)`
+- `I_StartSound` (function) [`progs/doomgeneric/i_sound.c:318`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L318) `int I_StartSound(sfxinfo_t *sfxinfo, int channel, int vol, int sep)`
+- `I_StopSound` (function) [`progs/doomgeneric/i_sound.c:331`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L331) `void I_StopSound(int channel)`
+- `I_SoundIsPlaying` (function) [`progs/doomgeneric/i_sound.c:339`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L339) `boolean I_SoundIsPlaying(int channel)`
+- `I_PrecacheSounds` (function) [`progs/doomgeneric/i_sound.c:351`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L351) `void I_PrecacheSounds(sfxinfo_t *sounds, int num_sounds)`
+- `I_InitMusic` (function) [`progs/doomgeneric/i_sound.c:359`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L359) `void I_InitMusic(void)`
+- `I_ShutdownMusic` (function) [`progs/doomgeneric/i_sound.c:363`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L363) `void I_ShutdownMusic(void)`
+- `I_SetMusicVolume` (function) [`progs/doomgeneric/i_sound.c:368`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L368) `void I_SetMusicVolume(int volume)`
+- `I_PauseSong` (function) [`progs/doomgeneric/i_sound.c:376`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L376) `void I_PauseSong(void)`
+- `I_ResumeSong` (function) [`progs/doomgeneric/i_sound.c:384`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L384) `void I_ResumeSong(void)`
+- `I_RegisterSong` (function) [`progs/doomgeneric/i_sound.c:392`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L392) `void *I_RegisterSong(void *data, int len)`
+- `I_UnRegisterSong` (function) [`progs/doomgeneric/i_sound.c:404`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L404) `void I_UnRegisterSong(void *handle)`
+- `I_PlaySong` (function) [`progs/doomgeneric/i_sound.c:412`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L412) `void I_PlaySong(void *handle, boolean looping)`
+- `I_StopSong` (function) [`progs/doomgeneric/i_sound.c:420`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L420) `void I_StopSong(void)`
+- `I_MusicIsPlaying` (function) [`progs/doomgeneric/i_sound.c:428`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L428) `boolean I_MusicIsPlaying(void)`
+- `I_BindSoundVariables` (function) [`progs/doomgeneric/i_sound.c:440`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c#L440) `void I_BindSoundVariables(void)`
 
-## progs/doomgeneric/net_packet.h
-Depends on: [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_defs.h)
-- `NET_NewPacket` (function) [`progs/doomgeneric/net_packet.h:23`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L23) `net_packet_t *NET_NewPacket(int initial_size);`
-- `NET_PacketDup` (function) [`progs/doomgeneric/net_packet.h:24`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L24) `net_packet_t *NET_PacketDup(net_packet_t *packet);`
-- `NET_FreePacket` (function) [`progs/doomgeneric/net_packet.h:25`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L25) `void NET_FreePacket(net_packet_t *packet);`
-- `NET_ReadString` (function) [`progs/doomgeneric/net_packet.h:35`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L35) `char *NET_ReadString(net_packet_t *packet);`
-- `NET_WriteInt8` (function) [`progs/doomgeneric/net_packet.h:37`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L37) `void NET_WriteInt8(net_packet_t *packet, unsigned int i);`
-- `NET_WriteInt16` (function) [`progs/doomgeneric/net_packet.h:38`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L38) `void NET_WriteInt16(net_packet_t *packet, unsigned int i);`
-- `NET_WriteInt32` (function) [`progs/doomgeneric/net_packet.h:39`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L39) `void NET_WriteInt32(net_packet_t *packet, unsigned int i);`
-- `NET_WriteString` (function) [`progs/doomgeneric/net_packet.h:41`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_packet.h#L41) `void NET_WriteString(net_packet_t *packet, char *string);`
+## progs/doomgeneric/i_sound.h
+Depends on: [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h)
+Imported by: [`progs/doomgeneric/i_minios_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_minios_sound.c), [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c), [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/s_sound.c), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/sounds.h)
+- `I_InitSound` (function) [`progs/doomgeneric/i_sound.h:152`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L152) `void I_InitSound(boolean use_sfx_prefix);`
+- `I_ShutdownSound` (function) [`progs/doomgeneric/i_sound.h:153`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L153) `void I_ShutdownSound(void);`
+- `I_GetSfxLumpNum` (function) [`progs/doomgeneric/i_sound.h:154`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L154) `int I_GetSfxLumpNum(sfxinfo_t *sfxinfo);`
+- `I_UpdateSound` (function) [`progs/doomgeneric/i_sound.h:155`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L155) `void I_UpdateSound(void);`
+- `I_UpdateSoundParams` (function) [`progs/doomgeneric/i_sound.h:156`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L156) `void I_UpdateSoundParams(int channel, int vol, int sep);`
+- `I_StartSound` (function) [`progs/doomgeneric/i_sound.h:157`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L157) `int I_StartSound(sfxinfo_t *sfxinfo, int channel, int vol, int sep);`
+- `I_StopSound` (function) [`progs/doomgeneric/i_sound.h:158`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L158) `void I_StopSound(int channel);`
+- `I_PrecacheSounds` (function) [`progs/doomgeneric/i_sound.h:160`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L160) `void I_PrecacheSounds(sfxinfo_t *sounds, int num_sounds);`
+- `I_InitMusic` (function) [`progs/doomgeneric/i_sound.h:217`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L217) `void I_InitMusic(void);`
+- `I_ShutdownMusic` (function) [`progs/doomgeneric/i_sound.h:218`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L218) `void I_ShutdownMusic(void);`
+- `I_SetMusicVolume` (function) [`progs/doomgeneric/i_sound.h:219`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L219) `void I_SetMusicVolume(int volume);`
+- `I_PauseSong` (function) [`progs/doomgeneric/i_sound.h:220`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L220) `void I_PauseSong(void);`
+- `I_ResumeSong` (function) [`progs/doomgeneric/i_sound.h:221`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L221) `void I_ResumeSong(void);`
+- `I_RegisterSong` (function) [`progs/doomgeneric/i_sound.h:222`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L222) `void *I_RegisterSong(void *data, int len);`
+- `I_UnRegisterSong` (function) [`progs/doomgeneric/i_sound.h:223`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L223) `void I_UnRegisterSong(void *handle);`
+- `I_PlaySong` (function) [`progs/doomgeneric/i_sound.h:224`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L224) `void I_PlaySong(void *handle, boolean looping);`
+- `I_StopSong` (function) [`progs/doomgeneric/i_sound.h:225`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L225) `void I_StopSong(void);`
+- `I_BindSoundVariables` (function) [`progs/doomgeneric/i_sound.h:235`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h#L235) `void I_BindSoundVariables(void);`
 
-## progs/doomgeneric/net_query.h
-Depends on: [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_defs.h)
-Imported by: [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/d_loop.c), [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/d_main.c)
-- `NET_StartLANQuery` (function) [`progs/doomgeneric/net_query.h:28`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L28) `extern int NET_StartLANQuery(void);`
-- `NET_StartMasterQuery` (function) [`progs/doomgeneric/net_query.h:29`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L29) `extern int NET_StartMasterQuery(void);`
-- `NET_LANQuery` (function) [`progs/doomgeneric/net_query.h:31`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L31) `extern void NET_LANQuery(void);`
-- `NET_MasterQuery` (function) [`progs/doomgeneric/net_query.h:32`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L32) `extern void NET_MasterQuery(void);`
-- `NET_QueryAddress` (function) [`progs/doomgeneric/net_query.h:33`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L33) `extern void NET_QueryAddress(char *addr);`
-- `NET_FindLANServer` (function) [`progs/doomgeneric/net_query.h:34`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L34) `extern net_addr_t *NET_FindLANServer(void);`
-- `NET_Query_Poll` (function) [`progs/doomgeneric/net_query.h:36`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L36) `extern int NET_Query_Poll(net_query_callback_t callback, void *user_data);`
-- `NET_Query_ResolveMaster` (function) [`progs/doomgeneric/net_query.h:38`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L38) `extern net_addr_t *NET_Query_ResolveMaster(net_context_t *context);`
-- `NET_Query_AddToMaster` (function) [`progs/doomgeneric/net_query.h:39`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L39) `extern void NET_Query_AddToMaster(net_addr_t *master_addr);`
-- `NET_Query_CheckAddedToMaster` (function) [`progs/doomgeneric/net_query.h:40`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L40) `extern boolean NET_Query_CheckAddedToMaster(boolean *result);`
-- `NET_Query_MasterResponse` (function) [`progs/doomgeneric/net_query.h:41`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_query.h#L41) `extern void NET_Query_MasterResponse(net_packet_t *packet);`
+## progs/doomgeneric/i_system.c
+Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/doomgeneric/config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/config.h), [`progs/doomgeneric/deh_str.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/deh_str.h), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/i_joystick.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_joystick.h), [`progs/doomgeneric/i_sound.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h), [`progs/doomgeneric/i_timer.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h), [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/m_config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h), [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.h), [`progs/doomgeneric/w_wad.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_wad.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.h), [`progs/pokemon/minios_stubs/SDL.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/pokemon/minios_stubs/SDL.h)
+- `I_AtExit` (function) [`progs/doomgeneric/i_system.c:73`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L73) `void I_AtExit(atexit_func_t func, boolean run_on_error)`
+- `I_Tactile` (function) [`progs/doomgeneric/i_system.c:87`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L87) `void I_Tactile(int on, int off, int total)`
+- `AutoAllocMemory` (function) [`progs/doomgeneric/i_system.c:95`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L95) `static byte *AutoAllocMemory(int *size, int default_ram, int min_ram)`
+- `I_ZoneBase` (function) [`progs/doomgeneric/i_system.c:133`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L133) `byte *I_ZoneBase (int *size)`
+- `I_PrintBanner` (function) [`progs/doomgeneric/i_system.c:166`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L166) `void I_PrintBanner(char *msg)`
+- `I_PrintDivider` (function) [`progs/doomgeneric/i_system.c:177`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L177) `void I_PrintDivider(void)`
+- `I_PrintStartupBanner` (function) [`progs/doomgeneric/i_system.c:189`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L189) `void I_PrintStartupBanner(char *gamedescription)`
+- `I_ConsoleStdout` (function) [`progs/doomgeneric/i_system.c:210`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L210) `boolean I_ConsoleStdout(void)`
+- `I_Quit` (function) [`progs/doomgeneric/i_system.c:246`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L246) `void I_Quit (void)`
+- `ZenityAvailable` (function) [`progs/doomgeneric/i_system.c:272`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L272) `static int ZenityAvailable(void)`
+- `EscapeShellString` (function) [`progs/doomgeneric/i_system.c:280`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L280) `static char *EscapeShellString(char *string)`
+- `ZenityErrorBox` (function) [`progs/doomgeneric/i_system.c:323`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L323) `static int ZenityErrorBox(char *message)`
+- `I_Error` (function) [`progs/doomgeneric/i_system.c:359`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L359) `void I_Error (char *error, ...)`
+- `I_GetMemoryValue` (function) [`progs/doomgeneric/i_system.c:502`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c#L502) `boolean I_GetMemoryValue(unsigned int offset, void *value, int size)`
 
-## progs/doomgeneric/net_server.h
-Imported by: [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/d_loop.c)
-- `NET_SV_Init` (function) [`progs/doomgeneric/net_server.h:22`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_server.h#L22) `void NET_SV_Init(void);`
-- `NET_SV_Run` (function) [`progs/doomgeneric/net_server.h:26`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_server.h#L26) `void NET_SV_Run(void);`
-- `NET_SV_Shutdown` (function) [`progs/doomgeneric/net_server.h:31`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_server.h#L31) `void NET_SV_Shutdown(void);`
-- `NET_SV_AddModule` (function) [`progs/doomgeneric/net_server.h:35`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_server.h#L35) `void NET_SV_AddModule(net_module_t *module);`
-- `NET_SV_RegisterWithMaster` (function) [`progs/doomgeneric/net_server.h:39`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/net_server.h#L39) `void NET_SV_RegisterWithMaster(void);`
+## progs/doomgeneric/i_system.h
+Depends on: [`progs/doomgeneric/d_event.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_event.h), [`progs/doomgeneric/d_ticcmd.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_ticcmd.h)
+Imported by: [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/am_map.c), [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c), [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_loop.c), [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c), [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_net.c), [`progs/doomgeneric/f_finale.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/f_finale.c), [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c), [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_input.c), [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_joystick.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c), [`progs/doomgeneric/m_argv.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c), [`progs/doomgeneric/m_config.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c), [`progs/doomgeneric/m_fixed.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.c), [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c), [`progs/doomgeneric/m_misc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.c), [`progs/doomgeneric/p_enemy.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_enemy.c), [`progs/doomgeneric/p_inter.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_inter.c), [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_map.c), [`progs/doomgeneric/p_mobj.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_mobj.c), [`progs/doomgeneric/p_plats.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_plats.c), [`progs/doomgeneric/p_saveg.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_saveg.c), [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_setup.c), [`progs/doomgeneric/p_sight.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_sight.c), [`progs/doomgeneric/p_spec.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_spec.c), [`progs/doomgeneric/p_switch.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_switch.c), [`progs/doomgeneric/r_bsp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_bsp.c), [`progs/doomgeneric/r_data.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_data.c), [`progs/doomgeneric/r_draw.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_draw.c), [`progs/doomgeneric/r_plane.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_plane.c), [`progs/doomgeneric/r_segs.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_segs.c), [`progs/doomgeneric/r_things.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_things.c), [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/s_sound.c), [`progs/doomgeneric/st_lib.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_lib.c), [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_stuff.c), [`progs/doomgeneric/v_video.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_video.c), [`progs/doomgeneric/w_wad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_wad.c), [`progs/doomgeneric/wi_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/wi_stuff.c), [`progs/doomgeneric/z_zone.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.c)
+- `I_Init` (function) [`progs/doomgeneric/i_system.h:30`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L30) `void I_Init (void);` -- Called by DoomMain.
+- `I_ZoneBase` (function) [`progs/doomgeneric/i_system.h:35`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L35) `byte* I_ZoneBase (int *size);` -- Called by startup code to get the ammount of memory to malloc for the zone management.
+- `I_BaseTiccmd` (function) [`progs/doomgeneric/i_system.h:48`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L48) `ticcmd_t* I_BaseTiccmd (void);` -- Either returns a null ticcmd, or calls a loadable driver to build it.
+- `I_Quit` (function) [`progs/doomgeneric/i_system.h:53`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L53) `void I_Quit (void);` -- Called by M_Responder when quit is selected.
+- `I_Error` (function) [`progs/doomgeneric/i_system.h:55`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L55) `void I_Error (char *error, ...);`
+- `I_Tactile` (function) [`progs/doomgeneric/i_system.h:57`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L57) `void I_Tactile (int on, int off, int total);`
+- `I_AtExit` (function) [`progs/doomgeneric/i_system.h:65`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L65) `void I_AtExit(atexit_func_t func, boolean run_if_error);`
+- `I_BindVariables` (function) [`progs/doomgeneric/i_system.h:69`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L69) `void I_BindVariables(void);`
+- `I_PrintStartupBanner` (function) [`progs/doomgeneric/i_system.h:73`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L73) `void I_PrintStartupBanner(char *gamedescription);`
+- `I_PrintBanner` (function) [`progs/doomgeneric/i_system.h:77`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L77) `void I_PrintBanner(char *text);`
+- `I_PrintDivider` (function) [`progs/doomgeneric/i_system.h:81`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h#L81) `void I_PrintDivider(void);`
 
-## progs/doomgeneric/p_ceilng.c
-Depends on: [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/z_zone.h)
-- `T_MoveCeiling` (function) [`progs/doomgeneric/p_ceilng.c:45`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_ceilng.c#L45) `void T_MoveCeiling (ceiling_t* ceiling)`
-- `EV_DoCeiling` (function) [`progs/doomgeneric/p_ceilng.c:161`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_ceilng.c#L161) `int
-EV_DoCeiling
-( line_t*	line,
-  ceiling_e	type )`
-- `P_AddActiveCeiling` (function) [`progs/doomgeneric/p_ceilng.c:240`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_ceilng.c#L240) `void P_AddActiveCeiling(ceiling_t* c)` -- Add an active ceiling
-- `P_RemoveActiveCeiling` (function) [`progs/doomgeneric/p_ceilng.c:259`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_ceilng.c#L259) `void P_RemoveActiveCeiling(ceiling_t* c)` -- Remove a ceiling's thinker
-- `P_ActivateInStasisCeiling` (function) [`progs/doomgeneric/p_ceilng.c:280`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_ceilng.c#L280) `void P_ActivateInStasisCeiling(line_t* line)` -- Restart a ceiling that's in-stasis
-- `EV_CeilingCrushStop` (function) [`progs/doomgeneric/p_ceilng.c:303`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_ceilng.c#L303) `int	EV_CeilingCrushStop(line_t	*line)` -- EV_CeilingCrushStop Stop a ceiling from crushing!
+## progs/doomgeneric/i_timer.c
+Depends on: [`progs/doomgeneric/doomgeneric.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric.h), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/i_timer.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h)
+- `I_GetTicks` (function) [`progs/doomgeneric/i_timer.c:37`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c#L37) `int I_GetTicks(void)`
+- `I_GetTime` (function) [`progs/doomgeneric/i_timer.c:42`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c#L42) `int  I_GetTime (void)`
+- `I_GetTimeMS` (function) [`progs/doomgeneric/i_timer.c:61`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c#L61) `int I_GetTimeMS(void)`
+- `I_Sleep` (function) [`progs/doomgeneric/i_timer.c:75`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c#L75) `void I_Sleep(int ms)`
+- `I_WaitVBL` (function) [`progs/doomgeneric/i_timer.c:83`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c#L83) `void I_WaitVBL(int count)`
+- `I_InitTimer` (function) [`progs/doomgeneric/i_timer.c:89`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c#L89) `void I_InitTimer(void)`
 
-## progs/doomgeneric/p_doors.c
-Depends on: [`progs/doomgeneric/deh_main.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/deh_main.h), [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/dstrings.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/dstrings.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/z_zone.h)
-- `T_VerticalDoor` (function) [`progs/doomgeneric/p_doors.c:57`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L57) `void T_VerticalDoor (vldoor_t* door)` -- T_VerticalDoor
-- `EV_DoLockedDoor` (function) [`progs/doomgeneric/p_doors.c:195`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L195) `int
-EV_DoLockedDoor
-( line_t*	line,
-  vldoor_e	type,
-  mobj_t*	thing )`
-- `EV_DoDoor` (function) [`progs/doomgeneric/p_doors.c:252`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L252) `int
-EV_DoDoor
-( line_t*	line,
-  vldoor_e	type )`
-- `EV_VerticalDoor` (function) [`progs/doomgeneric/p_doors.c:337`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L337) `void
-EV_VerticalDoor
-( line_t*	line,
-  mobj_t*	thing )`
-- `P_SpawnDoorCloseIn30` (function) [`progs/doomgeneric/p_doors.c:519`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L519) `void P_SpawnDoorCloseIn30 (sector_t* sec)` -- Spawn a door that closes after 30 seconds
-- `P_SpawnDoorRaiseIn5Mins` (function) [`progs/doomgeneric/p_doors.c:542`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L542) `void
-P_SpawnDoorRaiseIn5Mins
-( sector_t*	sec,
-  int		secnum )`
-- `P_InitSlidingDoorFrames` (function) [`progs/doomgeneric/p_doors.c:580`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L580) `void P_InitSlidingDoorFrames(void)`
-- `P_FindSlidingDoorType` (function) [`progs/doomgeneric/p_doors.c:624`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L624) `int P_FindSlidingDoorType(line_t*	line)` -- Return index into "slideFrames" array for which door type to use
-- `T_SlidingDoor` (function) [`progs/doomgeneric/p_doors.c:639`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L639) `void T_SlidingDoor (slidedoor_t*	door)`
-- `EV_SlidingDoor` (function) [`progs/doomgeneric/p_doors.c:727`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c#L727) `void
-EV_SlidingDoor
-( line_t*	line,
-  mobj_t*	thing )`
+## progs/doomgeneric/i_timer.h
+Imported by: [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_loop.c), [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c), [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_net.c), [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c), [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_input.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c), [`progs/doomgeneric/i_timer.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.c), [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c)
+- `I_GetTime` (function) [`progs/doomgeneric/i_timer.h:27`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h#L27) `int I_GetTime (void);` -- Called by D_DoomLoop, returns current time in tics.
+- `I_GetTimeMS` (function) [`progs/doomgeneric/i_timer.h:30`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h#L30) `int I_GetTimeMS (void);` -- returns current time in ms
+- `I_Sleep` (function) [`progs/doomgeneric/i_timer.h:33`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h#L33) `void I_Sleep(int ms);` -- Pause for a specified number of ms
+- `I_InitTimer` (function) [`progs/doomgeneric/i_timer.h:36`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h#L36) `void I_InitTimer(void);` -- Initialize timer
+- `I_WaitVBL` (function) [`progs/doomgeneric/i_timer.h:39`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h#L39) `void I_WaitVBL(int count);` -- Wait for vertical retrace or pause a bit.
 
-## progs/doomgeneric/p_enemy.c
-Depends on: [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/g_game.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/g_game.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_random.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h)
-- `P_RecursiveSound` (function) [`progs/doomgeneric/p_enemy.c:99`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L99) `void
-P_RecursiveSound
-( sector_t*	sec,
-  int		soundblocks )`
-- `P_NoiseAlert` (function) [`progs/doomgeneric/p_enemy.c:152`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L152) `void
-P_NoiseAlert
-( mobj_t*	target,
-  mobj_t*	emmiter )`
-- `P_CheckMeleeRange` (function) [`progs/doomgeneric/p_enemy.c:167`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L167) `boolean P_CheckMeleeRange (mobj_t*	actor)` -- P_CheckMeleeRange
-- `P_CheckMissileRange` (function) [`progs/doomgeneric/p_enemy.c:190`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L190) `boolean P_CheckMissileRange (mobj_t* actor)` -- P_CheckMissileRange
-- `P_Move` (function) [`progs/doomgeneric/p_enemy.c:260`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L260) `boolean P_Move (mobj_t*	actor)`
-- `P_TryWalk` (function) [`progs/doomgeneric/p_enemy.c:337`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L337) `boolean P_TryWalk (mobj_t* actor)` -- TryWalk Attempts to move actor on in its current (ob->moveangle) direction.
-- `P_NewChaseDir` (function) [`progs/doomgeneric/p_enemy.c:351`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L351) `void P_NewChaseDir (mobj_t*	actor)`
-- `P_LookForPlayers` (function) [`progs/doomgeneric/p_enemy.c:487`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L487) `boolean
-P_LookForPlayers
-( mobj_t*	actor,
-  boolean	allaround )`
-- `A_KeenDie` (function) [`progs/doomgeneric/p_enemy.c:551`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L551) `void A_KeenDie (mobj_t* mo)` -- A_KeenDie DOOM II special, map 32.
-- `A_Look` (function) [`progs/doomgeneric/p_enemy.c:589`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L589) `void A_Look (mobj_t* actor)` -- A_Look Stay in state until a player is sighted.
-- `A_Chase` (function) [`progs/doomgeneric/p_enemy.c:657`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L657) `void A_Chase (mobj_t*	actor)` -- A_Chase Actor has a melee attack, so it tries to close as fast as possible
-- `A_FaceTarget` (function) [`progs/doomgeneric/p_enemy.c:767`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L767) `void A_FaceTarget (mobj_t* actor)` -- A_FaceTarget
-- `A_PosAttack` (function) [`progs/doomgeneric/p_enemy.c:787`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L787) `void A_PosAttack (mobj_t* actor)` -- A_PosAttack
-- `A_SPosAttack` (function) [`progs/doomgeneric/p_enemy.c:806`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L806) `void A_SPosAttack (mobj_t* actor)`
-- `A_CPosAttack` (function) [`progs/doomgeneric/p_enemy.c:830`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L830) `void A_CPosAttack (mobj_t* actor)`
-- `A_CPosRefire` (function) [`progs/doomgeneric/p_enemy.c:850`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L850) `void A_CPosRefire (mobj_t* actor)`
-- `A_SpidRefire` (function) [`progs/doomgeneric/p_enemy.c:867`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L867) `void A_SpidRefire (mobj_t* actor)`
-- `A_BspiAttack` (function) [`progs/doomgeneric/p_enemy.c:883`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L883) `void A_BspiAttack (mobj_t *actor)`
-- `A_TroopAttack` (function) [`progs/doomgeneric/p_enemy.c:898`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L898) `void A_TroopAttack (mobj_t* actor)` -- A_TroopAttack
-- `A_SargAttack` (function) [`progs/doomgeneric/p_enemy.c:920`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L920) `void A_SargAttack (mobj_t* actor)`
-- `A_HeadAttack` (function) [`progs/doomgeneric/p_enemy.c:935`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L935) `void A_HeadAttack (mobj_t* actor)`
-- `A_CyberAttack` (function) [`progs/doomgeneric/p_enemy.c:954`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L954) `void A_CyberAttack (mobj_t* actor)`
-- `A_BruisAttack` (function) [`progs/doomgeneric/p_enemy.c:964`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L964) `void A_BruisAttack (mobj_t* actor)`
-- `A_SkelMissile` (function) [`progs/doomgeneric/p_enemy.c:987`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L987) `void A_SkelMissile (mobj_t* actor)` -- A_SkelMissile
-- `A_Tracer` (function) [`progs/doomgeneric/p_enemy.c:1006`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1006) `void A_Tracer (mobj_t* actor)`
-- `A_SkelWhoosh` (function) [`progs/doomgeneric/p_enemy.c:1078`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1078) `void A_SkelWhoosh (mobj_t*	actor)`
-- `A_SkelFist` (function) [`progs/doomgeneric/p_enemy.c:1086`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1086) `void A_SkelFist (mobj_t*	actor)`
-- `PIT_VileCheck` (function) [`progs/doomgeneric/p_enemy.c:1114`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1114) `boolean PIT_VileCheck (mobj_t*	thing)`
-- `A_VileChase` (function) [`progs/doomgeneric/p_enemy.c:1152`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1152) `void A_VileChase (mobj_t* actor)` -- A_VileChase Check for ressurecting a body
-- `A_VileStart` (function) [`progs/doomgeneric/p_enemy.c:1218`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1218) `void A_VileStart (mobj_t* actor)` -- A_VileStart
-- `A_StartFire` (function) [`progs/doomgeneric/p_enemy.c:1230`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1230) `void A_StartFire (mobj_t* actor)`
-- `A_FireCrackle` (function) [`progs/doomgeneric/p_enemy.c:1236`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1236) `void A_FireCrackle (mobj_t* actor)`
-- `A_Fire` (function) [`progs/doomgeneric/p_enemy.c:1242`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1242) `void A_Fire (mobj_t* actor)`
-- `A_VileTarget` (function) [`progs/doomgeneric/p_enemy.c:1273`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1273) `void A_VileTarget (mobj_t*	actor)` -- A_VileTarget Spawn the hellfire
-- `A_VileAttack` (function) [`progs/doomgeneric/p_enemy.c:1298`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1298) `void A_VileAttack (mobj_t* actor)` -- A_VileAttack
-- `A_FatRaise` (function) [`progs/doomgeneric/p_enemy.c:1339`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1339) `void A_FatRaise (mobj_t *actor)`
-- `A_FatAttack1` (function) [`progs/doomgeneric/p_enemy.c:1346`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1346) `void A_FatAttack1 (mobj_t* actor)`
-- `A_FatAttack2` (function) [`progs/doomgeneric/p_enemy.c:1366`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1366) `void A_FatAttack2 (mobj_t* actor)`
-- `A_FatAttack3` (function) [`progs/doomgeneric/p_enemy.c:1385`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1385) `void A_FatAttack3 (mobj_t*	actor)`
-- `A_SkullAttack` (function) [`progs/doomgeneric/p_enemy.c:1415`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1415) `void A_SkullAttack (mobj_t* actor)`
-- `A_PainShootSkull` (function) [`progs/doomgeneric/p_enemy.c:1446`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1446) `void
-A_PainShootSkull
-( mobj_t*	actor,
-  angle_t	angle )`
-- `A_PainAttack` (function) [`progs/doomgeneric/p_enemy.c:1508`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1508) `void A_PainAttack (mobj_t* actor)` -- A_PainAttack Spawn a lost soul and launch it at the target
-- `A_PainDie` (function) [`progs/doomgeneric/p_enemy.c:1518`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1518) `void A_PainDie (mobj_t* actor)`
-- `A_Scream` (function) [`progs/doomgeneric/p_enemy.c:1531`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1531) `void A_Scream (mobj_t* actor)`
-- `A_XScream` (function) [`progs/doomgeneric/p_enemy.c:1568`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1568) `void A_XScream (mobj_t* actor)`
-- `A_Pain` (function) [`progs/doomgeneric/p_enemy.c:1573`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1573) `void A_Pain (mobj_t* actor)`
-- `A_Fall` (function) [`progs/doomgeneric/p_enemy.c:1581`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1581) `void A_Fall (mobj_t *actor)`
-- `A_Explode` (function) [`progs/doomgeneric/p_enemy.c:1594`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1594) `void A_Explode (mobj_t* thingy)` -- A_Explode
-- `CheckBossEnd` (function) [`progs/doomgeneric/p_enemy.c:1605`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1605) `static boolean CheckBossEnd(mobjtype_t motype)`
-- `A_BossDeath` (function) [`progs/doomgeneric/p_enemy.c:1656`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1656) `void A_BossDeath (mobj_t* mo)` -- A_BossDeath Possibly trigger special effects if on first boss level
-- `A_Hoof` (function) [`progs/doomgeneric/p_enemy.c:1757`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1757) `void A_Hoof (mobj_t* mo)`
-- `A_Metal` (function) [`progs/doomgeneric/p_enemy.c:1763`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1763) `void A_Metal (mobj_t* mo)`
-- `A_BabyMetal` (function) [`progs/doomgeneric/p_enemy.c:1769`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1769) `void A_BabyMetal (mobj_t* mo)`
-- `A_OpenShotgun2` (function) [`progs/doomgeneric/p_enemy.c:1776`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1776) `void
-A_OpenShotgun2
-( player_t*	player,
-  pspdef_t*	psp )`
-- `A_LoadShotgun2` (function) [`progs/doomgeneric/p_enemy.c:1784`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1784) `void
-A_LoadShotgun2
-( player_t*	player,
-  pspdef_t*	psp )`
-- `A_ReFire` (function) [`progs/doomgeneric/p_enemy.c:1792`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1792) `void A_ReFire ( player_t* player, pspdef_t* psp );`
-- `A_CloseShotgun2` (function) [`progs/doomgeneric/p_enemy.c:1797`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1797) `void
-A_CloseShotgun2
-( player_t*	player,
-  pspdef_t*	psp )`
-- `A_BrainAwake` (function) [`progs/doomgeneric/p_enemy.c:1811`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1811) `void A_BrainAwake (mobj_t* mo)`
-- `A_BrainPain` (function) [`progs/doomgeneric/p_enemy.c:1841`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1841) `void A_BrainPain (mobj_t*	mo)`
-- `A_BrainScream` (function) [`progs/doomgeneric/p_enemy.c:1847`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1847) `void A_BrainScream (mobj_t*	mo)`
-- `A_BrainExplode` (function) [`progs/doomgeneric/p_enemy.c:1873`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1873) `void A_BrainExplode (mobj_t* mo)`
-- `A_BrainDie` (function) [`progs/doomgeneric/p_enemy.c:1894`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1894) `void A_BrainDie (mobj_t*	mo)`
-- `A_BrainSpit` (function) [`progs/doomgeneric/p_enemy.c:1899`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1899) `void A_BrainSpit (mobj_t*	mo)`
-- `A_SpawnSound` (function) [`progs/doomgeneric/p_enemy.c:1928`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1928) `void A_SpawnSound (mobj_t* mo)` -- travelling cube sound
-- `A_SpawnFly` (function) [`progs/doomgeneric/p_enemy.c:1934`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1934) `void A_SpawnFly (mobj_t* mo)`
-- `A_PlayerScream` (function) [`progs/doomgeneric/p_enemy.c:1992`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c#L1992) `void A_PlayerScream (mobj_t* mo)`
+## progs/doomgeneric/i_video.c
+Depends on: [`progs/doomgeneric/config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/config.h), [`progs/doomgeneric/d_event.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_event.h), [`progs/doomgeneric/d_main.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.h), [`progs/doomgeneric/doomgeneric.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric.h), [`progs/doomgeneric/doomkeys.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomkeys.h), [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/tables.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/tables.h), [`progs/doomgeneric/v_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_video.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.h)
+- `I_GetEvent` (function) [`progs/doomgeneric/i_video.c:89`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L89) `void I_GetEvent(void);`
+- `cmap_to_rgb565` (function) [`progs/doomgeneric/i_video.c:131`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L131) `void cmap_to_rgb565(uint16_t * out, uint8_t * in, int in_pixels)`
+- `cmap_to_fb` (function) [`progs/doomgeneric/i_video.c:152`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L152) `void cmap_to_fb(uint8_t * out, uint8_t * in, int in_pixels)`
+- `I_InitGraphics` (function) [`progs/doomgeneric/i_video.c:179`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L179) `void I_InitGraphics (void)`
+- `I_InitInput` (function) [`progs/doomgeneric/i_video.c:228`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L228) `extern int I_InitInput(void);`
+- `I_ShutdownGraphics` (function) [`progs/doomgeneric/i_video.c:232`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L232) `void I_ShutdownGraphics (void)`
+- `I_StartFrame` (function) [`progs/doomgeneric/i_video.c:237`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L237) `void I_StartFrame (void)`
+- `I_StartTic` (function) [`progs/doomgeneric/i_video.c:242`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L242) `void I_StartTic (void)`
+- `I_UpdateNoBlit` (function) [`progs/doomgeneric/i_video.c:247`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L247) `void I_UpdateNoBlit (void)`
+- `I_FinishUpdate` (function) [`progs/doomgeneric/i_video.c:255`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L255) `void I_FinishUpdate (void)`
+- `I_ReadScreen` (function) [`progs/doomgeneric/i_video.c:302`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L302) `void I_ReadScreen (byte* scr)` -- I_ReadScreen
+- `I_SetPalette` (function) [`progs/doomgeneric/i_video.c:315`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L315) `void I_SetPalette (byte* palette)`
+- `I_GetPaletteIndex` (function) [`progs/doomgeneric/i_video.c:333`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L333) `int I_GetPaletteIndex (int r, int g, int b)`
+- `I_BeginRead` (function) [`progs/doomgeneric/i_video.c:369`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L369) `void I_BeginRead (void)`
+- `I_EndRead` (function) [`progs/doomgeneric/i_video.c:373`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L373) `void I_EndRead (void)`
+- `I_SetWindowTitle` (function) [`progs/doomgeneric/i_video.c:377`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L377) `void I_SetWindowTitle (char *title)`
+- `I_GraphicsCheckCommandLine` (function) [`progs/doomgeneric/i_video.c:382`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L382) `void I_GraphicsCheckCommandLine (void)`
+- `I_SetGrabMouseCallback` (function) [`progs/doomgeneric/i_video.c:386`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L386) `void I_SetGrabMouseCallback (grabmouse_callback_t func)`
+- `I_EnableLoadingDisk` (function) [`progs/doomgeneric/i_video.c:390`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L390) `void I_EnableLoadingDisk(void)`
+- `I_BindVideoVariables` (function) [`progs/doomgeneric/i_video.c:394`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L394) `void I_BindVideoVariables (void)`
+- `I_DisplayFPSDots` (function) [`progs/doomgeneric/i_video.c:398`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L398) `void I_DisplayFPSDots (boolean dots_on)`
+- `I_CheckIsScreensaver` (function) [`progs/doomgeneric/i_video.c:402`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c#L402) `void I_CheckIsScreensaver (void)`
 
-## progs/doomgeneric/p_floor.c
-Depends on: [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/z_zone.h)
-- `T_MovePlane` (function) [`progs/doomgeneric/p_floor.c:42`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_floor.c#L42) `result_e
-T_MovePlane
-( sector_t*	sector,
-  fixed_t	speed,
-  fixed_t	dest,
-  boolean	crush,
-  int	...`
-- `T_MoveFloor` (function) [`progs/doomgeneric/p_floor.c:202`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_floor.c#L202) `void T_MoveFloor(floormove_t* floor)` -- MOVE A FLOOR TO IT'S DESTINATION (UP OR DOWN)
-- `EV_DoFloor` (function) [`progs/doomgeneric/p_floor.c:251`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_floor.c#L251) `int
-EV_DoFloor
-( line_t*	line,
-  floor_e	floortype )`
-- `EV_BuildStairs` (function) [`progs/doomgeneric/p_floor.c:444`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_floor.c#L444) `int
-EV_BuildStairs
-( line_t*	line,
-  stair_e	type )`
+## progs/doomgeneric/i_video.h
+Depends on: [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h)
+Imported by: [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_loop.c), [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c), [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_net.c), [`progs/doomgeneric/f_wipe.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/f_wipe.c), [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c), [`progs/doomgeneric/hu_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/hu_stuff.c), [`progs/doomgeneric/i_endoom.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_endoom.c), [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_input.c), [`progs/doomgeneric/i_scale.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c), [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c), [`progs/doomgeneric/i_video.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c), [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c), [`progs/doomgeneric/m_misc.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.c), [`progs/doomgeneric/r_defs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_defs.h), [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_stuff.c), [`progs/doomgeneric/v_video.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_video.c), [`progs/doomgeneric/w_wad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_wad.c)
+- `I_InitGraphics` (function) [`progs/doomgeneric/i_video.h:97`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L97) `void I_InitGraphics (void);` -- Called by D_DoomMain, determines the hardware configuration and sets up the video mode
+- `I_GraphicsCheckCommandLine` (function) [`progs/doomgeneric/i_video.h:99`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L99) `void I_GraphicsCheckCommandLine(void);`
+- `I_ShutdownGraphics` (function) [`progs/doomgeneric/i_video.h:101`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L101) `void I_ShutdownGraphics(void);`
+- `I_SetPalette` (function) [`progs/doomgeneric/i_video.h:104`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L104) `void I_SetPalette (byte* palette);` -- Takes full 8 bit values.
+- `I_GetPaletteIndex` (function) [`progs/doomgeneric/i_video.h:105`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L105) `int I_GetPaletteIndex(int r, int g, int b);`
+- `I_UpdateNoBlit` (function) [`progs/doomgeneric/i_video.h:107`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L107) `void I_UpdateNoBlit (void);`
+- `I_FinishUpdate` (function) [`progs/doomgeneric/i_video.h:108`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L108) `void I_FinishUpdate (void);`
+- `I_ReadScreen` (function) [`progs/doomgeneric/i_video.h:110`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L110) `void I_ReadScreen (byte* scr);`
+- `I_BeginRead` (function) [`progs/doomgeneric/i_video.h:112`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L112) `void I_BeginRead (void);`
+- `I_SetWindowTitle` (function) [`progs/doomgeneric/i_video.h:114`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L114) `void I_SetWindowTitle(char *title);`
+- `I_CheckIsScreensaver` (function) [`progs/doomgeneric/i_video.h:116`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L116) `void I_CheckIsScreensaver(void);`
+- `I_SetGrabMouseCallback` (function) [`progs/doomgeneric/i_video.h:117`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L117) `void I_SetGrabMouseCallback(grabmouse_callback_t func);`
+- `I_DisplayFPSDots` (function) [`progs/doomgeneric/i_video.h:119`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L119) `void I_DisplayFPSDots(boolean dots_on);`
+- `I_BindVideoVariables` (function) [`progs/doomgeneric/i_video.h:120`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L120) `void I_BindVideoVariables(void);`
+- `I_InitWindowTitle` (function) [`progs/doomgeneric/i_video.h:122`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L122) `void I_InitWindowTitle(void);`
+- `I_InitWindowIcon` (function) [`progs/doomgeneric/i_video.h:123`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L123) `void I_InitWindowIcon(void);`
+- `I_StartFrame` (function) [`progs/doomgeneric/i_video.h:128`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L128) `void I_StartFrame (void);`
+- `I_StartTic` (function) [`progs/doomgeneric/i_video.h:133`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L133) `void I_StartTic (void);`
+- `I_EnableLoadingDisk` (function) [`progs/doomgeneric/i_video.h:137`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h#L137) `void I_EnableLoadingDisk(void);`
 
-## progs/doomgeneric/p_inter.c
-Depends on: [`progs/doomgeneric/am_map.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/am_map.h), [`progs/doomgeneric/deh_main.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/deh_main.h), [`progs/doomgeneric/deh_misc.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/deh_misc.h), [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/dstrings.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/dstrings.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_random.h), [`progs/doomgeneric/p_inter.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h)
-- `P_GiveAmmo` (function) [`progs/doomgeneric/p_inter.c:66`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L66) `boolean
-P_GiveAmmo
-( player_t*	player,
-  ammotype_t	ammo,
-  int		num )`
-- `P_GiveWeapon` (function) [`progs/doomgeneric/p_inter.c:160`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L160) `boolean
-P_GiveWeapon
-( player_t*	player,
-  weapontype_t	weapon,
-  boolean	dropped )`
-- `P_GiveBody` (function) [`progs/doomgeneric/p_inter.c:223`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L223) `boolean
-P_GiveBody
-( player_t*	player,
-  int		num )`
-- `P_GiveArmor` (function) [`progs/doomgeneric/p_inter.c:246`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L246) `boolean
-P_GiveArmor
-( player_t*	player,
-  int		armortype )`
-- `P_GiveCard` (function) [`progs/doomgeneric/p_inter.c:268`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L268) `void
-P_GiveCard
-( player_t*	player,
-  card_t	card )`
-- `P_GivePower` (function) [`progs/doomgeneric/p_inter.c:284`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L284) `boolean
-P_GivePower
-( player_t*	player,
-  int /*powertype_t*/	power )`
-- `P_TouchSpecialThing` (function) [`progs/doomgeneric/p_inter.c:333`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L333) `void
-P_TouchSpecialThing
-( mobj_t*	special,
-  mobj_t*	toucher )`
-- `P_KillMobj` (function) [`progs/doomgeneric/p_inter.c:666`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L666) `void
-P_KillMobj
-( mobj_t*	source,
-  mobj_t*	target )`
-- `P_DamageMobj` (function) [`progs/doomgeneric/p_inter.c:779`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c#L779) `void
-P_DamageMobj
-( mobj_t*	target,
-  mobj_t*	inflictor,
-  mobj_t*	source,
-  int 		damage )`
+## progs/doomgeneric/info.c
+Depends on: [`progs/doomgeneric/info.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.h), [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.h), [`progs/doomgeneric/p_mobj.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_mobj.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/sounds.h)
+- `A_Light0` (function) [`progs/doomgeneric/info.c:51`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L51) `void A_Light0();` -- Doesn't work with g++, needs actionf_p1
+- `A_WeaponReady` (function) [`progs/doomgeneric/info.c:52`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L52) `void A_WeaponReady();`
+- `A_Lower` (function) [`progs/doomgeneric/info.c:53`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L53) `void A_Lower();`
+- `A_Raise` (function) [`progs/doomgeneric/info.c:54`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L54) `void A_Raise();`
+- `A_Punch` (function) [`progs/doomgeneric/info.c:55`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L55) `void A_Punch();`
+- `A_ReFire` (function) [`progs/doomgeneric/info.c:56`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L56) `void A_ReFire();`
+- `A_FirePistol` (function) [`progs/doomgeneric/info.c:57`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L57) `void A_FirePistol();`
+- `A_Light1` (function) [`progs/doomgeneric/info.c:58`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L58) `void A_Light1();`
+- `A_FireShotgun` (function) [`progs/doomgeneric/info.c:59`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L59) `void A_FireShotgun();`
+- `A_Light2` (function) [`progs/doomgeneric/info.c:60`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L60) `void A_Light2();`
+- `A_FireShotgun2` (function) [`progs/doomgeneric/info.c:61`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L61) `void A_FireShotgun2();`
+- `A_CheckReload` (function) [`progs/doomgeneric/info.c:62`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L62) `void A_CheckReload();`
+- `A_OpenShotgun2` (function) [`progs/doomgeneric/info.c:63`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L63) `void A_OpenShotgun2();`
+- `A_LoadShotgun2` (function) [`progs/doomgeneric/info.c:64`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L64) `void A_LoadShotgun2();`
+- `A_CloseShotgun2` (function) [`progs/doomgeneric/info.c:65`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L65) `void A_CloseShotgun2();`
+- `A_FireCGun` (function) [`progs/doomgeneric/info.c:66`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L66) `void A_FireCGun();`
+- `A_GunFlash` (function) [`progs/doomgeneric/info.c:67`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L67) `void A_GunFlash();`
+- `A_FireMissile` (function) [`progs/doomgeneric/info.c:68`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L68) `void A_FireMissile();`
+- `A_Saw` (function) [`progs/doomgeneric/info.c:69`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L69) `void A_Saw();`
+- `A_FirePlasma` (function) [`progs/doomgeneric/info.c:70`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L70) `void A_FirePlasma();`
+- `A_BFGsound` (function) [`progs/doomgeneric/info.c:71`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L71) `void A_BFGsound();`
+- `A_FireBFG` (function) [`progs/doomgeneric/info.c:72`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L72) `void A_FireBFG();`
+- `A_BFGSpray` (function) [`progs/doomgeneric/info.c:73`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L73) `void A_BFGSpray();`
+- `A_Explode` (function) [`progs/doomgeneric/info.c:74`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L74) `void A_Explode();`
+- `A_Pain` (function) [`progs/doomgeneric/info.c:75`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L75) `void A_Pain();`
+- `A_PlayerScream` (function) [`progs/doomgeneric/info.c:76`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L76) `void A_PlayerScream();`
+- `A_Fall` (function) [`progs/doomgeneric/info.c:77`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L77) `void A_Fall();`
+- `A_XScream` (function) [`progs/doomgeneric/info.c:78`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L78) `void A_XScream();`
+- `A_Look` (function) [`progs/doomgeneric/info.c:79`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L79) `void A_Look();`
+- `A_Chase` (function) [`progs/doomgeneric/info.c:80`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L80) `void A_Chase();`
+- `A_FaceTarget` (function) [`progs/doomgeneric/info.c:81`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L81) `void A_FaceTarget();`
+- `A_PosAttack` (function) [`progs/doomgeneric/info.c:82`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L82) `void A_PosAttack();`
+- `A_Scream` (function) [`progs/doomgeneric/info.c:83`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L83) `void A_Scream();`
+- `A_SPosAttack` (function) [`progs/doomgeneric/info.c:84`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L84) `void A_SPosAttack();`
+- `A_VileChase` (function) [`progs/doomgeneric/info.c:85`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L85) `void A_VileChase();`
+- `A_VileStart` (function) [`progs/doomgeneric/info.c:86`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L86) `void A_VileStart();`
+- `A_VileTarget` (function) [`progs/doomgeneric/info.c:87`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L87) `void A_VileTarget();`
+- `A_VileAttack` (function) [`progs/doomgeneric/info.c:88`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L88) `void A_VileAttack();`
+- `A_StartFire` (function) [`progs/doomgeneric/info.c:89`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L89) `void A_StartFire();`
+- `A_Fire` (function) [`progs/doomgeneric/info.c:90`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L90) `void A_Fire();`
+- `A_FireCrackle` (function) [`progs/doomgeneric/info.c:91`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L91) `void A_FireCrackle();`
+- `A_Tracer` (function) [`progs/doomgeneric/info.c:92`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L92) `void A_Tracer();`
+- `A_SkelWhoosh` (function) [`progs/doomgeneric/info.c:93`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L93) `void A_SkelWhoosh();`
+- `A_SkelFist` (function) [`progs/doomgeneric/info.c:94`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L94) `void A_SkelFist();`
+- `A_SkelMissile` (function) [`progs/doomgeneric/info.c:95`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L95) `void A_SkelMissile();`
+- `A_FatRaise` (function) [`progs/doomgeneric/info.c:96`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L96) `void A_FatRaise();`
+- `A_FatAttack1` (function) [`progs/doomgeneric/info.c:97`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L97) `void A_FatAttack1();`
+- `A_FatAttack2` (function) [`progs/doomgeneric/info.c:98`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L98) `void A_FatAttack2();`
+- `A_FatAttack3` (function) [`progs/doomgeneric/info.c:99`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L99) `void A_FatAttack3();`
+- `A_BossDeath` (function) [`progs/doomgeneric/info.c:100`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L100) `void A_BossDeath();`
+- `A_CPosAttack` (function) [`progs/doomgeneric/info.c:101`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L101) `void A_CPosAttack();`
+- `A_CPosRefire` (function) [`progs/doomgeneric/info.c:102`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L102) `void A_CPosRefire();`
+- `A_TroopAttack` (function) [`progs/doomgeneric/info.c:103`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L103) `void A_TroopAttack();`
+- `A_SargAttack` (function) [`progs/doomgeneric/info.c:104`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L104) `void A_SargAttack();`
+- `A_HeadAttack` (function) [`progs/doomgeneric/info.c:105`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L105) `void A_HeadAttack();`
+- `A_BruisAttack` (function) [`progs/doomgeneric/info.c:106`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L106) `void A_BruisAttack();`
+- `A_SkullAttack` (function) [`progs/doomgeneric/info.c:107`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L107) `void A_SkullAttack();`
+- `A_Metal` (function) [`progs/doomgeneric/info.c:108`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L108) `void A_Metal();`
+- `A_SpidRefire` (function) [`progs/doomgeneric/info.c:109`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L109) `void A_SpidRefire();`
+- `A_BabyMetal` (function) [`progs/doomgeneric/info.c:110`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L110) `void A_BabyMetal();`
+- `A_BspiAttack` (function) [`progs/doomgeneric/info.c:111`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L111) `void A_BspiAttack();`
+- `A_Hoof` (function) [`progs/doomgeneric/info.c:112`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L112) `void A_Hoof();`
+- `A_CyberAttack` (function) [`progs/doomgeneric/info.c:113`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L113) `void A_CyberAttack();`
+- `A_PainAttack` (function) [`progs/doomgeneric/info.c:114`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L114) `void A_PainAttack();`
+- `A_PainDie` (function) [`progs/doomgeneric/info.c:115`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L115) `void A_PainDie();`
+- `A_KeenDie` (function) [`progs/doomgeneric/info.c:116`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L116) `void A_KeenDie();`
+- `A_BrainPain` (function) [`progs/doomgeneric/info.c:117`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L117) `void A_BrainPain();`
+- `A_BrainScream` (function) [`progs/doomgeneric/info.c:118`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L118) `void A_BrainScream();`
+- `A_BrainDie` (function) [`progs/doomgeneric/info.c:119`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L119) `void A_BrainDie();`
+- `A_BrainAwake` (function) [`progs/doomgeneric/info.c:120`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L120) `void A_BrainAwake();`
+- `A_BrainSpit` (function) [`progs/doomgeneric/info.c:121`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L121) `void A_BrainSpit();`
+- `A_SpawnSound` (function) [`progs/doomgeneric/info.c:122`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L122) `void A_SpawnSound();`
+- `A_SpawnFly` (function) [`progs/doomgeneric/info.c:123`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L123) `void A_SpawnFly();`
+- `A_BrainExplode` (function) [`progs/doomgeneric/info.c:124`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c#L124) `void A_BrainExplode();`
 
-## progs/doomgeneric/p_lights.c
-Depends on: [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_random.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/z_zone.h)
-- `T_FireFlicker` (function) [`progs/doomgeneric/p_lights.c:39`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L39) `void T_FireFlicker (fireflicker_t* flick)` -- T_FireFlicker
-- `P_SpawnFireFlicker` (function) [`progs/doomgeneric/p_lights.c:61`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L61) `void P_SpawnFireFlicker (sector_t*	sector)` -- P_SpawnFireFlicker
-- `T_LightFlash` (function) [`progs/doomgeneric/p_lights.c:91`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L91) `void T_LightFlash (lightflash_t* flash)` -- T_LightFlash Do flashing lights.
-- `P_SpawnLightFlash` (function) [`progs/doomgeneric/p_lights.c:117`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L117) `void P_SpawnLightFlash (sector_t*	sector)` -- P_SpawnLightFlash After the map has been loaded, scan each sector for specials that spawn thinkers
-- `T_StrobeFlash` (function) [`progs/doomgeneric/p_lights.c:148`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L148) `void T_StrobeFlash (strobe_t*		flash)` -- T_StrobeFlash
-- `P_SpawnStrobeFlash` (function) [`progs/doomgeneric/p_lights.c:174`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L174) `void
-P_SpawnStrobeFlash
-( sector_t*	sector,
-  int		fastOrSlow,
-  int		inSync )`
-- `EV_StartLightStrobing` (function) [`progs/doomgeneric/p_lights.c:208`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L208) `void EV_StartLightStrobing(line_t*	line)` -- Start strobing lights (usually from a trigger)
-- `EV_TurnTagLightsOff` (function) [`progs/doomgeneric/p_lights.c:229`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L229) `void EV_TurnTagLightsOff(line_t* line)` -- TURN LINE'S TAG LIGHTS OFF
-- `EV_LightTurnOn` (function) [`progs/doomgeneric/p_lights.c:264`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L264) `void
-EV_LightTurnOn
-( line_t*	line,
-  int		bright )`
-- `T_Glow` (function) [`progs/doomgeneric/p_lights.c:307`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L307) `void T_Glow(glow_t*	g)`
-- `P_SpawnGlowingLight` (function) [`progs/doomgeneric/p_lights.c:334`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c#L334) `void P_SpawnGlowingLight(sector_t*	sector)`
+## progs/doomgeneric/m_argv.c
+Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.h)
+- `M_CheckParmWithArgs` (function) [`progs/doomgeneric/m_argv.c:43`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c#L43) `int M_CheckParmWithArgs(char *check, int num_args)`
+- `M_ParmExists` (function) [`progs/doomgeneric/m_argv.c:63`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c#L63) `boolean M_ParmExists(char *check)`
+- `M_CheckParm` (function) [`progs/doomgeneric/m_argv.c:68`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c#L68) `int M_CheckParm(char *check)`
+- `LoadResponseFile` (function) [`progs/doomgeneric/m_argv.c:75`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c#L75) `static void LoadResponseFile(int argv_index)`
+- `M_FindResponseFile` (function) [`progs/doomgeneric/m_argv.c:235`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c#L235) `void M_FindResponseFile(void)`
+- `M_GetExecutableName` (function) [`progs/doomgeneric/m_argv.c:250`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c#L250) `char *M_GetExecutableName(void)`
 
-## progs/doomgeneric/p_local.h
-Depends on: [`progs/doomgeneric/p_spec.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_spec.h), [`progs/doomgeneric/r_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_local.h)
-Imported by: [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/am_map.c), [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/g_game.c), [`progs/doomgeneric/p_ceilng.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_ceilng.c), [`progs/doomgeneric/p_doors.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_doors.c), [`progs/doomgeneric/p_enemy.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_enemy.c), [`progs/doomgeneric/p_floor.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_floor.c), [`progs/doomgeneric/p_inter.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_inter.c), [`progs/doomgeneric/p_lights.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_lights.c), [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c), [`progs/doomgeneric/p_maputl.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c), [`progs/doomgeneric/p_mobj.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c), [`progs/doomgeneric/p_plats.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_plats.c), [`progs/doomgeneric/p_pspr.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_pspr.c), [`progs/doomgeneric/p_saveg.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_saveg.c), [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_setup.c), [`progs/doomgeneric/p_sight.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_sight.c), [`progs/doomgeneric/p_spec.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_spec.c), [`progs/doomgeneric/p_switch.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_switch.c), [`progs/doomgeneric/p_telept.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_telept.c), [`progs/doomgeneric/p_tick.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_tick.c), [`progs/doomgeneric/p_user.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_user.c), [`progs/doomgeneric/r_data.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_data.c), [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.c), [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/st_stuff.c)
-- `P_InitThinkers` (function) [`progs/doomgeneric/p_local.h:70`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L70) `void P_InitThinkers (void);`
-- `P_AddThinker` (function) [`progs/doomgeneric/p_local.h:71`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L71) `void P_AddThinker (thinker_t* thinker);`
-- `P_RemoveThinker` (function) [`progs/doomgeneric/p_local.h:72`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L72) `void P_RemoveThinker (thinker_t* thinker);`
-- `P_SetupPsprites` (function) [`progs/doomgeneric/p_local.h:78`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L78) `void P_SetupPsprites (player_t* curplayer);` -- P_PSPR
-- `P_MovePsprites` (function) [`progs/doomgeneric/p_local.h:79`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L79) `void P_MovePsprites (player_t* curplayer);`
-- `P_DropWeapon` (function) [`progs/doomgeneric/p_local.h:80`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L80) `void P_DropWeapon (player_t* player);`
-- `P_PlayerThink` (function) [`progs/doomgeneric/p_local.h:86`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L86) `void P_PlayerThink (player_t* player);` -- P_USER
-- `P_RespawnSpecials` (function) [`progs/doomgeneric/p_local.h:104`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L104) `void P_RespawnSpecials (void);`
-- `P_SpawnMobj` (function) [`progs/doomgeneric/p_local.h:107`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L107) `mobj_t* P_SpawnMobj ( fixed_t x, fixed_t y, fixed_t z, mobjtype_t type );`
-- `P_RemoveMobj` (function) [`progs/doomgeneric/p_local.h:113`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L113) `void P_RemoveMobj (mobj_t* th);`
-- `P_SubstNullMobj` (function) [`progs/doomgeneric/p_local.h:114`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L114) `mobj_t* P_SubstNullMobj (mobj_t* th);`
-- `P_MobjThinker` (function) [`progs/doomgeneric/p_local.h:116`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L116) `void P_MobjThinker (mobj_t* mobj);`
-- `P_SpawnPuff` (function) [`progs/doomgeneric/p_local.h:118`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L118) `void P_SpawnPuff (fixed_t x, fixed_t y, fixed_t z);`
-- `P_SpawnBlood` (function) [`progs/doomgeneric/p_local.h:119`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L119) `void P_SpawnBlood (fixed_t x, fixed_t y, fixed_t z, int damage);`
-- `P_SpawnMissile` (function) [`progs/doomgeneric/p_local.h:120`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L120) `mobj_t* P_SpawnMissile (mobj_t* source, mobj_t* dest, mobjtype_t type);`
-- `P_SpawnPlayerMissile` (function) [`progs/doomgeneric/p_local.h:121`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L121) `void P_SpawnPlayerMissile (mobj_t* source, mobjtype_t type);`
-- `P_NoiseAlert` (function) [`progs/doomgeneric/p_local.h:127`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L127) `void P_NoiseAlert (mobj_t* target, mobj_t* emmiter);` -- P_ENEMY
-- `P_AproxDistance` (function) [`progs/doomgeneric/p_local.h:162`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L162) `fixed_t P_AproxDistance (fixed_t dx, fixed_t dy);`
-- `P_PointOnLineSide` (function) [`progs/doomgeneric/p_local.h:163`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L163) `int P_PointOnLineSide (fixed_t x, fixed_t y, line_t* line);`
-- `P_PointOnDivlineSide` (function) [`progs/doomgeneric/p_local.h:164`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L164) `int P_PointOnDivlineSide (fixed_t x, fixed_t y, divline_t* line);`
-- `P_MakeDivline` (function) [`progs/doomgeneric/p_local.h:165`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L165) `void P_MakeDivline (line_t* li, divline_t* dl);`
-- `P_InterceptVector` (function) [`progs/doomgeneric/p_local.h:166`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L166) `fixed_t P_InterceptVector (divline_t* v2, divline_t* v1);`
-- `P_BoxOnLineSide` (function) [`progs/doomgeneric/p_local.h:167`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L167) `int P_BoxOnLineSide (fixed_t* tmbox, line_t* ld);`
-- `P_LineOpening` (function) [`progs/doomgeneric/p_local.h:174`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L174) `void P_LineOpening (line_t* linedef);`
-- `P_UnsetThingPosition` (function) [`progs/doomgeneric/p_local.h:194`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L194) `void P_UnsetThingPosition (mobj_t* thing);`
-- `P_SetThingPosition` (function) [`progs/doomgeneric/p_local.h:195`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L195) `void P_SetThingPosition (mobj_t* thing);`
-- `P_SlideMove` (function) [`progs/doomgeneric/p_local.h:228`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L228) `void P_SlideMove (mobj_t* mo);`
-- `P_UseLines` (function) [`progs/doomgeneric/p_local.h:230`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L230) `void P_UseLines (player_t* player);`
-- `P_AimLineAttack` (function) [`progs/doomgeneric/p_local.h:237`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L237) `fixed_t P_AimLineAttack ( mobj_t* t1, angle_t angle, fixed_t distance );`
-- `P_LineAttack` (function) [`progs/doomgeneric/p_local.h:243`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L243) `void P_LineAttack ( mobj_t* t1, angle_t angle, fixed_t distance, fixed_t slope, int damage );`
-- `P_RadiusAttack` (function) [`progs/doomgeneric/p_local.h:251`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L251) `void P_RadiusAttack ( mobj_t* spot, mobj_t* source, int damage );`
-- `P_TouchSpecialThing` (function) [`progs/doomgeneric/p_local.h:279`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L279) `void P_TouchSpecialThing ( mobj_t* special, mobj_t* toucher );`
-- `P_DamageMobj` (function) [`progs/doomgeneric/p_local.h:284`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h#L284) `void P_DamageMobj ( mobj_t* target, mobj_t* inflictor, mobj_t* source, int damage );`
+## progs/doomgeneric/m_argv.h
+Depends on: [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h)
+Imported by: [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c), [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_loop.c), [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c), [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_net.c), [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_sdl.c), [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_soso.c), [`progs/doomgeneric/doomgeneric_sosox.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomgeneric_sosox.c), [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c), [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_input.c), [`progs/doomgeneric/i_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_main.c), [`progs/doomgeneric/i_scale.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_scale.c), [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c), [`progs/doomgeneric/i_video.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.c), [`progs/doomgeneric/m_argv.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.c), [`progs/doomgeneric/m_config.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c), [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c), [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_map.c), [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_setup.c), [`progs/doomgeneric/p_spec.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_spec.c), [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/s_sound.c), [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/statdump.c), [`progs/doomgeneric/w_file.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_file.c), [`progs/doomgeneric/w_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_main.c)
+- `M_CheckParm` (function) [`progs/doomgeneric/m_argv.h:33`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h#L33) `int M_CheckParm (char* check);` -- Returns the position of the given parameter in the arg list (0 if not found).
+- `M_CheckParmWithArgs` (function) [`progs/doomgeneric/m_argv.h:37`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h#L37) `int M_CheckParmWithArgs(char *check, int num_args);` -- Same as M_CheckParm, but checks that num_args arguments are available following the specified argument.
+- `M_FindResponseFile` (function) [`progs/doomgeneric/m_argv.h:39`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h#L39) `void M_FindResponseFile(void);`
+- `M_GetExecutableName` (function) [`progs/doomgeneric/m_argv.h:47`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h#L47) `char *M_GetExecutableName(void);`
 
-## progs/doomgeneric/p_map.c
-Depends on: [`progs/doomgeneric/deh_misc.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/deh_misc.h), [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_bbox.h), [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_misc.h), [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_random.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h)
-- `PIT_StompThing` (function) [`progs/doomgeneric/p_map.c:97`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L97) `boolean PIT_StompThing (mobj_t* thing)` -- PIT_StompThing
-- `P_TeleportMove` (function) [`progs/doomgeneric/p_map.c:131`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L131) `boolean
-P_TeleportMove
-( mobj_t*	thing,
+## progs/doomgeneric/m_bbox.c
+Depends on: [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.h)
+- `M_ClearBox` (function) [`progs/doomgeneric/m_bbox.c:29`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.c#L29) `void M_ClearBox (fixed_t *box)`
+- `M_AddToBox` (function) [`progs/doomgeneric/m_bbox.c:36`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.c#L36) `void
+M_AddToBox
+( fixed_t*	box,
   fixed_t	x,
   fixed_t	y )`
-- `PIT_CheckLine` (function) [`progs/doomgeneric/p_map.c:206`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L206) `boolean PIT_CheckLine (line_t* ld)` -- PIT_CheckLine Adjusts tmfloorz and tmceilingz as lines are contacted
-- `PIT_CheckThing` (function) [`progs/doomgeneric/p_map.c:275`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L275) `boolean PIT_CheckThing (mobj_t* thing)` -- PIT_CheckThing
-- `P_CheckPosition` (function) [`progs/doomgeneric/p_map.c:402`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L402) `boolean
-P_CheckPosition
-( mobj_t*	thing,
-  fixed_t	x,
-  fixed_t	y )`
-- `P_TryMove` (function) [`progs/doomgeneric/p_map.c:478`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L478) `boolean
-P_TryMove
-( mobj_t*	thing,
-  fixed_t	x,
-  fixed_t	y )`
-- `P_ThingHeightClip` (function) [`progs/doomgeneric/p_map.c:557`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L557) `boolean P_ThingHeightClip (mobj_t* thing)` -- P_ThingHeightClip Takes a valid thing and adjusts the thing->floorz, thing->ceilingz, and possibly thing->z.
-- `P_HitSlideLine` (function) [`progs/doomgeneric/p_map.c:611`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L611) `void P_HitSlideLine (line_t* ld)` -- P_HitSlideLine Adjusts the xmove / ymove so that the next move will slide along the wall.
-- `PTR_SlideTraverse` (function) [`progs/doomgeneric/p_map.c:663`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L663) `boolean PTR_SlideTraverse (intercept_t* in)` -- PTR_SlideTraverse
-- `P_SlideMove` (function) [`progs/doomgeneric/p_map.c:722`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L722) `void P_SlideMove (mobj_t* mo)` -- P_SlideMove The momx / momy move is bad, so try to slide along a wall.
-- `PTR_AimTraverse` (function) [`progs/doomgeneric/p_map.c:843`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L843) `boolean
-PTR_AimTraverse (intercept_t* in)`
-- `PTR_ShootTraverse` (function) [`progs/doomgeneric/p_map.c:928`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L928) `boolean PTR_ShootTraverse (intercept_t* in)` -- PTR_ShootTraverse
-- `P_AimLineAttack` (function) [`progs/doomgeneric/p_map.c:1068`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1068) `fixed_t
-P_AimLineAttack
-( mobj_t*	t1,
-  angle_t	angle,
-  fixed_t	distance )`
-- `P_LineAttack` (function) [`progs/doomgeneric/p_map.c:1110`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1110) `void
-P_LineAttack
-( mobj_t*	t1,
-  angle_t	angle,
-  fixed_t	distance,
-  fixed_t	slope,
-  int		dama...`
-- `PTR_UseTraverse` (function) [`progs/doomgeneric/p_map.c:1142`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1142) `boolean	PTR_UseTraverse (intercept_t* in)`
-- `P_UseLines` (function) [`progs/doomgeneric/p_map.c:1177`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1177) `void P_UseLines (player_t*	player)` -- P_UseLines Looks for special lines in front of the player to activate.
-- `PIT_RadiusAttack` (function) [`progs/doomgeneric/p_map.c:1211`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1211) `boolean PIT_RadiusAttack (mobj_t* thing)` -- PIT_RadiusAttack "bombsource" is the creature that caused the explosion at "bombspot".
-- `P_RadiusAttack` (function) [`progs/doomgeneric/p_map.c:1253`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1253) `void
-P_RadiusAttack
-( mobj_t*	spot,
-  mobj_t*	source,
-  int		damage )`
-- `PIT_ChangeSector` (function) [`progs/doomgeneric/p_map.c:1304`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1304) `boolean PIT_ChangeSector (mobj_t*	thing)` -- PIT_ChangeSector
-- `P_ChangeSector` (function) [`progs/doomgeneric/p_map.c:1368`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1368) `boolean
-P_ChangeSector
-( sector_t*	sector,
-  boolean	crunch )`
-- `SpechitOverrun` (function) [`progs/doomgeneric/p_map.c:1391`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_map.c#L1391) `static void SpechitOverrun(line_t *ld)`
 
-## progs/doomgeneric/p_maputl.c
-Depends on: [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_bbox.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h)
-- `P_AproxDistance` (function) [`progs/doomgeneric/p_maputl.c:44`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L44) `fixed_t
-P_AproxDistance
-( fixed_t	dx,
-  fixed_t	dy )`
-- `P_PointOnLineSide` (function) [`progs/doomgeneric/p_maputl.c:61`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L61) `int
-P_PointOnLineSide
-( fixed_t	x,
-  fixed_t	y,
-  line_t*	line )`
-- `P_BoxOnLineSide` (function) [`progs/doomgeneric/p_maputl.c:105`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L105) `int
-P_BoxOnLineSide
-( fixed_t*	tmbox,
-  line_t*	ld )`
-- `P_PointOnDivlineSide` (function) [`progs/doomgeneric/p_maputl.c:156`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L156) `int
-P_PointOnDivlineSide
-( fixed_t	x,
-  fixed_t	y,
-  divline_t*	line )`
-- `P_MakeDivline` (function) [`progs/doomgeneric/p_maputl.c:206`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L206) `void
-P_MakeDivline
-( line_t*	li,
-  divline_t*	dl )`
-- `P_InterceptVector` (function) [`progs/doomgeneric/p_maputl.c:226`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L226) `fixed_t
-P_InterceptVector
-( divline_t*	v2,
-  divline_t*	v1 )`
-- `P_LineOpening` (function) [`progs/doomgeneric/p_maputl.c:295`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L295) `void P_LineOpening (line_t* linedef)`
-- `P_UnsetThingPosition` (function) [`progs/doomgeneric/p_maputl.c:342`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L342) `void P_UnsetThingPosition (mobj_t* thing)` -- P_UnsetThingPosition Unlinks a thing from block map and sectors.
-- `P_SetThingPosition` (function) [`progs/doomgeneric/p_maputl.c:391`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L391) `void
-P_SetThingPosition (mobj_t* thing)`
-- `P_BlockLinesIterator` (function) [`progs/doomgeneric/p_maputl.c:467`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L467) `boolean
-P_BlockLinesIterator
-( int			x,
-  int			y,
-  boolean(*func)(line_t*) )`
-- `P_BlockThingsIterator` (function) [`progs/doomgeneric/p_maputl.c:508`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L508) `boolean
-P_BlockThingsIterator
-( int			x,
-  int			y,
-  boolean(*func)(mobj_t*) )`
-- `PIT_AddLineIntercepts` (function) [`progs/doomgeneric/p_maputl.c:559`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L559) `boolean
-PIT_AddLineIntercepts (line_t* ld)`
-- `PIT_AddThingIntercepts` (function) [`progs/doomgeneric/p_maputl.c:614`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L614) `boolean PIT_AddThingIntercepts (mobj_t* thing)` -- PIT_AddThingIntercepts
-- `P_TraverseIntercepts` (function) [`progs/doomgeneric/p_maputl.c:682`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L682) `boolean
-P_TraverseIntercepts
-( traverser_t	func,
-  fixed_t	maxfrac )`
-- `InterceptsMemoryOverrun` (function) [`progs/doomgeneric/p_maputl.c:782`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L782) `static void InterceptsMemoryOverrun(int location, int value)`
-- `InterceptsOverrun` (function) [`progs/doomgeneric/p_maputl.c:827`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L827) `static void InterceptsOverrun(int num_intercepts, intercept_t *intercept)`
-- `P_PathTraverse` (function) [`progs/doomgeneric/p_maputl.c:861`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_maputl.c#L861) `boolean
-P_PathTraverse
-( fixed_t		x1,
-  fixed_t		y1,
-  fixed_t		x2,
-  fixed_t		y2,
-  int			flags,...`
+## progs/doomgeneric/m_bbox.h
+Depends on: [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.h)
+Imported by: [`progs/doomgeneric/m_bbox.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.c), [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_map.c), [`progs/doomgeneric/p_maputl.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_maputl.c), [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_setup.c), [`progs/doomgeneric/r_bsp.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_bsp.c), [`progs/doomgeneric/r_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_main.c), [`progs/doomgeneric/v_video.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_video.c)
+- `M_ClearBox` (function) [`progs/doomgeneric/m_bbox.h:38`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.h#L38) `void M_ClearBox (fixed_t* box);` -- Bounding box functions.
+- `M_AddToBox` (function) [`progs/doomgeneric/m_bbox.h:41`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.h#L41) `void M_AddToBox ( fixed_t* box, fixed_t x, fixed_t y );`
 
-## progs/doomgeneric/p_mobj.c
-Depends on: [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/hu_stuff.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/hu_stuff.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_random.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h), [`progs/doomgeneric/st_stuff.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/st_stuff.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/z_zone.h)
-- `G_PlayerReborn` (function) [`progs/doomgeneric/p_mobj.c:37`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L37) `void G_PlayerReborn (int player);`
-- `P_SetMobjState` (function) [`progs/doomgeneric/p_mobj.c:48`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L48) `boolean
-P_SetMobjState
-( mobj_t*	mobj,
-  statenum_t	state )`
-- `P_ExplodeMissile` (function) [`progs/doomgeneric/p_mobj.c:84`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L84) `void P_ExplodeMissile (mobj_t* mo)` -- P_ExplodeMissile
-- `P_XYMovement` (function) [`progs/doomgeneric/p_mobj.c:108`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L108) `void P_XYMovement (mobj_t* mo)`
-- `P_ZMovement` (function) [`progs/doomgeneric/p_mobj.c:240`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L240) `void P_ZMovement (mobj_t* mo)` -- P_ZMovement
-- `P_NightmareRespawn` (function) [`progs/doomgeneric/p_mobj.c:383`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L383) `void
-P_NightmareRespawn (mobj_t* mobj)`
-- `P_MobjThinker` (function) [`progs/doomgeneric/p_mobj.c:441`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L441) `void P_MobjThinker (mobj_t* mobj)` -- P_MobjThinker
-- `P_SpawnMobj` (function) [`progs/doomgeneric/p_mobj.c:506`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L506) `mobj_t*
-P_SpawnMobj
-( fixed_t	x,
-  fixed_t	y,
-  fixed_t	z,
-  mobjtype_t	type )`
-- `P_RemoveMobj` (function) [`progs/doomgeneric/p_mobj.c:572`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L572) `void P_RemoveMobj (mobj_t* mobj)`
-- `P_RespawnSpecials` (function) [`progs/doomgeneric/p_mobj.c:604`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L604) `void P_RespawnSpecials (void)` -- P_RespawnSpecials
-- `P_SpawnPlayer` (function) [`progs/doomgeneric/p_mobj.c:668`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L668) `void P_SpawnPlayer (mapthing_t* mthing)` -- P_SpawnPlayer Called when a player is spawned on the level.
-- `P_SpawnMapThing` (function) [`progs/doomgeneric/p_mobj.c:739`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L739) `void P_SpawnMapThing (mapthing_t* mthing)` -- P_SpawnMapThing The fields of the mapthing should already be in host byte order.
-- `P_SpawnPuff` (function) [`progs/doomgeneric/p_mobj.c:851`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L851) `void
-P_SpawnPuff
-( fixed_t	x,
-  fixed_t	y,
-  fixed_t	z )`
-- `P_SpawnBlood` (function) [`progs/doomgeneric/p_mobj.c:878`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L878) `void
-P_SpawnBlood
-( fixed_t	x,
-  fixed_t	y,
-  fixed_t	z,
-  int		damage )`
-- `P_CheckMissileSpawn` (function) [`progs/doomgeneric/p_mobj.c:907`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L907) `void P_CheckMissileSpawn (mobj_t* th)` -- P_CheckMissileSpawn Moves the missile forward a bit and possibly explodes it right there.
-- `P_SubstNullMobj` (function) [`progs/doomgeneric/p_mobj.c:929`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L929) `mobj_t *P_SubstNullMobj(mobj_t *mobj)`
-- `P_SpawnMissile` (function) [`progs/doomgeneric/p_mobj.c:950`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L950) `mobj_t*
-P_SpawnMissile
-( mobj_t*	source,
-  mobj_t*	dest,
-  mobjtype_t	type )`
-- `P_SpawnPlayerMissile` (function) [`progs/doomgeneric/p_mobj.c:996`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_mobj.c#L996) `void
-P_SpawnPlayerMissile
-( mobj_t*	source,
-  mobjtype_t	type )`
+## progs/doomgeneric/m_cheat.c
+Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/m_cheat.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.h)
+- `cht_CheckCheat` (function) [`progs/doomgeneric/m_cheat.c:35`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.c#L35) `int
+cht_CheckCheat
+( cheatseq_t*	cht,
+  char		key )`
+- `cht_GetParam` (function) [`progs/doomgeneric/m_cheat.c:82`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.c#L82) `void
+cht_GetParam
+( cheatseq_t*	cht,
+  char*		buffer )`
 
-## progs/doomgeneric/p_plats.c
-Depends on: [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_random.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/m_random.h), [`progs/doomgeneric/p_local.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_local.h), [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/r_state.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/sounds.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/z_zone.h)
-- `T_PlatRaise` (function) [`progs/doomgeneric/p_plats.c:45`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_plats.c#L45) `void T_PlatRaise(plat_t* plat)` -- Move a plat up and down
-- `EV_DoPlat` (function) [`progs/doomgeneric/p_plats.c:129`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_plats.c#L129) `int
-EV_DoPlat
-( line_t*	line,
-  plattype_e	type,
-  int		amount )`
-- `P_ActivateInStasis` (function) [`progs/doomgeneric/p_plats.c:248`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_plats.c#L248) `void P_ActivateInStasis(int tag)`
-- `EV_StopPlat` (function) [`progs/doomgeneric/p_plats.c:263`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_plats.c#L263) `void EV_StopPlat(line_t* line)`
-- `P_AddActivePlat` (function) [`progs/doomgeneric/p_plats.c:278`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_plats.c#L278) `void P_AddActivePlat(plat_t* plat)`
-- `P_RemoveActivePlat` (function) [`progs/doomgeneric/p_plats.c:291`](https://github.com/grisuno/miniOS/blob/620275dbc842192181f70fd5c43eabd8a04e7191/progs/doomgeneric/p_plats.c#L291) `void P_RemoveActivePlat(plat_t* plat)`
+## progs/doomgeneric/m_cheat.h
+Imported by: [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/am_map.c), [`progs/doomgeneric/am_map.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/am_map.h), [`progs/doomgeneric/m_cheat.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.c), [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_stuff.c), [`progs/doomgeneric/st_stuff.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/st_stuff.h)
+- `cht_CheckCheat` (function) [`progs/doomgeneric/m_cheat.h:51`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.h#L51) `int cht_CheckCheat ( cheatseq_t* cht, char key );`
+- `cht_GetParam` (function) [`progs/doomgeneric/m_cheat.h:57`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_cheat.h#L57) `void cht_GetParam ( cheatseq_t* cht, char* buffer );`
+
+## progs/doomgeneric/m_config.c
+Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/kernel/string.c), [`progs/doomgeneric/config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/config.h), [`progs/doomgeneric/doomfeatures.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomfeatures.h), [`progs/doomgeneric/doomkeys.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomkeys.h), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.h)
+- `SearchCollection` (function) [`progs/doomgeneric/m_config.c:1563`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1563) `static default_t *SearchCollection(default_collection_t *collection, char *name)`
+- `SaveDefaultCollection` (function) [`progs/doomgeneric/m_config.c:1609`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1609) `static void SaveDefaultCollection(default_collection_t *collection)`
+- `ParseIntParameter` (function) [`progs/doomgeneric/m_config.c:1716`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1716) `static int ParseIntParameter(char *strparm)`
+- `SetVariable` (function) [`progs/doomgeneric/m_config.c:1728`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1728) `static void SetVariable(default_t *def, char *value)`
+- `LoadDefaultCollection` (function) [`progs/doomgeneric/m_config.c:1771`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1771) `static void LoadDefaultCollection(default_collection_t *collection)`
+- `M_SetConfigFilenames` (function) [`progs/doomgeneric/m_config.c:1836`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1836) `void M_SetConfigFilenames(char *main_config, char *extra_config)`
+- `M_SaveDefaults` (function) [`progs/doomgeneric/m_config.c:1846`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1846) `void M_SaveDefaults (void)`
+- `M_SaveDefaultsAlternate` (function) [`progs/doomgeneric/m_config.c:1856`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1856) `void M_SaveDefaultsAlternate(char *main, char *extra)`
+- `M_LoadDefaults` (function) [`progs/doomgeneric/m_config.c:1881`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1881) `void M_LoadDefaults (void)`
+- `GetDefaultForName` (function) [`progs/doomgeneric/m_config.c:1937`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1937) `static default_t *GetDefaultForName(char *name)`
+- `M_BindVariable` (function) [`progs/doomgeneric/m_config.c:1964`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1964) `void M_BindVariable(char *name, void *location)`
+- `M_SetVariable` (function) [`progs/doomgeneric/m_config.c:1977`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1977) `boolean M_SetVariable(char *name, char *value)`
+- `M_GetIntVariable` (function) [`progs/doomgeneric/m_config.c:1995`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L1995) `int M_GetIntVariable(char *name)`
+- `M_GetStrVariable` (function) [`progs/doomgeneric/m_config.c:2010`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L2010) `const char *M_GetStrVariable(char *name)`
+- `M_GetFloatVariable` (function) [`progs/doomgeneric/m_config.c:2025`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L2025) `float M_GetFloatVariable(char *name)`
+- `GetDefaultConfigDir` (function) [`progs/doomgeneric/m_config.c:2043`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L2043) `static char *GetDefaultConfigDir(void)`
+- `M_SetConfigDir` (function) [`progs/doomgeneric/m_config.c:2059`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L2059) `void M_SetConfigDir(char *dir)`
+- `M_GetSaveGameDir` (function) [`progs/doomgeneric/m_config.c:2087`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.c#L2087) `char *M_GetSaveGameDir(char *iwadname)`
+
+## progs/doomgeneric/m_config.h
+Depends on: [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h)
+Imported by: [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_iwad.c), [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c), [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_input.c), [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_joystick.c), [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_sound.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.c), [`progs/doomgeneric/m_controls.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c)
+- `M_LoadDefaults` (function) [`progs/doomgeneric/m_config.h:25`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L25) `void M_LoadDefaults(void);`
+- `M_SaveDefaults` (function) [`progs/doomgeneric/m_config.h:26`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L26) `void M_SaveDefaults(void);`
+- `M_SaveDefaultsAlternate` (function) [`progs/doomgeneric/m_config.h:27`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L27) `void M_SaveDefaultsAlternate(char *main, char *extra);`
+- `M_SetConfigDir` (function) [`progs/doomgeneric/m_config.h:28`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L28) `void M_SetConfigDir(char *dir);`
+- `M_BindVariable` (function) [`progs/doomgeneric/m_config.h:29`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L29) `void M_BindVariable(char *name, void *variable);`
+- `M_GetIntVariable` (function) [`progs/doomgeneric/m_config.h:31`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L31) `int M_GetIntVariable(char *name);`
+- `M_GetStrVariable` (function) [`progs/doomgeneric/m_config.h:32`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L32) `const char *M_GetStrVariable(char *name);`
+- `M_GetFloatVariable` (function) [`progs/doomgeneric/m_config.h:33`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L33) `float M_GetFloatVariable(char *name);`
+- `M_SetConfigFilenames` (function) [`progs/doomgeneric/m_config.h:34`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L34) `void M_SetConfigFilenames(char *main_config, char *extra_config);`
+- `M_GetSaveGameDir` (function) [`progs/doomgeneric/m_config.h:35`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h#L35) `char *M_GetSaveGameDir(char *iwadname);`
+
+## progs/doomgeneric/m_controls.c
+Depends on: [`progs/doomgeneric/doomkeys.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomkeys.h), [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/m_config.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_config.h), [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.h)
+- `M_BindBaseControls` (function) [`progs/doomgeneric/m_controls.c:204`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L204) `void M_BindBaseControls(void)`
+- `M_BindHereticControls` (function) [`progs/doomgeneric/m_controls.c:241`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L241) `void M_BindHereticControls(void)`
+- `M_BindHexenControls` (function) [`progs/doomgeneric/m_controls.c:256`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L256) `void M_BindHexenControls(void)`
+- `M_BindStrifeControls` (function) [`progs/doomgeneric/m_controls.c:272`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L272) `void M_BindStrifeControls(void)`
+- `M_BindWeaponControls` (function) [`progs/doomgeneric/m_controls.c:307`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L307) `void M_BindWeaponControls(void)`
+- `M_BindMapControls` (function) [`progs/doomgeneric/m_controls.c:328`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L328) `void M_BindMapControls(void)`
+- `M_BindMenuControls` (function) [`progs/doomgeneric/m_controls.c:344`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L344) `void M_BindMenuControls(void)`
+- `M_BindChatControls` (function) [`progs/doomgeneric/m_controls.c:375`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L375) `void M_BindChatControls(unsigned int num_players)`
+- `M_ApplyPlatformDefaults` (function) [`progs/doomgeneric/m_controls.c:394`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.c#L394) `void M_ApplyPlatformDefaults(void)`
+
+## progs/doomgeneric/m_controls.h
+Imported by: [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/am_map.c), [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c), [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c), [`progs/doomgeneric/hu_stuff.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/hu_stuff.c), [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c)
+- `M_BindBaseControls` (function) [`progs/doomgeneric/m_controls.h:156`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L156) `void M_BindBaseControls(void);`
+- `M_BindHereticControls` (function) [`progs/doomgeneric/m_controls.h:157`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L157) `void M_BindHereticControls(void);`
+- `M_BindHexenControls` (function) [`progs/doomgeneric/m_controls.h:158`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L158) `void M_BindHexenControls(void);`
+- `M_BindStrifeControls` (function) [`progs/doomgeneric/m_controls.h:159`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L159) `void M_BindStrifeControls(void);`
+- `M_BindWeaponControls` (function) [`progs/doomgeneric/m_controls.h:160`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L160) `void M_BindWeaponControls(void);`
+- `M_BindMapControls` (function) [`progs/doomgeneric/m_controls.h:161`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L161) `void M_BindMapControls(void);`
+- `M_BindMenuControls` (function) [`progs/doomgeneric/m_controls.h:162`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L162) `void M_BindMenuControls(void);`
+- `M_BindChatControls` (function) [`progs/doomgeneric/m_controls.h:163`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L163) `void M_BindChatControls(unsigned int num_players);`
+- `M_ApplyPlatformDefaults` (function) [`progs/doomgeneric/m_controls.h:165`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h#L165) `void M_ApplyPlatformDefaults(void);`
+
+## progs/doomgeneric/m_fixed.c
+Depends on: [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomtype.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h), [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.h)
+- `FixedMul` (function) [`progs/doomgeneric/m_fixed.c:34`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.c#L34) `fixed_t
+FixedMul
+( fixed_t	a,
+  fixed_t	b )`
+- `FixedDiv` (function) [`progs/doomgeneric/m_fixed.c:47`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.c#L47) `fixed_t FixedDiv(fixed_t a, fixed_t b)`
+
+## progs/doomgeneric/m_fixed.h
+Imported by: [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_loop.c), [`progs/doomgeneric/info.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/info.c), [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_bbox.h), [`progs/doomgeneric/m_fixed.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.c), [`progs/doomgeneric/p_mobj.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_mobj.h), [`progs/doomgeneric/p_pspr.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_pspr.h), [`progs/doomgeneric/r_defs.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_defs.h), [`progs/doomgeneric/r_sky.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_sky.c), [`progs/doomgeneric/tables.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/tables.h)
+- `FixedMul` (function) [`progs/doomgeneric/m_fixed.h:34`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.h#L34) `fixed_t FixedMul (fixed_t a, fixed_t b);`
+- `FixedDiv` (function) [`progs/doomgeneric/m_fixed.h:35`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_fixed.h#L35) `fixed_t FixedDiv (fixed_t a, fixed_t b);`
+
+## progs/doomgeneric/m_menu.c
+Depends on: [`progs/doomgeneric/d_main.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.h), [`progs/doomgeneric/deh_main.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/deh_main.h), [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomdef.h), [`progs/doomgeneric/doomkeys.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomkeys.h), [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/doomstat.h), [`progs/doomgeneric/dstrings.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/dstrings.h), [`progs/doomgeneric/g_game.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.h), [`progs/doomgeneric/hu_stuff.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/hu_stuff.h), [`progs/doomgeneric/i_swap.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_swap.h), [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_system.h), [`progs/doomgeneric/i_timer.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_timer.h), [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/i_video.h), [`progs/doomgeneric/m_argv.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_argv.h), [`progs/doomgeneric/m_controls.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_controls.h), [`progs/doomgeneric/m_menu.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.h), [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_misc.h), [`progs/doomgeneric/p_saveg.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/p_saveg.h), [`progs/doomgeneric/r_local.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_local.h), [`progs/doomgeneric/s_sound.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/s_sound.h), [`progs/doomgeneric/sounds.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/sounds.h), [`progs/doomgeneric/v_video.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/v_video.h), [`progs/doomgeneric/w_wad.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/w_wad.h), [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/z_zone.h)
+- `M_StartGame` (function) [`progs/doomgeneric/m_menu.c:193`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L193) `void M_StartGame(int choice);`
+- `M_ReadSaveStrings` (function) [`progs/doomgeneric/m_menu.c:503`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L503) `void M_ReadSaveStrings(void)` -- M_ReadSaveStrings read the strings from the savegame files
+- `M_DrawLoad` (function) [`progs/doomgeneric/m_menu.c:530`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L530) `void M_DrawLoad(void)` -- M_LoadGame & Cie.
+- `M_DrawSaveLoadBorder` (function) [`progs/doomgeneric/m_menu.c:549`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L549) `void M_DrawSaveLoadBorder(int x,int y)` -- Draw border for the savegame description
+- `M_LoadSelect` (function) [`progs/doomgeneric/m_menu.c:572`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L572) `void M_LoadSelect(int choice)` -- User wants to load this game
+- `M_LoadGame` (function) [`progs/doomgeneric/m_menu.c:585`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L585) `void M_LoadGame (int choice)` -- Selected from DOOM menu
+- `M_DrawSave` (function) [`progs/doomgeneric/m_menu.c:601`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L601) `void M_DrawSave(void)` -- M_SaveGame & Cie.
+- `M_DoSave` (function) [`progs/doomgeneric/m_menu.c:622`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L622) `void M_DoSave(int slot)` -- M_Responder calls this when user is finished
+- `M_SaveSelect` (function) [`progs/doomgeneric/m_menu.c:635`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L635) `void M_SaveSelect(int choice)` -- User wants to save.
+- `M_SaveGame` (function) [`progs/doomgeneric/m_menu.c:650`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L650) `void M_SaveGame (int choice)` -- Selected from DOOM menu
+- `M_QuickSaveResponse` (function) [`progs/doomgeneric/m_menu.c:672`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L672) `void M_QuickSaveResponse(int key)`
+- `M_QuickSave` (function) [`progs/doomgeneric/m_menu.c:681`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L681) `void M_QuickSave(void)`
+- `M_QuickLoadResponse` (function) [`progs/doomgeneric/m_menu.c:709`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L709) `void M_QuickLoadResponse(int key)` -- M_QuickLoad
+- `M_QuickLoad` (function) [`progs/doomgeneric/m_menu.c:719`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L719) `void M_QuickLoad(void)`
+- `M_DrawReadThis1` (function) [`progs/doomgeneric/m_menu.c:743`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L743) `void M_DrawReadThis1(void)` -- Read This Menus Had a "quick hack to fix romero bug"
+- `M_DrawReadThis2` (function) [`progs/doomgeneric/m_menu.c:820`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L820) `void M_DrawReadThis2(void)` -- Read This Menus - optional second page.
+- `M_DrawSound` (function) [`progs/doomgeneric/m_menu.c:834`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L834) `void M_DrawSound(void)` -- Change Sfx & Music volumes
+- `M_Sound` (function) [`progs/doomgeneric/m_menu.c:845`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L845) `void M_Sound(int choice)`
+- `M_SfxVol` (function) [`progs/doomgeneric/m_menu.c:850`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L850) `void M_SfxVol(int choice)`
+- `M_MusicVol` (function) [`progs/doomgeneric/m_menu.c:867`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L867) `void M_MusicVol(int choice)`
+- `M_DrawMainMenu` (function) [`progs/doomgeneric/m_menu.c:890`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L890) `void M_DrawMainMenu(void)` -- M_DrawMainMenu
+- `M_DrawNewGame` (function) [`progs/doomgeneric/m_menu.c:902`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L902) `void M_DrawNewGame(void)` -- M_NewGame
+- `M_NewGame` (function) [`progs/doomgeneric/m_menu.c:908`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L908) `void M_NewGame(int choice)`
+- `M_DrawEpisode` (function) [`progs/doomgeneric/m_menu.c:930`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L930) `void M_DrawEpisode(void)`
+- `M_VerifyNightmare` (function) [`progs/doomgeneric/m_menu.c:935`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L935) `void M_VerifyNightmare(int key)`
+- `M_ChooseSkill` (function) [`progs/doomgeneric/m_menu.c:944`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L944) `void M_ChooseSkill(int choice)`
+- `M_Episode` (function) [`progs/doomgeneric/m_menu.c:956`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L956) `void M_Episode(int choice)`
+- `M_DrawOptions` (function) [`progs/doomgeneric/m_menu.c:987`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L987) `void M_DrawOptions(void)`
+- `M_Options` (function) [`progs/doomgeneric/m_menu.c:1007`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1007) `void M_Options(int choice)`
+- `M_ChangeMessages` (function) [`progs/doomgeneric/m_menu.c:1017`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1017) `void M_ChangeMessages(int choice)` -- Toggle messages on/off
+- `M_EndGameResponse` (function) [`progs/doomgeneric/m_menu.c:1035`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1035) `void M_EndGameResponse(int key)` -- M_EndGame
+- `M_EndGame` (function) [`progs/doomgeneric/m_menu.c:1045`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1045) `void M_EndGame(int choice)`
+- `M_ReadThis` (function) [`progs/doomgeneric/m_menu.c:1069`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1069) `void M_ReadThis(int choice)` -- M_ReadThis
+- `M_ReadThis2` (function) [`progs/doomgeneric/m_menu.c:1075`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1075) `void M_ReadThis2(int choice)`
+- `M_FinishReadThis` (function) [`progs/doomgeneric/m_menu.c:1093`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1093) `void M_FinishReadThis(int choice)`
+- `M_QuitResponse` (function) [`progs/doomgeneric/m_menu.c:1131`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1131) `void M_QuitResponse(int key)`
+- `M_SelectEndMessage` (function) [`progs/doomgeneric/m_menu.c:1147`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1147) `static char *M_SelectEndMessage(void)`
+- `M_QuitDOOM` (function) [`progs/doomgeneric/m_menu.c:1168`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1168) `void M_QuitDOOM(int choice)`
+- `M_ChangeSensitivity` (function) [`progs/doomgeneric/m_menu.c:1179`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1179) `void M_ChangeSensitivity(int choice)`
+- `M_ChangeDetail` (function) [`progs/doomgeneric/m_menu.c:1197`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1197) `void M_ChangeDetail(int choice)`
+- `M_SizeDisplay` (function) [`progs/doomgeneric/m_menu.c:1213`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1213) `void M_SizeDisplay(int choice)`
+- `M_DrawThermo` (function) [`progs/doomgeneric/m_menu.c:1244`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1244) `void
+M_DrawThermo
+( int	x,
+  int	y,
+  int	thermWidth,
+  int	thermDot )`
+- `M_DrawEmptyCell` (function) [`progs/doomgeneric/m_menu.c:1270`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1270) `void
+M_DrawEmptyCell
+( menu_t*	menu,
+  int		item )`
+- `M_DrawSelCell` (function) [`progs/doomgeneric/m_menu.c:1279`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1279) `void
+M_DrawSelCell
+( menu_t*	menu,
+  int		item )`
+- `M_StartMessage` (function) [`progs/doomgeneric/m_menu.c:1289`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1289) `void
+M_StartMessage
+( char*		string,
+  void*		routine,
+  boolean	input )`
+- `M_StopMessage` (function) [`progs/doomgeneric/m_menu.c:1304`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1304) `void M_StopMessage(void)`
+- `M_StringWidth` (function) [`progs/doomgeneric/m_menu.c:1315`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1315) `int M_StringWidth(char* string)` -- Find string width from hu_font chars
+- `M_StringHeight` (function) [`progs/doomgeneric/m_menu.c:1338`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1338) `int M_StringHeight(char* string)` -- Find string height from hu_font chars
+- `M_WriteText` (function) [`progs/doomgeneric/m_menu.c:1357`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1357) `void
+M_WriteText
+( int		x,
+  int		y,
+  char*		string)`
+- `IsNullKey` (function) [`progs/doomgeneric/m_menu.c:1403`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1403) `static boolean IsNullKey(int key)`
+- `M_Responder` (function) [`progs/doomgeneric/m_menu.c:1416`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1416) `boolean M_Responder (event_t* ev)` -- M_Responder
+- `M_StartControlPanel` (function) [`progs/doomgeneric/m_menu.c:1899`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1899) `void M_StartControlPanel (void)` -- M_StartControlPanel
+- `M_DrawOPLDev` (function) [`progs/doomgeneric/m_menu.c:1913`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1913) `static void M_DrawOPLDev(void)`
+- `I_OPL_DevMessages` (function) [`progs/doomgeneric/m_menu.c:1915`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1915) `extern void I_OPL_DevMessages(char *, size_t);`
+- `M_Drawer` (function) [`progs/doomgeneric/m_menu.c:1951`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L1951) `void M_Drawer (void)` -- M_Drawer Called after the view has been rendered, but before it has been blitted.
+- `M_ClearMenus` (function) [`progs/doomgeneric/m_menu.c:2041`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L2041) `void M_ClearMenus (void)` -- M_ClearMenus
+- `M_SetupNextMenu` (function) [`progs/doomgeneric/m_menu.c:2054`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L2054) `void M_SetupNextMenu(menu_t *menudef)` -- M_SetupNextMenu
+- `M_Ticker` (function) [`progs/doomgeneric/m_menu.c:2064`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L2064) `void M_Ticker (void)` -- M_Ticker
+- `M_Init` (function) [`progs/doomgeneric/m_menu.c:2077`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c#L2077) `void M_Init (void)` -- M_Init
+
+## progs/doomgeneric/m_menu.h
+Depends on: [`progs/doomgeneric/d_event.h`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_event.h)
+Imported by: [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_main.c), [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/d_net.c), [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/g_game.c), [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.c), [`progs/doomgeneric/r_main.c`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/r_main.c)
+- `M_Ticker` (function) [`progs/doomgeneric/m_menu.h:40`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.h#L40) `void M_Ticker (void);` -- Called by main loop, only used for menu (skull cursor) animation.
+- `M_Drawer` (function) [`progs/doomgeneric/m_menu.h:44`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.h#L44) `void M_Drawer (void);` -- Called by main loop, draws the menus directly into the screen buffer.
+- `M_Init` (function) [`progs/doomgeneric/m_menu.h:48`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.h#L48) `void M_Init (void);` -- Called by D_DoomMain, loads the config file.
+- `M_StartControlPanel` (function) [`progs/doomgeneric/m_menu.h:52`](https://github.com/grisuno/miniOS/blob/6329f2bdfc80b1d9af557cae37be4b720dd1c463/progs/doomgeneric/m_menu.h#L52) `void M_StartControlPanel (void);` -- Called by intro code to force menu up upon a keypress, does nothing if menu is already up.
 
 
 Next: [API_p13.md](Agent-API_p13)
