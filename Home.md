@@ -1,13 +1,13 @@
 # Second Brain
 
-*Last synthesized: 2026-10-16 | 579 files | 11 concept pages | offline, zero tokens*
+*Last synthesized: 2026-10-19 | 586 files | 11 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on `string.c`, `doomtype.h`, `doomdef.h`. Architecturally it is 5 layers, dominant utility (450 files) across 11 import-based communities. Recorded risk surface: 0 security findings and 1 dependency cycles.
+The codebase centres on `string.c`, `doomtype.h`, `doomdef.h`. Architecturally it is 5 layers, dominant utility (454 files) across 11 import-based communities. Recorded risk surface: 0 security findings and 1 dependency cycles.
 
 Surprising tissue lives between headers: kernel, progs/doomgeneric: d_englsh, progs/src: 13 extracted cross-community imports and 7 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
@@ -17,14 +17,14 @@ Open work clusters around documentation (89% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 579 |
-| Symbols | 12812 |
-| Resolved imports | 1384 |
+| Files | 586 |
+| Symbols | 12947 |
+| Resolved imports | 1392 |
 | Languages | S, c, h, lua, py, s, sh |
 | Communities | 11 |
-| Doc coverage | 89% (514/579 files) |
+| Doc coverage | 89% (521/586 files) |
 | Security findings | 0 |
-| Estimated read cost | ~232140 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~234899 tokens (chars/4, offline so $0) |
 | Large files (>256KB, maybe generated) | 1: `sign.s` |
 
 ## Reading Order
@@ -42,25 +42,25 @@ readmenator query "<question>" --target miniOS
 
 - [headers: kernel (137 files, cohesion 0.90)](community_0_headers_kernel)
 - [progs/doomgeneric: d_englsh (99 files, cohesion 0.66)](community_1_progs_doomgeneric_d_englsh)
-- [progs/src (86 files, cohesion 0.72)](community_2_progs_src)
+- [progs/src (84 files, cohesion 0.71)](community_2_progs_src)
 - [progs/doomgeneric: p_spec (69 files, cohesion 0.56)](community_3_progs_doomgeneric_p_spec)
-- [tools: tls_crypto (37 files, cohesion 0.76)](community_4_tools_tls_crypto)
+- [tools: tls_crypto (44 files, cohesion 0.77)](community_4_tools_tls_crypto)
 - [headers: vga_fb (17 files, cohesion 0.72)](community_5_headers_vga_fb)
 - [progs/doomgeneric: net_defs (13 files, cohesion 0.42)](community_6_progs_doomgeneric_net_defs)
 - [headers: batch (3 files, cohesion 0.67)](community_7_headers_batch)
 - [headers: tick (3 files, cohesion 0.67)](community_8_headers_tick)
 - [tools: doom_pwad (2 files, cohesion 1.00)](community_9_tools_doom_pwad)
-- [orphans (113 files, cohesion 0.00)](community_10_orphans)
+- [orphans (115 files, cohesion 0.00)](community_10_orphans)
 
 ## God Nodes
 
 | File | Score |
 |------|-------|
-| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c) | 175.3 |
-| [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomtype.h) | 101.4 |
-| [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomdef.h) | 90.9 |
-| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls.c) | 85.7 |
-| [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomstat.h) | 84.8 |
+| [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/string.c) | 177.3 |
+| [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/doomtype.h) | 101.4 |
+| [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/doomdef.h) | 90.9 |
+| [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/syscalls.c) | 89.6 |
+| [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/doomstat.h) | 84.8 |
 
 ## Strongest Connections
 

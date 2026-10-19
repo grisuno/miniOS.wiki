@@ -49,7 +49,7 @@ Previous: [KB_drivers.md](Agent-KB_drivers)
   - `VBLK_REQ_OUT` (macro, line 51) `#define VBLK_REQ_OUT`
   - `VBLK_TMO_MS` (macro, line 53) `#define VBLK_TMO_MS`
   - `VBLK_SECTOR` (macro, line 54) `#define VBLK_SECTOR`
-- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/driver.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/pci.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/virtio_blk.h)
+- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/driver.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/drivers/pci.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/drivers/virtio_blk.h)
 
 ## drivers/virtio_net.c
 - Doc: Docstring: drivers/virtio_net.c -- Polled legacy virtio-net driver.
@@ -103,7 +103,7 @@ int vnet_init(void)`
   - `VNET_CFG_MAC` (macro, line 59) `#define VNET_CFG_MAC`
   - `VNET_CFG_STATUS` (macro, line 60) `#define VNET_CFG_STATUS`
   - `VNET_ST_LINK_UP` (macro, line 61) `#define VNET_ST_LINK_UP`
-- Depends on: [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/pci.h), [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/virtio_net.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/net.h)
+- Depends on: [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/drivers/pci.h), [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/drivers/virtio_net.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/net.h)
 
 ## drivers/xhci.c
 - Doc: xHCI host controller driver, polled event ring.
@@ -332,6 +332,6 @@ int vnet_init(void)`
   - `XHC_TRT_OUT` (macro, line 927) `#define XHC_TRT_OUT`
   - `XHC_TRT_IN` (macro, line 928) `#define XHC_TRT_IN`
   - `XHC_CONTROL_TRIES` (macro, line 1047) `#define XHC_CONTROL_TRIES`
-- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/arch/x86/hal_io.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/pci.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/drivers/xhci.h)
-- Imported by: [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_usbblk.c), [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_usbhid.c), [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_xhci.c)
+- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/arch/x86/hal_io.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/drivers/pci.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/drivers/xhci.h)
+- Imported by: [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/tests/test_usbblk.c), [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/tests/test_usbhid.c), [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/tests/test_xhci.c)
 

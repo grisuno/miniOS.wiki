@@ -1,6 +1,16 @@
 # Subsystem: src (page 3 of 3)
 Previous: [KB_src_p2.md](Agent-KB_src_p2)
 
+## progs/src/shell.py
+- Doc: pybash: a Python shell layer on top of MiniOS's C shell.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `run_capture` (function, line 20) `def run_capture(cmd, args)`
+  - `expand` (function, line 30) `def expand(line, env)`
+  - `main` (function, line 36) `def main()`
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/lua/minios.c)
+
 ## progs/src/sign.c
 - Doc: in-OS Ed25519 code signer for MiniOS secure boot.
 - Layer: utility
@@ -176,12 +186,24 @@ static void sign_rotr(unsigned int *lo, un...`
   - `test_bin_json` (function, line 239) `def test_bin_json()`
   - `test_bin_freedom` (function, line 253) `def test_bin_freedom()`
   - `main` (function, line 261) `def main()`
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/lua/minios.c)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/lua/minios.c)
 
 ## progs/src/test_all.sh
 - Doc: comprehensive non-interactive test suite for MiniOS.
 - Layer: testing
 - Language: sh
+
+## progs/src/test_py.py
+- Doc: in-OS Python checks for src/test_all.sh (docs/spec/python.md).
+- Layer: testing
+- Language: py
+- Symbols:
+  - `check` (function, line 12) `def check(name, cond)`
+  - `_asyncio_double` (function, line 72) `def _asyncio_double(n, ms)`
+  - `_asyncio_main` (function, line 77) `def _asyncio_main()`
+  - `_asyncio_wire_check` (function, line 81) `def _asyncio_wire_check(host, port)`
+  - `_one` (function, line 82) `def _one()`
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c), [`progs/micropython/variants/minios/lib/mip.py`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/micropython/variants/minios/lib/mip.py)
 
 ## progs/src/thdemo.c
 - Doc: Producer-consumer over mthreads (roadmap Phase 1, M1).
@@ -198,7 +220,7 @@ static void sign_rotr(unsigned int *lo, un...`
   - `BUFSZ` (macro, line 24) `#define BUFSZ`
   - `EXPECTED_N` (macro, line 26) `#define EXPECTED_N`
   - `EXPECTED_SUM` (macro, line 27) `#define EXPECTED_SUM`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/src/mthreads.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/src/mthreads.h)
 
 ## progs/src/w1.c
 - Layer: utility

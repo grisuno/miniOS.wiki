@@ -4,66 +4,66 @@
 
 These files have the most connections. Changes here have high blast radius.
 
-- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c) (score: 175.30, imported by 87 files)
-- [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomtype.h) (score: 101.40, imported by 50 files)
-- [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomdef.h) (score: 90.90, imported by 41 files)
-- [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls.c) (score: 85.70)
-- [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/doomstat.h) (score: 84.80, imported by 34 files)
-- [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/z_zone.h) (score: 81.30, imported by 40 files)
-- [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_system.h) (score: 81.20, imported by 38 files)
-- [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_main.c) (score: 80.90)
-- [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_abi.h) (score: 77.60, imported by 31 files)
-- [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/sched.h) (score: 75.80, imported by 28 files)
+- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/string.c) (score: 177.30, imported by 88 files)
+- [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/doomtype.h) (score: 101.40, imported by 50 files)
+- [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/doomdef.h) (score: 90.90, imported by 41 files)
+- [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/syscalls.c) (score: 89.60)
+- [`progs/doomgeneric/doomstat.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/doomstat.h) (score: 84.80, imported by 34 files)
+- [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/z_zone.h) (score: 81.30, imported by 40 files)
+- [`progs/doomgeneric/i_system.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/i_system.h) (score: 81.20, imported by 38 files)
+- [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/d_main.c) (score: 80.90)
+- [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/minios_abi.h) (score: 77.60, imported by 31 files)
+- [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/sched.h) (score: 75.80, imported by 28 files)
 
 ## Blast Radius (change impact)
 
 Editing these files can break the listed number of dependents. Run their tests after any change.
 
-- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c) -- 50 direct, 87 total dependents
-- [`progs/doomgeneric/d_mode.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_mode.h) -- 6 direct, 60 total dependents
-- [`progs/doomgeneric/d_think.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_think.h) -- 3 direct, 57 total dependents
-- [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_fixed.h) -- 9 direct, 54 total dependents
-- [`progs/doomgeneric/v_patch.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/v_patch.h) -- 2 direct, 54 total dependents
-- [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/i_video.h) -- 18 direct, 53 total dependents
-- [`progs/doomgeneric/sha1.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/sha1.h) -- 5 direct, 53 total dependents
-- [`progs/doomgeneric/tables.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/tables.h) -- 6 direct, 53 total dependents
-- [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/minios_abi.h) -- 31 direct, 53 total dependents
-- [`progs/doomgeneric/info.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/info.h) -- 4 direct, 52 total dependents
+- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/string.c) -- 50 direct, 88 total dependents
+- [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/minios_abi.h) -- 31 direct, 59 total dependents
+- [`progs/doomgeneric/m_fixed.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/m_fixed.h) -- 9 direct, 58 total dependents
+- [`progs/doomgeneric/d_mode.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/d_mode.h) -- 6 direct, 56 total dependents
+- [`progs/doomgeneric/d_think.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/d_think.h) -- 3 direct, 56 total dependents
+- [`progs/doomgeneric/tables.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/tables.h) -- 6 direct, 56 total dependents
+- [`progs/doomgeneric/info.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/info.h) -- 4 direct, 54 total dependents
+- [`progs/doomgeneric/v_patch.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/v_patch.h) -- 2 direct, 54 total dependents
+- [`progs/doomgeneric/d_ticcmd.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/d_ticcmd.h) -- 6 direct, 53 total dependents
+- [`progs/doomgeneric/i_video.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/i_video.h) -- 18 direct, 53 total dependents
 
 ## Hotspots (complexity + centrality)
 
-- [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/syscalls.c) -- complexity: 0.6, centrality: 0.7, combined: 0.7
-- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/string.c) -- complexity: 0.0, centrality: 1.0, combined: 0.6
-- [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/d_main.c) -- complexity: 0.1, centrality: 0.9, combined: 0.6
-- [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/shell.c) -- complexity: 0.2, centrality: 0.7, combined: 0.5
-- [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/g_game.c) -- complexity: 0.1, centrality: 0.8, combined: 0.5
-- [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/kernel.h) -- complexity: 1.0, centrality: 0.2, combined: 0.5
-- [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/st_stuff.c) -- complexity: 0.3, centrality: 0.5, combined: 0.5
-- [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/vga_fb.c) -- complexity: 0.5, centrality: 0.4, combined: 0.4
-- [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/sched.c) -- complexity: 0.3, centrality: 0.4, combined: 0.4
-- [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/m_menu.c) -- complexity: 0.2, centrality: 0.5, combined: 0.4
+- [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/syscalls.c) -- complexity: 0.6, centrality: 0.7, combined: 0.7
+- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/string.c) -- complexity: 0.0, centrality: 1.0, combined: 0.6
+- [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/d_main.c) -- complexity: 0.1, centrality: 0.9, combined: 0.6
+- [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/shell.c) -- complexity: 0.2, centrality: 0.7, combined: 0.5
+- [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/g_game.c) -- complexity: 0.1, centrality: 0.8, combined: 0.5
+- [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/kernel.h) -- complexity: 1.0, centrality: 0.2, combined: 0.5
+- [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/st_stuff.c) -- complexity: 0.3, centrality: 0.5, combined: 0.4
+- [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/vga_fb.c) -- complexity: 0.5, centrality: 0.4, combined: 0.4
+- [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/sched.c) -- complexity: 0.3, centrality: 0.4, combined: 0.4
+- [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/m_menu.c) -- complexity: 0.2, centrality: 0.5, combined: 0.4
 
 ## Dependency Cycles
 
 Circular dependencies. Refactor to break the cycle.
 
-- [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_data.h) -> [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_state.h) -> [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/progs/doomgeneric/r_data.h)
+- [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/r_data.h) -> [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/r_state.h) -> [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/doomgeneric/r_data.h)
 
 ## Layer Violations
 
-- [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_httpd.c) (testing) -> [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/httpd.h) (presentation): testing must not import presentation
-- [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_wm.c) (testing) -> [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_render.h) (presentation): testing must not import presentation
-- [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/tests/test_wm.c) (testing) -> [`headers/wm_layout.h`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/headers/wm_layout.h) (presentation): testing must not import presentation
+- [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/tests/test_httpd.c) (testing) -> [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/httpd.h) (presentation): testing must not import presentation
+- [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/tests/test_wm.c) (testing) -> [`headers/wm_render.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/wm_render.h) (presentation): testing must not import presentation
+- [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/tests/test_wm.c) (testing) -> [`headers/wm_layout.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/headers/wm_layout.h) (presentation): testing must not import presentation
 
 ## Dataflow Issues (INFERRED, review each lead)
 
-- [`boot/uefi_stub.c:518`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/boot/uefi_stub.c#L518) `efi_main` [UNCHECKED_ALLOC] `rc`: Result of allocator stored in `rc` is never checked against NULL.
-- [`drivers/sb16.c:259`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/sb16.c#L259) `sb16_pump` [DEAD_STORE] `dst`: `dst` assigned at line 259 but never read afterwards.
-- [`drivers/sb16.c:531`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/sb16.c#L531) `sb16_init` [DEAD_STORE] `major`: `major` assigned at line 531 but never read afterwards.
-- [`drivers/virtio_blk.c:169`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_blk.c#L169) `vblk_desc` [DEAD_STORE] `d`: `d` assigned at line 169 but never read afterwards.
-- [`drivers/virtio_blk.c:189`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_blk.c#L189) `vblk_avail_push` [DEAD_STORE] `a`: `a` assigned at line 189 but never read afterwards.
-- [`drivers/virtio_net.c:146`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/drivers/virtio_net.c#L146) `vnet_desc` [DEAD_STORE] `d`: `d` assigned at line 146 but never read afterwards.
-- [`fs/kfile.c:103`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/fs/kfile.c#L103) `kpipe_pair` [DEAD_STORE] `ref`: `ref` assigned at line 103 but never read afterwards.
-- [`kernel/loader.c:932`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/loader.c#L932) `ldso_bind_into` [UNINIT_USE] `symname`: `symname` may be read before initialization (declared line 896).
-- [`kernel/loader.c:1278`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/loader.c#L1278) `load_exec_elf` [DEAD_STORE] `base`: `base` assigned at line 1278 but never read afterwards.
-- [`kernel/loader.c:1283`](https://github.com/grisuno/miniOS/blob/38764aba0302fd0e20e2ed0931ffbfe7fb9ffcf6/kernel/loader.c#L1283) `load_exec_elf` [DEAD_STORE] `max_end`: `max_end` assigned at line 1283 but never read afterwards.
+- [`boot/uefi_stub.c:518`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/boot/uefi_stub.c#L518) `efi_main` [UNCHECKED_ALLOC] `rc`: Result of allocator stored in `rc` is never checked against NULL.
+- [`drivers/sb16.c:259`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/drivers/sb16.c#L259) `sb16_pump` [DEAD_STORE] `dst`: `dst` assigned at line 259 but never read afterwards.
+- [`drivers/sb16.c:531`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/drivers/sb16.c#L531) `sb16_init` [DEAD_STORE] `major`: `major` assigned at line 531 but never read afterwards.
+- [`drivers/virtio_blk.c:169`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/drivers/virtio_blk.c#L169) `vblk_desc` [DEAD_STORE] `d`: `d` assigned at line 169 but never read afterwards.
+- [`drivers/virtio_blk.c:189`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/drivers/virtio_blk.c#L189) `vblk_avail_push` [DEAD_STORE] `a`: `a` assigned at line 189 but never read afterwards.
+- [`drivers/virtio_net.c:146`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/drivers/virtio_net.c#L146) `vnet_desc` [DEAD_STORE] `d`: `d` assigned at line 146 but never read afterwards.
+- [`fs/kfile.c:103`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/fs/kfile.c#L103) `kpipe_pair` [DEAD_STORE] `ref`: `ref` assigned at line 103 but never read afterwards.
+- [`kernel/loader.c:932`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/loader.c#L932) `ldso_bind_into` [UNINIT_USE] `symname`: `symname` may be read before initialization (declared line 896).
+- [`kernel/loader.c:1278`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/loader.c#L1278) `load_exec_elf` [DEAD_STORE] `base`: `base` assigned at line 1278 but never read afterwards.
+- [`kernel/loader.c:1283`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/loader.c#L1283) `load_exec_elf` [DEAD_STORE] `max_end`: `max_end` assigned at line 1283 but never read afterwards.
