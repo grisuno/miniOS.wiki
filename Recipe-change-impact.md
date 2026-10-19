@@ -1,6 +1,6 @@
 # Recipe: Change a File Safely
 
-Riskiest file: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/string.c) (88 dependents)
+Riskiest file: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/string.c) (89 dependents)
 
 1. Who depends on it: `grep -n -- '-> `<file>`' readmenator-agent/ARCHITECTURE*.md`
 2. Its public surface: `grep -n '`<file>:' readmenator-agent/API*.md`

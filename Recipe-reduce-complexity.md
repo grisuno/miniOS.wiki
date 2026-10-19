@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/syscalls.c)
+Target hotspot: [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/syscalls.c)
 (complexity 0.6, centrality 0.7)
 
 1. Read dependents: `grep -n 'kernel/syscalls.c' readmenator-agent/ARCHITECTURE*.md`

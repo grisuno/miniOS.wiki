@@ -15,7 +15,7 @@
   - `request` (method, line 28) `def request(self, method, params)`
   - `tool` (method, line 46) `def tool(self, name, params)`
   - `close` (method, line 54) `def close(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
 
 ## mcp/mcp_dogfood.py
 - Doc: Dogfood: drive minios_mcp.py over stdio JSON-RPC and install the freedom addon from a git repo...
@@ -28,7 +28,7 @@
   - `request` (method, line 40) `def request(self, method, params)`
   - `tool` (method, line 58) `def tool(self, name, params)`
   - `close` (method, line 68) `def close(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
 
 ## mcp/minios_addons.py
 - Doc: MiniOS addon marketplace (lazyaddons-style).
@@ -51,8 +51,8 @@
   - `__init__` (method, line 380) `def __init__(self, path)`
   - `load` (method, line 383) `def load(self)`
   - `save` (method, line 393) `def save(self, addons)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
-- Imported by: [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/mcp/minios_mcp.py)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
+- Imported by: [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/mcp/minios_mcp.py)
 
 ## mcp/minios_mcp.py
 - Doc: MiniOS MCP bridge.
@@ -110,7 +110,7 @@
   - `_addons_list` (method, line 842) `def _addons_list(self)`
   - `_addon_install` (method, line 863) `def _addon_install(self, args)`
   - `_reply` (method, line 884) `def _reply(self, msg)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c), [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/mcp/minios_addons.py)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c), [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/mcp/minios_addons.py)
 
 ## mcp/mutate_mcp.sh
 - Doc: Mutation testing for the MiniOS MCP bridge.

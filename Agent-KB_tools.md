@@ -7,7 +7,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
 - Language: c
 - Symbols:
   - `main` (function, line 14) `int main(void)`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/progs/minios_abi.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/minios_abi.h)
 
 ## tools/boot_run.sh
 - Doc: boot the MiniOS image in QEMU and drive the shell over the serial console with a list of...
@@ -34,7 +34,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `qmp` (method, line 165) `def qmp(self, obj)`
   - `headless` (method, line 182) `def headless(self)`
   - `proxy` (method, line 195) `def proxy(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
 
 ## tools/check_abi_numbers.py
 - Doc: MiniOS syscall numbers vs Linux x86-64 truth.
@@ -179,7 +179,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `vertex` (function, line 386) `def vertex(x, y)`
   - `payload` (function, line 650) `def payload(name)`
   - `check_multiple` (function, line 655) `def check_multiple(name, fmt)`
-- Imported by: [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/tests/test_doom_pwad.py)
+- Imported by: [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_doom_pwad.py)
 
 ## tools/extract_shell.py
 - Doc: tools/extract_shell.py -- Plan for Phase 6.1 shell extraction.
@@ -195,7 +195,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `main` (function, line 27) `def main()`
   - `send` (function, line 65) `def send(line)`
   - `quit_doom` (function, line 70) `def quit_doom()`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
 
 ## tools/gen_desktop_pngs.py
 - Doc: build MiniOS desktop art from user-supplied PNGs.
@@ -345,7 +345,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `request` (method, line 56) `def request(self, method, params)`
   - `tool` (method, line 77) `def tool(self, name, params)`
   - `close` (method, line 87) `def close(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
 
 ## tools/minios_gui.py
 - Doc: — inject VGA-mode input and capture the framebuffer.
@@ -361,7 +361,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `mouse` (method, line 98) `def mouse(self, dx, dy, click)`
   - `key` (method, line 108) `def key(self, qcode, up)`
   - `screendump` (method, line 114) `def screendump(self, path)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
 
 ## tools/minios_hyper.py
 - Doc: host-side ring-minus-one debugger for MiniOS.
@@ -419,7 +419,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `sys_trace` (method, line 465) `def sys_trace(self)`
   - `_last_frames` (method, line 476) `def _last_frames(self)`
   - `check` (function, line 495) `def check(ok, msg)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d6cb4257d1814ba14b328e6f26936e012e546597/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
 
 ## tools/mkcpyzip.py
 - Doc: pack a CPython Lib tree into a zipimport stdlib.
