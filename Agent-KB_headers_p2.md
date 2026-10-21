@@ -422,8 +422,8 @@ Previous: [KB_headers.md](Agent-KB_headers)
   - `LINUX_PROT_EXEC` (macro, line 804) `#define LINUX_PROT_EXEC`
   - `KFD_MAX` (macro, line 845) `#define KFD_MAX`
   - `KEVENT_MAX` (macro, line 881) `#define KEVENT_MAX`
-- Depends on: [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/ldso.h), [`headers/pipe.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/pipe.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/spinlock.h), [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/vma.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/minios_abi.h)
-- Imported by: [`headers/editor.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/editor.h), [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/shell.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/spawn.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/tls_port.h)
+- Depends on: [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/ldso.h), [`headers/pipe.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/pipe.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/spinlock.h), [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/vma.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minios_abi.h)
+- Imported by: [`headers/editor.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/editor.h), [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/shell.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/spawn.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/tls_port.h)
 
 ## headers/ktime.h
 - Doc: pure time-conversion helpers shared by the kernel clock
@@ -435,7 +435,7 @@ Previous: [KB_headers.md](Agent-KB_headers)
   - `wall_us_from_parts` (function, line 30) `static inline unsigned long wall_us_from_parts(unsigned long base_sec,
                           ...`
   - `KTIME_H` (macro, line 2) `#define KTIME_H`
-- Imported by: [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/syscalls.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c), [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_ktime.c)
+- Imported by: [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/syscalls.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/time.c), [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_ktime.c)
 
 ## headers/ldso.h
 - Doc: Docstring: headers/ldso.h -- minimal dynamic-linking (T8 ld.so) contract.
@@ -487,7 +487,7 @@ Previous: [KB_headers.md](Agent-KB_headers)
   - `LDSO_SHN_UNDEF` (macro, line 49) `#define LDSO_SHN_UNDEF`
   - `LDSO_SYM_SIZE` (macro, line 50) `#define LDSO_SYM_SIZE`
   - `LDSO_RELA_SIZE` (macro, line 51) `#define LDSO_RELA_SIZE`
-- Imported by: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/kernel.h), [`kernel/ldso_parse.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/ldso_parse.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/loader.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/mm/paging.c), [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_ldso.c)
+- Imported by: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/kernel.h), [`kernel/ldso_parse.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/ldso_parse.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/loader.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/mm/paging.c), [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_ldso.c)
 
 
 Next: [KB_headers_p3.md](Agent-KB_headers_p3)

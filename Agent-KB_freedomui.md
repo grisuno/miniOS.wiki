@@ -20,15 +20,17 @@
   - `freedomui_sys_yield` (function, line 242) `static long freedomui_sys_yield(void)`
   - `fui_append` (function, line 249) `static long fui_append(char *dst, long pos, char *src, long cap)`
   - `fui_strlen` (function, line 267) `static long fui_strlen(char *s, long cap)`
-  - `fui_split_url` (function, line 283) `static long fui_split_url(FreedomUiConfig *c, char *url, char *host, char *path, long *port, long...`
-  - `fui_parse_headers` (function, line 352) `static long fui_parse_headers(FreedomUiConfig *c, char *hdr, long *status, long *clen, long *hasc...`
-  - `fui_fetch_raw` (function, line 470) `static long fui_fetch_raw(FreedomUiConfig *c, char *host, char *path, long port, long secure)`
-  - `fui_render` (function, line 698) `static long fui_render(FreedomUiConfig *c, size_t off)`
-  - `fui_browse` (function, line 817) `static long fui_browse(FreedomUiConfig *c)`
-  - `freedomui_selftest` (function, line 896) `static long freedomui_selftest(void)`
-  - `freedomui_host_probe` (function, line 984) `static long freedomui_host_probe(FreedomUiConfig *c)`
-  - `freedomui_host_entry` (function, line 1067) `int freedomui_host_entry(FreedomUiConfig *c)`
-  - `main` (function, line 1072) `int main(int argc, char **argv)`
+  - `fui_has_scheme` (function, line 285) `static int fui_has_scheme(const char *s, const char *scheme)`
+  - `fui_is_http_scheme` (function, line 309) `static int fui_is_http_scheme(const char *s)`
+  - `fui_split_url` (function, line 314) `static long fui_split_url(FreedomUiConfig *c, char *url, char *host, char *path, long *port, long...`
+  - `fui_parse_headers` (function, line 383) `static long fui_parse_headers(FreedomUiConfig *c, char *hdr, long *status, long *clen, long *hasc...`
+  - `fui_fetch_raw` (function, line 501) `static long fui_fetch_raw(FreedomUiConfig *c, char *host, char *path, long port, long secure)`
+  - `fui_render` (function, line 729) `static long fui_render(FreedomUiConfig *c, size_t off)`
+  - `fui_browse` (function, line 848) `static long fui_browse(FreedomUiConfig *c)`
+  - `freedomui_selftest` (function, line 927) `static long freedomui_selftest(void)`
+  - `freedomui_host_probe` (function, line 1015) `static long freedomui_host_probe(FreedomUiConfig *c)`
+  - `freedomui_host_entry` (function, line 1098) `int freedomui_host_entry(FreedomUiConfig *c)`
+  - `main` (function, line 1103) `int main(int argc, char **argv)`
   - `net_dns_resolve` (function, line 44) `int net_dns_resolve(const char *host);`
   - `tls_handshake` (function, line 45) `int tls_handshake(int fd, char *host);`
   - `tls_send` (function, line 46) `int tls_send(int fd, char *buf, int len);`
@@ -47,8 +49,8 @@
   - `FUI_FONT_W` (macro, line 61) `#define FUI_FONT_W`
   - `FUI_FONT_H` (macro, line 62) `#define FUI_FONT_H`
   - `FUI_TITLE_MAX` (macro, line 63) `#define FUI_TITLE_MAX`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/nk_palette.h)
-- Imported by: [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_freedomui.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nk_palette.h)
+- Imported by: [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_freedomui.c)
 
 ## progs/freedomui/media_unavailable.c
 - Doc: FreeDom media decoder entry points for a build
@@ -57,7 +59,7 @@
 - Symbols:
   - `write_all` (function, line 20) `static void write_all(int fd, const void *buf, size_t len)`
   - `media_decoder_run` (function, line 41) `void media_decoder_run(int out_fd, int cmd_fd)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c)
 
 ## progs/freedomui/platform_minios.c
 - Doc: MiniOS implementation of FreeDom's gui/platform.h.
@@ -109,7 +111,7 @@
   - `FREEDOM_GUI_KEY_F4` (macro, line 46) `#define FREEDOM_GUI_KEY_F4`
   - `FREEDOM_GUI_RGB_BPP` (macro, line 48) `#define FREEDOM_GUI_RGB_BPP`
   - `FREEDOM_GUI_RGB_PRESENT` (macro, line 50) `#define FREEDOM_GUI_RGB_PRESENT`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/freedomui/ps2_keymap.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/minios_abi.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/freedomui/ps2_keymap.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minios_abi.h)
 
 ## progs/freedomui/ps2_keymap.c
 - Doc: pure PS/2 set 1 scancode to keysym translator (US layout).
@@ -198,7 +200,7 @@
   - `ASCII_CR` (macro, line 86) `#define ASCII_CR`
   - `ASCII_ESC` (macro, line 87) `#define ASCII_ESC`
   - `ASCII_DEL` (macro, line 88) `#define ASCII_DEL`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/freedomui/ps2_keymap.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/freedomui/ps2_keymap.h)
 
 ## progs/freedomui/ps2_keymap.h
 - Doc: pure PS/2 set 1 scancode to keysym translator (US layout).
@@ -218,4 +220,4 @@
   - `PS2_CODE_EXTENDED` (macro, line 21) `#define PS2_CODE_EXTENDED`
   - `PS2_CODE_LIMIT` (macro, line 24) `#define PS2_CODE_LIMIT`
   - `PS2_TEXT_MAX` (macro, line 26) `#define PS2_TEXT_MAX`
-- Imported by: [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/freedomui/platform_minios.c), [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/freedomui/ps2_keymap.c), [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_ps2_keymap.c)
+- Imported by: [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/freedomui/platform_minios.c), [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/freedomui/ps2_keymap.c), [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_ps2_keymap.c)

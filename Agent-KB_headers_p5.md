@@ -26,7 +26,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `LINUX_SIGNAL_MAX` (macro, line 28) `#define LINUX_SIGNAL_MAX`
   - `LINUX_SIGNAL_EXIT_BASE` (macro, line 29) `#define LINUX_SIGNAL_EXIT_BASE`
   - `LINUX_EXIT_STATUS_MASK` (macro, line 30) `#define LINUX_EXIT_STATUS_MASK`
-- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/proc_sec.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/syscalls_proc.c)
+- Imported by: [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/proc_sec.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/syscalls.c), [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/syscalls_proc.c)
 
 ## headers/tick.h
 - Doc: Docstring: Tick listener bus contract.
@@ -49,7 +49,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `TICK_MAX_DESKTOP_LISTENERS` (macro, line 31) `#define TICK_MAX_DESKTOP_LISTENERS`
   - `TICK_MAX_USB_LISTENERS` (macro, line 34) `#define TICK_MAX_USB_LISTENERS`
   - `TICK_CONFIG_DEFAULT` (macro, line 37) `#define TICK_CONFIG_DEFAULT`
-- Imported by: [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/sched.c), [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/tick.c), [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_tick.c)
+- Imported by: [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/sched.c), [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/tick.c), [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_tick.c)
 
 ## headers/tlb.h
 - Doc: cross-CPU TLB shootdown (docs/spec/smp-sched.md, "TLB shootdown").
@@ -63,7 +63,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `tlb_shoot_acks` (variable, line 27) `extern volatile unsigned int tlb_shoot_acks;`
   - `TLB_H` (macro, line 10) `#define TLB_H`
   - `TLB_RELEASE_BATCH` (macro, line 13) `#define TLB_RELEASE_BATCH`
-- Imported by: [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/mm/paging.c), [`kernel/mm/tlb.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/mm/tlb.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/syscalls.c)
+- Imported by: [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/mm/paging.c), [`kernel/mm/tlb.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/mm/tlb.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/syscalls.c)
 
 ## headers/tls.h
 - Doc: tls_free_fd: Kernel built without the TLS engine (net/tls*.c unlinked): no session can ever...
@@ -143,7 +143,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `TLS_BN_4096_WORDS` (macro, line 62) `#define TLS_BN_4096_WORDS`
   - `TLS_BN_384_WORDS` (macro, line 63) `#define TLS_BN_384_WORDS`
   - `TLS_ROOT_COUNT` (macro, line 68) `#define TLS_ROOT_COUNT`
-- Imported by: [`net/net.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/net.c), [`net/tls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tls_test.c)
+- Imported by: [`net/net.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/net.c), [`net/tls.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tls_test.c)
 
 ## headers/tls_port.h
 - Doc: Portability shim between the MiniOS kernel and the host-side test
@@ -199,20 +199,14 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `TLS_RECV_TIMEOUT` (macro, line 113) `#define TLS_RECV_TIMEOUT`
   - `TLS_CLOSE` (macro, line 114) `#define TLS_CLOSE`
   - `TLS_FD_MAX` (macro, line 115) `#define TLS_FD_MAX`
-- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/kernel.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/net.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/time.c)
-- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tls_test.c)
+- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/kernel.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/net.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/time.c)
+- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/tls.c), [`net/tls_crypto.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/tls_crypto.c), [`net/tls_x509.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/tls_x509.c), [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/tls_u/tls_u_main.c), [`tls_test.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tls_test.c)
 
 ## headers/tls_roots.h
 - Doc: embedded CA roots (DER), generated by mkroots.sh.
 - Layer: utility
 - Language: h
-- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/net/tls.c)
-
-## headers/tls_test_roots.h
-- Doc: generated by tls_test.py; never built into the kernel.
-- Layer: testing
-- Language: h
-- Imported by: [`tls_test.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tls_test.c)
+- Imported by: [`net/tls.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/net/tls.c)
 
 ## headers/vga_fb.h
 - Doc: Framebuffer geometry.
@@ -230,70 +224,73 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `vga_fb_blit_nk_rgb_window` (function, line 76) `void vga_fb_blit_nk_rgb_window(void);`
   - `below` (function, line 99) `* file below (800x600 RGB PNG on the ramdisk, produced by * tools/gen_desktop_pngs.py) is decoded once per boot via...`
   - `vga_fb_init` (function, line 177) `void vga_fb_init(void);`
-  - `vga_fb_clear` (function, line 178) `void vga_fb_clear(void);`
-  - `vga_fb_pixel` (function, line 179) `void vga_fb_pixel(int x, int y, uint8_t color);`
-  - `vga_fb_rect` (function, line 180) `void vga_fb_rect(int x, int y, int w, int h, uint8_t color);`
-  - `vga_fb_pixel_rgb` (function, line 182) `void vga_fb_pixel_rgb(int x, int y, uint8_t r, uint8_t g, uint8_t b);`
-  - `vga_fb_rect_rgb` (function, line 183) `void vga_fb_rect_rgb(int x, int y, int w, int h, uint8_t r, uint8_t g, uint8_t b);`
-  - `vga_fb_char` (function, line 184) `void vga_fb_char(int col, int row, char c, uint8_t fg, uint8_t bg);`
-  - `vga_fb_str` (function, line 185) `void vga_fb_str(int col, int row, const char *s, uint8_t fg, uint8_t bg);`
-  - `vga_fb_putc_term` (function, line 186) `void vga_fb_putc_term(char c);`
-  - `vga_fb_puts_term` (function, line 187) `void vga_fb_puts_term(const char *s);`
-  - `term_clear` (function, line 188) `void term_clear(void);`
-  - `vga_fb_text_cursor` (function, line 189) `void vga_fb_text_cursor(int col);`
-  - `vga_fb_hide_text_cursor` (function, line 190) `void vga_fb_hide_text_cursor(void);`
-  - `fb_read_packed` (function, line 193) `unsigned long fb_read_packed(int x, int y);`
-  - `fb_write_packed` (function, line 194) `void fb_write_packed(int x, int y, unsigned long rgb);`
-  - `vga_fb_draw_desktop` (function, line 195) `void vga_fb_draw_desktop(void);`
-  - `vga_fb_toggle_fullscreen` (function, line 196) `void vga_fb_toggle_fullscreen(void);`
-  - `vga_fb_move_terminal` (function, line 197) `void vga_fb_move_terminal(int dx, int dy);`
-  - `vga_fb_snap_window` (function, line 198) `void vga_fb_snap_window(int zone);`
-  - `vga_fb_resize` (function, line 199) `void vga_fb_resize(int dcols, int drows);`
-  - `vga_fb_reset_default` (function, line 200) `void vga_fb_reset_default(void);`
-  - `vga_fb_toggle_minimize` (function, line 201) `void vga_fb_toggle_minimize(void);`
-  - `vga_fb_is_minimized` (function, line 202) `int vga_fb_is_minimized(void);`
-  - `vga_fb_is_fullscreen` (function, line 203) `int vga_fb_is_fullscreen(void);`
-  - `vga_fb_gfx_set_fullscreen` (function, line 211) `int vga_fb_gfx_set_fullscreen(int on);`
-  - `vga_fb_gfx_set_hidden` (function, line 212) `int vga_fb_gfx_set_hidden(int hide);`
-  - `vga_fb_gfx_view_name` (function, line 213) `const char *vga_fb_gfx_view_name(void);`
-  - `vga_fb_gfx_origin` (function, line 214) `void vga_fb_gfx_origin(int *x, int *y);`
-  - `vga_fb_gfx_map_mouse` (function, line 215) `void vga_fb_gfx_map_mouse(int *x, int *y);`
-  - `fb_write_row_packed` (function, line 217) `void fb_write_row_packed(int x, int y, const unsigned int *src, int n);`
-  - `fb_read_row_packed` (function, line 218) `void fb_read_row_packed(int x, int y, unsigned int *dst, int n);`
-  - `vga_fb_close_active` (function, line 219) `int vga_fb_close_active(void);`
-  - `vga_fb_focus_next` (function, line 223) `void vga_fb_focus_next(void);`
-  - `vga_fb_focus_id` (function, line 224) `int vga_fb_focus_id(int id);`
-  - `vga_fb_focus_get` (function, line 225) `int vga_fb_focus_get(void);`
-  - `vga_fb_focus_event` (function, line 228) `const wm_notify_event_t *vga_fb_focus_event(void);`
-  - `vga_fb_focus_report` (function, line 229) `void vga_fb_focus_report(int before, int source);`
-  - `vga_fb_theme_name` (function, line 230) `int vga_fb_theme_name(char *dst, int cap);`
-  - `vga_fb_ps2_owner` (function, line 236) `int vga_fb_ps2_owner(int pid);`
-  - `vga_fb_nterms_get` (function, line 237) `int vga_fb_nterms_get(void);`
-  - `vga_fb_term_split` (function, line 238) `int vga_fb_term_split(void);`
-  - `vga_fb_term_close_focused` (function, line 239) `int vga_fb_term_close_focused(void);`
-  - `vga_fb_tile_all` (function, line 240) `void vga_fb_tile_all(void);`
-  - `vga_fb_layout_set` (function, line 241) `int vga_fb_layout_set(int mode);`
-  - `vga_fb_layout_cycle` (function, line 242) `void vga_fb_layout_cycle(void);`
-  - `vga_fb_layout_get` (function, line 243) `int vga_fb_layout_get(void);`
-  - `vga_fb_layout_name` (function, line 244) `const char *vga_fb_layout_name(void);`
-  - `vga_fb_list_windows` (function, line 245) `void vga_fb_list_windows(void);`
-  - `wm_close_pending` (function, line 246) `int wm_close_pending(void);`
-  - `wm_clear_close` (function, line 247) `void wm_clear_close(void);`
-  - `wm_gfx_mode_active` (function, line 248) `int wm_gfx_mode_active(void);`
-  - `vga_fb_mouse_tick` (function, line 249) `void vga_fb_mouse_tick(void);`
-  - `vga_fb_wait_tick` (function, line 253) `void vga_fb_wait_tick(void);`
-  - `vga_fb_mouse_init` (function, line 254) `void vga_fb_mouse_init(void);`
-  - `dock_bounce_counts` (function, line 257) `void dock_bounce_counts(unsigned long *kicks, unsigned long *paints);`
-  - `dock_click_count` (function, line 258) `void dock_click_count(unsigned long *edges);`
-  - `dock_pending_active` (function, line 259) `int dock_pending_active(void);`
-  - `pixels` (function, line 263) `* are heap buffers of packed pixels (fb_read_packed order), 0 on OOM or a * degenerate rect. A disabled effect or a...`
-  - `vga_fx_enabled` (function, line 267) `int vga_fx_enabled(void);`
-  - `vga_fx_snap_rect` (function, line 268) `unsigned int *vga_fx_snap_rect(int x, int y, int w, int h);`
-  - `vga_fx_restore_rect` (function, line 269) `void vga_fx_restore_rect(int x, int y, int w, int h, const unsigned int *buf);`
-  - `vga_fx_free` (function, line 270) `void vga_fx_free(unsigned int *buf);`
-  - `vga_fx_melt_rect` (function, line 271) `void vga_fx_melt_rect(int x, int y, int w, int h, const unsigned int *oldb, const unsigned int *newb);`
-  - `vga_fx_melt_from_black` (function, line 273) `void vga_fx_melt_from_black(int x, int y, int w, int h, const unsigned int *newb);`
-  - `vga_fb_set_gfx_mode` (function, line 284) `void vga_fb_set_gfx_mode(int on);`
+  - `vga_fb_term_ring_init` (function, line 182) `void vga_fb_term_ring_init(void);`
+  - `vga_fb_term_feed` (function, line 183) `void vga_fb_term_feed(const char *line, int len);`
+  - `vga_fb_history_page` (function, line 184) `void vga_fb_history_page(int dir);`
+  - `vga_fb_clear` (function, line 185) `void vga_fb_clear(void);`
+  - `vga_fb_pixel` (function, line 186) `void vga_fb_pixel(int x, int y, uint8_t color);`
+  - `vga_fb_rect` (function, line 187) `void vga_fb_rect(int x, int y, int w, int h, uint8_t color);`
+  - `vga_fb_pixel_rgb` (function, line 189) `void vga_fb_pixel_rgb(int x, int y, uint8_t r, uint8_t g, uint8_t b);`
+  - `vga_fb_rect_rgb` (function, line 190) `void vga_fb_rect_rgb(int x, int y, int w, int h, uint8_t r, uint8_t g, uint8_t b);`
+  - `vga_fb_char` (function, line 191) `void vga_fb_char(int col, int row, char c, uint8_t fg, uint8_t bg);`
+  - `vga_fb_str` (function, line 192) `void vga_fb_str(int col, int row, const char *s, uint8_t fg, uint8_t bg);`
+  - `vga_fb_putc_term` (function, line 193) `void vga_fb_putc_term(char c);`
+  - `vga_fb_puts_term` (function, line 194) `void vga_fb_puts_term(const char *s);`
+  - `term_clear` (function, line 195) `void term_clear(void);`
+  - `vga_fb_text_cursor` (function, line 196) `void vga_fb_text_cursor(int col);`
+  - `vga_fb_hide_text_cursor` (function, line 197) `void vga_fb_hide_text_cursor(void);`
+  - `fb_read_packed` (function, line 200) `unsigned long fb_read_packed(int x, int y);`
+  - `fb_write_packed` (function, line 201) `void fb_write_packed(int x, int y, unsigned long rgb);`
+  - `vga_fb_draw_desktop` (function, line 202) `void vga_fb_draw_desktop(void);`
+  - `vga_fb_toggle_fullscreen` (function, line 203) `void vga_fb_toggle_fullscreen(void);`
+  - `vga_fb_move_terminal` (function, line 204) `void vga_fb_move_terminal(int dx, int dy);`
+  - `vga_fb_snap_window` (function, line 205) `void vga_fb_snap_window(int zone);`
+  - `vga_fb_resize` (function, line 206) `void vga_fb_resize(int dcols, int drows);`
+  - `vga_fb_reset_default` (function, line 207) `void vga_fb_reset_default(void);`
+  - `vga_fb_toggle_minimize` (function, line 208) `void vga_fb_toggle_minimize(void);`
+  - `vga_fb_is_minimized` (function, line 209) `int vga_fb_is_minimized(void);`
+  - `vga_fb_is_fullscreen` (function, line 210) `int vga_fb_is_fullscreen(void);`
+  - `vga_fb_gfx_set_fullscreen` (function, line 218) `int vga_fb_gfx_set_fullscreen(int on);`
+  - `vga_fb_gfx_set_hidden` (function, line 219) `int vga_fb_gfx_set_hidden(int hide);`
+  - `vga_fb_gfx_view_name` (function, line 220) `const char *vga_fb_gfx_view_name(void);`
+  - `vga_fb_gfx_origin` (function, line 221) `void vga_fb_gfx_origin(int *x, int *y);`
+  - `vga_fb_gfx_map_mouse` (function, line 222) `void vga_fb_gfx_map_mouse(int *x, int *y);`
+  - `fb_write_row_packed` (function, line 224) `void fb_write_row_packed(int x, int y, const unsigned int *src, int n);`
+  - `fb_read_row_packed` (function, line 225) `void fb_read_row_packed(int x, int y, unsigned int *dst, int n);`
+  - `vga_fb_close_active` (function, line 226) `int vga_fb_close_active(void);`
+  - `vga_fb_focus_next` (function, line 230) `void vga_fb_focus_next(void);`
+  - `vga_fb_focus_id` (function, line 231) `int vga_fb_focus_id(int id);`
+  - `vga_fb_focus_get` (function, line 232) `int vga_fb_focus_get(void);`
+  - `vga_fb_focus_event` (function, line 235) `const wm_notify_event_t *vga_fb_focus_event(void);`
+  - `vga_fb_focus_report` (function, line 236) `void vga_fb_focus_report(int before, int source);`
+  - `vga_fb_theme_name` (function, line 237) `int vga_fb_theme_name(char *dst, int cap);`
+  - `vga_fb_ps2_owner` (function, line 243) `int vga_fb_ps2_owner(int pid);`
+  - `vga_fb_nterms_get` (function, line 244) `int vga_fb_nterms_get(void);`
+  - `vga_fb_term_split` (function, line 245) `int vga_fb_term_split(void);`
+  - `vga_fb_term_close_focused` (function, line 246) `int vga_fb_term_close_focused(void);`
+  - `vga_fb_tile_all` (function, line 247) `void vga_fb_tile_all(void);`
+  - `vga_fb_layout_set` (function, line 248) `int vga_fb_layout_set(int mode);`
+  - `vga_fb_layout_cycle` (function, line 249) `void vga_fb_layout_cycle(void);`
+  - `vga_fb_layout_get` (function, line 250) `int vga_fb_layout_get(void);`
+  - `vga_fb_layout_name` (function, line 251) `const char *vga_fb_layout_name(void);`
+  - `vga_fb_list_windows` (function, line 252) `void vga_fb_list_windows(void);`
+  - `wm_close_pending` (function, line 253) `int wm_close_pending(void);`
+  - `wm_clear_close` (function, line 254) `void wm_clear_close(void);`
+  - `wm_gfx_mode_active` (function, line 255) `int wm_gfx_mode_active(void);`
+  - `vga_fb_mouse_tick` (function, line 256) `void vga_fb_mouse_tick(void);`
+  - `vga_fb_wait_tick` (function, line 260) `void vga_fb_wait_tick(void);`
+  - `vga_fb_mouse_init` (function, line 261) `void vga_fb_mouse_init(void);`
+  - `dock_bounce_counts` (function, line 264) `void dock_bounce_counts(unsigned long *kicks, unsigned long *paints);`
+  - `dock_click_count` (function, line 265) `void dock_click_count(unsigned long *edges);`
+  - `dock_pending_active` (function, line 266) `int dock_pending_active(void);`
+  - `pixels` (function, line 270) `* are heap buffers of packed pixels (fb_read_packed order), 0 on OOM or a * degenerate rect. A disabled effect or a...`
+  - `vga_fx_enabled` (function, line 274) `int vga_fx_enabled(void);`
+  - `vga_fx_snap_rect` (function, line 275) `unsigned int *vga_fx_snap_rect(int x, int y, int w, int h);`
+  - `vga_fx_restore_rect` (function, line 276) `void vga_fx_restore_rect(int x, int y, int w, int h, const unsigned int *buf);`
+  - `vga_fx_free` (function, line 277) `void vga_fx_free(unsigned int *buf);`
+  - `vga_fx_melt_rect` (function, line 278) `void vga_fx_melt_rect(int x, int y, int w, int h, const unsigned int *oldb, const unsigned int *newb);`
+  - `vga_fx_melt_from_black` (function, line 280) `void vga_fx_melt_from_black(int x, int y, int w, int h, const unsigned int *newb);`
+  - `vga_fb_set_gfx_mode` (function, line 291) `void vga_fb_set_gfx_mode(int on);`
   - `fb_width` (variable, line 23) `extern int fb_width;`
   - `fb_height` (variable, line 24) `extern int fb_height;`
   - `fb_pitch` (variable, line 25) `extern int fb_pitch;`
@@ -304,8 +301,8 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `nk_win_y` (variable, line 79) `extern int nk_win_x, nk_win_y;`
   - `term_rows` (variable, line 156) `extern int term_x, term_y, term_cols, term_rows;`
   - `mouse_state` (variable, line 167) `extern mouse_state_t mouse_state;`
-  - `fx_melts_completed` (variable, line 277) `extern unsigned long fx_melts_completed;`
-  - `vga_fb_active` (variable, line 286) `extern int vga_fb_active;`
+  - `fx_melts_completed` (variable, line 284) `extern unsigned long fx_melts_completed;`
+  - `vga_fb_active` (variable, line 293) `extern int vga_fb_active;`
   - `VGA_FB_H` (macro, line 2) `#define VGA_FB_H`
   - `FB_ADDR` (macro, line 22) `#define FB_ADDR`
   - `DOOM_W` (macro, line 46) `#define DOOM_W`
@@ -368,9 +365,9 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `WM_BTN_CLOSE` (macro, line 153) `#define WM_BTN_CLOSE`
   - `SB_MAX_LINES` (macro, line 173) `#define SB_MAX_LINES`
   - `SB_LINE_MAX` (macro, line 174) `#define SB_LINE_MAX`
-  - `WM_FOCUS_GFX` (macro, line 222) `#define WM_FOCUS_GFX`
-- Depends on: [`headers/wm_notify.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/wm_notify.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/minios_abi.h)
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/drivers/usbhid.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel.c), [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/console.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/console_in.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/exec.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/loader.c), [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/minifetch.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/mm/paging.c), [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/panic.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/shell.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/syscalls.c), [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_fx.c), [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/src/freedom_wl.c)
+  - `WM_FOCUS_GFX` (macro, line 229) `#define WM_FOCUS_GFX`
+- Depends on: [`headers/wm_notify.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/wm_notify.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minios_abi.h)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/drivers/usbhid.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel.c), [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/console.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/console_in.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/exec.c), [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/loader.c), [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/minifetch.c), [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/mm/cow.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/mm/paging.c), [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/panic.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/shell.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/syscalls.c), [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fx.c), [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/src/freedom_wl.c)
 
 ## headers/vga_fx.h
 - Doc: Docstring: DOOM-melt desktop effect contract for MiniOS.
@@ -386,7 +383,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `VGA_FX_H` (macro, line 13) `#define VGA_FX_H`
   - `VGA_FX_CONFIG_DEFAULT` (macro, line 24) `#define VGA_FX_CONFIG_DEFAULT`
   - `VGA_FX_COLS_MAX` (macro, line 27) `#define VGA_FX_COLS_MAX`
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_fx.c), [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_fx.c)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fb.c), [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fx.c), [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_fx.c)
 
 ## headers/vma.h
 - Doc: vma_ctx_t: Per-process VMA context (multitask foundation): every non-CLONE_VM process owns its...
@@ -419,7 +416,7 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `vma_legacy` (variable, line 62) `extern vma_ctx_t vma_legacy;`
   - `VMA_H` (macro, line 2) `#define VMA_H`
   - `VMA_MAX` (macro, line 31) `#define VMA_MAX`
-- Imported by: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/kernel.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/sched.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/spawn.h), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/spawn.c), [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_fault.c), [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_vma.c), [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_vma_bench.c), [`vma.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/vma.c)
+- Imported by: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/kernel.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/sched.h), [`headers/spawn.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/spawn.h), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/spawn.c), [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_fault.c), [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_vma.c), [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_vma_bench.c), [`vma.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/vma.c)
 
 ## headers/wm_events.h
 - Doc: Docstring: Window event contract for the MiniOS desktop.
@@ -465,8 +462,8 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `WM_PATH_COOKED` (macro, line 138) `#define WM_PATH_COOKED`
   - `WM_PATH_RAW` (macro, line 139) `#define WM_PATH_RAW`
   - `WM_COMBOS_N` (macro, line 198) `#define WM_COMBOS_N`
-- Depends on: [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/drivers/modifiers.h)
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/drivers/kbd.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_wm.c)
+- Depends on: [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/drivers/modifiers.h)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/drivers/kbd.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_wm.c)
 
 ## headers/wm_focus.h
 - Doc: Docstring: Focus manager contract for the MiniOS desktop.
@@ -478,8 +475,26 @@ Previous: [KB_headers_p4.md](Agent-KB_headers_p4)
   - `wm_focus_next` (function, line 38) `static inline int wm_focus_next(const wm_focus_state_t *st)`
   - `wm_focus_set` (function, line 55) `static inline int wm_focus_set(const wm_focus_state_t *st, int id)`
   - `WM_FOCUS_H` (macro, line 10) `#define WM_FOCUS_H`
-- Depends on: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/wm_window.h)
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_wm.c)
+- Depends on: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/wm_window.h)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_wm.c)
+
+## headers/wm_geom.h
+- Doc: Docstring: Window geometry contract for the MiniOS desktop.
+- Layer: utility
+- Language: h
+- Symbols:
+  - `wm_geom_config_t` (struct, line 14)
+  - `wm_rect_t` (struct, line 25)
+  - `wm_rect_valid` (function, line 33) `static inline int wm_rect_valid(const wm_rect_t *r)`
+  - `wm_rect_contains` (function, line 39) `static inline int wm_rect_contains(const wm_rect_t *r, int px, int py)`
+  - `wm_title_bar_rect` (function, line 48) `static inline wm_rect_t wm_title_bar_rect(const wm_geom_config_t *cfg, int px, int py, int w)`
+  - `wm_content_rect` (function, line 59) `static inline wm_rect_t wm_content_rect(const wm_geom_config_t *cfg, int px, int py, int w, int h)`
+  - `wm_scrollbar_rect` (function, line 71) `static inline wm_rect_t wm_scrollbar_rect(const wm_geom_config_t *cfg, int px, int py, int conten...`
+  - `wm_hit_title_bar` (function, line 84) `static inline int wm_hit_title_bar(const wm_geom_config_t *cfg, int wx, int wy, int w, int px, in...`
+  - `wm_clamp_point` (function, line 91) `static inline void wm_clamp_point(int *px, int *py, int fb_w, int fb_h)`
+  - `WM_GEOM_H` (macro, line 11) `#define WM_GEOM_H`
+  - `WM_GEOM_CONFIG_DEFAULT` (macro, line 22) `#define WM_GEOM_CONFIG_DEFAULT`
+- Imported by: [`headers/wm_window.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/wm_window.h), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fb.c), [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_wm.c)
 
 
 Next: [KB_headers_p6.md](Agent-KB_headers_p6)

@@ -6,17 +6,18 @@
 - Language: h
 - Symbols:
   - `Consumers` (function, line 7) `* Consumers (shell prompt, editor, SPAWN waits, GETC_RAW syscall) include * this header instead of reaching into...`
-  - `console_peek` (function, line 17) `int console_peek(void);`
-  - `console_raw_try` (function, line 21) `int console_raw_try(void);`
-  - `console_raw_get` (function, line 22) `int console_raw_get(void);`
-  - `console_job_try` (function, line 25) `int console_job_try(void);`
-  - `console_job_get` (function, line 26) `int console_job_get(void);`
-  - `console_ungetc` (function, line 30) `void console_ungetc(unsigned char c);`
-  - `console_stdin_push` (function, line 37) `int console_stdin_push(const char *data, unsigned long len);`
-  - `console_stdin_clear` (function, line 38) `void console_stdin_clear(void);`
-  - `console_stdin_active` (function, line 39) `int console_stdin_active(void);`
+  - `console_history_page` (function, line 19) `void console_history_page(int dir);`
+  - `console_peek` (function, line 22) `int console_peek(void);`
+  - `console_raw_try` (function, line 26) `int console_raw_try(void);`
+  - `console_raw_get` (function, line 27) `int console_raw_get(void);`
+  - `console_job_try` (function, line 30) `int console_job_try(void);`
+  - `console_job_get` (function, line 31) `int console_job_get(void);`
+  - `console_ungetc` (function, line 35) `void console_ungetc(unsigned char c);`
+  - `console_stdin_push` (function, line 42) `int console_stdin_push(const char *data, unsigned long len);`
+  - `console_stdin_clear` (function, line 43) `void console_stdin_clear(void);`
+  - `console_stdin_active` (function, line 44) `int console_stdin_active(void);`
   - `CONSOLE_IN_H` (macro, line 2) `#define CONSOLE_IN_H`
-- Imported by: [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/shell.h), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/console_in.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/shell.c)
+- Imported by: [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/shell.h), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/console_in.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/shell.c)
 
 ## headers/kernel/vga_cursor.h
 - Doc: Docstring: vga_cursor.h -- boundary of the pointer sprite layer
@@ -32,4 +33,4 @@
   - `VGA_CURSOR_H` (macro, line 2) `#define VGA_CURSOR_H`
   - `CURSOR_W` (macro, line 12) `#define CURSOR_W`
   - `CURSOR_H` (macro, line 13) `#define CURSOR_H`
-- Imported by: [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/vga_fb.c)
+- Imported by: [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_cursor.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/vga_fb.c)

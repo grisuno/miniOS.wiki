@@ -1,10 +1,10 @@
 # progs/src
 
-*Community 2 | 85 files | cohesion 0.71*
+*Community 2 | 86 files | cohesion 0.71*
 
 ## Definition
 
-This community groups 85 file(s) rooted at `tests` with dominant language c (cohesion 0.71). Central symbols: `ABI_BAD_FORMAT`, `ABI_CHECKSUM_MISMATCH`, `ABI_H`, `ABI_MANIFEST_MAX`, `ABI_MANIFEST_NAME`, `ABI_NO_MANIFEST`, `ABI_OK`, `ABI_VERSION_MISMATCH`. Core file: [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/vedit/vedit.c) (245 symbols). Documented purpose: Docstring: abi.h -- Boot-time ABI manifest gate contract..
+This community groups 86 file(s) rooted at `tests` with dominant language c (cohesion 0.71). Central symbols: `ABI_BAD_FORMAT`, `ABI_CHECKSUM_MISMATCH`, `ABI_H`, `ABI_MANIFEST_MAX`, `ABI_MANIFEST_NAME`, `ABI_NO_MANIFEST`, `ABI_OK`, `ABI_VERSION_MISMATCH`. Core file: [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/vedit/vedit.c) (245 symbols). Documented purpose: Docstring: abi.h -- Boot-time ABI manifest gate contract..
 
 ## Files
 
@@ -12,161 +12,161 @@ This community groups 85 file(s) rooted at `tests` with dominant language c (coh
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_abi.c) | c | testing | 2 | yes |
+| [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_abi.c) | c | testing | 2 | yes |
 
-### `progs/src` (15 files)
+### `progs/src` (16 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/src/apsse.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/src/apsse.c) | c | utility | 15 | yes |
+| [`progs/src/apsse.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/src/apsse.c) | c | utility | 15 | yes |
 
 ### `headers` (9 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h) | h | utility | 10 | yes |
+| [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h) | h | utility | 10 | yes |
 
 ### `progs/nuklear` (8 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/nuklear/cvm_emit.c) | c | utility | 56 | yes |
+| [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/cvm_emit.c) | c | utility | 56 | yes |
 
 ### `progs/freedomui` (5 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/freedomui/freedomui_minios.c) | c | utility | 42 | yes |
+| [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/freedomui/freedomui_minios.c) | c | utility | 44 | yes |
 
 ### `progs/wl` (5 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/wl/wl_client.h) | h | infrastructure | 5 | yes |
+| [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/wl/wl_client.h) | h | infrastructure | 5 | yes |
 
 ### `kernel` (4 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/abi.c) | c | utility | 3 | yes |
+| [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/abi.c) | c | utility | 3 | yes |
 
 ### `progs` (3 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/minios_abi.h) | h | utility | 156 | yes |
+| [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minios_abi.h) | h | utility | 156 | yes |
 
 ### `progs/doomgeneric` (3 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomgeneric/doomgeneric_minios.c) | c | utility | 29 | yes |
+| [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomgeneric/doomgeneric_minios.c) | c | utility | 29 | yes |
 
 ### `progs/file` (2 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/file/file.c) | c | utility | 65 | yes |
+| [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/file/file.c) | c | utility | 65 | yes |
 
 ### `progs/doomedit` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomedit/doomedit.c) | c | utility | 108 | yes |
+| [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomedit/doomedit.c) | c | utility | 108 | yes |
 
 ### `progs/lisp` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/lisp/lisp.c) | c | utility | 105 | no |
+| [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/lisp/lisp.c) | c | utility | 105 | no |
 
 ### `progs/lua` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/lua/lua_main.c) | c | utility | 7 | no |
+| [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/lua/lua_main.c) | c | utility | 7 | no |
 
 ### `progs/micropython/variants/minios` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/micropython/variants/minios/minios_module.c) | c | utility | 21 | no |
+| [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/micropython/variants/minios/minios_module.c) | c | utility | 21 | no |
 
 ### `progs/minicraft` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/minicraft/minicraft.c) | c | utility | 237 | yes |
+| [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minicraft/minicraft.c) | c | utility | 237 | yes |
 
 ### `progs/paint` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/paint/paint.c) | c | utility | 53 | yes |
+| [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/paint/paint.c) | c | utility | 53 | yes |
 
 ### `progs/piano` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/piano/piano.c) | c | utility | 65 | yes |
+| [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/piano/piano.c) | c | utility | 65 | yes |
 
 ### `progs/pokemon` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/pokemon/platform_minios.c) | c | utility | 111 | no |
+| [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/pokemon/platform_minios.c) | c | utility | 111 | no |
 
 ### `progs/quake2generic` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/quake2generic/snddma_minios.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/quake2generic/snddma_minios.c) | c | utility | 16 | yes |
+| [`progs/quake2generic/snddma_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/quake2generic/snddma_minios.c) | c | utility | 16 | yes |
 
 ### `progs/topogpt3` (1 files)
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`progs/topogpt3/topogpt3.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/topogpt3/topogpt3.c) | c | utility | 128 | no |
+| [`progs/topogpt3/topogpt3.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/topogpt3/topogpt3.c) | c | utility | 128 | no |
 
-*... and 65 more files in this community.*
+*... and 66 more files in this community.*
 
 
 ## Key Symbols
 
-- `ABI_H` (macro, [`headers/abi.h:14`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L14)) `#define ABI_H`
-- `ABI_OK` (macro, [`headers/abi.h:16`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L16)) `#define ABI_OK`
-- `ABI_NO_MANIFEST` (macro, [`headers/abi.h:17`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L17)) `#define ABI_NO_MANIFEST`
-- `ABI_BAD_FORMAT` (macro, [`headers/abi.h:18`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L18)) `#define ABI_BAD_FORMAT`
-- `ABI_VERSION_MISMATCH` (macro, [`headers/abi.h:19`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L19)) `#define ABI_VERSION_MISMATCH`
-- `ABI_CHECKSUM_MISMATCH` (macro, [`headers/abi.h:20`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L20)) `#define ABI_CHECKSUM_MISMATCH`
-- `ABI_MANIFEST_NAME` (macro, [`headers/abi.h:22`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L22)) `#define ABI_MANIFEST_NAME`
-- `ABI_MANIFEST_MAX` (macro, [`headers/abi.h:23`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L23)) `#define ABI_MANIFEST_MAX`
-- `abi_verify` (function, [`headers/abi.h:25`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L25)) `int abi_verify(const char *text, long version, unsigned long checksum);`
-- `abi_check_manifest` (function, [`headers/abi.h:28`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h#L28)) `int abi_check_manifest(void);` - ifndef ABI_HOST_TEST
-- `kmalloc` (function, [`headers/arena.h:3`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L3)) `* * A bump arena serves one kmalloc (kernel) or malloc (ring-3) with pointer * b`
-- `kfree` (function, [`headers/arena.h:25`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L25)) `* kfree(back);`
-- `MINIOS_ARENA_H` (macro, [`headers/arena.h:33`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L33)) `#define MINIOS_ARENA_H`
-- `ARENA_DEFAULT_ALIGN` (macro, [`headers/arena.h:38`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L38)) `#define ARENA_DEFAULT_ALIGN`
-- `minios_arena` (struct, [`headers/arena.h:41`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L41)) - Alignment defaults to 8 bytes when the caller passes 0. Every size sum is overflow checked and fails
-- `arena_init` (function, [`headers/arena.h:48`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L48)) `static inline void arena_init(arena_t *a, void *block, size_t size)` - #include <stddef.h> /** Docstring: default borrow alignment when the caller passes align 0. #define
-- `arena_align_up` (function, [`headers/arena.h:62`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L62)) `static inline size_t arena_align_up(size_t n, size_t align)` - static inline void arena_init(arena_t *a, void *block, size_t size) { if (!a) return; if (!block \|\|
-- `arena_bytes_for` (function, [`headers/arena.h:74`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L74)) `static inline size_t arena_bytes_for(size_t count, size_t elem_size)` - /** Docstring: round n up to align, 0 on overflow or non-power-of-two align. static inline size_t ar
-- `arena_alloc` (function, [`headers/arena.h:81`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L81)) `static inline void *arena_alloc(arena_t *a, size_t size, size_t align)` - mask = align - 1; if (n > (size_t)-1 - mask) return 0; up = (n + mask) & ~mask; return up; } /** Doc
-- `arena_used` (function, [`headers/arena.h:95`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L95)) `static inline size_t arena_used(const arena_t *a)` - static inline void *arena_alloc(arena_t *a, size_t size, size_t align) { size_t off; size_t up; if (
-- `arena_free_bytes` (function, [`headers/arena.h:101`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L101)) `static inline size_t arena_free_bytes(const arena_t *a)` - if (up == 0 && off != 0) return 0; if (up > (size_t)(a->end - a->base)) return 0; if (size > (size_t
-- `arena_reset` (function, [`headers/arena.h:107`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L107)) `static inline void arena_reset(arena_t *a)` - /** Docstring: bytes borrowed so far, 0 for a null or empty arena. static inline size_t arena_used(c
-- `arena_checkpoint` (function, [`headers/arena.h:113`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L113)) `static inline size_t arena_checkpoint(const arena_t *a)` - /** Docstring: bytes still borrowable, 0 for a null or empty arena. static inline size_t arena_free_
-- `arena_rewind` (function, [`headers/arena.h:119`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L119)) `static inline int arena_rewind(arena_t *a, size_t checkpoint)` - /** Docstring: rewind the scope to empty without releasing the backing block. static inline void are
-- `arena_contains` (function, [`headers/arena.h:128`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h#L128)) `static inline int arena_contains(const arena_t *a, const void *ptr)` - if (!a \|\| !a->base) return 0; return (size_t)(a->cur - a->base); } /** Docstring: rewind to a checkp
-- `AUDIO_H` (macro, [`headers/audio.h:2`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/audio.h#L2)) `#define AUDIO_H`
-- `AUDIO_RATE_DEFAULT` (macro, [`headers/audio.h:15`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/audio.h#L15)) `#define AUDIO_RATE_DEFAULT`
-- `AUDIO_CHANNELS_MONO` (macro, [`headers/audio.h:16`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/audio.h#L16)) `#define AUDIO_CHANNELS_MONO`
-- `AUDIO_FORMAT_U8` (macro, [`headers/audio.h:17`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/audio.h#L17)) `#define AUDIO_FORMAT_U8`
-- `AUDIO_FORMAT_S16` (macro, [`headers/audio.h:18`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/audio.h#L18)) `#define AUDIO_FORMAT_S16`
+- `ABI_H` (macro, [`headers/abi.h:14`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L14)) `#define ABI_H`
+- `ABI_OK` (macro, [`headers/abi.h:16`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L16)) `#define ABI_OK`
+- `ABI_NO_MANIFEST` (macro, [`headers/abi.h:17`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L17)) `#define ABI_NO_MANIFEST`
+- `ABI_BAD_FORMAT` (macro, [`headers/abi.h:18`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L18)) `#define ABI_BAD_FORMAT`
+- `ABI_VERSION_MISMATCH` (macro, [`headers/abi.h:19`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L19)) `#define ABI_VERSION_MISMATCH`
+- `ABI_CHECKSUM_MISMATCH` (macro, [`headers/abi.h:20`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L20)) `#define ABI_CHECKSUM_MISMATCH`
+- `ABI_MANIFEST_NAME` (macro, [`headers/abi.h:22`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L22)) `#define ABI_MANIFEST_NAME`
+- `ABI_MANIFEST_MAX` (macro, [`headers/abi.h:23`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L23)) `#define ABI_MANIFEST_MAX`
+- `abi_verify` (function, [`headers/abi.h:25`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L25)) `int abi_verify(const char *text, long version, unsigned long checksum);`
+- `abi_check_manifest` (function, [`headers/abi.h:28`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h#L28)) `int abi_check_manifest(void);` - ifndef ABI_HOST_TEST
+- `kmalloc` (function, [`headers/arena.h:3`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L3)) `* * A bump arena serves one kmalloc (kernel) or malloc (ring-3) with pointer * b`
+- `kfree` (function, [`headers/arena.h:25`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L25)) `* kfree(back);`
+- `MINIOS_ARENA_H` (macro, [`headers/arena.h:33`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L33)) `#define MINIOS_ARENA_H`
+- `ARENA_DEFAULT_ALIGN` (macro, [`headers/arena.h:38`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L38)) `#define ARENA_DEFAULT_ALIGN`
+- `minios_arena` (struct, [`headers/arena.h:41`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L41)) - Alignment defaults to 8 bytes when the caller passes 0. Every size sum is overflow checked and fails
+- `arena_init` (function, [`headers/arena.h:48`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L48)) `static inline void arena_init(arena_t *a, void *block, size_t size)` - #include <stddef.h> /** Docstring: default borrow alignment when the caller passes align 0. #define
+- `arena_align_up` (function, [`headers/arena.h:62`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L62)) `static inline size_t arena_align_up(size_t n, size_t align)` - static inline void arena_init(arena_t *a, void *block, size_t size) { if (!a) return; if (!block \|\|
+- `arena_bytes_for` (function, [`headers/arena.h:74`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L74)) `static inline size_t arena_bytes_for(size_t count, size_t elem_size)` - /** Docstring: round n up to align, 0 on overflow or non-power-of-two align. static inline size_t ar
+- `arena_alloc` (function, [`headers/arena.h:81`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L81)) `static inline void *arena_alloc(arena_t *a, size_t size, size_t align)` - mask = align - 1; if (n > (size_t)-1 - mask) return 0; up = (n + mask) & ~mask; return up; } /** Doc
+- `arena_used` (function, [`headers/arena.h:95`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L95)) `static inline size_t arena_used(const arena_t *a)` - static inline void *arena_alloc(arena_t *a, size_t size, size_t align) { size_t off; size_t up; if (
+- `arena_free_bytes` (function, [`headers/arena.h:101`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L101)) `static inline size_t arena_free_bytes(const arena_t *a)` - if (up == 0 && off != 0) return 0; if (up > (size_t)(a->end - a->base)) return 0; if (size > (size_t
+- `arena_reset` (function, [`headers/arena.h:107`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L107)) `static inline void arena_reset(arena_t *a)` - /** Docstring: bytes borrowed so far, 0 for a null or empty arena. static inline size_t arena_used(c
+- `arena_checkpoint` (function, [`headers/arena.h:113`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L113)) `static inline size_t arena_checkpoint(const arena_t *a)` - /** Docstring: bytes still borrowable, 0 for a null or empty arena. static inline size_t arena_free_
+- `arena_rewind` (function, [`headers/arena.h:119`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L119)) `static inline int arena_rewind(arena_t *a, size_t checkpoint)` - /** Docstring: rewind the scope to empty without releasing the backing block. static inline void are
+- `arena_contains` (function, [`headers/arena.h:128`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h#L128)) `static inline int arena_contains(const arena_t *a, const void *ptr)` - if (!a \|\| !a->base) return 0; return (size_t)(a->cur - a->base); } /** Docstring: rewind to a checkp
+- `AUDIO_H` (macro, [`headers/audio.h:2`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/audio.h#L2)) `#define AUDIO_H`
+- `AUDIO_RATE_DEFAULT` (macro, [`headers/audio.h:15`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/audio.h#L15)) `#define AUDIO_RATE_DEFAULT`
+- `AUDIO_CHANNELS_MONO` (macro, [`headers/audio.h:16`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/audio.h#L16)) `#define AUDIO_CHANNELS_MONO`
+- `AUDIO_FORMAT_U8` (macro, [`headers/audio.h:17`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/audio.h#L17)) `#define AUDIO_FORMAT_U8`
+- `AUDIO_FORMAT_S16` (macro, [`headers/audio.h:18`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/audio.h#L18)) `#define AUDIO_FORMAT_S16`
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 142
+- Internal resolved imports (EXTRACTED): 143
 - Cross-boundary resolved imports (EXTRACTED): 57
 
 ## Connections
@@ -176,44 +176,43 @@ This community groups 85 file(s) rooted at `tests` with dominant language c (coh
 - [EXTRACTED] depends_on community 1 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_iwad.c imports kernel/string.c.
 - [EXTRACTED] depends_on community 6 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/d_loop.c imports kernel/string.c.
 - [EXTRACTED] depends_on community 3 <-> 2 (strength 0.9): Extracted import edge crosses communities: progs/doomgeneric/doomdef.h imports kernel/string.c.
-- [INFERRED] shares_context community 2 <-> 5 (strength 0.5): Inferred shared context (layer utility) with no import path between community 2 (progs/src) and community 5 (headers: vga_fb).
 
 ## Risks
 
-- [layer strict] [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/tests/test_httpd.c) (testing) -> [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/httpd.h) (presentation)
-- [dataflow DEAD_STORE] [`progs/doomedit/doomedit.c:1556`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomedit/doomedit.c#L1556) `dmap_build_wad` `side`: `side` assigned at line 1556 but never read afterwards.
-- [dataflow DEAD_STORE] [`progs/doomedit/doomedit.c:1633`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomedit/doomedit.c#L1633) `dmap_build_wad` `dir`: `dir` assigned at line 1633 but never read afterwards.
-- [dataflow DEAD_STORE] [`progs/doomedit/doomedit.c:2145`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomedit/doomedit.c#L2145) `dmap_selftest` `mrgb`: `mrgb` assigned at line 2145 but never read afterwards.
-- [dataflow UNINIT_USE] [`progs/doomgeneric/doomgeneric_minios.c:235`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomgeneric/doomgeneric_minios.c#L235) `DG_Init` `myargc`: `myargc` may be read before initialization (declared line 233).
-- [dataflow UNINIT_USE] [`progs/doomgeneric/doomgeneric_minios.c:235`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomgeneric/doomgeneric_minios.c#L235) `DG_Init` `myargv`: `myargv` may be read before initialization (declared line 234).
-- [dataflow DEAD_STORE] [`progs/doomgeneric/doomgeneric_minios.c:251`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomgeneric/doomgeneric_minios.c#L251) `DG_DrawFrame` `dst`: `dst` assigned at line 251 but never read afterwards.
+- [layer strict] [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_httpd.c) (testing) -> [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/httpd.h) (presentation)
+- [dataflow DEAD_STORE] [`progs/doomedit/doomedit.c:1556`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomedit/doomedit.c#L1556) `dmap_build_wad` `side`: `side` assigned at line 1556 but never read afterwards.
+- [dataflow DEAD_STORE] [`progs/doomedit/doomedit.c:1633`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomedit/doomedit.c#L1633) `dmap_build_wad` `dir`: `dir` assigned at line 1633 but never read afterwards.
+- [dataflow DEAD_STORE] [`progs/doomedit/doomedit.c:2145`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomedit/doomedit.c#L2145) `dmap_selftest` `mrgb`: `mrgb` assigned at line 2145 but never read afterwards.
+- [dataflow UNINIT_USE] [`progs/doomgeneric/doomgeneric_minios.c:235`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomgeneric/doomgeneric_minios.c#L235) `DG_Init` `myargc`: `myargc` may be read before initialization (declared line 233).
+- [dataflow UNINIT_USE] [`progs/doomgeneric/doomgeneric_minios.c:235`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomgeneric/doomgeneric_minios.c#L235) `DG_Init` `myargv`: `myargv` may be read before initialization (declared line 234).
+- [dataflow DEAD_STORE] [`progs/doomgeneric/doomgeneric_minios.c:251`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomgeneric/doomgeneric_minios.c#L251) `DG_DrawFrame` `dst`: `dst` assigned at line 251 but never read afterwards.
 
 ## Open Questions
 
-- Why do 7 file(s) lack file-level docs (e.g. [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/lisp/lisp.c))? What purpose do they serve?
+- Why do 7 file(s) lack file-level docs (e.g. [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/lisp/lisp.c))? What purpose do they serve?
 - What would break if the most connected file in progs/src changed?
 - Should progs/src be split, given cohesion 0.71?
 
 ## Sources
 
-- [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/abi.h)
-- [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/arena.h)
-- [`headers/audio.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/audio.h)
-- [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/httpd.h)
-- [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/leakcheck.h)
-- [`headers/pcm_ring.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/pcm_ring.h)
-- [`headers/seccomp_bpf.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/seccomp_bpf.h)
-- [`headers/select_map.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/select_map.h)
-- [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/headers/sign.h)
-- [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/abi.c)
-- [`kernel/ed25519.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/ed25519.c)
-- [`kernel/seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/seccomp_bpf.c)
-- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/kernel/string.c)
-- [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomedit/doomedit.c)
-- [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomgeneric/doomgeneric_minios.c)
-- [`progs/doomgeneric/memio.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomgeneric/memio.c)
-- [`progs/doomgeneric/memio.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/doomgeneric/memio.h)
-- [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/file/file.c)
-- [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/file/file_assoc.h)
-- [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/7cc22fee05edb5955ac198ac1c22354868ab615d/progs/freedomui/freedomui_minios.c)
-- *... and 65 more*
+- [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/abi.h)
+- [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/arena.h)
+- [`headers/audio.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/audio.h)
+- [`headers/httpd.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/httpd.h)
+- [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/leakcheck.h)
+- [`headers/pcm_ring.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/pcm_ring.h)
+- [`headers/seccomp_bpf.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/seccomp_bpf.h)
+- [`headers/select_map.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/select_map.h)
+- [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/sign.h)
+- [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/abi.c)
+- [`kernel/ed25519.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/ed25519.c)
+- [`kernel/seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/seccomp_bpf.c)
+- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c)
+- [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomedit/doomedit.c)
+- [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomgeneric/doomgeneric_minios.c)
+- [`progs/doomgeneric/memio.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomgeneric/memio.c)
+- [`progs/doomgeneric/memio.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomgeneric/memio.h)
+- [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/file/file.c)
+- [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/file/file_assoc.h)
+- [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/freedomui/freedomui_minios.c)
+- *... and 66 more*
