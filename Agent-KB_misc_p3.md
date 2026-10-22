@@ -149,7 +149,7 @@ Previous: [KB_misc_p2.md](Agent-KB_misc_p2)
   - `READ_TENSOR` (macro, line 1310) `#define READ_TENSOR(dest, count)`
   - `SKIP_TENSOR16` (macro, line 1470) `#define SKIP_TENSOR16()`
   - `READ_TENSOR16` (macro, line 1480) `#define READ_TENSOR16(dest, count)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c)
 
 ## progs/vedit/vedit.c
 - Doc: vedit IDE build and run contract.
@@ -414,7 +414,7 @@ Previous: [KB_misc_p2.md](Agent-KB_misc_p2)
   - `VEDIT_SH_ARGS` (macro, line 3276) `#define VEDIT_SH_ARGS`
   - `VEDIT_SH_LINE` (macro, line 3277) `#define VEDIT_SH_LINE`
   - `VEDIT_CLIP_MAX` (macro, line 3278) `#define VEDIT_CLIP_MAX`
-- Depends on: [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/headers/leakcheck.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_theme.h)
+- Depends on: [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/leakcheck.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_theme.h)
 
 ## tests/stubs/kernel.h
 - Doc: Docstring: Host-test stand-in for headers/kernel.h (tests/stubs first on
@@ -438,5 +438,5 @@ Previous: [KB_misc_p2.md](Agent-KB_misc_p2)
   - `PCI_MMIO_SIZE` (macro, line 22) `#define PCI_MMIO_SIZE`
   - `kmemset` (macro, line 48) `#define kmemset`
   - `kmemcpy` (macro, line 49) `#define kmemcpy`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c)
 

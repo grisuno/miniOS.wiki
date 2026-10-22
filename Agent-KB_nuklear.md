@@ -65,7 +65,7 @@
   - `OP_LEA_DATA` (macro, line 68) `#define OP_LEA_DATA`
   - `OP_HALT` (macro, line 69) `#define OP_HALT`
   - `CVM_MAX_NODES` (macro, line 71) `#define CVM_MAX_NODES`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/cvm_emit.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c), [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/cvm_emit.h)
 
 ## progs/nuklear/cvm_emit.h
 - Doc: — node-graph compiler for CVM (cvm2 module format v2).
@@ -78,13 +78,13 @@
   - `err` (function, line 67) `* err (err_cap bytes). The module is heap-allocated and owned by the caller * (free it). */ int cvm_compile(const...`
   - `CVM_EMIT_H` (macro, line 2) `#define CVM_EMIT_H`
   - `CVM_NODE_STR_MAX` (macro, line 19) `#define CVM_NODE_STR_MAX`
-- Imported by: [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/cvm_emit.c), [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/node_editor.c)
+- Imported by: [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/cvm_emit.c), [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/node_editor.c)
 
 ## progs/nuklear/font8x8.c
 - Doc: font8x8 - shared 8x8 bitmap font for MiniOS ring-3 graphics programs.
 - Layer: utility
 - Language: c
-- Depends on: [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_minios.h)
+- Depends on: [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_minios.h)
 
 ## progs/nuklear/node_editor.c
 - Doc: — visual low-code editor that compiles to CVM bytecode.
@@ -126,7 +126,7 @@
   - `PIN_DIAM` (macro, line 517) `#define PIN_DIAM`
   - `BEZIER_PAD` (macro, line 518) `#define BEZIER_PAD`
   - `GRID_SIZE` (macro, line 519) `#define GRID_SIZE`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minios_abi.h), [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/cvm_emit.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_theme.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/minios_abi.h), [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/cvm_emit.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_theme.h)
 
 ## progs/nuklear/nuklear_minios.c
 - Doc: — MiniOS platform layer for Nuklear.
@@ -189,7 +189,7 @@
   - `list` (function, line 4) `* abstract draw command list (nk__begin/nk__next);`
   - `program_invocation_short_name` (variable, line 27) `extern char *program_invocation_short_name;`
   - `NK_IMPLEMENTATION` (macro, line 17) `#define NK_IMPLEMENTATION`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nk_palette.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_minios.h), [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/wl/wl_client.h), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/wl/wl_mbox.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nk_palette.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_minios.h), [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/wl/wl_client.h), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/wl/wl_mbox.h)
 
 ## progs/nuklear/nuklear_minios.h
 - Doc: — MiniOS platform layer for Nuklear.
@@ -225,8 +225,8 @@
   - `NK_BACKBUF` (macro, line 26) `#define NK_BACKBUF`
   - `NK_RGB_BUF` (macro, line 30) `#define NK_RGB_BUF`
   - `NK_MINIOS_IMG_MAX` (macro, line 73) `#define NK_MINIOS_IMG_MAX`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/minios_abi.h)
-- Imported by: [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomedit/doomedit.c), [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/file/file.c), [`progs/nuklear/font8x8.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/font8x8.c), [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/node_editor.c), [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_minios.c), [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/paint/paint.c), [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/piano/piano.c), [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/vedit/vedit.c)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/minios_abi.h)
+- Imported by: [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/doomedit/doomedit.c), [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/file/file.c), [`progs/nuklear/font8x8.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/font8x8.c), [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/node_editor.c), [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_minios.c), [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/paint/paint.c), [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/piano/piano.c), [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/vedit/vedit.c)
 
 ## progs/nuklear/nuklear_theme.c
 - Doc: Docstring: shared Nuklear theme loader, linked by every NK app.
@@ -241,7 +241,7 @@
   - `nk_theme_probe` (function, line 105) `int nk_theme_probe(const char *name, unsigned char rgb[NK_THEME_KEY_COUNT][3])`
   - `nk_theme_apply` (function, line 141) `int nk_theme_apply(struct nk_context *ctx, const char *name)`
   - `X` (macro, line 21) `#define X(k, i)`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/kernel/string.c), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_theme.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_theme.h)
 
 ## progs/nuklear/nuklear_theme.h
 - Doc: Docstring: shared Nuklear theme contract for every MiniOS NK app.
@@ -261,4 +261,4 @@
   - `NK_THEME_DEFAULT` (macro, line 20) `#define NK_THEME_DEFAULT`
   - `NK_THEME_KEY_LIST` (macro, line 23) `#define NK_THEME_KEY_LIST`
   - `NK_THEME_KEY_COUNT` (macro, line 57) `#define NK_THEME_KEY_COUNT`
-- Imported by: [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/doomedit/doomedit.c), [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/file/file.c), [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/node_editor.c), [`progs/nuklear/nuklear_theme.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/nuklear/nuklear_theme.c), [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/paint/paint.c), [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/piano/piano.c), [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/progs/vedit/vedit.c), [`tests/test_theme.c`](https://github.com/grisuno/miniOS/blob/a40233ec561ad036454c7aba38e524e814eeae26/tests/test_theme.c)
+- Imported by: [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/doomedit/doomedit.c), [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/file/file.c), [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/node_editor.c), [`progs/nuklear/nuklear_theme.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/nuklear/nuklear_theme.c), [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/paint/paint.c), [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/piano/piano.c), [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/vedit/vedit.c), [`tests/test_theme.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tests/test_theme.c)
