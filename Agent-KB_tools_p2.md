@@ -23,7 +23,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `qmp` (function, line 88) `def qmp(obj)`
   - `rel` (function, line 97) `def rel(dx, dy)`
   - `dump` (function, line 104) `def dump(name)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/probe_minicraft.py
 - Doc: numeric minicraft probe without any PNG.
@@ -36,7 +36,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `grab` (function, line 85) `def grab(pat, timeout)`
   - `qkey` (function, line 143) `def qkey(qcode, down)`
   - `pos` (function, line 154) `def pos(tag)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/qga_client.py
 - Doc: Minimal QEMU guest agent client for MiniOS.
@@ -47,7 +47,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `read_reply` (function, line 41) `def read_reply(sock, timeout)`
   - `connect` (function, line 57) `def connect(path)`
   - `main` (function, line 74) `def main(argv)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/qga_test.sh
 - Doc: Quick standalone smoke test for the QEMU guest agent: boots os.img once with the agent socket...
@@ -73,7 +73,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `key` (method, line 87) `def key(self, qcode, down)`
   - `send` (function, line 113) `def send(line)`
   - `mouse_state` (function, line 118) `def mouse_state()`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/sign_elf.py
 - Doc: Sign MiniOS user binaries with Ed25519 (development key). .
@@ -164,7 +164,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `rel` (method, line 161) `def rel(self, dx, dy)`
   - `dump` (method, line 168) `def dump(self, name)`
   - `stop` (method, line 175) `def stop(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/test_gui_freedom.py
 - Doc: GUI proof that freedom-gui takes real input.
@@ -172,34 +172,36 @@ Previous: [KB_tools.md](Agent-KB_tools)
 - Language: py
 - Symbols:
   - `Config` (class, line 45) `class Config`
-  - `note` (function, line 84) `def note(ok, msg)`
-  - `Guest` (class, line 91) `class Guest`
-  - `region_diff` (function, line 232) `def region_diff(a_path, b_path, box)`
-  - `content_origin` (function, line 240) `def content_origin(listing)`
-  - `changed_pixels` (function, line 249) `def changed_pixels(a_path, b_path, box)`
-  - `around` (function, line 259) `def around(point)`
-  - `walk` (function, line 265) `def walk(g, delta)`
-  - `foreground_phase` (function, line 276) `def foreground_phase(g)`
-  - `screen_box` (function, line 308) `def screen_box(origin, box)`
-  - `move_to` (function, line 313) `def move_to(g, frame_size, target)`
-  - `main` (function, line 319) `def main()`
-  - `__init__` (method, line 94) `def __init__(self, work)`
-  - `_connect` (method, line 118) `def _connect(self, path)`
-  - `_serial` (method, line 127) `def _serial(self)`
-  - `_reader` (method, line 132) `def _reader(self)`
-  - `snapshot` (method, line 143) `def snapshot(self)`
-  - `wait_for` (method, line 147) `def wait_for(self, text, timeout, since)`
-  - `send` (method, line 156) `def send(self, line, settle)`
-  - `qmp_cmd` (method, line 167) `def qmp_cmd(self, obj)`
-  - `_qmp` (method, line 174) `def _qmp(self, obj)`
-  - `keys` (method, line 182) `def keys(self, events)`
-  - `tap` (method, line 190) `def tap(self, qcode)`
-  - `chord` (method, line 193) `def chord(self, mod, qcode)`
-  - `rel` (method, line 196) `def rel(self, dx, dy)`
-  - `button` (method, line 201) `def button(self, down)`
-  - `dump` (method, line 207) `def dump(self, name)`
-  - `stop` (method, line 213) `def stop(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+  - `note` (function, line 98) `def note(ok, msg)`
+  - `Guest` (class, line 105) `class Guest`
+  - `region_diff` (function, line 256) `def region_diff(a_path, b_path, box)`
+  - `content_origin` (function, line 264) `def content_origin(listing)`
+  - `changed_pixels` (function, line 273) `def changed_pixels(a_path, b_path, box)`
+  - `around` (function, line 283) `def around(point)`
+  - `walk` (function, line 289) `def walk(g, delta)`
+  - `foreground_phase` (function, line 300) `def foreground_phase(g)`
+  - `screen_box` (function, line 332) `def screen_box(origin, box)`
+  - `move_to` (function, line 337) `def move_to(g, frame_size, target)`
+  - `fb_move` (function, line 343) `def fb_move(g, pos, target)`
+  - `main` (function, line 350) `def main()`
+  - `__init__` (method, line 108) `def __init__(self, work)`
+  - `_connect` (method, line 132) `def _connect(self, path)`
+  - `_serial` (method, line 141) `def _serial(self)`
+  - `_reader` (method, line 146) `def _reader(self)`
+  - `snapshot` (method, line 157) `def snapshot(self)`
+  - `wait_for` (method, line 161) `def wait_for(self, text, timeout, since)`
+  - `send` (method, line 170) `def send(self, line, settle)`
+  - `qmp_cmd` (method, line 181) `def qmp_cmd(self, obj)`
+  - `_qmp` (method, line 188) `def _qmp(self, obj)`
+  - `keys` (method, line 196) `def keys(self, events)`
+  - `tap` (method, line 204) `def tap(self, qcode)`
+  - `chord` (method, line 207) `def chord(self, mod, qcode)`
+  - `rel` (method, line 210) `def rel(self, dx, dy)`
+  - `button` (method, line 215) `def button(self, down)`
+  - `wheel` (method, line 221) `def wheel(self, up)`
+  - `dump` (method, line 231) `def dump(self, name)`
+  - `stop` (method, line 237) `def stop(self)`
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/test_gui_gfxview.py
 - Doc: pixel + serial proof of the graphics view contract.
@@ -213,7 +215,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `dark_share` (function, line 84) `def dark_share(img, box)`
   - `wait_frames` (function, line 94) `def wait_frames(g, want)`
   - `main` (function, line 109) `def main()`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c), [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tools/test_gui_wm.py)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c), [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tools/test_gui_wm.py)
 
 ## tools/test_gui_icon_cwd.py
 - Doc: GUI proof that dock launches ignore shell cwd.
@@ -237,7 +239,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `click` (method, line 145) `def click(self)`
   - `dump` (method, line 155) `def dump(self, name)`
   - `stop` (method, line 162) `def stop(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/test_gui_menu.py
 - Doc: serial proof that the minicraft pause menu works.
@@ -245,7 +247,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
 - Language: py
 - Symbols:
   - `main` (function, line 20) `def main()`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c), [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tools/test_gui_wm.py)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c), [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tools/test_gui_wm.py)
 
 ## tools/test_gui_wm.py
 - Doc: GUI proof that graphics windows survive the WM.
@@ -269,8 +271,8 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `btn` (method, line 170) `def btn(self, down)`
   - `dump` (method, line 176) `def dump(self, name)`
   - `stop` (method, line 183) `def stop(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
-- Imported by: [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tools/test_gui_gfxview.py), [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tools/test_gui_menu.py), [`tools/test_gui_zoom.py`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tools/test_gui_zoom.py)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
+- Imported by: [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tools/test_gui_gfxview.py), [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tools/test_gui_menu.py), [`tools/test_gui_zoom.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tools/test_gui_zoom.py)
 
 ## tools/test_gui_zoom.py
 - Doc: pixel proof that GFX_ZOOM doubles the game window.
@@ -278,7 +280,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
 - Language: py
 - Symbols:
   - `main` (function, line 22) `def main()`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c), [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tools/test_gui_wm.py)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c), [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tools/test_gui_wm.py)
 
 ## tools/test_http_server.py
 - Layer: testing
@@ -287,7 +289,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `Handler` (class, line 21) `class Handler(BaseHTTPRequestHandler)`
   - `do_GET` (method, line 24) `def do_GET(self)`
   - `log_message` (method, line 114) `def log_message(self, fmt)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/test_lisp.py
 - Doc: Host test suite for the MiniOS Lisp interpreter.
@@ -350,7 +352,7 @@ Previous: [KB_tools.md](Agent-KB_tools)
   - `server_cert` (function, line 67) `def server_cert(name, algo, curve, ca_name, ca_algo, curve_ca, extra, subj)`
   - `__init__` (method, line 248) `def __init__(self, cert, key, tls13_ok)`
   - `run` (method, line 254) `def run(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
 
 ## tools/update_sources.py
 - Doc: Update the sibling source checkouts MiniOS builds against.

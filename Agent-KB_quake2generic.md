@@ -40,7 +40,7 @@
   - `Q2G_FB_W` (macro, line 21) `#define Q2G_FB_W`
   - `Q2G_FB_H` (macro, line 22) `#define Q2G_FB_H`
   - `Q2G_BACKBUF` (macro, line 78) `#define Q2G_BACKBUF`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c), [`progs/doomgeneric/r_local.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/doomgeneric/r_local.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/minios_abi.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/string.c), [`progs/doomgeneric/r_local.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/progs/doomgeneric/r_local.h), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/progs/minios_abi.h)
 
 ## progs/quake2generic/snddma_minios.c
 - Doc: Quake 2 DMA sound backend over the MiniOS pcm2 path.
@@ -63,4 +63,4 @@
   - `Q2SND_SILENCE` (macro, line 50) `#define Q2SND_SILENCE`
   - `Q2SND_AHEAD` (macro, line 54) `#define Q2SND_AHEAD`
   - `Q2SND_BUF_BYTES` (macro, line 56) `#define Q2SND_BUF_BYTES`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/progs/minios_abi.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/progs/minios_abi.h)

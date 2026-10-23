@@ -4,48 +4,48 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `headers` with dominant language c (cohesion 0.67). Central symbols: `CHECK`, `TICK_CONFIG_DEFAULT`, `TICK_H`, `TICK_MAX_AUDIO_LISTENERS`, `TICK_MAX_DESKTOP_LISTENERS`, `TICK_MAX_USB_LISTENERS`, `dummy`, `main`. Core file: [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h) (16 symbols). Documented purpose: Docstring: Tick listener bus contract..
+This community groups 3 file(s) rooted at `headers` with dominant language c (cohesion 0.67). Central symbols: `CHECK`, `TICK_CONFIG_DEFAULT`, `TICK_H`, `TICK_MAX_AUDIO_LISTENERS`, `TICK_MAX_DESKTOP_LISTENERS`, `TICK_MAX_USB_LISTENERS`, `dummy`, `main`. Core file: [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h) (16 symbols). Documented purpose: Docstring: Tick listener bus contract..
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h) | h | utility | 16 | yes |
-| [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c) | c | utility | 11 | yes |
-| [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tests/test_tick.c) | c | testing | 6 | yes |
+| [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h) | h | utility | 16 | yes |
+| [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c) | c | utility | 11 | yes |
+| [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tests/test_tick.c) | c | testing | 6 | yes |
 
 ## Key Symbols
 
-- `TICK_H` (macro, [`headers/tick.h:19`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L19)) `#define TICK_H`
-- `tick_config_t` (struct, [`headers/tick.h:22`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L22)) - gating predicate for the desktop tick.  Design: fixed-size tables, no heap, no locks. Registration h
-- `TICK_MAX_AUDIO_LISTENERS` (macro, [`headers/tick.h:29`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L29)) `#define TICK_MAX_AUDIO_LISTENERS`
-- `TICK_MAX_DESKTOP_LISTENERS` (macro, [`headers/tick.h:31`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L31)) `#define TICK_MAX_DESKTOP_LISTENERS`
-- `TICK_MAX_USB_LISTENERS` (macro, [`headers/tick.h:34`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L34)) `#define TICK_MAX_USB_LISTENERS`
-- `TICK_CONFIG_DEFAULT` (macro, [`headers/tick.h:37`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L37)) `#define TICK_CONFIG_DEFAULT`
-- `tick_reset` (function, [`headers/tick.h:47`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L47)) `void tick_reset(void);` - needs; the bound exists so the tables stay fixed-size. #define TICK_MAX_USB_LISTENERS 2 /** Docstrin
-- `tick_register_audio` (function, [`headers/tick.h:54`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L54)) `int tick_register_audio(tick_fn_t fn, void *ctx);` - Docstring: Register an unconditional BSP audio effect.  Returns 0 on success, -1 when the handler is
-- `tick_register_desktop` (function, [`headers/tick.h:61`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L61)) `int tick_register_desktop(tick_fn_t fn, void *ctx);` - Docstring: Register a gated desktop effect.  Returns 0 on success, -1 when the handler is null or th
-- `tick_register_usb` (function, [`headers/tick.h:69`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L69)) `int tick_register_usb(tick_fn_t fn, void *ctx);` - Docstring: Register a polled USB controller effect.  The xHCI event ring is polled by decision rathe
-- `tick_run_usb` (function, [`headers/tick.h:72`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L72)) `void tick_run_usb(void);` - Docstring: Register a polled USB controller effect.  The xHCI event ring is polled by decision rathe
-- `tick_run_audio` (function, [`headers/tick.h:75`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L75)) `void tick_run_audio(void);` - Docstring: Register a polled USB controller effect.  The xHCI event ring is polled by decision rathe
-- `tick_run_desktop` (function, [`headers/tick.h:78`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L78)) `void tick_run_desktop(void);` - The xHCI event ring is polled by decision rather than interrupt-driven, so this listener is the poll
-- `tick_audio_count` (function, [`headers/tick.h:81`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L81)) `int tick_audio_count(void);` - handler is null or the USB table is full. A refusal changes nothing.  int tick_register_usb(tick_fn_
-- `tick_desktop_count` (function, [`headers/tick.h:84`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L84)) `int tick_desktop_count(void);` - /** Docstring: Run USB listeners in registration order. void tick_run_usb(void); /** Docstring: Run
-- `tick_desktop_due` (function, [`headers/tick.h:92`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h#L92)) `int tick_desktop_due(unsigned long long ticks, unsigned interval);` - Docstring: Pure desktop gating predicate.  Returns nonzero when the given tick count falls on a desk
-- `tick_slot_t` (struct, [`kernel/tick.c:15`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L15)) - Docstring: Tick listener bus implementation.  Owns two fixed listener tables behind the tick.h contr
-- `tick_reset` (function, [`kernel/tick.c:34`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L34)) `void tick_reset(void)` - /** Docstring: Audio listener table. static tick_slot_t tick_audio_slots[TICK_MAX_AUDIO_LISTENERS];
-- `tick_register_audio` (function, [`kernel/tick.c:58`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L58)) `int tick_register_audio(tick_fn_t fn, void *ctx)` - Docstring: Register an unconditional BSP audio effect.  Returns 0 on success, -1 when the handler is
-- `tick_register_desktop` (function, [`kernel/tick.c:76`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L76)) `int tick_register_desktop(tick_fn_t fn, void *ctx)` - Docstring: Register a gated desktop effect.  Returns 0 on success, -1 when the handler is null or th
-- `tick_register_usb` (function, [`kernel/tick.c:89`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L89)) `int tick_register_usb(tick_fn_t fn, void *ctx)`
-- `tick_run_usb` (function, [`kernel/tick.c:103`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L103)) `void tick_run_usb(void)` - int tick_register_usb(tick_fn_t fn, void *ctx) { if (fn == NULL) { return -1; } if (tick_usb_used <
-- `tick_run_audio` (function, [`kernel/tick.c:113`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L113)) `void tick_run_audio(void)` - return 0; } /** Docstring: Run USB listeners in registration order. void tick_run_usb(void) { int i;
-- `tick_run_desktop` (function, [`kernel/tick.c:123`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L123)) `void tick_run_desktop(void)` - } } /** Docstring: Run audio listeners in registration order. void tick_run_audio(void) { int i; for
-- `tick_audio_count` (function, [`kernel/tick.c:133`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L133)) `int tick_audio_count(void)` - } } /** Docstring: Run desktop listeners in registration order. void tick_run_desktop(void) { int i;
-- `tick_desktop_count` (function, [`kernel/tick.c:144`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L144)) `int tick_desktop_count(void)` - } /** Docstring: Count registered audio listeners. int tick_audio_count(void) { if (tick_audio_used
-- `tick_desktop_due` (function, [`kernel/tick.c:160`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c#L160)) `int tick_desktop_due(unsigned long long ticks, unsigned interval)` - Docstring: Pure desktop gating predicate.  Returns nonzero when the given tick count falls on a desk
-- `CHECK` (macro, [`tests/test_tick.c:17`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tests/test_tick.c#L17)) `#define CHECK(cond, msg)`
-- `rec_a` (function, [`tests/test_tick.c:24`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tests/test_tick.c#L24)) `static void rec_a(void *ctx)`
-- `rec_b` (function, [`tests/test_tick.c:31`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tests/test_tick.c#L31)) `static void rec_b(void *ctx)`
+- `TICK_H` (macro, [`headers/tick.h:19`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L19)) `#define TICK_H`
+- `tick_config_t` (struct, [`headers/tick.h:22`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L22)) - gating predicate for the desktop tick.  Design: fixed-size tables, no heap, no locks. Registration h
+- `TICK_MAX_AUDIO_LISTENERS` (macro, [`headers/tick.h:29`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L29)) `#define TICK_MAX_AUDIO_LISTENERS`
+- `TICK_MAX_DESKTOP_LISTENERS` (macro, [`headers/tick.h:31`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L31)) `#define TICK_MAX_DESKTOP_LISTENERS`
+- `TICK_MAX_USB_LISTENERS` (macro, [`headers/tick.h:34`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L34)) `#define TICK_MAX_USB_LISTENERS`
+- `TICK_CONFIG_DEFAULT` (macro, [`headers/tick.h:37`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L37)) `#define TICK_CONFIG_DEFAULT`
+- `tick_reset` (function, [`headers/tick.h:47`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L47)) `void tick_reset(void);` - needs; the bound exists so the tables stay fixed-size. #define TICK_MAX_USB_LISTENERS 2 /** Docstrin
+- `tick_register_audio` (function, [`headers/tick.h:54`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L54)) `int tick_register_audio(tick_fn_t fn, void *ctx);` - Docstring: Register an unconditional BSP audio effect.  Returns 0 on success, -1 when the handler is
+- `tick_register_desktop` (function, [`headers/tick.h:61`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L61)) `int tick_register_desktop(tick_fn_t fn, void *ctx);` - Docstring: Register a gated desktop effect.  Returns 0 on success, -1 when the handler is null or th
+- `tick_register_usb` (function, [`headers/tick.h:69`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L69)) `int tick_register_usb(tick_fn_t fn, void *ctx);` - Docstring: Register a polled USB controller effect.  The xHCI event ring is polled by decision rathe
+- `tick_run_usb` (function, [`headers/tick.h:72`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L72)) `void tick_run_usb(void);` - Docstring: Register a polled USB controller effect.  The xHCI event ring is polled by decision rathe
+- `tick_run_audio` (function, [`headers/tick.h:75`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L75)) `void tick_run_audio(void);` - Docstring: Register a polled USB controller effect.  The xHCI event ring is polled by decision rathe
+- `tick_run_desktop` (function, [`headers/tick.h:78`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L78)) `void tick_run_desktop(void);` - The xHCI event ring is polled by decision rather than interrupt-driven, so this listener is the poll
+- `tick_audio_count` (function, [`headers/tick.h:81`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L81)) `int tick_audio_count(void);` - handler is null or the USB table is full. A refusal changes nothing.  int tick_register_usb(tick_fn_
+- `tick_desktop_count` (function, [`headers/tick.h:84`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L84)) `int tick_desktop_count(void);` - /** Docstring: Run USB listeners in registration order. void tick_run_usb(void); /** Docstring: Run
+- `tick_desktop_due` (function, [`headers/tick.h:92`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h#L92)) `int tick_desktop_due(unsigned long long ticks, unsigned interval);` - Docstring: Pure desktop gating predicate.  Returns nonzero when the given tick count falls on a desk
+- `tick_slot_t` (struct, [`kernel/tick.c:15`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L15)) - Docstring: Tick listener bus implementation.  Owns two fixed listener tables behind the tick.h contr
+- `tick_reset` (function, [`kernel/tick.c:34`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L34)) `void tick_reset(void)` - /** Docstring: Audio listener table. static tick_slot_t tick_audio_slots[TICK_MAX_AUDIO_LISTENERS];
+- `tick_register_audio` (function, [`kernel/tick.c:58`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L58)) `int tick_register_audio(tick_fn_t fn, void *ctx)` - Docstring: Register an unconditional BSP audio effect.  Returns 0 on success, -1 when the handler is
+- `tick_register_desktop` (function, [`kernel/tick.c:76`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L76)) `int tick_register_desktop(tick_fn_t fn, void *ctx)` - Docstring: Register a gated desktop effect.  Returns 0 on success, -1 when the handler is null or th
+- `tick_register_usb` (function, [`kernel/tick.c:89`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L89)) `int tick_register_usb(tick_fn_t fn, void *ctx)`
+- `tick_run_usb` (function, [`kernel/tick.c:103`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L103)) `void tick_run_usb(void)` - int tick_register_usb(tick_fn_t fn, void *ctx) { if (fn == NULL) { return -1; } if (tick_usb_used <
+- `tick_run_audio` (function, [`kernel/tick.c:113`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L113)) `void tick_run_audio(void)` - return 0; } /** Docstring: Run USB listeners in registration order. void tick_run_usb(void) { int i;
+- `tick_run_desktop` (function, [`kernel/tick.c:123`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L123)) `void tick_run_desktop(void)` - } } /** Docstring: Run audio listeners in registration order. void tick_run_audio(void) { int i; for
+- `tick_audio_count` (function, [`kernel/tick.c:133`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L133)) `int tick_audio_count(void)` - } } /** Docstring: Run desktop listeners in registration order. void tick_run_desktop(void) { int i;
+- `tick_desktop_count` (function, [`kernel/tick.c:144`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L144)) `int tick_desktop_count(void)` - } /** Docstring: Count registered audio listeners. int tick_audio_count(void) { if (tick_audio_used
+- `tick_desktop_due` (function, [`kernel/tick.c:160`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c#L160)) `int tick_desktop_due(unsigned long long ticks, unsigned interval)` - Docstring: Pure desktop gating predicate.  Returns nonzero when the given tick count falls on a desk
+- `CHECK` (macro, [`tests/test_tick.c:17`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tests/test_tick.c#L17)) `#define CHECK(cond, msg)`
+- `rec_a` (function, [`tests/test_tick.c:24`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tests/test_tick.c#L24)) `static void rec_a(void *ctx)`
+- `rec_b` (function, [`tests/test_tick.c:31`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tests/test_tick.c#L31)) `static void rec_b(void *ctx)`
 
 ## Internal vs External Edges
 
@@ -68,6 +68,6 @@ This community groups 3 file(s) rooted at `headers` with dominant language c (co
 
 ## Sources
 
-- [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/headers/tick.h)
-- [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/kernel/tick.c)
-- [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/960686e51b0dabd1107987ef97e32ce8eff69bd4/tests/test_tick.c)
+- [`headers/tick.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/tick.h)
+- [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/tick.c)
+- [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tests/test_tick.c)
