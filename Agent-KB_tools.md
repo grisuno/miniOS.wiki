@@ -7,7 +7,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
 - Language: c
 - Symbols:
   - `main` (function, line 14) `int main(void)`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/progs/minios_abi.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/minios_abi.h)
 
 ## tools/boot_run.sh
 - Doc: boot the MiniOS image in QEMU and drive the shell over the serial console with a list of...
@@ -34,7 +34,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `qmp` (method, line 165) `def qmp(self, obj)`
   - `headless` (method, line 182) `def headless(self)`
   - `proxy` (method, line 195) `def proxy(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/time.c)
 
 ## tools/check_abi_numbers.py
 - Doc: MiniOS syscall numbers vs Linux x86-64 truth.
@@ -180,7 +180,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `vertex` (function, line 386) `def vertex(x, y)`
   - `payload` (function, line 650) `def payload(name)`
   - `check_multiple` (function, line 655) `def check_multiple(name, fmt)`
-- Imported by: [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tests/test_doom_pwad.py)
+- Imported by: [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/tests/test_doom_pwad.py)
 
 ## tools/extract_shell.py
 - Doc: tools/extract_shell.py -- Plan for Phase 6.1 shell extraction.
@@ -196,15 +196,42 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `main` (function, line 27) `def main()`
   - `send` (function, line 65) `def send(line)`
   - `quit_doom` (function, line 70) `def quit_doom()`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/time.c)
+
+## tools/gen_avatar.py
+- Doc: Generate the desktop profile avatar as a C header.
+- Layer: utility
+- Language: py
+- Symbols:
+  - `AvatarConfig` (class, line 38) `class AvatarConfig`
+  - `AvatarPainter` (class, line 61) `class AvatarPainter`
+  - `load_portrait` (function, line 169) `def load_portrait(path, crop)`
+  - `parse_crop` (function, line 180) `def parse_crop(text)`
+  - `write_header` (function, line 191) `def write_header(image, path)`
+  - `main` (function, line 225) `def main(argv)`
+  - `__init__` (method, line 64) `def __init__(self, cfg)`
+  - `_pt` (method, line 70) `def _pt(self, p)`
+  - `_box` (method, line 73) `def _box(self, cx, cy, rx, ry)`
+  - `_gradient` (method, line 77) `def _gradient(self, top, bottom, y0, y1, box_fn)`
+  - `background` (method, line 83) `def background(self)`
+  - `hair_back` (method, line 86) `def hair_back(self)`
+  - `face` (method, line 96) `def face(self)`
+  - `eye` (method, line 103) `def eye(self, cx, cy)`
+  - `eyes` (method, line 123) `def eyes(self)`
+  - `nose_mouth` (method, line 127) `def nose_mouth(self)`
+  - `bangs` (method, line 134) `def bangs(self)`
+  - `ribbon` (method, line 149) `def ribbon(self)`
+  - `render` (method, line 157) `def render(self)`
 
 ## tools/gen_desktop_pngs.py
 - Doc: build MiniOS desktop art from user-supplied PNGs.
 - Layer: utility
 - Language: py
 - Symbols:
-  - `write_atomic` (function, line 71) `def write_atomic(img, path)`
-  - `main` (function, line 77) `def main()`
+  - `scaled` (function, line 75) `def scaled(im, scale)`
+  - `fit_wallpaper` (function, line 81) `def fit_wallpaper(im)`
+  - `write_atomic` (function, line 93) `def write_atomic(img, path)`
+  - `main` (function, line 99) `def main()`
 
 ## tools/gen_icons.py
 - Doc: generate 32x32 RGBA PNG icon files for the MiniOS desktop.
@@ -346,7 +373,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `request` (method, line 56) `def request(self, method, params)`
   - `tool` (method, line 77) `def tool(self, name, params)`
   - `close` (method, line 87) `def close(self)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/time.c)
 
 ## tools/minios_gui.py
 - Doc: — inject VGA-mode input and capture the framebuffer.
@@ -362,7 +389,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `mouse` (method, line 98) `def mouse(self, dx, dy, click)`
   - `key` (method, line 108) `def key(self, qcode, up)`
   - `screendump` (method, line 114) `def screendump(self, path)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/time.c)
 
 ## tools/minios_hyper.py
 - Doc: host-side ring-minus-one debugger for MiniOS.
@@ -420,7 +447,7 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
   - `sys_trace` (method, line 465) `def sys_trace(self)`
   - `_last_frames` (method, line 476) `def _last_frames(self)`
   - `check` (function, line 495) `def check(ok, msg)`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/time.c)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/time.c)
 
 ## tools/mkcpyzip.py
 - Doc: pack a CPython Lib tree into a zipimport stdlib.
@@ -465,28 +492,6 @@ Pages: [KB_tools.md](Agent-KB_tools), [KB_tools_p2.md](Agent-KB_tools_p2)
 - Language: py
 - Symbols:
   - `main` (function, line 29) `def main()`
-
-## tools/mkramdisk.py
-- Doc: Build a MiniOS ramdisk image from files in a directory tree.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `read_fname_bytes` (function, line 41) `def read_fname_bytes(kernel_h_path)`
-  - `pack_name` (function, line 64) `def pack_name(path, common)`
-  - `main` (function, line 74) `def main()`
-
-## tools/mkroots.sh
-- Doc: regenerate tls_roots.h from the DER files in tls_roots_src/.
-- Layer: utility
-- Language: sh
-
-## tools/mkvocab.py
-- Doc: Build progs/topogpt3/vocab.bin from the GPT-2 encoder.json.
-- Layer: utility
-- Language: py
-- Symbols:
-  - `bytes_to_unicode` (function, line 18) `def bytes_to_unicode()`
-  - `main` (function, line 35) `def main(encoder_path, vocab_path)`
 
 
 Next: [KB_tools_p2.md](Agent-KB_tools_p2)

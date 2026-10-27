@@ -7,8 +7,8 @@
 - Symbols:
   - `cpu_enable_caches` (function, line 30) `static inline void cpu_enable_caches(void)`
   - `ARCH_X86_CPU_SETUP_H` (macro, line 10) `#define ARCH_X86_CPU_SETUP_H`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/headers/arch/x86/boot/bootdefs.h)
-- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/smp.c)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/headers/arch/x86/boot/bootdefs.h)
+- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/smp.c)
 
 ## headers/arch/x86/hal_io.h
 - Doc: Docstring: x86 port I/O hardware abstraction contract.
@@ -87,7 +87,7 @@
   - `HAL_MOUSE_PACKET_LEN` (macro, line 95) `#define HAL_MOUSE_PACKET_LEN`
   - `HAL_MOUSE_SCALE` (macro, line 97) `#define HAL_MOUSE_SCALE`
   - `HAL_LAPIC_EOI_ADDR` (macro, line 100) `#define HAL_LAPIC_EOI_ADDR`
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/drivers/kbd.c), [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/drivers/mouse.c), [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/drivers/nvme.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/drivers/usbhid.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/drivers/xhci.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/sched.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/syscalls.c), [`tests/test_hal_io.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/tests/test_hal_io.c)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/drivers/kbd.c), [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/drivers/mouse.c), [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/drivers/nvme.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/drivers/usbhid.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/drivers/xhci.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/sched.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/syscalls.c), [`tests/test_hal_io.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/tests/test_hal_io.c)
 
 ## headers/arch/x86/msr.h
 - Doc: Model-Specific Register access for x86-64.
@@ -103,4 +103,4 @@
   - `MSR_FSBASE` (macro, line 22) `#define MSR_FSBASE`
   - `MSR_GSBASE` (macro, line 23) `#define MSR_GSBASE`
   - `MSR_KERNEL_GS_BASE` (macro, line 24) `#define MSR_KERNEL_GS_BASE`
-- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/exec.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/mm/paging.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/sched.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/kernel/syscalls.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/smp.c)
+- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/exec.c), [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/mm/paging.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/sched.c), [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/spawn.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/syscalls.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/smp.c)

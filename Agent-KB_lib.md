@@ -9,7 +9,7 @@
 - Doc: frozen demo: runs at import time as a smoke test.
 - Layer: utility
 - Language: py
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/progs/lua/minios.c)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/lua/minios.c)
 
 ## progs/micropython/variants/minios/lib/mip.py
 - Doc: MiniOS package installer (frozen module).
@@ -31,5 +31,5 @@
   - `https_get` (function, line 298) `def https_get(host, port, path)`
   - `install` (function, line 336) `def install(url, dest)`
   - `main` (function, line 394) `def main(argv)`
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/progs/lua/minios.c)
-- Imported by: [`progs/src/test_py.py`](https://github.com/grisuno/miniOS/blob/cd87980b5eb52ce2b57a7241736d1c9a23fca789/progs/src/test_py.py)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/lua/minios.c)
+- Imported by: [`progs/src/test_py.py`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/src/test_py.py)
