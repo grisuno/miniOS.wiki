@@ -26,7 +26,7 @@ Previous: [KB_src_p2.md](Agent-KB_src_p2)
   - `SC_T0_N` (macro, line 20) `#define SC_T0_N`
   - `SC_T1_BASE` (macro, line 21) `#define SC_T1_BASE`
   - `SC_T1_N` (macro, line 22) `#define SC_T1_N`
-- Depends on: [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/src/mthreads.h)
+- Depends on: [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/src/mthreads.h)
 
 ## progs/src/shell.py
 - Doc: pybash: a Python shell layer on top of MiniOS's C shell.
@@ -36,7 +36,7 @@ Previous: [KB_src_p2.md](Agent-KB_src_p2)
   - `run_capture` (function, line 20) `def run_capture(cmd, args)`
   - `expand` (function, line 30) `def expand(line, env)`
   - `main` (function, line 36) `def main()`
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/lua/minios.c)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/lua/minios.c)
 
 ## progs/src/sign.c
 - Doc: in-OS Ed25519 code signer for MiniOS secure boot.
@@ -213,7 +213,7 @@ static void sign_rotr(unsigned int *lo, un...`
   - `test_bin_json` (function, line 239) `def test_bin_json()`
   - `test_bin_freedom` (function, line 253) `def test_bin_freedom()`
   - `main` (function, line 261) `def main()`
-- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/lua/minios.c)
+- Depends on: [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/lua/minios.c)
 
 ## progs/src/test_all.sh
 - Doc: comprehensive non-interactive test suite for MiniOS.
@@ -230,7 +230,7 @@ static void sign_rotr(unsigned int *lo, un...`
   - `_asyncio_main` (function, line 84) `def _asyncio_main()`
   - `_asyncio_wire_check` (function, line 88) `def _asyncio_wire_check(host, port)`
   - `_one` (function, line 89) `def _one()`
-- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/kernel/time.c), [`progs/micropython/variants/minios/lib/mip.py`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/micropython/variants/minios/lib/mip.py)
+- Depends on: [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/kernel/time.c), [`progs/micropython/variants/minios/lib/mip.py`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/micropython/variants/minios/lib/mip.py)
 
 ## progs/src/thdemo.c
 - Doc: Producer-consumer over mthreads (roadmap Phase 1, M1).
@@ -247,7 +247,7 @@ static void sign_rotr(unsigned int *lo, un...`
   - `BUFSZ` (macro, line 24) `#define BUFSZ`
   - `EXPECTED_N` (macro, line 26) `#define EXPECTED_N`
   - `EXPECTED_SUM` (macro, line 27) `#define EXPECTED_SUM`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/e1e960505938e0252a2c1b12d32cca8b7a4bb71e/progs/src/mthreads.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/minios_abi.h), [`progs/src/mthreads.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/src/mthreads.h)
 
 ## progs/src/w1.c
 - Layer: utility
