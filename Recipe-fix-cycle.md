@@ -1,6 +1,6 @@
 # Recipe: Fix a Dependency Cycle
 
-Target cycle: [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/doomgeneric/r_data.h) -> [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/doomgeneric/r_state.h) -> [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/doomgeneric/r_data.h)
+Target cycle: [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/doomgeneric/r_data.h) -> [`progs/doomgeneric/r_state.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/doomgeneric/r_state.h) -> [`progs/doomgeneric/r_data.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/doomgeneric/r_data.h)
 
 1. Read the imports between these files: `grep -n '^import\|^from\|#include' progs/doomgeneric/r_data.h`, `grep -n '^import\|^from\|#include' progs/doomgeneric/r_state.h`
 2. Move the shared symbols into a new leaf module both sides import

@@ -9,7 +9,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `abi_parse_num` (function, line 20) `static int abi_parse_num(const char **pp, const char *end, unsigned long *out)`
   - `abi_verify` (function, line 38) `int abi_verify(const char *text, long version, unsigned long checksum)`
   - `abi_check_manifest` (function, line 74) `int abi_check_manifest(void)`
-- Depends on: [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/abi.h)
+- Depends on: [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/abi.h)
 
 ## kernel/batch.c
 - Doc: Docstring: kernel/batch.c -- Ordered batch executor.
@@ -18,7 +18,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
 - Symbols:
   - `batch_exec` (function, line 19) `long batch_exec(const batch_op_t *ops, long *results, int count,
                 int *completed, ...`
-- Depends on: [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/batch.h)
+- Depends on: [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/batch.h)
 
 ## kernel/clip.c
 - Doc: Docstring: kernel/clip.c -- Shared text clipboard.
@@ -65,7 +65,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `REDIR_INITIAL_CAP` (macro, line 96) `#define REDIR_INITIAL_CAP`
   - `REDIR_MAX_BYTES` (macro, line 97) `#define REDIR_MAX_BYTES`
   - `VGA_LINE_MAX` (macro, line 226) `#define VGA_LINE_MAX`
-- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/vga_fb.h)
+- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/vga_fb.h)
 
 ## kernel/console_in.c
 - Doc: Docstring: Console input device (kernel/console_in.c).
@@ -106,7 +106,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `SB_PGUP` (macro, line 318) `#define SB_PGUP`
   - `SB_PGDN` (macro, line 319) `#define SB_PGDN`
   - `SB_EXIT` (macro, line 320) `#define SB_EXIT`
-- Depends on: [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/drivers/kbd.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/drivers/usbhid.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/drivers/xhci.h), [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/kernel/console_in.h), [`headers/pipe.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/pipe.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/vga_fb.h)
+- Depends on: [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/drivers/kbd.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/drivers/usbhid.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/drivers/xhci.h), [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/kernel/console_in.h), [`headers/pipe.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/pipe.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/vga_fb.h)
 
 ## kernel/cvm_host.c
 - Doc: kout_sink: Output sink for kformat: a stream (FILE*) or a bounded buffer.
@@ -202,7 +202,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `ed_curve_d` (function, line 706) `static void ed_curve_d(ed_fe *d)`
   - `ed25519_verify` (function, line 810) `int ed25519_verify(const unsigned char sig[64], const unsigned char *msg,
                    unsi...`
-- Depends on: [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sign.h)
+- Depends on: [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sign.h)
 
 ## kernel/editor.c
 - Doc: edit_list: List a (possibly empty) range [start, end], both 1-based inclusive.
@@ -231,7 +231,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `EDIT_MAX_LINES` (macro, line 20) `#define EDIT_MAX_LINES`
   - `EDIT_LINE_MAX` (macro, line 21) `#define EDIT_LINE_MAX`
   - `EDIT_FILE_MAX` (macro, line 22) `#define EDIT_FILE_MAX`
-- Depends on: [`headers/editor.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/editor.h), [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/shell.h)
+- Depends on: [`headers/editor.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/editor.h), [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/shell.h)
 
 ## kernel/exec.c
 - Doc: Process execution: setjmp/longjmp, k_exec_user, k_run_rel, kexit.
@@ -249,7 +249,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `syscall_kstack` (variable, line 116) `extern unsigned long syscall_kstack;`
   - `EXEC_KSTACK_SZ` (macro, line 124) `#define EXEC_KSTACK_SZ`
   - `ETREL_CHILD_STACK_SZ` (macro, line 133) `#define ETREL_CHILD_STACK_SZ`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/arch/x86/msr.h), [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/drivers/kbd.h), [`headers/proc_sec.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/proc_sec.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/vga_fb.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/arch/x86/msr.h), [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/drivers/kbd.h), [`headers/proc_sec.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/proc_sec.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/vga_fb.h)
 
 ## kernel/futex.c
 - Doc: Docstring: kernel/futex.c -- Kernel side of the futex contract.
@@ -266,7 +266,7 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `futex_timeout_remaining_us` (function, line 139) `long futex_timeout_remaining_us(int cmd, long sec, long nsec, unsigned long now_us)`
   - `futex_wake` (function, line 158) `long futex_wake(unsigned long uaddr, int n)`
   - `t_cur_pid` (variable, line 13) `extern int t_cur_pid;`
-- Depends on: [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/futex.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sync.h)
+- Depends on: [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/futex.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sync.h)
 
 ## kernel/klog.c
 - Doc: Structured kernel logging with levels and subsystems.
@@ -318,8 +318,8 @@ Pages: [KB_kernel.md](Agent-KB_kernel), [KB_kernel_p2.md](Agent-KB_kernel_p2), [
   - `LDSO_PHENTSZ` (macro, line 14) `#define LDSO_PHENTSZ`
   - `LDSO_DYN_ENT` (macro, line 15) `#define LDSO_DYN_ENT`
   - `LDSO_HASH_HDR` (macro, line 16) `#define LDSO_HASH_HDR`
-- Depends on: [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/ldso.h)
-- Imported by: [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/tests/test_ldso.c)
+- Depends on: [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/ldso.h)
+- Imported by: [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/tests/test_ldso.c)
 
 ## kernel/loader.c
 - Doc: ldso_read_file: Read a whole library file by DT_NEEDED name: exact path first, then the...
@@ -397,7 +397,7 @@ sta...`
   - `ELF_NAME_MAX` (macro, line 102) `#define ELF_NAME_MAX`
   - `SHT_NOTE` (macro, line 1067) `#define SHT_NOTE`
   - `SIGN_NOTE_NAME` (macro, line 1069) `#define SIGN_NOTE_NAME`
-- Depends on: [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/ldso.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/pcache.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sched.h), [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sign.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/vga_fb.h)
+- Depends on: [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/ldso.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/pcache.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sched.h), [`headers/sign.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sign.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/vga_fb.h)
 
 ## kernel/lz4_kernel.c
 - Layer: utility
@@ -413,7 +413,7 @@ sta...`
   - `slots` (function, line 43) `* runs from file writes on 16 KB proc slots (stack discipline, * CLAUDE.md). OOM returns 0 and the caller stores...`
   - `HASH_BITS` (macro, line 4) `#define HASH_BITS`
   - `HASH_SIZE` (macro, line 5) `#define HASH_SIZE`
-- Depends on: [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/lz4_kernel.h)
+- Depends on: [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/lz4_kernel.h)
 
 ## kernel/minifetch.c
 - Doc: Docstring: kernel/minifetch.c -- neofetch-style system screen.
@@ -427,7 +427,7 @@ sta...`
   - `minifetch_specs` (function, line 101) `static int minifetch_specs(char lines[20][96])`
   - `shell_cmd_minifetch` (function, line 156) `void shell_cmd_minifetch(void)`
   - `frame` (function, line 159) `* frame (stack discipline, CLAUDE.md). Fail-closed on OOM. */ char (*specs)[96] = (char (*)[96])kmalloc(20 * 96);`
-- Depends on: [`headers/minifetch.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/minifetch.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/minifs.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/net.h), [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/rtc.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/vga_fb.h)
+- Depends on: [`headers/minifetch.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/minifetch.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/minifs.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/net.h), [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/rtc.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/vga_fb.h)
 
 ## kernel/mm.c
 - Doc: kheap_ram_top: RAM top from the CMOS extended-memory count (the identity map covers the first...
@@ -445,7 +445,7 @@ sta...`
   - `kmalloc_aligned` (function, line 127) `void *kmalloc_aligned(unsigned long size, unsigned long align)`
   - `kfree_aligned` (function, line 143) `void kfree_aligned(void *ptr)`
   - `KMALLOC_REPORT_EVERY` (macro, line 50) `#define KMALLOC_REPORT_EVERY`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/arch/x86/boot/bootdefs.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sched.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/arch/x86/boot/bootdefs.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sched.h)
 
 ## kernel/panic.c
 - Doc: Docstring: kernel/panic.c -- Kernel panic screen.
@@ -457,7 +457,7 @@ sta...`
   - `panic_fb_hex` (function, line 61) `static void panic_fb_hex(unsigned long v, int digits)`
   - `panic_screen` (function, line 98) `void panic_screen(unsigned long vector, unsigned long err,
         unsigned long rip, unsigned lo...`
-- Depends on: [`headers/panic.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/panic.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/vga_fb.h)
+- Depends on: [`headers/panic.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/panic.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/vga_fb.h)
 
 ## kernel/percpu_rq.c
 - Doc: Docstring: kernel/percpu_rq.c -- Per-CPU runqueue hints and stealing.
@@ -474,7 +474,7 @@ sta...`
   - `rq_should_rescan` (function, line 137) `int rq_should_rescan(int cpu)`
   - `rq_stats` (function, line 152) `void rq_stats(int cpu, unsigned long *hits, unsigned long *steals,
               unsigned long *d...`
-- Depends on: [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/headers/percpu_rq.h)
+- Depends on: [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/percpu_rq.h)
 
 ## kernel/printf.c
 - Layer: utility

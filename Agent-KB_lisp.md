@@ -113,7 +113,7 @@
   - `main` (function, line 2190) `int main(int argc, char **argv)`
   - `numbers` (function, line 9) `* * Language surface: numbers (int64), strings, symbols, cons cells, closures * with lexical scope, and the special...`
   - `arity` (function, line 1300) `* * Variable arity (0 or 1);`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/108aed281b124c78d080ff483a66a162608cddb8/progs/minios_abi.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/minios_abi.h)
 
 ## progs/lisp/tin.c
 - Layer: utility
