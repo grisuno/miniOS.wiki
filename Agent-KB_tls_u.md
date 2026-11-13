@@ -11,7 +11,7 @@
   - `main` (function, line 61) `int main(int argc, char **argv)`
   - `_POSIX_C_SOURCE` (macro, line 14) `#define _POSIX_C_SOURCE`
   - `_DEFAULT_SOURCE` (macro, line 15) `#define _DEFAULT_SOURCE`
-- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/headers/tls_port.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/kernel/string.c)
+- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/tls_port.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/kernel/string.c)
 
 ## progs/tls_u/tls_u_port.c
 - Doc: ring-3 transport for the shared TLS stack (TLS_RING3).
@@ -34,4 +34,4 @@
   - `answer` (function, line 163) `* answer (some resolvers go IPv6-only on the first query). */ memset(&hints, 0, sizeof(hints));`
   - `_POSIX_C_SOURCE` (macro, line 12) `#define _POSIX_C_SOURCE`
   - `_DEFAULT_SOURCE` (macro, line 13) `#define _DEFAULT_SOURCE`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/kernel/time.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/kernel/string.c), [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/kernel/time.c)

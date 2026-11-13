@@ -13,8 +13,8 @@
         const unsigned cha...`
   - `WL_CLIENT_H` (macro, line 14) `#define WL_CLIENT_H`
   - `WL_CLIENT_MSGS` (macro, line 18) `#define WL_CLIENT_MSGS`
-- Depends on: [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_mbox.h)
-- Imported by: [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/nuklear/nuklear_minios.c), [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wlcomp.c)
+- Depends on: [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_mbox.h)
+- Imported by: [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/nuklear/nuklear_minios.c), [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wlcomp.c)
 
 ## progs/wl/wl_mbox.h
 - Doc: Mailbox file transport for Wayland-mini (ADR-0026).
@@ -54,8 +54,8 @@
   - `WL_MBOX_FRAME_HEAD` (macro, line 26) `#define WL_MBOX_FRAME_HEAD`
   - `WL_MBOX_POLL_MAX` (macro, line 27) `#define WL_MBOX_POLL_MAX`
   - `WL_MBOX_SEQ_HEX` (macro, line 28) `#define WL_MBOX_SEQ_HEX`
-- Depends on: [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_mini.h)
-- Imported by: [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/nuklear/nuklear_minios.c), [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_client.h), [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wlcomp.c), [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/tests/test_wl.c)
+- Depends on: [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_mini.h)
+- Imported by: [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/nuklear/nuklear_minios.c), [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_client.h), [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wlcomp.c), [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/tests/test_wl.c)
 
 ## progs/wl/wl_mini.h
 - Doc: Wayland-mini subset contract (header-only, ADR-0024).
@@ -197,7 +197,7 @@
   - `WL_EV_SZ` (macro, line 966) `#define WL_EV_SZ`
   - `WL_STREAM_CAP` (macro, line 1122) `#define WL_STREAM_CAP`
   - `WL_IFACE_COUNT` (macro, line 1185) `#define WL_IFACE_COUNT`
-- Imported by: [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/src/freedom_wl.c), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_mbox.h), [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wlcomp.c), [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/tests/test_wl.c)
+- Imported by: [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/src/freedom_wl.c), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_mbox.h), [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wlcomp.c), [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/tests/test_wl.c)
 
 ## progs/wl/wl_pixbuf.h
 - Doc: Docstring: heap pixel store for the Wayland-mini server.
@@ -222,8 +222,8 @@
   - `WPIX_MAX_H` (macro, line 36) `#define WPIX_MAX_H`
   - `WPIX_SLOT_MAX` (macro, line 40) `#define WPIX_SLOT_MAX`
   - `WPIX_BUDGET_MAX` (macro, line 44) `#define WPIX_BUDGET_MAX`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/kernel/string.c)
-- Imported by: [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wlcomp.c), [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/tests/test_wl.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/kernel/string.c)
+- Imported by: [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wlcomp.c), [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/tests/test_wl.c)
 
 ## progs/wl/wlcomp.c
 - Doc: wlcomp - Wayland-mini ring-3 compositor (ADR-0024, ADR-0026).
@@ -280,4 +280,4 @@
   - `WLCOMP_W` (macro, line 39) `#define WLCOMP_W`
   - `WLCOMP_H` (macro, line 40) `#define WLCOMP_H`
   - `WLCOMP_CFG_DEFAULT` (macro, line 53) `#define WLCOMP_CFG_DEFAULT`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/nk_palette.h), [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_client.h), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_mbox.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_mini.h), [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/d64a8fe9383a6bab7bcbe189bf9313657573ac5e/progs/wl/wl_pixbuf.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/minios_abi.h), [`progs/nk_palette.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/nk_palette.h), [`progs/wl/wl_client.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_client.h), [`progs/wl/wl_mbox.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_mbox.h), [`progs/wl/wl_mini.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_mini.h), [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/wl/wl_pixbuf.h)
