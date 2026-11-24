@@ -12,24 +12,24 @@
 - Layer: utility
 - Language: c
 - Symbols:
-  - `syscall_init` (function, line 117) `void syscall_init(void)`
-  - `bootlog_mark` (function, line 192) `void bootlog_mark(const char *name)`
-  - `bootlog_report` (function, line 199) `void bootlog_report(void)`
-  - `__attribute__` (function, line 207) `__attribute__((section(".init.text")))
+  - `syscall_init` (function, line 118) `void syscall_init(void)`
+  - `bootlog_mark` (function, line 193) `void bootlog_mark(const char *name)`
+  - `bootlog_report` (function, line 200) `void bootlog_report(void)`
+  - `__attribute__` (function, line 208) `__attribute__((section(".init.text")))
 void kmain(void)`
-  - `tables` (function, line 279) `* tables (already built above) for its uncached register window and the
+  - `tables` (function, line 280) `* tables (already built above) for its uncached register window and the
      * heap for its rings...`
-  - `table` (function, line 104) `* Symbol table (for resolving program references) * ================================================================...`
-  - `ksyscall` (function, line 130) `extern long ksyscall(long n, long a1, long a2, long a3, long a4, long a5, long a6);`
-  - `kstack` (function, line 146) `* Reading gs:8 instead resolves every thread to the wrong kstack (0 on * the BSP, 1 on APs): harmless while a single...`
-  - `ms` (function, line 185) `* 0 ms (TSC ticks since power-on divided down, still monotonic);`
-  - `size` (function, line 257) `* image size (see kernel.ld);`
-  - `syscall_kstack` (variable, line 115) `extern unsigned long syscall_kstack;`
-  - `ramdisk_start` (variable, line 179) `extern char ramdisk_start[];`
-  - `ramdisk_end` (variable, line 180) `extern char ramdisk_end[];`
-  - `KSYM_MAX` (macro, line 107) `#define KSYM_MAX`
-  - `BOOTLOG_MAX` (macro, line 188) `#define BOOTLOG_MAX`
-- Depends on: [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/abi.h), [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/cpu_setup.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/arch/x86/cpu_setup.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/arch/x86/msr.h), [`headers/block.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/block.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/drivers/usbblk.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/drivers/usbhid.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/drivers/virtio_blk.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/drivers/xhci.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/ide.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/minifs.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/net.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/pcache.h), [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/sb16.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/smp.h), [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/syscall_asm.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/vga_fb.h)
+  - `table` (function, line 105) `* Symbol table (for resolving program references) * ================================================================...`
+  - `ksyscall` (function, line 131) `extern long ksyscall(long n, long a1, long a2, long a3, long a4, long a5, long a6);`
+  - `kstack` (function, line 147) `* Reading gs:8 instead resolves every thread to the wrong kstack (0 on * the BSP, 1 on APs): harmless while a single...`
+  - `ms` (function, line 186) `* 0 ms (TSC ticks since power-on divided down, still monotonic);`
+  - `size` (function, line 258) `* image size (see kernel.ld);`
+  - `syscall_kstack` (variable, line 116) `extern unsigned long syscall_kstack;`
+  - `ramdisk_start` (variable, line 180) `extern char ramdisk_start[];`
+  - `ramdisk_end` (variable, line 181) `extern char ramdisk_end[];`
+  - `KSYM_MAX` (macro, line 108) `#define KSYM_MAX`
+  - `BOOTLOG_MAX` (macro, line 189) `#define BOOTLOG_MAX`
+- Depends on: [`headers/abi.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/abi.h), [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/cpu_setup.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/cpu_setup.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/msr.h), [`headers/block.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/block.h), [`headers/drivers/ahci.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/drivers/ahci.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/drivers/usbblk.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/drivers/usbhid.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/drivers/virtio_blk.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/drivers/xhci.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/ide.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/minifs.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/net.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/pcache.h), [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/sb16.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/smp.h), [`headers/syscall_asm.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/syscall_asm.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/vga_fb.h)
 
 ## qga.c
 - Doc: MiniOS QEMU guest agent (QGA).
@@ -64,7 +64,7 @@ void kmain(void)`
   - `qga_dispatch` (function, line 401) `static void qga_dispatch(struct qga_pair *pairs, int n)`
   - `qga_poll` (function, line 446) `void qga_poll(void)`
   - `channel` (function, line 10) `* * Polled channel (no interrupt controller): qga_init sets up COM2 and * qga_poll, called from raw_blocking_getc...`
-- Depends on: [`headers/qga.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/qga.h), [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/rtc.h)
+- Depends on: [`headers/qga.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/qga.h), [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/rtc.h)
 
 ## smp.c
 - Doc: SMP application-processor bring-up.
@@ -114,7 +114,7 @@ void kmain(void)`
   - `LAPIC_PD_ADDR` (macro, line 70) `#define LAPIC_PD_ADDR`
   - `LAPIC_PDPT_SLOT` (macro, line 71) `#define LAPIC_PDPT_SLOT`
   - `LAPIC_PD_IDX` (macro, line 72) `#define LAPIC_PD_IDX`
-- Depends on: [`headers/ap_stub.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/ap_stub.h), [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/cpu_setup.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/arch/x86/cpu_setup.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/arch/x86/msr.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/smp.h)
+- Depends on: [`headers/ap_stub.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/ap_stub.h), [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/cpu_setup.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/cpu_setup.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/msr.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/smp.h)
 
 ## tls_test.c
 - Doc: host-side tests for the kernel TLS stack.
@@ -144,7 +144,7 @@ void kmain(void)`
   - `scenario_expired` (function, line 339) `static int scenario_expired(int port)`
   - `main` (function, line 349) `int main(int argc, char **argv)`
   - `CHECK` (macro, line 62) `#define CHECK(name, cond)`
-- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/tls_port.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/kernel/string.c)
+- Depends on: [`headers/tls.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/tls.h), [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/tls_port.h), [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/kernel/string.c)
 
 ## vma.c
 - Doc: vma_node_in_tree: 1 when node n hangs in the tree rooted at root (live and free trees * share...
@@ -169,4 +169,4 @@ void kmain(void)`
   - `vma_tree_minimum` (function, line 259) `static vma_node_t *vma_tree_minimum(vma_node_t *x)`
   - `vma_delete_fixup` (function, line 264) `static void vma_delete_fixup(vma_node_t **root, vma_node_t *x)`
   - `vma_tree_delete` (function, line 319) `int vma_tree_delete(vma_node_t **root, unsigned long base)`
-- Depends on: [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/headers/vma.h)
+- Depends on: [`headers/vma.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/vma.h)

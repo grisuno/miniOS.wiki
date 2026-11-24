@@ -12,7 +12,7 @@
   - `repl` (function, line 61) `static int repl(lua_State *L)`
   - `main` (function, line 105) `int main(int argc, char **argv)`
   - `module` (function, line 5) `* C module (minios.c) can be registered globally before any script runs: * `minios.run(...)`, `minios.time_ms()`...`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/kernel/string.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/kernel/string.c)
 
 ## progs/lua/minios.c
 - Doc: msys5: /* ── raw syscall helpers (x86-64 Linux ABI) ─────────────────────────── static long...
@@ -36,5 +36,5 @@
   - `SYS_FB_INFO` (macro, line 57) `#define SYS_FB_INFO`
   - `SYS_PCSPK_VOL` (macro, line 58) `#define SYS_PCSPK_VOL`
   - `SYS_SPAWN` (macro, line 59) `#define SYS_SPAWN`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/minios_abi.h)
-- Imported by: [`progs/micropython/variants/minios/lib/hello.py`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/micropython/variants/minios/lib/hello.py), [`progs/micropython/variants/minios/lib/mip.py`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/micropython/variants/minios/lib/mip.py), [`progs/src/shell.py`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/src/shell.py), [`progs/src/test.py`](https://github.com/grisuno/miniOS/blob/ddac74ffcf59a05bafe1cbd01d4852c61efb3453/progs/src/test.py)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/minios_abi.h)
+- Imported by: [`progs/micropython/variants/minios/lib/hello.py`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/micropython/variants/minios/lib/hello.py), [`progs/micropython/variants/minios/lib/mip.py`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/micropython/variants/minios/lib/mip.py), [`progs/src/shell.py`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/src/shell.py), [`progs/src/test.py`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/src/test.py)
