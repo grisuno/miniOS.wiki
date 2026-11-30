@@ -6,6 +6,7 @@
 **Wiki**
 
 - [community_0_headers_kernel](community_0_headers_kernel)
+- [community_10_orphans](community_10_orphans)
 - [community_1_progs_doomgeneric_d_englsh](community_1_progs_doomgeneric_d_englsh)
 - [community_2_progs_src](community_2_progs_src)
 - [community_3_progs_doomgeneric_p_spec](community_3_progs_doomgeneric_p_spec)
@@ -13,8 +14,8 @@
 - [community_5_headers_vga_fb](community_5_headers_vga_fb)
 - [community_6_net](community_6_net)
 - [community_7_progs_doomgeneric_net_defs](community_7_progs_doomgeneric_net_defs)
-- [community_8_tools_doom_pwad](community_8_tools_doom_pwad)
-- [community_9_orphans](community_9_orphans)
+- [community_8_headers_minifs](community_8_headers_minifs)
+- [community_9_tools_doom_pwad](community_9_tools_doom_pwad)
 - [concepts](concepts)
 - [queries](queries)
 - [REPORT](REPORT)
@@ -83,6 +84,7 @@
 - [KB_kernel_p2](Agent-KB_kernel_p2)
 - [KB_kernel_p3](Agent-KB_kernel_p3)
 - [KB_kernel_p4](Agent-KB_kernel_p4)
+- [KB_kernel_p5](Agent-KB_kernel_p5)
 - [KB_lib](Agent-KB_lib)
 - [KB_lisp](Agent-KB_lisp)
 - [KB_lua](Agent-KB_lua)

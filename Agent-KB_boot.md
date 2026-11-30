@@ -16,7 +16,7 @@
   - `puts_done` (function, line 103)
   - `msg_no_lba` (function, line 107)
   - `msg_read` (function, line 109)
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/boot/bootdefs.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/boot/bootdefs.h)
 
 ## arch/x86/boot/stage2.S
 - Doc: MiniOS second-stage loader.
@@ -63,4 +63,4 @@
   - `next_lba` (function, line 504)
   - `dest_addr` (function, line 506)
   - `kaslr_dest` (function, line 508)
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/boot/bootdefs.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/boot/bootdefs.h)

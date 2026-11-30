@@ -3,498 +3,498 @@ Previous: [SYMBOLS_p11.md](Agent-SYMBOLS_p11)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `rtl_find` | function | [`net/rtl8139.c:58`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L58) | `static unsigned short rtl_find(void)` |
-| `rtl_get_mac` | function | [`net/rtl8139.c:205`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L205) | `void rtl_get_mac(unsigned char out[NET_ETH_ALEN])` |
-| `rtl_init` | function | [`net/rtl8139.c:120`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L120) | `void rtl_init(void)` |
-| `rtl_iobase` | function | [`net/rtl8139.c:210`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L210) | `unsigned short rtl_iobase(void)` |
-| `rtl_poll` | function | [`net/rtl8139.c:238`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L238) | `void rtl_poll(void)` |
-| `rtl_present` | function | [`net/rtl8139.c:107`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L107) | `int rtl_present(void)` |
-| `rtl_reg16` | function | [`net/rtl8139.c:41`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L41) | `static unsigned short rtl_reg16(unsigned short off)` |
-| `rtl_reg16_w` | function | [`net/rtl8139.c:42`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L42) | `static void rtl_reg16_w(unsigned short off, unsigned short v)` |
-| `rtl_reg32` | function | [`net/rtl8139.c:43`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L43) | `static unsigned int rtl_reg32(unsigned short off)` |
-| `rtl_reg32_w` | function | [`net/rtl8139.c:44`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L44) | `static void rtl_reg32_w(unsigned short off, unsigned int v)` |
-| `rtl_reg8` | function | [`net/rtl8139.c:39`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L39) | `static unsigned char rtl_reg8(unsigned short off)` |
-| `rtl_reg8_w` | function | [`net/rtl8139.c:40`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L40) | `static void rtl_reg8_w(unsigned short off, unsigned char v)` |
-| `rtl_reset` | function | [`net/rtl8139.c:111`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L111) | `static void rtl_reset(void)` |
-| `rtl_send` | function | [`net/rtl8139.c:177`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L177) | `int rtl_send(const unsigned char *frame, unsigned len)` |
-| `rtl_tx_wait` | function | [`net/rtl8139.c:168`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/rtl8139.c#L168) | `static int rtl_tx_wait(unsigned slot, unsigned long deadline)` |
-| `PORT_IO_DEFINED` | macro | [`net/tls.c:809`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L809) | `#define PORT_IO_DEFINED` |
-| `build_client_hello` | function | [`net/tls.c:190`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L190) | `static int build_client_hello(struct tls_session *s, unsigned char *out)` |
-| `client_finish_flight` | function | [`net/tls.c:244`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L244) | `static int client_finish_flight(struct tls_session *s)` |
-| `cmos_read` | function | [`net/tls.c:821`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L821) | `static inline unsigned char cmos_read(unsigned char reg)` |
-| `exchange` | function | [`net/tls.c:173`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L173) | `* key exchange (ClientHello, ClientKeyExchange) go out in plaintext  * records, as TLS 1.2 requir...` |
-| `inb` | function | [`net/tls.c:813`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L813) | `static inline unsigned char inb(unsigned short port)` |
-| `number` | function | [`net/tls.c:64`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L64) | `* The nonce_explicit is the sequence number (RFC 5288 allows it and * OpenSSL uses it);` |
-| `outb` | function | [`net/tls.c:810`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L810) | `static inline void outb(unsigned short port, unsigned char v)` |
-| `parse_certificate` | function | [`net/tls.c:370`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L370) | `static int parse_certificate(struct tls_session *s,                              const unsigned c...` |
-| `parse_server_hello` | function | [`net/tls.c:340`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L340) | `static int parse_server_hello(struct tls_session *s,                               const unsigned...` |
-| `parse_server_key_exchange` | function | [`net/tls.c:401`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L401) | `static int parse_server_key_exchange(struct tls_session *s,                                      ...` |
-| `tls_aad` | function | [`net/tls.c:52`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L52) | `static void tls_aad(unsigned char aad[13], int type, unsigned long long seq,                     ...` |
-| `tls_fail` | function | [`net/tls.c:25`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L25) | `static void tls_fail(struct tls_session *s, const char *stage, const char *reason)` |
-| `tls_fd_of` | function | [`net/tls.c:33`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L33) | `static int tls_fd_of(const struct tls_session *s)` |
-| `tls_free_fd` | function | [`net/tls.c:40`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L40) | `void tls_free_fd(int fd)` |
-| `tls_handshake` | function | [`net/tls.c:466`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L466) | `int tls_handshake(int fd, const char *host)` |
-| `tls_now_days` | function | [`net/tls.c:826`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L826) | `long tls_now_days(void)` |
-| `tls_random` | function | [`net/tls.c:795`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L795) | `void tls_random(unsigned char *out, unsigned len)` |
-| `tls_rdtsc` | function | [`net/tls.c:789`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L789) | `static inline unsigned long long tls_rdtsc(void)` |
-| `tls_read_record` | function | [`net/tls.c:114`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L114) | `static int tls_read_record(struct tls_session *s, int fd, int deadline_ms)` |
-| `tls_recv` | function | [`net/tls.c:696`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L696) | `int tls_recv(int fd, char *buf, int len)` |
-| `tls_send` | function | [`net/tls.c:687`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L687) | `int tls_send(int fd, const char *buf, int len)` |
-| `tls_send_raw_record` | function | [`net/tls.c:95`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L95) | `static int tls_send_raw_record(struct tls_session *s, int type,                                co...` |
-| `tls_send_record` | function | [`net/tls.c:66`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L66) | `static int tls_send_record(struct tls_session *s, int type,                            const unsi...` |
-| `tls_sys_handshake` | function | [`net/tls.c:772`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L772) | `long tls_sys_handshake(long fd, long host)` |
-| `tls_sys_recv` | function | [`net/tls.c:782`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L782) | `long tls_sys_recv(long fd, long buf, long len)` |
-| `tls_sys_send` | function | [`net/tls.c:777`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls.c#L777) | `long tls_sys_send(long fd, long buf, long len)` |
-| `TLS_BN_WORDS` | macro | [`net/tls_crypto.c:535`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L535) | `#define TLS_BN_WORDS` |
-| `aes128_encrypt_block` | function | [`net/tls_crypto.c:263`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L263) | `void aes128_encrypt_block(const unsigned char key[16],                           const unsigned c...` |
-| `aes128_gcm_open` | function | [`net/tls_crypto.c:487`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L487) | `int aes128_gcm_open(const unsigned char key[16],                     const unsigned char salt[4],...` |
-| `aes128_gcm_open_core` | function | [`net/tls_crypto.c:516`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L516) | `int aes128_gcm_open_core(const unsigned char key[16],                          const unsigned cha...` |
-| `aes128_gcm_seal` | function | [`net/tls_crypto.c:475`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L475) | `int aes128_gcm_seal(const unsigned char key[16],                     const unsigned char salt[4],...` |
-| `aes128_gcm_seal_core` | function | [`net/tls_crypto.c:505`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L505) | `int aes128_gcm_seal_core(const unsigned char key[16],                          const unsigned cha...` |
-| `aes_key_expand` | function | [`net/tls_crypto.c:235`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L235) | `static void aes_key_expand(const unsigned char key[16], unsigned rk[44])` |
-| `aes_mixcol` | function | [`net/tls_crypto.c:253`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L253) | `static void aes_mixcol(unsigned a0, unsigned a1, unsigned a2, unsigned a3,                       ...` |
-| `aes_xtime` | function | [`net/tls_crypto.c:230`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L230) | `static unsigned aes_xtime(unsigned x)` |
-| `bn_add` | function | [`net/tls_crypto.c:559`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L559) | `static unsigned bn_add(const unsigned *a, const unsigned *b, unsigned *r, int nw)` |
-| `bn_cmp` | function | [`net/tls_crypto.c:549`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L549) | `static int bn_cmp(const unsigned *a, const unsigned *b, int nw)` |
-| `bn_dbl_mod` | function | [`net/tls_crypto.c:584`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L584) | `static void bn_dbl_mod(const unsigned *a, const unsigned *n, const unsigned *v,                  ...` |
-| `bn_from_be` | function | [`net/tls_crypto.c:663`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L663) | `static void bn_from_be(const unsigned char *bytes, unsigned len,                        unsigned ...` |
-| `bn_is_zero` | function | [`net/tls_crypto.c:542`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L542) | `static int bn_is_zero(const unsigned *a, int nw)` |
-| `bn_mont_mul` | function | [`net/tls_crypto.c:596`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L596) | `static void bn_mont_mul(const unsigned *a, const unsigned *b, const unsigned *n,                 ...` |
-| `bn_mont_n0inv` | function | [`net/tls_crypto.c:635`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L635) | `static unsigned bn_mont_n0inv(unsigned n0)` |
-| `bn_mont_r2` | function | [`net/tls_crypto.c:643`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L643) | `static void bn_mont_r2(const unsigned *n, const unsigned *v, int nw,                        unsig...` |
-| `bn_sub` | function | [`net/tls_crypto.c:571`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L571) | `static unsigned bn_sub(const unsigned *a, const unsigned *b, unsigned *r, int nw)` |
-| `bn_to_be` | function | [`net/tls_crypto.c:671`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L671) | `static void bn_to_be(const unsigned *a, unsigned char *out, unsigned len)` |
-| `bn_zero` | function | [`net/tls_crypto.c:537`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L537) | `static void bn_zero(unsigned *a, int nw)` |
-| `der_parse_sig` | function | [`net/tls_crypto.c:1129`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1129) | `static int der_parse_sig(const unsigned char *sig, unsigned sig_len,                          con...` |
-| `ec_boot` | function | [`net/tls_crypto.c:1080`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1080) | `static void ec_boot(void)` |
-| `ec_curve` | struct | [`net/tls_crypto.c:838`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L838) | `` |
-| `ec_curve_by_id` | function | [`net/tls_crypto.c:1076`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1076) | `static struct ec_curve *ec_curve_by_id(int curve)` |
-| `ec_init` | function | [`net/tls_crypto.c:848`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L848) | `static void ec_init(struct ec_curve *c, const unsigned char *p,                     const unsigne...` |
-| `ecdsa_verify` | function | [`net/tls_crypto.c:1163`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1163) | `int ecdsa_verify(int curve, const unsigned char pub_x[], const unsigned char pub_y[],            ...` |
-| `gcm_ctr` | function | [`net/tls_crypto.c:467`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L467) | `static void gcm_ctr(const unsigned char key[16], const unsigned char salt[4],                    ...` |
-| `gcm_ctr_core` | function | [`net/tls_crypto.c:427`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L427) | `static void gcm_ctr_core(const unsigned char key[16],                          const unsigned cha...` |
-| `gcm_tag` | function | [`net/tls_crypto.c:457`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L457) | `static void gcm_tag(const unsigned char key[16], const unsigned char salt[4],                    ...` |
-| `gcm_tag_core` | function | [`net/tls_crypto.c:384`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L384) | `static void gcm_tag_core(const unsigned char key[16],                          const unsigned cha...` |
-| `gf128` | struct | [`net/tls_crypto.c:316`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L316) | `` |
-| `gf_mul` | function | [`net/tls_crypto.c:334`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L334) | `static gf128 gf_mul(gf128 z, gf128 h)` |
-| `gf_put` | function | [`net/tls_crypto.c:351`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L351) | `static gf128 gf_put(const unsigned char *p)` |
-| `gf_shift_right` | function | [`net/tls_crypto.c:321`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L321) | `static gf128 gf_shift_right(gf128 v)` |
-| `ghash_blocks` | function | [`net/tls_crypto.c:361`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L361) | `static gf128 ghash_blocks(gf128 z, gf128 h, const unsigned char *data, unsigned len)` |
-| `hmac_sha256` | function | [`net/tls_crypto.c:135`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L135) | `void hmac_sha256(const unsigned char *key, unsigned klen,                  const unsigned char *d...` |
-| `jpt` | struct | [`net/tls_crypto.c:859`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L859) | `` |
-| `jpt_add` | function | [`net/tls_crypto.c:936`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L936) | `static void jpt_add(struct ec_curve *c, const struct jpt *p1, const struct jpt *p2,              ...` |
-| `jpt_copy` | function | [`net/tls_crypto.c:875`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L875) | `static void jpt_copy(struct jpt *d, const struct jpt *s, int nw)` |
-| `jpt_cswap` | function | [`net/tls_crypto.c:885`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L885) | `static void jpt_cswap(struct jpt *a, struct jpt *b, unsigned mask, int nw)` |
-| `jpt_dbl` | function | [`net/tls_crypto.c:896`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L896) | `static void jpt_dbl(struct ec_curve *c, const struct jpt *p1, struct jpt *p3)` |
-| `jpt_from_affine` | function | [`net/tls_crypto.c:1032`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1032) | `static int jpt_from_affine(struct ec_curve *c, const unsigned char *x_bytes,                     ...` |
-| `jpt_is_inf` | function | [`net/tls_crypto.c:865`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L865) | `static int jpt_is_inf(const struct jpt *p, int nw)` |
-| `jpt_scalar_mult` | function | [`net/tls_crypto.c:980`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L980) | `static void jpt_scalar_mult(struct ec_curve *c, const struct jpt *base,                          ...` |
-| `jpt_set_inf` | function | [`net/tls_crypto.c:869`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L869) | `static void jpt_set_inf(struct jpt *p, int nw)` |
-| `jpt_to_affine` | function | [`net/tls_crypto.c:1007`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1007) | `static void jpt_to_affine(struct ec_curve *c, const struct jpt *p,                           unsi...` |
-| `mont_add` | function | [`net/tls_crypto.c:712`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L712) | `static void mont_add(struct mont_ctx *m, const unsigned *a, const unsigned *b,                   ...` |
-| `mont_ctx` | struct | [`net/tls_crypto.c:655`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L655) | `` |
-| `mont_from` | function | [`net/tls_crypto.c:693`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L693) | `static void mont_from(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
-| `mont_init` | function | [`net/tls_crypto.c:677`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L677) | `static void mont_init(struct mont_ctx *m, const unsigned char *p_bytes,                       uns...` |
-| `mont_inv` | function | [`net/tls_crypto.c:736`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L736) | `static void mont_inv(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
-| `mont_mul` | function | [`net/tls_crypto.c:700`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L700) | `static void mont_mul(struct mont_ctx *m, const unsigned *a, const unsigned *b,                   ...` |
-| `mont_sqr` | function | [`net/tls_crypto.c:705`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L705) | `static void mont_sqr(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
-| `mont_sub` | function | [`net/tls_crypto.c:721`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L721) | `static void mont_sub(struct mont_ctx *m, const unsigned *a, const unsigned *b,                   ...` |
-| `mont_to` | function | [`net/tls_crypto.c:689`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L689) | `static void mont_to(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
-| `p256_ecdh` | function | [`net/tls_crypto.c:1114`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1114) | `int p256_ecdh(const unsigned char priv[32],               const unsigned char peer_x[32], const u...` |
-| `p256_point_valid` | function | [`net/tls_crypto.c:1512`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1512) | `int p256_point_valid(const unsigned char x[32], const unsigned char y[32])` |
-| `p256_pub` | function | [`net/tls_crypto.c:1520`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1520) | `int p256_pub(const unsigned char priv[32],              unsigned char x[32], unsigned char y[32])` |
-| `p256_scalar_mult` | function | [`net/tls_crypto.c:1088`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1088) | `int p256_scalar_mult(const unsigned char scalar[32],                      const unsigned char qx[...` |
-| `p256_scalar_valid` | function | [`net/tls_crypto.c:1539`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1539) | `int p256_scalar_valid(const unsigned char scalar[32])` |
-| `p384_scalar_mult` | function | [`net/tls_crypto.c:1101`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1101) | `int p384_scalar_mult(const unsigned char scalar[48],                      const unsigned char qx[...` |
-| `p_hash` | function | [`net/tls_crypto.c:165`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L165) | `static void p_hash(const unsigned char *secret, unsigned secret_len,                    const uns...` |
-| `rsa_pkcs1_verify_raw` | function | [`net/tls_crypto.c:1285`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1285) | `static int rsa_pkcs1_verify_raw(const unsigned char *n, unsigned n_len,                          ...` |
-| `rsa_pkcs1_verify_sha256` | function | [`net/tls_crypto.c:1326`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1326) | `int rsa_pkcs1_verify_sha256(const unsigned char *n, unsigned n_len,                             c...` |
-| `rsa_pkcs1_verify_sha384` | function | [`net/tls_crypto.c:1340`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1340) | `int rsa_pkcs1_verify_sha384(const unsigned char *n, unsigned n_len,                             c...` |
-| `rsa_verify_digestinfo` | function | [`net/tls_crypto.c:1261`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1261) | `static int rsa_verify_digestinfo(const unsigned char *em, unsigned em_len,                       ...` |
-| `sha256` | function | [`net/tls_crypto.c:126`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L126) | `void sha256(const unsigned char *data, unsigned len, unsigned char out[32])` |
-| `sha256_block` | function | [`net/tls_crypto.c:50`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L50) | `static void sha256_block(struct sha256_ctx *c, const unsigned char *p)` |
-| `sha256_final` | function | [`net/tls_crypto.c:105`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L105) | `void sha256_final(struct sha256_ctx *c, unsigned char out[32])` |
-| `sha256_init` | function | [`net/tls_crypto.c:37`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L37) | `void sha256_init(struct sha256_ctx *c)` |
-| `sha256_rotr` | function | [`net/tls_crypto.c:33`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L33) | `static unsigned sha256_rotr(unsigned x, unsigned n)` |
-| `sha256_update` | function | [`net/tls_crypto.c:80`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L80) | `void sha256_update(struct sha256_ctx *c, const unsigned char *data, unsigned len)` |
-| `sha384` | function | [`net/tls_crypto.c:1506`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1506) | `void sha384(const unsigned char *data, unsigned len, unsigned char out[48])` |
-| `sha384_raw` | function | [`net/tls_crypto.c:1390`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1390) | `static void sha384_raw(const unsigned char *data, unsigned len,                        unsigned c...` |
-| `sha384_rotr` | function | [`net/tls_crypto.c:1386`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L1386) | `static unsigned long long sha384_rotr(unsigned long long x, unsigned n)` |
-| `tls_nonce` | function | [`net/tls_crypto.c:450`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L450) | `static void tls_nonce(const unsigned char salt[4], unsigned long long seq,                       ...` |
-| `tls_prf` | function | [`net/tls_crypto.c:188`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L188) | `void tls_prf(const unsigned char *secret, unsigned secret_len,              const char *label, co...` |
-| `word` | function | [`net/tls_crypto.c:326`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_crypto.c#L326) | `* of the low word (hi holds bits 64..127, lo bits 0..63). Masked in, * so the shift never branches on key bits. */...` |
-| `TLS_SAN_MAX` | macro | [`net/tls_x509.c:170`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L170) | `#define TLS_SAN_MAX` |
-| `ascii_lower` | function | [`net/tls_x509.c:392`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L392) | `static int ascii_lower(int c)` |
-| `cert_parse` | function | [`net/tls_x509.c:279`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L279) | `static int cert_parse(const unsigned char *der, unsigned len,                       struct x509_c...` |
-| `cert_verify_signature` | function | [`net/tls_x509.c:479`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L479) | `static int cert_verify_signature(const struct x509_cert *cert,                                  c...` |
-| `days_from_civil` | function | [`net/tls_x509.c:94`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L94) | `static long days_from_civil(int y, int m, int d)` |
-| `der_container` | function | [`net/tls_x509.c:82`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L82) | `static int der_container(const unsigned char *p, unsigned limit, unsigned *pos,                  ...` |
-| `der_next` | function | [`net/tls_x509.c:51`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L51) | `static int der_next(const unsigned char *p, unsigned limit, unsigned *pos,                     st...` |
-| `der_time_to_days` | function | [`net/tls_x509.c:106`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L106) | `static long der_time_to_days(const struct der_tlv *t)` |
-| `der_tlv` | struct | [`net/tls_x509.c:43`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L43) | `` |
-| `host_match_exact` | function | [`net/tls_x509.c:397`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L397) | `static int host_match_exact(const char *host, const unsigned char *name,                         ...` |
-| `host_match_wildcard` | function | [`net/tls_x509.c:410`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L410) | `static int host_match_wildcard(const char *host, const unsigned char *name,                      ...` |
-| `host_matches` | function | [`net/tls_x509.c:431`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L431) | `static int host_matches(const char *host, const struct x509_cert *leaf)` |
-| `name_find_cn` | function | [`net/tls_x509.c:135`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L135) | `static int name_find_cn(const unsigned char *p, unsigned limit,                         struct x5...` |
-| `oid_eq` | function | [`net/tls_x509.c:36`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L36) | `static int oid_eq(const unsigned char *bytes, unsigned len,                   const unsigned char...` |
-| `pubkey_equal` | function | [`net/tls_x509.c:468`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L468) | `static int pubkey_equal(const struct tls_pubkey *a, const struct tls_pubkey *b)` |
-| `san_add` | function | [`net/tls_x509.c:178`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L178) | `static void san_add(struct x509_sans *out, const unsigned char *v, unsigned len)` |
-| `san_parse` | function | [`net/tls_x509.c:186`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L186) | `static void san_parse(const unsigned char *p, unsigned limit,                       struct x509_s...` |
-| `spki_parse` | function | [`net/tls_x509.c:203`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L203) | `static int spki_parse(const unsigned char *p, unsigned limit,                       struct tls_pu...` |
-| `tls_x509_parse_pubkey` | function | [`net/tls_x509.c:452`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L452) | `int tls_x509_parse_pubkey(const unsigned char *der, unsigned len,                           struc...` |
-| `tls_x509_verify_chain` | function | [`net/tls_x509.c:521`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L521) | `int tls_x509_verify_chain(const unsigned char *chain, unsigned chain_len,                        ...` |
-| `x509_cert` | struct | [`net/tls_x509.c:265`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L265) | `` |
-| `x509_name` | struct | [`net/tls_x509.c:129`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L129) | `` |
-| `x509_sans` | struct | [`net/tls_x509.c:172`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/net/tls_x509.c#L172) | `` |
-| `__sl_3` | function | [`progs/asm/aes.s:3087`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L3087) | `` |
-| `__sl_4` | function | [`progs/asm/aes.s:3091`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L3091) | `` |
-| `_start` | function | [`progs/asm/aes.s:4113`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L4113) | `` |
-| `aes_add_round_key` | function | [`progs/asm/aes.s:1646`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L1646) | `` |
-| `aes_cipher` | function | [`progs/asm/aes.s:2466`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L2466) | `` |
-| `aes_ctr_crypt` | function | [`progs/asm/aes.s:2648`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L2648) | `` |
-| `aes_gf_mul` | function | [`progs/asm/aes.s:783`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L783) | `` |
-| `aes_has` | function | [`progs/asm/aes.s:345`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L345) | `` |
-| `aes_hdr_get` | function | [`progs/asm/aes.s:2906`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L2906) | `` |
-| `aes_hdr_put` | function | [`progs/asm/aes.s:2791`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L2791) | `` |
-| `aes_init_tables` | function | [`progs/asm/aes.s:970`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L970) | `` |
-| `aes_iv` | function | [`progs/asm/aes.s:19`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L19) | `` |
-| `aes_iv_increment` | function | [`progs/asm/aes.s:2565`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L2565) | `` |
-| `aes_key_expand` | function | [`progs/asm/aes.s:1197`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L1197) | `` |
-| `aes_mix_columns` | function | [`progs/asm/aes.s:1993`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L1993) | `` |
-| `aes_parse_hex` | function | [`progs/asm/aes.s:620`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L620) | `` |
-| `aes_rc` | function | [`progs/asm/aes.s:11`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L11) | `` |
-| `aes_read_all` | function | [`progs/asm/aes.s:23`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L23) | `` |
-| `aes_rk` | function | [`progs/asm/aes.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L3) | `` |
-| `aes_rotl8` | function | [`progs/asm/aes.s:933`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L933) | `` |
-| `aes_run` | function | [`progs/asm/aes.s:3077`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L3077) | `` |
-| `aes_sb` | function | [`progs/asm/aes.s:7`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L7) | `` |
-| `aes_shift_rows` | function | [`progs/asm/aes.s:1774`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L1774) | `` |
-| `aes_st` | function | [`progs/asm/aes.s:15`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L15) | `` |
-| `aes_sub_bytes` | function | [`progs/asm/aes.s:1721`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L1721) | `` |
-| `aes_tool_name` | function | [`progs/asm/aes.s:3059`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L3059) | `` |
-| `aes_write_all` | function | [`progs/asm/aes.s:238`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L238) | `` |
-| `aes_xtime` | function | [`progs/asm/aes.s:884`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L884) | `` |
-| `hex_val` | function | [`progs/asm/aes.s:498`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L498) | `` |
-| `main` | function | [`progs/asm/aes.s:3807`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/aes.s#L3807) | `` |
-| `_start` | function | [`progs/asm/cp.s:322`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/cp.s#L322) | `` |
-| `main` | function | [`progs/asm/cp.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/cp.s#L3) | `` |
-| `_start` | function | [`progs/asm/cvmfmt.s:245`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/cvmfmt.s#L245) | `` |
-| `fcanary` | function | [`progs/asm/cvmfmt.s:7`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/cvmfmt.s#L7) | `` |
-| `fwin` | function | [`progs/asm/cvmfmt.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/cvmfmt.s#L3) | `` |
-| `main` | function | [`progs/asm/cvmfmt.s:11`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/cvmfmt.s#L11) | `` |
-| `_start` | function | [`progs/asm/fib.s:82`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/fib.s#L82) | `` |
-| `fib` | function | [`progs/asm/fib.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/fib.s#L3) | `` |
-| `main` | function | [`progs/asm/fib.s:61`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/fib.s#L61) | `` |
-| `_start` | function | [`progs/asm/freedom.s:11761`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L11761) | `` |
-| `append` | function | [`progs/asm/freedom.s:338`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L338) | `` |
-| `atoi` | function | [`progs/asm/freedom.s:252`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L252) | `` |
-| `body_byte` | function | [`progs/asm/freedom.s:5961`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L5961) | `` |
-| `ci_eq` | function | [`progs/asm/freedom.s:559`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L559) | `` |
-| `ci_index` | function | [`progs/asm/freedom.s:656`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L656) | `` |
-| `ci_lower` | function | [`progs/asm/freedom.s:437`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L437) | `` |
-| `ci_starts` | function | [`progs/asm/freedom.s:486`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L486) | `` |
-| `classify_tag` | function | [`progs/asm/freedom.s:4757`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L4757) | `` |
-| `css_append` | function | [`progs/asm/freedom.s:3849`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L3849) | `` |
-| `css_line` | function | [`progs/asm/freedom.s:3920`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L3920) | `` |
-| `dom_append` | function | [`progs/asm/freedom.s:3978`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L3978) | `` |
-| `dom_nl` | function | [`progs/asm/freedom.s:4083`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L4083) | `` |
-| `dom_space` | function | [`progs/asm/freedom.s:4049`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L4049) | `` |
-| `f_attr` | function | [`progs/asm/freedom.s:136`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L136) | `` |
-| `f_attr_on` | function | [`progs/asm/freedom.s:120`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L120) | `` |
-| `f_attrlen` | function | [`progs/asm/freedom.s:140`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L140) | `` |
-| `f_bdone` | function | [`progs/asm/freedom.s:248`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L248) | `` |
-| `f_chunked` | function | [`progs/asm/freedom.s:60`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L60) | `` |
-| `f_clen` | function | [`progs/asm/freedom.s:52`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L52) | `` |
-| `f_cls` | function | [`progs/asm/freedom.s:160`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L160) | `` |
-| `f_clslen` | function | [`progs/asm/freedom.s:164`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L164) | `` |
-| `f_cmdash` | function | [`progs/asm/freedom.s:84`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L84) | `` |
-| `f_comment` | function | [`progs/asm/freedom.s:80`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L80) | `` |
-| `f_crem` | function | [`progs/asm/freedom.s:244`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L244) | `` |
-| `f_csize` | function | [`progs/asm/freedom.s:240`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L240) | `` |
-| `f_css` | function | [`progs/asm/freedom.s:216`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L216) | `` |
-| `f_csslen` | function | [`progs/asm/freedom.s:220`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L220) | `` |
-| `f_cstage` | function | [`progs/asm/freedom.s:236`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L236) | `` |
-| `f_depth` | function | [`progs/asm/freedom.s:204`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L204) | `` |
-| `f_dom` | function | [`progs/asm/freedom.s:208`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L208) | `` |
-| `f_domlen` | function | [`progs/asm/freedom.s:212`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L212) | `` |
-| `f_dump_css` | function | [`progs/asm/freedom.s:188`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L188) | `` |
-| `f_dump_dom` | function | [`progs/asm/freedom.s:192`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L192) | `` |
-| `f_ent` | function | [`progs/asm/freedom.s:96`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L96) | `` |
-| `f_entlen` | function | [`progs/asm/freedom.s:100`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L100) | `` |
-| `f_has_clen` | function | [`progs/asm/freedom.s:56`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L56) | `` |
-| `f_hdr` | function | [`progs/asm/freedom.s:64`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L64) | `` |
-| `f_hlen` | function | [`progs/asm/freedom.s:68`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L68) | `` |
-| `f_host` | function | [`progs/asm/freedom.s:24`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L24) | `` |
-| `f_href` | function | [`progs/asm/freedom.s:168`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L168) | `` |
-| `f_hreflen` | function | [`progs/asm/freedom.s:172`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L172) | `` |
-| `f_id` | function | [`progs/asm/freedom.s:152`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L152) | `` |
-| `f_idlen` | function | [`progs/asm/freedom.s:156`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L156) | `` |
-| `f_inval` | function | [`progs/asm/freedom.s:128`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L128) | `` |
-| `f_inval2` | function | [`progs/asm/freedom.s:132`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L132) | `` |
-| `f_linkhost` | function | [`progs/asm/freedom.s:224`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L224) | `` |
-| `f_linkn` | function | [`progs/asm/freedom.s:232`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L232) | `` |
-| `f_linkpath` | function | [`progs/asm/freedom.s:228`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L228) | `` |
-| `f_loc` | function | [`progs/asm/freedom.s:40`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L40) | `` |
-| `f_mode` | function | [`progs/asm/freedom.s:196`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L196) | `` |
-| `f_path` | function | [`progs/asm/freedom.s:28`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L28) | `` |
-| `f_port` | function | [`progs/asm/freedom.s:32`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L32) | `` |
-| `f_rawcap` | function | [`progs/asm/freedom.s:200`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L200) | `` |
-| `f_redir` | function | [`progs/asm/freedom.s:44`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L44) | `` |
-| `f_rel_ss` | function | [`progs/asm/freedom.s:176`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L176) | `` |
-| `f_secure` | function | [`progs/asm/freedom.s:36`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L36) | `` |
-| `f_status` | function | [`progs/asm/freedom.s:48`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L48) | `` |
-| `f_styleattr` | function | [`progs/asm/freedom.s:180`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L180) | `` |
-| `f_stylelen` | function | [`progs/asm/freedom.s:184`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L184) | `` |
-| `f_suppress` | function | [`progs/asm/freedom.s:76`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L76) | `` |
-| `f_tag` | function | [`progs/asm/freedom.s:72`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L72) | `` |
-| `f_tagn` | function | [`progs/asm/freedom.s:88`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L88) | `` |
-| `f_tagnlen` | function | [`progs/asm/freedom.s:92`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L92) | `` |
-| `f_utbuf` | function | [`progs/asm/freedom.s:108`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L108) | `` |
-| `f_utlen` | function | [`progs/asm/freedom.s:112`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L112) | `` |
-| `f_utrem` | function | [`progs/asm/freedom.s:116`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L116) | `` |
-| `f_val` | function | [`progs/asm/freedom.s:144`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L144) | `` |
-| `f_vallen` | function | [`progs/asm/freedom.s:148`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L148) | `` |
-| `f_waitq` | function | [`progs/asm/freedom.s:124`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L124) | `` |
-| `f_ws` | function | [`progs/asm/freedom.s:104`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L104) | `` |
-| `fetch` | function | [`progs/asm/freedom.s:7810`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L7810) | `` |
-| `fetch_css` | function | [`progs/asm/freedom.s:9293`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L9293) | `` |
-| `has_scheme` | function | [`progs/asm/freedom.s:789`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L789) | `` |
-| `head_line` | function | [`progs/asm/freedom.s:7203`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L7203) | `` |
-| `is_void_tag` | function | [`progs/asm/freedom.s:4449`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L4449) | `` |
-| `looks_like_url` | function | [`progs/asm/freedom.s:715`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L715) | `` |
-| `main` | function | [`progs/asm/freedom.s:10291`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L10291) | `` |
-| `make_search` | function | [`progs/asm/freedom.s:1064`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L1064) | `` |
-| `parse_head` | function | [`progs/asm/freedom.s:7460`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L7460) | `` |
-| `print_css_dump` | function | [`progs/asm/freedom.s:10112`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L10112) | `` |
-| `print_dom_dump` | function | [`progs/asm/freedom.s:10212`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L10212) | `` |
-| `put_entity` | function | [`progs/asm/freedom.s:3018`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L3018) | `` |
-| `put_text` | function | [`progs/asm/freedom.s:2915`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L2915) | `` |
-| `put_utf` | function | [`progs/asm/freedom.s:2379`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L2379) | `` |
-| `put_ws` | function | [`progs/asm/freedom.s:2333`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L2333) | `` |
-| `record_attr` | function | [`progs/asm/freedom.s:4117`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L4117) | `` |
-| `recv_body` | function | [`progs/asm/freedom.s:7676`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L7676) | `` |
-| `resolve_redirect` | function | [`progs/asm/freedom.s:1810`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L1810) | `` |
-| `send_all` | function | [`progs/asm/freedom.s:7736`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L7736) | `` |
-| `split_url` | function | [`progs/asm/freedom.s:1295`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L1295) | `` |
-| `tls_close` | function | [`progs/asm/freedom.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/freedom.s#L3) | `` |
-| `_start` | function | [`progs/asm/http.s:709`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/http.s#L709) | `` |
-| `atoi` | function | [`progs/asm/http.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/http.s#L3) | `` |
-| `main` | function | [`progs/asm/http.s:89`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/http.s#L89) | `` |
-| `_start` | function | [`progs/asm/json.s:4169`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L4169) | `` |
-| `js_array_at` | function | [`progs/asm/json.s:3391`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L3391) | `` |
-| `js_count` | function | [`progs/asm/json.s:23`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L23) | `` |
-| `js_err` | function | [`progs/asm/json.s:55`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L55) | `` |
-| `js_find_member` | function | [`progs/asm/json.s:3313`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L3313) | `` |
-| `js_first` | function | [`progs/asm/json.s:19`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L19) | `` |
-| `js_indent` | function | [`progs/asm/json.s:2481`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L2481) | `` |
-| `js_key` | function | [`progs/asm/json.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L3) | `` |
-| `js_key_match` | function | [`progs/asm/json.s:947`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L947) | `` |
-| `js_len` | function | [`progs/asm/json.s:51`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L51) | `` |
-| `js_n` | function | [`progs/asm/json.s:31`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L31) | `` |
-| `js_new` | function | [`progs/asm/json.s:274`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L274) | `` |
-| `js_next` | function | [`progs/asm/json.s:27`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L27) | `` |
-| `js_num` | function | [`progs/asm/json.s:15`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L15) | `` |
-| `js_parse_array` | function | [`progs/asm/json.s:1335`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L1335) | `` |
-| `js_parse_number` | function | [`progs/asm/json.s:851`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L851) | `` |
-| `js_parse_object` | function | [`progs/asm/json.s:983`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L983) | `` |
-| `js_parse_string` | function | [`progs/asm/json.s:437`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L437) | `` |
-| `js_parse_value` | function | [`progs/asm/json.s:1594`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L1594) | `` |
-| `js_peek` | function | [`progs/asm/json.s:397`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L397) | `` |
-| `js_plen` | function | [`progs/asm/json.s:39`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L39) | `` |
-| `js_pool` | function | [`progs/asm/json.s:35`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L35) | `` |
-| `js_pos` | function | [`progs/asm/json.s:47`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L47) | `` |
-| `js_print_str` | function | [`progs/asm/json.s:2524`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L2524) | `` |
-| `js_print_value` | function | [`progs/asm/json.s:2747`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L2747) | `` |
-| `js_query` | function | [`progs/asm/json.s:3460`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L3460) | `` |
-| `js_read_all` | function | [`progs/asm/json.s:59`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L59) | `` |
-| `js_skip_ws` | function | [`progs/asm/json.s:306`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L306) | `` |
-| `js_src` | function | [`progs/asm/json.s:43`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L43) | `` |
-| `js_str` | function | [`progs/asm/json.s:7`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L7) | `` |
-| `js_type` | function | [`progs/asm/json.s:11`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L11) | `` |
-| `main` | function | [`progs/asm/json.s:3772`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/json.s#L3772) | `` |
-| `_start` | function | [`progs/asm/ldhello.s:14`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/ldhello.s#L14) | `` |
-| `main` | function | [`progs/asm/ldhello.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/ldhello.s#L3) | `` |
-| `_start` | function | [`progs/asm/lz4.s:1535`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lz4.s#L1535) | `` |
-| `lz4_compress_file` | function | [`progs/asm/lz4.s:478`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lz4.s#L478) | `` |
-| `lz4_decompress_file` | function | [`progs/asm/lz4.s:791`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lz4.s#L791) | `` |
-| `lz4_has` | function | [`progs/asm/lz4.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lz4.s#L3) | `` |
-| `lz4_read_all` | function | [`progs/asm/lz4.s:156`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lz4.s#L156) | `` |
-| `lz4_write_all` | function | [`progs/asm/lz4.s:371`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lz4.s#L371) | `` |
-| `main` | function | [`progs/asm/lz4.s:1228`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lz4.s#L1228) | `` |
-| `_start` | function | [`progs/asm/lzss.s:3497`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L3497) | `` |
-| `lz_buf` | function | [`progs/asm/lzss.s:35`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L35) | `` |
-| `lz_compress` | function | [`progs/asm/lzss.s:2257`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L2257) | `` |
-| `lz_decode` | function | [`progs/asm/lzss.s:1171`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L1171) | `` |
-| `lz_decompress` | function | [`progs/asm/lzss.s:2628`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L2628) | `` |
-| `lz_dst` | function | [`progs/asm/lzss.s:19`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L19) | `` |
-| `lz_dstcap` | function | [`progs/asm/lzss.s:23`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L23) | `` |
-| `lz_dstlen` | function | [`progs/asm/lzss.s:27`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L27) | `` |
-| `lz_encode` | function | [`progs/asm/lzss.s:451`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L451) | `` |
-| `lz_err` | function | [`progs/asm/lzss.s:31`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L31) | `` |
-| `lz_flush_bits` | function | [`progs/asm/lzss.s:223`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L223) | `` |
-| `lz_getbit` | function | [`progs/asm/lzss.s:1051`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L1051) | `` |
-| `lz_has` | function | [`progs/asm/lzss.s:1782`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L1782) | `` |
-| `lz_hdr_get` | function | [`progs/asm/lzss.s:1629`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L1629) | `` |
-| `lz_hdr_put` | function | [`progs/asm/lzss.s:1514`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L1514) | `` |
-| `lz_in_getc` | function | [`progs/asm/lzss.s:43`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L43) | `` |
-| `lz_mask` | function | [`progs/asm/lzss.s:39`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L39) | `` |
-| `lz_next_mb` | function | [`progs/asm/lzss.s:447`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L447) | `` |
-| `lz_out_literal` | function | [`progs/asm/lzss.s:251`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L251) | `` |
-| `lz_out_pair` | function | [`progs/asm/lzss.s:321`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L321) | `` |
-| `lz_out_put` | function | [`progs/asm/lzss.s:79`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L79) | `` |
-| `lz_putbit0` | function | [`progs/asm/lzss.s:174`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L174) | `` |
-| `lz_putbit1` | function | [`progs/asm/lzss.s:116`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L116) | `` |
-| `lz_read_all` | function | [`progs/asm/lzss.s:1935`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L1935) | `` |
-| `lz_src` | function | [`progs/asm/lzss.s:7`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L7) | `` |
-| `lz_srclen` | function | [`progs/asm/lzss.s:11`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L11) | `` |
-| `lz_srcpos` | function | [`progs/asm/lzss.s:15`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L15) | `` |
-| `lz_win` | function | [`progs/asm/lzss.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L3) | `` |
-| `lz_write_all` | function | [`progs/asm/lzss.s:2150`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L2150) | `` |
-| `main` | function | [`progs/asm/lzss.s:3178`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/lzss.s#L3178) | `` |
-| `_start` | function | [`progs/asm/mtop.s:4781`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L4781) | `` |
-| `disk_f` | function | [`progs/asm/mtop.s:39`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L39) | `` |
-| `disk_path` | function | [`progs/asm/mtop.s:43`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L43) | `` |
-| `emit` | function | [`progs/asm/mtop.s:206`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L206) | `` |
-| `h_cpu` | function | [`progs/asm/mtop.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L3) | `` |
-| `h_fill` | function | [`progs/asm/mtop.s:11`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L11) | `` |
-| `h_mem` | function | [`progs/asm/mtop.s:7`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L7) | `` |
-| `have_prev` | function | [`progs/asm/mtop.s:35`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L35) | `` |
-| `last_dns` | function | [`progs/asm/mtop.s:15`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L15) | `` |
-| `last_dns_ms` | function | [`progs/asm/mtop.s:19`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L19) | `` |
-| `last_sock` | function | [`progs/asm/mtop.s:23`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L23) | `` |
-| `main` | function | [`progs/asm/mtop.s:3831`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L3831) | `` |
-| `mtop_atoi` | function | [`progs/asm/mtop.s:443`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L443) | `` |
-| `mtop_bar` | function | [`progs/asm/mtop.s:887`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L887) | `` |
-| `mtop_clear` | function | [`progs/asm/mtop.s:401`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L401) | `` |
-| `mtop_clear_ansi` | function | [`progs/asm/mtop.s:317`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L317) | `` |
-| `mtop_cpu` | function | [`progs/asm/mtop.s:1556`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L1556) | `` |
-| `mtop_disk_open` | function | [`progs/asm/mtop.s:1842`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L1842) | `` |
-| `mtop_disk_read` | function | [`progs/asm/mtop.s:1966`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L1966) | `` |
-| `mtop_frame` | function | [`progs/asm/mtop.s:2275`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L2275) | `` |
-| `mtop_hist_max` | function | [`progs/asm/mtop.s:1038`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L1038) | `` |
-| `mtop_hist_push` | function | [`progs/asm/mtop.s:1106`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L1106) | `` |
-| `mtop_key` | function | [`progs/asm/mtop.s:137`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L137) | `` |
-| `mtop_mem` | function | [`progs/asm/mtop.s:1452`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L1452) | `` |
-| `mtop_minfo` | function | [`progs/asm/mtop.s:165`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L165) | `` |
-| `mtop_net_probe` | function | [`progs/asm/mtop.s:2128`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L2128) | `` |
-| `mtop_put2` | function | [`progs/asm/mtop.s:725`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L725) | `` |
-| `mtop_put_kb` | function | [`progs/asm/mtop.s:765`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L765) | `` |
-| `mtop_putu` | function | [`progs/asm/mtop.s:569`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L569) | `` |
-| `mtop_quit_key` | function | [`progs/asm/mtop.s:241`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L241) | `` |
-| `mtop_rtc` | function | [`progs/asm/mtop.s:106`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L106) | `` |
-| `mtop_spark` | function | [`progs/asm/mtop.s:1201`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L1201) | `` |
-| `mtop_time` | function | [`progs/asm/mtop.s:78`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L78) | `` |
-| `prev_idle` | function | [`progs/asm/mtop.s:31`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L31) | `` |
-| `prev_total` | function | [`progs/asm/mtop.s:27`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L27) | `` |
-| `sc3` | function | [`progs/asm/mtop.s:47`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/mtop.s#L47) | `` |
-| `_start` | function | [`progs/asm/sign.s:14926`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L14926) | `` |
-| `fe_add` | function | [`progs/asm/sign.s:4837`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L4837) | `` |
-| `fe_cmov` | function | [`progs/asm/sign.s:4505`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L4505) | `` |
-| `fe_copy` | function | [`progs/asm/sign.s:4387`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L4387) | `` |
-| `fe_curved` | function | [`progs/asm/sign.s:6586`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6586) | `` |
-| `fe_foldadd` | function | [`progs/asm/sign.s:5426`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L5426) | `` |
-| `fe_frombytes` | function | [`progs/asm/sign.s:6284`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6284) | `` |
-| `fe_ge` | function | [`progs/asm/sign.s:4589`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L4589) | `` |
-| `fe_inv` | function | [`progs/asm/sign.s:6135`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6135) | `` |
-| `fe_mul` | function | [`progs/asm/sign.s:5481`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L5481) | `` |
-| `fe_off` | function | [`progs/asm/sign.s:6760`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6760) | `` |
-| `fe_one` | function | [`progs/asm/sign.s:4476`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L4476) | `` |
-| `fe_rawsub` | function | [`progs/asm/sign.s:4713`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L4713) | `` |
-| `fe_rowadd` | function | [`progs/asm/sign.s:5297`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L5297) | `` |
-| `fe_sq` | function | [`progs/asm/sign.s:6109`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6109) | `` |
-| `fe_sub` | function | [`progs/asm/sign.s:5031`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L5031) | `` |
-| `fe_tobytes` | function | [`progs/asm/sign.s:6432`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6432) | `` |
-| `fe_zero` | function | [`progs/asm/sign.s:4435`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L4435) | `` |
-| `ge_add` | function | [`progs/asm/sign.s:6864`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6864) | `` |
-| `ge_cmov` | function | [`progs/asm/sign.s:6780`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6780) | `` |
-| `ge_copy` | function | [`progs/asm/sign.s:6712`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L6712) | `` |
-| `ge_double` | function | [`progs/asm/sign.s:7325`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L7325) | `` |
-| `ge_scalarmult` | function | [`progs/asm/sign.s:7701`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L7701) | `` |
-| `main` | function | [`progs/asm/sign.s:14647`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L14647) | `` |
-| `sc_mod_l` | function | [`progs/asm/sign.s:7916`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L7916) | `` |
-| `sc_mul_add` | function | [`progs/asm/sign.s:8461`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L8461) | `` |
-| `sign_add3` | function | [`progs/asm/sign.s:1218`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L1218) | `` |
-| `sign_append` | function | [`progs/asm/sign.s:12154`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L12154) | `` |
-| `sign_ax_hex` | function | [`progs/asm/sign.s:47`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L47) | `` |
-| `sign_ay_hex` | function | [`progs/asm/sign.s:51`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L51) | `` |
-| `sign_be32` | function | [`progs/asm/sign.s:1292`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L1292) | `` |
-| `sign_block` | function | [`progs/asm/sign.s:1394`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L1394) | `` |
-| `sign_borrow2` | function | [`progs/asm/sign.s:1158`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L1158) | `` |
-| `sign_buf` | function | [`progs/asm/sign.s:79`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L79) | `` |
-| `sign_bx_hex` | function | [`progs/asm/sign.s:39`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L39) | `` |
-| `sign_by_hex` | function | [`progs/asm/sign.s:43`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L43) | `` |
-| `sign_byte` | function | [`progs/asm/sign.s:325`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L325) | `` |
-| `sign_carry2` | function | [`progs/asm/sign.s:1099`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L1099) | `` |
-| `sign_copy` | function | [`progs/asm/sign.s:363`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L363) | `` |
-| `sign_digest` | function | [`progs/asm/sign.s:9485`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L9485) | `` |
-| `sign_digest_of` | function | [`progs/asm/sign.s:11374`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L11374) | `` |
-| `sign_feed32` | function | [`progs/asm/sign.s:3871`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L3871) | `` |
-| `sign_file` | function | [`progs/asm/sign.s:13433`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L13433) | `` |
-| `sign_ga` | function | [`progs/asm/sign.s:107`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L107) | `` |
-| `sign_gb` | function | [`progs/asm/sign.s:103`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L103) | `` |
-| `sign_h` | function | [`progs/asm/sign.s:71`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L71) | `` |
-| `sign_hexout` | function | [`progs/asm/sign.s:688`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L688) | `` |
-| `sign_hexval` | function | [`progs/asm/sign.s:111`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L111) | `` |
-| `sign_k` | function | [`progs/asm/sign.s:67`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L67) | `` |
-| `sign_k0` | function | [`progs/asm/sign.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L3) | `` |
-| `sign_k1` | function | [`progs/asm/sign.s:7`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L7) | `` |
-| `sign_k2` | function | [`progs/asm/sign.s:11`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L11) | `` |
-| `sign_k3` | function | [`progs/asm/sign.s:15`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L15) | `` |
-| `sign_k4` | function | [`progs/asm/sign.s:19`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L19) | `` |
-| `sign_k5` | function | [`progs/asm/sign.s:23`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L23) | `` |
-| `sign_k6` | function | [`progs/asm/sign.s:27`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L27) | `` |
-| `sign_k7` | function | [`progs/asm/sign.s:31`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L31) | `` |
-| `sign_key_init` | function | [`progs/asm/sign.s:3962`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L3962) | `` |
-| `sign_l8` | function | [`progs/asm/sign.s:99`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L99) | `` |
-| `sign_le16` | function | [`progs/asm/sign.s:444`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L444) | `` |
-| `sign_le32` | function | [`progs/asm/sign.s:494`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L494) | `` |
-| `sign_nhi` | function | [`progs/asm/sign.s:91`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L91) | `` |
-| `sign_nlo` | function | [`progs/asm/sign.s:87`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L87) | `` |
-| `sign_note_name` | function | [`progs/asm/sign.s:59`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L59) | `` |
-| `sign_note_span` | function | [`progs/asm/sign.s:11061`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L11061) | `` |
-| `sign_offok` | function | [`progs/asm/sign.s:866`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L866) | `` |
-| `sign_patch_notes` | function | [`progs/asm/sign.s:11834`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L11834) | `` |
-| `sign_points_init` | function | [`progs/asm/sign.s:9084`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L9084) | `` |
-| `sign_pub_hex` | function | [`progs/asm/sign.s:55`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L55) | `` |
-| `sign_put32` | function | [`progs/asm/sign.s:596`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L596) | `` |
-| `sign_q4` | function | [`progs/asm/sign.s:95`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L95) | `` |
-| `sign_read` | function | [`progs/asm/sign.s:10733`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L10733) | `` |
-| `sign_rev32` | function | [`progs/asm/sign.s:9013`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L9013) | `` |
-| `sign_rotr` | function | [`progs/asm/sign.s:927`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L927) | `` |
-| `sign_section_name` | function | [`progs/asm/sign.s:63`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L63) | `` |
-| `sign_seed_hex` | function | [`progs/asm/sign.s:35`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L35) | `` |
-| `sign_selftest` | function | [`progs/asm/sign.s:14501`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L14501) | `` |
-| `sign_sha_final` | function | [`progs/asm/sign.s:3477`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L3477) | `` |
-| `sign_sha_init` | function | [`progs/asm/sign.s:3105`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L3105) | `` |
-| `sign_sha_update` | function | [`progs/asm/sign.s:3287`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L3287) | `` |
-| `sign_strlen` | function | [`progs/asm/sign.s:405`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L405) | `` |
-| `sign_unhex` | function | [`progs/asm/sign.s:232`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L232) | `` |
-| `sign_used` | function | [`progs/asm/sign.s:83`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L83) | `` |
-| `sign_w` | function | [`progs/asm/sign.s:75`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L75) | `` |
-| `sign_write` | function | [`progs/asm/sign.s:10972`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/sign.s#L10972) | `` |
-| `_start` | function | [`progs/asm/w1.s:37`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/w1.s#L37) | `` |
-| `main` | function | [`progs/asm/w1.s:3`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/asm/w1.s#L3) | `` |
-| `DMAP_BRUSH_COUNT` | macro | [`progs/doomedit/doomedit.c:230`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L230) | `#define DMAP_BRUSH_COUNT` |
-| `DMAP_CANVAS_W` | macro | [`progs/doomedit/doomedit.c:61`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L61) | `#define DMAP_CANVAS_W` |
-| `DMAP_CEIL_FLAT` | macro | [`progs/doomedit/doomedit.c:97`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L97) | `#define DMAP_CEIL_FLAT` |
-| `DMAP_CEIL_H` | macro | [`progs/doomedit/doomedit.c:100`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L100) | `#define DMAP_CEIL_H` |
-| `DMAP_CELL_PX` | macro | [`progs/doomedit/doomedit.c:60`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L60) | `#define DMAP_CELL_PX` |
-| `DMAP_DARK_LIGHT` | macro | [`progs/doomedit/doomedit.c:103`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L103) | `#define DMAP_DARK_LIGHT` |
-| `DMAP_DARK_MID` | macro | [`progs/doomedit/doomedit.c:92`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L92) | `#define DMAP_DARK_MID` |
-| `DMAP_DEF_H` | macro | [`progs/doomedit/doomedit.c:58`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L58) | `#define DMAP_DEF_H` |
-| `DMAP_DEF_W` | macro | [`progs/doomedit/doomedit.c:57`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L57) | `#define DMAP_DEF_W` |
-| `DMAP_DOOR_CEIL` | macro | [`progs/doomedit/doomedit.c:101`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L101) | `#define DMAP_DOOR_CEIL` |
-| `DMAP_DOOR_LIGHT` | macro | [`progs/doomedit/doomedit.c:104`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L104) | `#define DMAP_DOOR_LIGHT` |
-| `DMAP_DOOR_SPECIAL` | macro | [`progs/doomedit/doomedit.c:85`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L85) | `#define DMAP_DOOR_SPECIAL` |
-| `DMAP_DOOR_UPPER` | macro | [`progs/doomedit/doomedit.c:91`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L91) | `#define DMAP_DOOR_UPPER` |
-| `DMAP_EXIT_MID` | macro | [`progs/doomedit/doomedit.c:90`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L90) | `#define DMAP_EXIT_MID` |
-| `DMAP_EXIT_SPECIAL` | macro | [`progs/doomedit/doomedit.c:84`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L84) | `#define DMAP_EXIT_SPECIAL` |
-| `DMAP_FLAG_BLOCKING` | macro | [`progs/doomedit/doomedit.c:86`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L86) | `#define DMAP_FLAG_BLOCKING` |
-| `DMAP_FLAG_TWOSIDED` | macro | [`progs/doomedit/doomedit.c:87`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L87) | `#define DMAP_FLAG_TWOSIDED` |
-| `DMAP_FLOOR_FLAT` | macro | [`progs/doomedit/doomedit.c:95`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L95) | `#define DMAP_FLOOR_FLAT` |
-| `DMAP_FLOOR_H` | macro | [`progs/doomedit/doomedit.c:98`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L98) | `#define DMAP_FLOOR_H` |
-| `DMAP_FNAME_MAX` | macro | [`progs/doomedit/doomedit.c:67`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L67) | `#define DMAP_FNAME_MAX` |
-| `DMAP_FOV_PLANE` | macro | [`progs/doomedit/doomedit.c:78`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L78) | `#define DMAP_FOV_PLANE` |
-| `DMAP_FRAME_MS` | macro | [`progs/doomedit/doomedit.c:75`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/progs/doomedit/doomedit.c#L75) | `#define DMAP_FRAME_MS` |
+| `LNX_EPIPE` | macro | [`net/net.c:1075`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1075) | `#define LNX_EPIPE` |
+| `LNX_EPROTONOSUPPORT` | macro | [`net/net.c:1079`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1079) | `#define LNX_EPROTONOSUPPORT` |
+| `LNX_ETIMEDOUT` | macro | [`net/net.c:1084`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1084) | `#define LNX_ETIMEDOUT` |
+| `LNX_FD_CLOEXEC` | macro | [`net/net.c:1061`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1061) | `#define LNX_FD_CLOEXEC` |
+| `LNX_FIOCLEX` | macro | [`net/net.c:1666`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1666) | `#define LNX_FIOCLEX` |
+| `LNX_FIONBIO` | macro | [`net/net.c:1664`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1664) | `#define LNX_FIONBIO` |
+| `LNX_FIONCLEX` | macro | [`net/net.c:1665`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1665) | `#define LNX_FIONCLEX` |
+| `LNX_FIONREAD` | macro | [`net/net.c:1663`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1663) | `#define LNX_FIONREAD` |
+| `LNX_F_GETFD` | macro | [`net/net.c:1062`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1062) | `#define LNX_F_GETFD` |
+| `LNX_F_GETFL` | macro | [`net/net.c:1064`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1064) | `#define LNX_F_GETFL` |
+| `LNX_F_SETFD` | macro | [`net/net.c:1063`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1063) | `#define LNX_F_SETFD` |
+| `LNX_F_SETFL` | macro | [`net/net.c:1065`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1065) | `#define LNX_F_SETFL` |
+| `LNX_IPPROTO_IP` | macro | [`net/net.c:1049`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1049) | `#define LNX_IPPROTO_IP` |
+| `LNX_IPPROTO_TCP` | macro | [`net/net.c:1034`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1034) | `#define LNX_IPPROTO_TCP` |
+| `LNX_IPPROTO_UDP` | macro | [`net/net.c:1035`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1035) | `#define LNX_IPPROTO_UDP` |
+| `LNX_IP_MTU_DISCOVER` | macro | [`net/net.c:1052`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1052) | `#define LNX_IP_MTU_DISCOVER` |
+| `LNX_IP_RECVERR` | macro | [`net/net.c:1053`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1053) | `#define LNX_IP_RECVERR` |
+| `LNX_IP_TOS` | macro | [`net/net.c:1050`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1050) | `#define LNX_IP_TOS` |
+| `LNX_IP_TTL` | macro | [`net/net.c:1051`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1051) | `#define LNX_IP_TTL` |
+| `LNX_MSG_DONTWAIT` | macro | [`net/net.c:1037`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1037) | `#define LNX_MSG_DONTWAIT` |
+| `LNX_MSG_NOSIGNAL` | macro | [`net/net.c:1038`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1038) | `#define LNX_MSG_NOSIGNAL` |
+| `LNX_MSG_PEEK` | macro | [`net/net.c:1036`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1036) | `#define LNX_MSG_PEEK` |
+| `LNX_O_NONBLOCK` | macro | [`net/net.c:1060`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1060) | `#define LNX_O_NONBLOCK` |
+| `LNX_O_RDWR` | macro | [`net/net.c:1059`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1059) | `#define LNX_O_RDWR` |
+| `LNX_POLLERR` | macro | [`net/net.c:1068`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1068) | `#define LNX_POLLERR` |
+| `LNX_POLLHUP` | macro | [`net/net.c:1069`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1069) | `#define LNX_POLLHUP` |
+| `LNX_POLLIN` | macro | [`net/net.c:1066`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1066) | `#define LNX_POLLIN` |
+| `LNX_POLLNVAL` | macro | [`net/net.c:1070`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1070) | `#define LNX_POLLNVAL` |
+| `LNX_POLLOUT` | macro | [`net/net.c:1067`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1067) | `#define LNX_POLLOUT` |
+| `LNX_SOCK_CLOEXEC` | macro | [`net/net.c:1033`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1033) | `#define LNX_SOCK_CLOEXEC` |
+| `LNX_SOCK_DGRAM` | macro | [`net/net.c:1030`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1030) | `#define LNX_SOCK_DGRAM` |
+| `LNX_SOCK_NONBLOCK` | macro | [`net/net.c:1032`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1032) | `#define LNX_SOCK_NONBLOCK` |
+| `LNX_SOCK_STREAM` | macro | [`net/net.c:1029`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1029) | `#define LNX_SOCK_STREAM` |
+| `LNX_SOCK_TYPE_MASK` | macro | [`net/net.c:1031`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1031) | `#define LNX_SOCK_TYPE_MASK` |
+| `LNX_SOL_SOCKET` | macro | [`net/net.c:1039`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1039) | `#define LNX_SOL_SOCKET` |
+| `LNX_SO_ERROR` | macro | [`net/net.c:1042`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1042) | `#define LNX_SO_ERROR` |
+| `LNX_SO_KEEPALIVE` | macro | [`net/net.c:1045`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1045) | `#define LNX_SO_KEEPALIVE` |
+| `LNX_SO_LINGER` | macro | [`net/net.c:1046`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1046) | `#define LNX_SO_LINGER` |
+| `LNX_SO_RCVBUF` | macro | [`net/net.c:1044`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1044) | `#define LNX_SO_RCVBUF` |
+| `LNX_SO_RCVTIMEO` | macro | [`net/net.c:1047`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1047) | `#define LNX_SO_RCVTIMEO` |
+| `LNX_SO_REUSEADDR` | macro | [`net/net.c:1040`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1040) | `#define LNX_SO_REUSEADDR` |
+| `LNX_SO_SNDBUF` | macro | [`net/net.c:1043`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1043) | `#define LNX_SO_SNDBUF` |
+| `LNX_SO_SNDTIMEO` | macro | [`net/net.c:1048`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1048) | `#define LNX_SO_SNDTIMEO` |
+| `LNX_SO_TYPE` | macro | [`net/net.c:1041`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1041) | `#define LNX_SO_TYPE` |
+| `LNX_TCP_KEEPCNT` | macro | [`net/net.c:1058`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1058) | `#define LNX_TCP_KEEPCNT` |
+| `LNX_TCP_KEEPIDLE` | macro | [`net/net.c:1056`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1056) | `#define LNX_TCP_KEEPIDLE` |
+| `LNX_TCP_KEEPINTVL` | macro | [`net/net.c:1057`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1057) | `#define LNX_TCP_KEEPINTVL` |
+| `LNX_TCP_NODELAY` | macro | [`net/net.c:1055`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1055) | `#define LNX_TCP_NODELAY` |
+| `NET_IP_DEFAULT_TTL` | macro | [`net/net.c:1054`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1054) | `#define NET_IP_DEFAULT_TTL` |
+| `NET_RECV_FLAGS_OK` | macro | [`net/net.c:1089`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1089) | `#define NET_RECV_FLAGS_OK` |
+| `NET_SEND_FLAGS_OK` | macro | [`net/net.c:1088`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1088) | `#define NET_SEND_FLAGS_OK` |
+| `NET_TCP_CLOSED` | macro | [`net/net.c:400`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L400) | `#define NET_TCP_CLOSED` |
+| `NET_TCP_DEAD` | macro | [`net/net.c:404`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L404) | `#define NET_TCP_DEAD` |
+| `NET_TCP_ESTABLISHED` | macro | [`net/net.c:402`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L402) | `#define NET_TCP_ESTABLISHED` |
+| `NET_TCP_FIN_SENT` | macro | [`net/net.c:403`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L403) | `#define NET_TCP_FIN_SENT` |
+| `NET_TCP_LISTEN` | macro | [`net/net.c:405`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L405) | `#define NET_TCP_LISTEN` |
+| `NET_TCP_SYN_RCVD` | macro | [`net/net.c:406`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L406) | `#define NET_TCP_SYN_RCVD` |
+| `NET_TCP_SYN_SENT` | macro | [`net/net.c:401`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L401) | `#define NET_TCP_SYN_SENT` |
+| `net_accept_nb` | function | [`net/net.c:942`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L942) | `int net_accept_nb(int fd)` |
+| `net_arp_entry` | struct | [`net/net.c:95`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L95) | `` |
+| `net_arp_lookup` | function | [`net/net.c:118`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L118) | `static int net_arp_lookup(const unsigned char *ip, unsigned char *mac_out)` |
+| `net_arp_request` | function | [`net/net.c:129`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L129) | `static void net_arp_request(const unsigned char *ip)` |
+| `net_arp_resolve` | function | [`net/net.c:147`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L147) | `static int net_arp_resolve(const unsigned char *ip, unsigned char *mac_out)` |
+| `net_arp_store` | function | [`net/net.c:103`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L103) | `static void net_arp_store(const unsigned char *ip, const unsigned char *mac)` |
+| `net_checksum` | function | [`net/net.c:78`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L78) | `static unsigned short net_checksum(const void *data, unsigned len)` |
+| `net_close` | function | [`net/net.c:916`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L916) | `void net_close(int fd)` |
+| `net_cmd_dns` | function | [`net/net.c:1842`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1842) | `void net_cmd_dns(const char *host)` |
+| `net_cmd_ping` | function | [`net/net.c:1831`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1831) | `void net_cmd_ping(const char *ip_text)` |
+| `net_cmd_status` | function | [`net/net.c:1803`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1803) | `void net_cmd_status(void)` |
+| `net_connect` | function | [`net/net.c:892`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L892) | `int net_connect(const char *host, unsigned short port)` |
+| `net_dns_parse` | function | [`net/net.c:230`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L230) | `static void net_dns_parse(const unsigned char *data, unsigned len)` |
+| `net_dns_resolve` | function | [`net/net.c:268`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L268) | `static int net_dns_resolve(const char *host, unsigned char ip_out[4])` |
+| `net_dns_state` | struct | [`net/net.c:221`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L221) | `` |
+| `net_drv_poll` | function | [`net/net.c:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L43) | `static void net_drv_poll(void)` |
+| `net_drv_present` | function | [`net/net.c:48`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L48) | `static int net_drv_present(void)` |
+| `net_drv_send` | function | [`net/net.c:38`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L38) | `static int net_drv_send(const unsigned char *frame, unsigned len)` |
+| `net_fd_udp` | function | [`net/net.c:1096`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1096) | `static int net_fd_udp(long fd)` |
+| `net_gather_msg` | function | [`net/net.c:1450`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1450) | `static long net_gather_msg(long msg, unsigned char *kbuf, long cap)` |
+| `net_get16` | function | [`net/net.c:69`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L69) | `static unsigned short net_get16(const unsigned char *p)` |
+| `net_get32` | function | [`net/net.c:73`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L73) | `static unsigned int net_get32(const unsigned char *p)` |
+| `net_get_addrs` | function | [`net/net.c:1825`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1825) | `void net_get_addrs(unsigned char mac_out[NET_ETH_ALEN], unsigned char ip_out[4])` |
+| `net_icmp_rx` | function | [`net/net.c:348`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L348) | `static void net_icmp_rx(const unsigned char *ip, unsigned len)` |
+| `net_init` | function | [`net/net.c:1863`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1863) | `void net_init(void)` |
+| `net_ip_send` | function | [`net/net.c:172`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L172) | `static int net_ip_send(const unsigned char *dip, unsigned char proto,                        cons...` |
+| `net_listen` | function | [`net/net.c:927`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L927) | `int net_listen(unsigned short port)` |
+| `net_load_sockaddr` | function | [`net/net.c:1185`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1185) | `static long net_load_sockaddr(long addr, long len, unsigned char ip[4], unsigned short *port)` |
+| `net_open` | function | [`net/net.c:886`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L886) | `int net_open(void)` |
+| `net_parse_ip` | function | [`net/net.c:1778`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1778) | `static int net_parse_ip(const char *text, unsigned char ip[4])` |
+| `net_ping` | function | [`net/net.c:377`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L377) | `static int net_ping(const unsigned char ip[4])` |
+| `net_put16` | function | [`net/net.c:57`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L57) | `static void net_put16(unsigned char *p, unsigned short v)` |
+| `net_put32` | function | [`net/net.c:62`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L62) | `static void net_put32(unsigned char *p, unsigned int v)` |
+| `net_put_sockaddr` | function | [`net/net.c:1158`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1158) | `static void net_put_sockaddr(unsigned char *sa, const unsigned char ip[4], unsigned short port)` |
+| `net_recv` | function | [`net/net.c:906`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L906) | `int net_recv(int fd, char *buf, int len)` |
+| `net_recv_timeout` | function | [`net/net.c:911`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L911) | `int net_recv_timeout(int fd, char *buf, int len, unsigned long timeout_ms)` |
+| `net_register_symbols` | function | [`net/net.c:1855`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1855) | `void net_register_symbols(void)` |
+| `net_rx_handle_frame` | function | [`net/net.c:822`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L822) | `void net_rx_handle_frame(const unsigned char *frame, unsigned len)` |
+| `net_send` | function | [`net/net.c:901`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L901) | `int net_send(int fd, const char *buf, int len)` |
+| `net_send_bytes` | function | [`net/net.c:1347`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1347) | `static long net_send_bytes(long fd, const unsigned char *buf, long len,                          ...` |
+| `net_sock_alloc` | function | [`net/net.c:469`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L469) | `static struct net_tcp_sock *net_sock_alloc(void)` |
+| `net_sock_index` | function | [`net/net.c:484`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L484) | `static int net_sock_index(const struct net_tcp_sock *s)` |
+| `net_sock_state` | function | [`net/net.c:976`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L976) | `int net_sock_state(int fd)` |
+| `net_socket_revents` | function | [`net/net.c:1707`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1707) | `static unsigned short net_socket_revents(long fd)` |
+| `net_store_sockaddr` | function | [`net/net.c:1168`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1168) | `static long net_store_sockaddr(long addr, long lenp, const unsigned char ip[4],                  ...` |
+| `net_sys_accept` | function | [`net/net.c:1329`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1329) | `long net_sys_accept(long fd, long sockaddr, long addrlen)` |
+| `net_sys_bind` | function | [`net/net.c:1296`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1296) | `long net_sys_bind(long fd, long sockaddr, long addrlen)` |
+| `net_sys_close` | function | [`net/net.c:1523`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1523) | `long net_sys_close(long fd)` |
+| `net_sys_connect` | function | [`net/net.c:1249`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1249) | `long net_sys_connect(long fd, long sockaddr, long addrlen)` |
+| `net_sys_dns` | function | [`net/net.c:1767`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1767) | `long net_sys_dns(long host)` |
+| `net_sys_fcntl` | function | [`net/net.c:1643`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1643) | `long net_sys_fcntl(long fd, long cmd, long arg)` |
+| `net_sys_getpeername` | function | [`net/net.c:1625`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1625) | `long net_sys_getpeername(long fd, long addr, long lenp)` |
+| `net_sys_getsockname` | function | [`net/net.c:1616`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1616) | `long net_sys_getsockname(long fd, long addr, long lenp)` |
+| `net_sys_getsockopt` | function | [`net/net.c:1569`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1569) | `long net_sys_getsockopt(long fd, long level, long name, long val, long lenp)` |
+| `net_sys_ioctl` | function | [`net/net.c:1674`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1674) | `long net_sys_ioctl(long fd, long req, long arg)` |
+| `net_sys_is_socket` | function | [`net/net.c:1102`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1102) | `int net_sys_is_socket(long fd)` |
+| `net_sys_listen` | function | [`net/net.c:1318`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1318) | `long net_sys_listen(long fd, long backlog)` |
+| `net_sys_poll` | function | [`net/net.c:1727`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1727) | `long net_sys_poll(long fds, long nfds, long timeout_ms)` |
+| `net_sys_recvfrom` | function | [`net/net.c:1390`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1390) | `long net_sys_recvfrom(long fd, long buf, long len, long flags, long from, long fromlen)` |
+| `net_sys_sendmmsg` | function | [`net/net.c:1498`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1498) | `long net_sys_sendmmsg(long fd, long vec, long vlen, long flags)` |
+| `net_sys_sendmsg` | function | [`net/net.c:1470`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1470) | `long net_sys_sendmsg(long fd, long msg, long flags)` |
+| `net_sys_sendto` | function | [`net/net.c:1375`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1375) | `long net_sys_sendto(long fd, long buf, long len, long flags, long to, long tolen)` |
+| `net_sys_setsockopt` | function | [`net/net.c:1534`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1534) | `long net_sys_setsockopt(long fd, long level, long name, long val, long len)` |
+| `net_sys_shutdown` | function | [`net/net.c:1514`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1514) | `long net_sys_shutdown(long fd, long how)` |
+| `net_sys_socket` | function | [`net/net.c:1222`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1222) | `long net_sys_socket(long a1, long a2, long a3)` |
+| `net_tcp_checksum` | function | [`net/net.c:493`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L493) | `static unsigned short net_tcp_checksum(const unsigned char *src, const unsigned char *dst,       ...` |
+| `net_tcp_close` | function | [`net/net.c:802`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L802) | `static void net_tcp_close(struct net_tcp_sock *s)` |
+| `net_tcp_connect_into` | function | [`net/net.c:711`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L711) | `static int net_tcp_connect_into(struct net_tcp_sock *s, const unsigned char ip[4],               ...` |
+| `net_tcp_passive_open` | function | [`net/net.c:687`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L687) | `static int net_tcp_passive_open(struct net_tcp_sock *ls,         const unsigned char peer[4], uns...` |
+| `net_tcp_recv` | function | [`net/net.c:764`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L764) | `static int net_tcp_recv(struct net_tcp_sock *s, char *buf, int len)` |
+| `net_tcp_rx` | function | [`net/net.c:559`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L559) | `static void net_tcp_rx(const unsigned char *ip, unsigned len)` |
+| `net_tcp_send` | function | [`net/net.c:738`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L738) | `static int net_tcp_send(struct net_tcp_sock *s, const char *buf, int len)` |
+| `net_tcp_sock` | struct | [`net/net.c:408`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L408) | `` |
+| `net_tcp_xmit` | function | [`net/net.c:525`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L525) | `static int net_tcp_xmit(struct net_tcp_sock *s, unsigned flags,                         const uns...` |
+| `net_udp_alloc` | function | [`net/net.c:1106`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1106) | `static struct net_udp_sock *net_udp_alloc(void)` |
+| `net_udp_checksum_ok` | function | [`net/net.c:509`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L509) | `static int net_udp_checksum_ok(const unsigned char *src, const unsigned char *dst,               ...` |
+| `net_udp_deliver` | function | [`net/net.c:1136`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1136) | `static int net_udp_deliver(const unsigned char sip[4], unsigned short sport,                     ...` |
+| `net_udp_dgram` | struct | [`net/net.c:437`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L437) | `` |
+| `net_udp_ephemeral` | function | [`net/net.c:1120`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L1120) | `static unsigned short net_udp_ephemeral(void)` |
+| `net_udp_send` | function | [`net/net.c:208`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L208) | `static int net_udp_send(const unsigned char *dip, unsigned short sport,                         u...` |
+| `net_udp_send` | function | [`net/net.c:329`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L329) | `net_udp_send((const unsigned char[])` |
+| `net_udp_sock` | struct | [`net/net.c:445`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L445) | `` |
+| `polling` | function | [`net/net.c:959`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c#L959) | `* without polling (the peer's ACK arrives through the driver poll). */ int net_accept(int fd, uns...` |
+| `RTL_MIN_FRAME` | macro | [`net/rtl8139.c:99`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L99) | `#define RTL_MIN_FRAME` |
+| `RTL_REG_9346CR` | macro | [`net/rtl8139.c:52`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L52) | `#define RTL_REG_9346CR` |
+| `RTL_REG_CAPR` | macro | [`net/rtl8139.c:50`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L50) | `#define RTL_REG_CAPR` |
+| `RTL_REG_CBR` | macro | [`net/rtl8139.c:51`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L51) | `#define RTL_REG_CBR` |
+| `RTL_REG_CONFIG1` | macro | [`net/rtl8139.c:53`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L53) | `#define RTL_REG_CONFIG1` |
+| `RTL_REG_CR` | macro | [`net/rtl8139.c:46`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L46) | `#define RTL_REG_CR` |
+| `RTL_REG_RBSTART` | macro | [`net/rtl8139.c:49`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L49) | `#define RTL_REG_RBSTART` |
+| `RTL_REG_TSAD0` | macro | [`net/rtl8139.c:48`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L48) | `#define RTL_REG_TSAD0` |
+| `RTL_REG_TSD0` | macro | [`net/rtl8139.c:47`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L47) | `#define RTL_REG_TSD0` |
+| `RTL_TX_YIELD_EVERY` | macro | [`net/rtl8139.c:166`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L166) | `#define RTL_TX_YIELD_EVERY` |
+| `deleted` | function | [`net/rtl8139.c:79`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L79) | `* been deleted (a second base/per-ms pair beside ktime's is a second  * clock, and drivers must n...` |
+| `inl_port` | function | [`net/rtl8139.c:33`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L33) | `static unsigned int inl_port(unsigned short port)` |
+| `outl_port` | function | [`net/rtl8139.c:29`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L29) | `static void outl_port(unsigned short port, unsigned int val)` |
+| `rtl_counters` | function | [`net/rtl8139.c:214`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L214) | `void rtl_counters(unsigned int *tx_frames, unsigned int *rx_frames)` |
+| `rtl_find` | function | [`net/rtl8139.c:58`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L58) | `static unsigned short rtl_find(void)` |
+| `rtl_get_mac` | function | [`net/rtl8139.c:205`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L205) | `void rtl_get_mac(unsigned char out[NET_ETH_ALEN])` |
+| `rtl_init` | function | [`net/rtl8139.c:120`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L120) | `void rtl_init(void)` |
+| `rtl_iobase` | function | [`net/rtl8139.c:210`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L210) | `unsigned short rtl_iobase(void)` |
+| `rtl_poll` | function | [`net/rtl8139.c:238`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L238) | `void rtl_poll(void)` |
+| `rtl_present` | function | [`net/rtl8139.c:107`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L107) | `int rtl_present(void)` |
+| `rtl_reg16` | function | [`net/rtl8139.c:41`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L41) | `static unsigned short rtl_reg16(unsigned short off)` |
+| `rtl_reg16_w` | function | [`net/rtl8139.c:42`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L42) | `static void rtl_reg16_w(unsigned short off, unsigned short v)` |
+| `rtl_reg32` | function | [`net/rtl8139.c:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L43) | `static unsigned int rtl_reg32(unsigned short off)` |
+| `rtl_reg32_w` | function | [`net/rtl8139.c:44`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L44) | `static void rtl_reg32_w(unsigned short off, unsigned int v)` |
+| `rtl_reg8` | function | [`net/rtl8139.c:39`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L39) | `static unsigned char rtl_reg8(unsigned short off)` |
+| `rtl_reg8_w` | function | [`net/rtl8139.c:40`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L40) | `static void rtl_reg8_w(unsigned short off, unsigned char v)` |
+| `rtl_reset` | function | [`net/rtl8139.c:111`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L111) | `static void rtl_reset(void)` |
+| `rtl_send` | function | [`net/rtl8139.c:177`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L177) | `int rtl_send(const unsigned char *frame, unsigned len)` |
+| `rtl_tx_wait` | function | [`net/rtl8139.c:168`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c#L168) | `static int rtl_tx_wait(unsigned slot, unsigned long deadline)` |
+| `PORT_IO_DEFINED` | macro | [`net/tls.c:809`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L809) | `#define PORT_IO_DEFINED` |
+| `build_client_hello` | function | [`net/tls.c:190`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L190) | `static int build_client_hello(struct tls_session *s, unsigned char *out)` |
+| `client_finish_flight` | function | [`net/tls.c:244`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L244) | `static int client_finish_flight(struct tls_session *s)` |
+| `cmos_read` | function | [`net/tls.c:821`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L821) | `static inline unsigned char cmos_read(unsigned char reg)` |
+| `exchange` | function | [`net/tls.c:173`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L173) | `* key exchange (ClientHello, ClientKeyExchange) go out in plaintext  * records, as TLS 1.2 requir...` |
+| `inb` | function | [`net/tls.c:813`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L813) | `static inline unsigned char inb(unsigned short port)` |
+| `number` | function | [`net/tls.c:64`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L64) | `* The nonce_explicit is the sequence number (RFC 5288 allows it and * OpenSSL uses it);` |
+| `outb` | function | [`net/tls.c:810`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L810) | `static inline void outb(unsigned short port, unsigned char v)` |
+| `parse_certificate` | function | [`net/tls.c:370`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L370) | `static int parse_certificate(struct tls_session *s,                              const unsigned c...` |
+| `parse_server_hello` | function | [`net/tls.c:340`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L340) | `static int parse_server_hello(struct tls_session *s,                               const unsigned...` |
+| `parse_server_key_exchange` | function | [`net/tls.c:401`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L401) | `static int parse_server_key_exchange(struct tls_session *s,                                      ...` |
+| `tls_aad` | function | [`net/tls.c:52`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L52) | `static void tls_aad(unsigned char aad[13], int type, unsigned long long seq,                     ...` |
+| `tls_fail` | function | [`net/tls.c:25`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L25) | `static void tls_fail(struct tls_session *s, const char *stage, const char *reason)` |
+| `tls_fd_of` | function | [`net/tls.c:33`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L33) | `static int tls_fd_of(const struct tls_session *s)` |
+| `tls_free_fd` | function | [`net/tls.c:40`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L40) | `void tls_free_fd(int fd)` |
+| `tls_handshake` | function | [`net/tls.c:466`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L466) | `int tls_handshake(int fd, const char *host)` |
+| `tls_now_days` | function | [`net/tls.c:826`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L826) | `long tls_now_days(void)` |
+| `tls_random` | function | [`net/tls.c:795`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L795) | `void tls_random(unsigned char *out, unsigned len)` |
+| `tls_rdtsc` | function | [`net/tls.c:789`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L789) | `static inline unsigned long long tls_rdtsc(void)` |
+| `tls_read_record` | function | [`net/tls.c:114`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L114) | `static int tls_read_record(struct tls_session *s, int fd, int deadline_ms)` |
+| `tls_recv` | function | [`net/tls.c:696`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L696) | `int tls_recv(int fd, char *buf, int len)` |
+| `tls_send` | function | [`net/tls.c:687`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L687) | `int tls_send(int fd, const char *buf, int len)` |
+| `tls_send_raw_record` | function | [`net/tls.c:95`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L95) | `static int tls_send_raw_record(struct tls_session *s, int type,                                co...` |
+| `tls_send_record` | function | [`net/tls.c:66`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L66) | `static int tls_send_record(struct tls_session *s, int type,                            const unsi...` |
+| `tls_sys_handshake` | function | [`net/tls.c:772`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L772) | `long tls_sys_handshake(long fd, long host)` |
+| `tls_sys_recv` | function | [`net/tls.c:782`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L782) | `long tls_sys_recv(long fd, long buf, long len)` |
+| `tls_sys_send` | function | [`net/tls.c:777`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls.c#L777) | `long tls_sys_send(long fd, long buf, long len)` |
+| `TLS_BN_WORDS` | macro | [`net/tls_crypto.c:535`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L535) | `#define TLS_BN_WORDS` |
+| `aes128_encrypt_block` | function | [`net/tls_crypto.c:263`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L263) | `void aes128_encrypt_block(const unsigned char key[16],                           const unsigned c...` |
+| `aes128_gcm_open` | function | [`net/tls_crypto.c:487`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L487) | `int aes128_gcm_open(const unsigned char key[16],                     const unsigned char salt[4],...` |
+| `aes128_gcm_open_core` | function | [`net/tls_crypto.c:516`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L516) | `int aes128_gcm_open_core(const unsigned char key[16],                          const unsigned cha...` |
+| `aes128_gcm_seal` | function | [`net/tls_crypto.c:475`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L475) | `int aes128_gcm_seal(const unsigned char key[16],                     const unsigned char salt[4],...` |
+| `aes128_gcm_seal_core` | function | [`net/tls_crypto.c:505`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L505) | `int aes128_gcm_seal_core(const unsigned char key[16],                          const unsigned cha...` |
+| `aes_key_expand` | function | [`net/tls_crypto.c:235`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L235) | `static void aes_key_expand(const unsigned char key[16], unsigned rk[44])` |
+| `aes_mixcol` | function | [`net/tls_crypto.c:253`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L253) | `static void aes_mixcol(unsigned a0, unsigned a1, unsigned a2, unsigned a3,                       ...` |
+| `aes_xtime` | function | [`net/tls_crypto.c:230`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L230) | `static unsigned aes_xtime(unsigned x)` |
+| `bn_add` | function | [`net/tls_crypto.c:559`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L559) | `static unsigned bn_add(const unsigned *a, const unsigned *b, unsigned *r, int nw)` |
+| `bn_cmp` | function | [`net/tls_crypto.c:549`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L549) | `static int bn_cmp(const unsigned *a, const unsigned *b, int nw)` |
+| `bn_dbl_mod` | function | [`net/tls_crypto.c:584`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L584) | `static void bn_dbl_mod(const unsigned *a, const unsigned *n, const unsigned *v,                  ...` |
+| `bn_from_be` | function | [`net/tls_crypto.c:663`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L663) | `static void bn_from_be(const unsigned char *bytes, unsigned len,                        unsigned ...` |
+| `bn_is_zero` | function | [`net/tls_crypto.c:542`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L542) | `static int bn_is_zero(const unsigned *a, int nw)` |
+| `bn_mont_mul` | function | [`net/tls_crypto.c:596`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L596) | `static void bn_mont_mul(const unsigned *a, const unsigned *b, const unsigned *n,                 ...` |
+| `bn_mont_n0inv` | function | [`net/tls_crypto.c:635`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L635) | `static unsigned bn_mont_n0inv(unsigned n0)` |
+| `bn_mont_r2` | function | [`net/tls_crypto.c:643`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L643) | `static void bn_mont_r2(const unsigned *n, const unsigned *v, int nw,                        unsig...` |
+| `bn_sub` | function | [`net/tls_crypto.c:571`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L571) | `static unsigned bn_sub(const unsigned *a, const unsigned *b, unsigned *r, int nw)` |
+| `bn_to_be` | function | [`net/tls_crypto.c:671`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L671) | `static void bn_to_be(const unsigned *a, unsigned char *out, unsigned len)` |
+| `bn_zero` | function | [`net/tls_crypto.c:537`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L537) | `static void bn_zero(unsigned *a, int nw)` |
+| `der_parse_sig` | function | [`net/tls_crypto.c:1129`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1129) | `static int der_parse_sig(const unsigned char *sig, unsigned sig_len,                          con...` |
+| `ec_boot` | function | [`net/tls_crypto.c:1080`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1080) | `static void ec_boot(void)` |
+| `ec_curve` | struct | [`net/tls_crypto.c:838`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L838) | `` |
+| `ec_curve_by_id` | function | [`net/tls_crypto.c:1076`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1076) | `static struct ec_curve *ec_curve_by_id(int curve)` |
+| `ec_init` | function | [`net/tls_crypto.c:848`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L848) | `static void ec_init(struct ec_curve *c, const unsigned char *p,                     const unsigne...` |
+| `ecdsa_verify` | function | [`net/tls_crypto.c:1163`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1163) | `int ecdsa_verify(int curve, const unsigned char pub_x[], const unsigned char pub_y[],            ...` |
+| `gcm_ctr` | function | [`net/tls_crypto.c:467`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L467) | `static void gcm_ctr(const unsigned char key[16], const unsigned char salt[4],                    ...` |
+| `gcm_ctr_core` | function | [`net/tls_crypto.c:427`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L427) | `static void gcm_ctr_core(const unsigned char key[16],                          const unsigned cha...` |
+| `gcm_tag` | function | [`net/tls_crypto.c:457`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L457) | `static void gcm_tag(const unsigned char key[16], const unsigned char salt[4],                    ...` |
+| `gcm_tag_core` | function | [`net/tls_crypto.c:384`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L384) | `static void gcm_tag_core(const unsigned char key[16],                          const unsigned cha...` |
+| `gf128` | struct | [`net/tls_crypto.c:316`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L316) | `` |
+| `gf_mul` | function | [`net/tls_crypto.c:334`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L334) | `static gf128 gf_mul(gf128 z, gf128 h)` |
+| `gf_put` | function | [`net/tls_crypto.c:351`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L351) | `static gf128 gf_put(const unsigned char *p)` |
+| `gf_shift_right` | function | [`net/tls_crypto.c:321`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L321) | `static gf128 gf_shift_right(gf128 v)` |
+| `ghash_blocks` | function | [`net/tls_crypto.c:361`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L361) | `static gf128 ghash_blocks(gf128 z, gf128 h, const unsigned char *data, unsigned len)` |
+| `hmac_sha256` | function | [`net/tls_crypto.c:135`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L135) | `void hmac_sha256(const unsigned char *key, unsigned klen,                  const unsigned char *d...` |
+| `jpt` | struct | [`net/tls_crypto.c:859`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L859) | `` |
+| `jpt_add` | function | [`net/tls_crypto.c:936`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L936) | `static void jpt_add(struct ec_curve *c, const struct jpt *p1, const struct jpt *p2,              ...` |
+| `jpt_copy` | function | [`net/tls_crypto.c:875`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L875) | `static void jpt_copy(struct jpt *d, const struct jpt *s, int nw)` |
+| `jpt_cswap` | function | [`net/tls_crypto.c:885`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L885) | `static void jpt_cswap(struct jpt *a, struct jpt *b, unsigned mask, int nw)` |
+| `jpt_dbl` | function | [`net/tls_crypto.c:896`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L896) | `static void jpt_dbl(struct ec_curve *c, const struct jpt *p1, struct jpt *p3)` |
+| `jpt_from_affine` | function | [`net/tls_crypto.c:1032`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1032) | `static int jpt_from_affine(struct ec_curve *c, const unsigned char *x_bytes,                     ...` |
+| `jpt_is_inf` | function | [`net/tls_crypto.c:865`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L865) | `static int jpt_is_inf(const struct jpt *p, int nw)` |
+| `jpt_scalar_mult` | function | [`net/tls_crypto.c:980`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L980) | `static void jpt_scalar_mult(struct ec_curve *c, const struct jpt *base,                          ...` |
+| `jpt_set_inf` | function | [`net/tls_crypto.c:869`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L869) | `static void jpt_set_inf(struct jpt *p, int nw)` |
+| `jpt_to_affine` | function | [`net/tls_crypto.c:1007`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1007) | `static void jpt_to_affine(struct ec_curve *c, const struct jpt *p,                           unsi...` |
+| `mont_add` | function | [`net/tls_crypto.c:712`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L712) | `static void mont_add(struct mont_ctx *m, const unsigned *a, const unsigned *b,                   ...` |
+| `mont_ctx` | struct | [`net/tls_crypto.c:655`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L655) | `` |
+| `mont_from` | function | [`net/tls_crypto.c:693`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L693) | `static void mont_from(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
+| `mont_init` | function | [`net/tls_crypto.c:677`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L677) | `static void mont_init(struct mont_ctx *m, const unsigned char *p_bytes,                       uns...` |
+| `mont_inv` | function | [`net/tls_crypto.c:736`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L736) | `static void mont_inv(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
+| `mont_mul` | function | [`net/tls_crypto.c:700`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L700) | `static void mont_mul(struct mont_ctx *m, const unsigned *a, const unsigned *b,                   ...` |
+| `mont_sqr` | function | [`net/tls_crypto.c:705`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L705) | `static void mont_sqr(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
+| `mont_sub` | function | [`net/tls_crypto.c:721`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L721) | `static void mont_sub(struct mont_ctx *m, const unsigned *a, const unsigned *b,                   ...` |
+| `mont_to` | function | [`net/tls_crypto.c:689`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L689) | `static void mont_to(struct mont_ctx *m, const unsigned *a, unsigned *r)` |
+| `p256_ecdh` | function | [`net/tls_crypto.c:1114`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1114) | `int p256_ecdh(const unsigned char priv[32],               const unsigned char peer_x[32], const u...` |
+| `p256_point_valid` | function | [`net/tls_crypto.c:1512`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1512) | `int p256_point_valid(const unsigned char x[32], const unsigned char y[32])` |
+| `p256_pub` | function | [`net/tls_crypto.c:1520`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1520) | `int p256_pub(const unsigned char priv[32],              unsigned char x[32], unsigned char y[32])` |
+| `p256_scalar_mult` | function | [`net/tls_crypto.c:1088`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1088) | `int p256_scalar_mult(const unsigned char scalar[32],                      const unsigned char qx[...` |
+| `p256_scalar_valid` | function | [`net/tls_crypto.c:1539`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1539) | `int p256_scalar_valid(const unsigned char scalar[32])` |
+| `p384_scalar_mult` | function | [`net/tls_crypto.c:1101`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1101) | `int p384_scalar_mult(const unsigned char scalar[48],                      const unsigned char qx[...` |
+| `p_hash` | function | [`net/tls_crypto.c:165`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L165) | `static void p_hash(const unsigned char *secret, unsigned secret_len,                    const uns...` |
+| `rsa_pkcs1_verify_raw` | function | [`net/tls_crypto.c:1285`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1285) | `static int rsa_pkcs1_verify_raw(const unsigned char *n, unsigned n_len,                          ...` |
+| `rsa_pkcs1_verify_sha256` | function | [`net/tls_crypto.c:1326`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1326) | `int rsa_pkcs1_verify_sha256(const unsigned char *n, unsigned n_len,                             c...` |
+| `rsa_pkcs1_verify_sha384` | function | [`net/tls_crypto.c:1340`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1340) | `int rsa_pkcs1_verify_sha384(const unsigned char *n, unsigned n_len,                             c...` |
+| `rsa_verify_digestinfo` | function | [`net/tls_crypto.c:1261`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1261) | `static int rsa_verify_digestinfo(const unsigned char *em, unsigned em_len,                       ...` |
+| `sha256` | function | [`net/tls_crypto.c:126`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L126) | `void sha256(const unsigned char *data, unsigned len, unsigned char out[32])` |
+| `sha256_block` | function | [`net/tls_crypto.c:50`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L50) | `static void sha256_block(struct sha256_ctx *c, const unsigned char *p)` |
+| `sha256_final` | function | [`net/tls_crypto.c:105`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L105) | `void sha256_final(struct sha256_ctx *c, unsigned char out[32])` |
+| `sha256_init` | function | [`net/tls_crypto.c:37`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L37) | `void sha256_init(struct sha256_ctx *c)` |
+| `sha256_rotr` | function | [`net/tls_crypto.c:33`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L33) | `static unsigned sha256_rotr(unsigned x, unsigned n)` |
+| `sha256_update` | function | [`net/tls_crypto.c:80`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L80) | `void sha256_update(struct sha256_ctx *c, const unsigned char *data, unsigned len)` |
+| `sha384` | function | [`net/tls_crypto.c:1506`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1506) | `void sha384(const unsigned char *data, unsigned len, unsigned char out[48])` |
+| `sha384_raw` | function | [`net/tls_crypto.c:1390`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1390) | `static void sha384_raw(const unsigned char *data, unsigned len,                        unsigned c...` |
+| `sha384_rotr` | function | [`net/tls_crypto.c:1386`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L1386) | `static unsigned long long sha384_rotr(unsigned long long x, unsigned n)` |
+| `tls_nonce` | function | [`net/tls_crypto.c:450`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L450) | `static void tls_nonce(const unsigned char salt[4], unsigned long long seq,                       ...` |
+| `tls_prf` | function | [`net/tls_crypto.c:188`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L188) | `void tls_prf(const unsigned char *secret, unsigned secret_len,              const char *label, co...` |
+| `word` | function | [`net/tls_crypto.c:326`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_crypto.c#L326) | `* of the low word (hi holds bits 64..127, lo bits 0..63). Masked in, * so the shift never branches on key bits. */...` |
+| `TLS_SAN_MAX` | macro | [`net/tls_x509.c:170`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L170) | `#define TLS_SAN_MAX` |
+| `ascii_lower` | function | [`net/tls_x509.c:392`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L392) | `static int ascii_lower(int c)` |
+| `cert_parse` | function | [`net/tls_x509.c:279`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L279) | `static int cert_parse(const unsigned char *der, unsigned len,                       struct x509_c...` |
+| `cert_verify_signature` | function | [`net/tls_x509.c:479`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L479) | `static int cert_verify_signature(const struct x509_cert *cert,                                  c...` |
+| `days_from_civil` | function | [`net/tls_x509.c:94`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L94) | `static long days_from_civil(int y, int m, int d)` |
+| `der_container` | function | [`net/tls_x509.c:82`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L82) | `static int der_container(const unsigned char *p, unsigned limit, unsigned *pos,                  ...` |
+| `der_next` | function | [`net/tls_x509.c:51`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L51) | `static int der_next(const unsigned char *p, unsigned limit, unsigned *pos,                     st...` |
+| `der_time_to_days` | function | [`net/tls_x509.c:106`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L106) | `static long der_time_to_days(const struct der_tlv *t)` |
+| `der_tlv` | struct | [`net/tls_x509.c:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L43) | `` |
+| `host_match_exact` | function | [`net/tls_x509.c:397`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L397) | `static int host_match_exact(const char *host, const unsigned char *name,                         ...` |
+| `host_match_wildcard` | function | [`net/tls_x509.c:410`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L410) | `static int host_match_wildcard(const char *host, const unsigned char *name,                      ...` |
+| `host_matches` | function | [`net/tls_x509.c:431`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L431) | `static int host_matches(const char *host, const struct x509_cert *leaf)` |
+| `name_find_cn` | function | [`net/tls_x509.c:135`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L135) | `static int name_find_cn(const unsigned char *p, unsigned limit,                         struct x5...` |
+| `oid_eq` | function | [`net/tls_x509.c:36`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L36) | `static int oid_eq(const unsigned char *bytes, unsigned len,                   const unsigned char...` |
+| `pubkey_equal` | function | [`net/tls_x509.c:468`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L468) | `static int pubkey_equal(const struct tls_pubkey *a, const struct tls_pubkey *b)` |
+| `san_add` | function | [`net/tls_x509.c:178`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L178) | `static void san_add(struct x509_sans *out, const unsigned char *v, unsigned len)` |
+| `san_parse` | function | [`net/tls_x509.c:186`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L186) | `static void san_parse(const unsigned char *p, unsigned limit,                       struct x509_s...` |
+| `spki_parse` | function | [`net/tls_x509.c:203`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L203) | `static int spki_parse(const unsigned char *p, unsigned limit,                       struct tls_pu...` |
+| `tls_x509_parse_pubkey` | function | [`net/tls_x509.c:452`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L452) | `int tls_x509_parse_pubkey(const unsigned char *der, unsigned len,                           struc...` |
+| `tls_x509_verify_chain` | function | [`net/tls_x509.c:521`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L521) | `int tls_x509_verify_chain(const unsigned char *chain, unsigned chain_len,                        ...` |
+| `x509_cert` | struct | [`net/tls_x509.c:265`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L265) | `` |
+| `x509_name` | struct | [`net/tls_x509.c:129`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L129) | `` |
+| `x509_sans` | struct | [`net/tls_x509.c:172`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/tls_x509.c#L172) | `` |
+| `__sl_3` | function | [`progs/asm/aes.s:3087`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L3087) | `` |
+| `__sl_4` | function | [`progs/asm/aes.s:3091`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L3091) | `` |
+| `_start` | function | [`progs/asm/aes.s:4113`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L4113) | `` |
+| `aes_add_round_key` | function | [`progs/asm/aes.s:1646`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L1646) | `` |
+| `aes_cipher` | function | [`progs/asm/aes.s:2466`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L2466) | `` |
+| `aes_ctr_crypt` | function | [`progs/asm/aes.s:2648`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L2648) | `` |
+| `aes_gf_mul` | function | [`progs/asm/aes.s:783`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L783) | `` |
+| `aes_has` | function | [`progs/asm/aes.s:345`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L345) | `` |
+| `aes_hdr_get` | function | [`progs/asm/aes.s:2906`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L2906) | `` |
+| `aes_hdr_put` | function | [`progs/asm/aes.s:2791`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L2791) | `` |
+| `aes_init_tables` | function | [`progs/asm/aes.s:970`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L970) | `` |
+| `aes_iv` | function | [`progs/asm/aes.s:19`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L19) | `` |
+| `aes_iv_increment` | function | [`progs/asm/aes.s:2565`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L2565) | `` |
+| `aes_key_expand` | function | [`progs/asm/aes.s:1197`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L1197) | `` |
+| `aes_mix_columns` | function | [`progs/asm/aes.s:1993`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L1993) | `` |
+| `aes_parse_hex` | function | [`progs/asm/aes.s:620`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L620) | `` |
+| `aes_rc` | function | [`progs/asm/aes.s:11`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L11) | `` |
+| `aes_read_all` | function | [`progs/asm/aes.s:23`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L23) | `` |
+| `aes_rk` | function | [`progs/asm/aes.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L3) | `` |
+| `aes_rotl8` | function | [`progs/asm/aes.s:933`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L933) | `` |
+| `aes_run` | function | [`progs/asm/aes.s:3077`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L3077) | `` |
+| `aes_sb` | function | [`progs/asm/aes.s:7`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L7) | `` |
+| `aes_shift_rows` | function | [`progs/asm/aes.s:1774`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L1774) | `` |
+| `aes_st` | function | [`progs/asm/aes.s:15`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L15) | `` |
+| `aes_sub_bytes` | function | [`progs/asm/aes.s:1721`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L1721) | `` |
+| `aes_tool_name` | function | [`progs/asm/aes.s:3059`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L3059) | `` |
+| `aes_write_all` | function | [`progs/asm/aes.s:238`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L238) | `` |
+| `aes_xtime` | function | [`progs/asm/aes.s:884`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L884) | `` |
+| `hex_val` | function | [`progs/asm/aes.s:498`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L498) | `` |
+| `main` | function | [`progs/asm/aes.s:3807`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/aes.s#L3807) | `` |
+| `_start` | function | [`progs/asm/cp.s:322`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/cp.s#L322) | `` |
+| `main` | function | [`progs/asm/cp.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/cp.s#L3) | `` |
+| `_start` | function | [`progs/asm/cvmfmt.s:245`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/cvmfmt.s#L245) | `` |
+| `fcanary` | function | [`progs/asm/cvmfmt.s:7`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/cvmfmt.s#L7) | `` |
+| `fwin` | function | [`progs/asm/cvmfmt.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/cvmfmt.s#L3) | `` |
+| `main` | function | [`progs/asm/cvmfmt.s:11`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/cvmfmt.s#L11) | `` |
+| `_start` | function | [`progs/asm/fib.s:82`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/fib.s#L82) | `` |
+| `fib` | function | [`progs/asm/fib.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/fib.s#L3) | `` |
+| `main` | function | [`progs/asm/fib.s:61`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/fib.s#L61) | `` |
+| `_start` | function | [`progs/asm/freedom.s:11761`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L11761) | `` |
+| `append` | function | [`progs/asm/freedom.s:338`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L338) | `` |
+| `atoi` | function | [`progs/asm/freedom.s:252`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L252) | `` |
+| `body_byte` | function | [`progs/asm/freedom.s:5961`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L5961) | `` |
+| `ci_eq` | function | [`progs/asm/freedom.s:559`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L559) | `` |
+| `ci_index` | function | [`progs/asm/freedom.s:656`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L656) | `` |
+| `ci_lower` | function | [`progs/asm/freedom.s:437`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L437) | `` |
+| `ci_starts` | function | [`progs/asm/freedom.s:486`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L486) | `` |
+| `classify_tag` | function | [`progs/asm/freedom.s:4757`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L4757) | `` |
+| `css_append` | function | [`progs/asm/freedom.s:3849`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L3849) | `` |
+| `css_line` | function | [`progs/asm/freedom.s:3920`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L3920) | `` |
+| `dom_append` | function | [`progs/asm/freedom.s:3978`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L3978) | `` |
+| `dom_nl` | function | [`progs/asm/freedom.s:4083`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L4083) | `` |
+| `dom_space` | function | [`progs/asm/freedom.s:4049`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L4049) | `` |
+| `f_attr` | function | [`progs/asm/freedom.s:136`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L136) | `` |
+| `f_attr_on` | function | [`progs/asm/freedom.s:120`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L120) | `` |
+| `f_attrlen` | function | [`progs/asm/freedom.s:140`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L140) | `` |
+| `f_bdone` | function | [`progs/asm/freedom.s:248`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L248) | `` |
+| `f_chunked` | function | [`progs/asm/freedom.s:60`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L60) | `` |
+| `f_clen` | function | [`progs/asm/freedom.s:52`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L52) | `` |
+| `f_cls` | function | [`progs/asm/freedom.s:160`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L160) | `` |
+| `f_clslen` | function | [`progs/asm/freedom.s:164`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L164) | `` |
+| `f_cmdash` | function | [`progs/asm/freedom.s:84`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L84) | `` |
+| `f_comment` | function | [`progs/asm/freedom.s:80`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L80) | `` |
+| `f_crem` | function | [`progs/asm/freedom.s:244`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L244) | `` |
+| `f_csize` | function | [`progs/asm/freedom.s:240`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L240) | `` |
+| `f_css` | function | [`progs/asm/freedom.s:216`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L216) | `` |
+| `f_csslen` | function | [`progs/asm/freedom.s:220`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L220) | `` |
+| `f_cstage` | function | [`progs/asm/freedom.s:236`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L236) | `` |
+| `f_depth` | function | [`progs/asm/freedom.s:204`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L204) | `` |
+| `f_dom` | function | [`progs/asm/freedom.s:208`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L208) | `` |
+| `f_domlen` | function | [`progs/asm/freedom.s:212`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L212) | `` |
+| `f_dump_css` | function | [`progs/asm/freedom.s:188`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L188) | `` |
+| `f_dump_dom` | function | [`progs/asm/freedom.s:192`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L192) | `` |
+| `f_ent` | function | [`progs/asm/freedom.s:96`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L96) | `` |
+| `f_entlen` | function | [`progs/asm/freedom.s:100`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L100) | `` |
+| `f_has_clen` | function | [`progs/asm/freedom.s:56`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L56) | `` |
+| `f_hdr` | function | [`progs/asm/freedom.s:64`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L64) | `` |
+| `f_hlen` | function | [`progs/asm/freedom.s:68`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L68) | `` |
+| `f_host` | function | [`progs/asm/freedom.s:24`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L24) | `` |
+| `f_href` | function | [`progs/asm/freedom.s:168`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L168) | `` |
+| `f_hreflen` | function | [`progs/asm/freedom.s:172`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L172) | `` |
+| `f_id` | function | [`progs/asm/freedom.s:152`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L152) | `` |
+| `f_idlen` | function | [`progs/asm/freedom.s:156`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L156) | `` |
+| `f_inval` | function | [`progs/asm/freedom.s:128`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L128) | `` |
+| `f_inval2` | function | [`progs/asm/freedom.s:132`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L132) | `` |
+| `f_linkhost` | function | [`progs/asm/freedom.s:224`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L224) | `` |
+| `f_linkn` | function | [`progs/asm/freedom.s:232`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L232) | `` |
+| `f_linkpath` | function | [`progs/asm/freedom.s:228`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L228) | `` |
+| `f_loc` | function | [`progs/asm/freedom.s:40`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L40) | `` |
+| `f_mode` | function | [`progs/asm/freedom.s:196`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L196) | `` |
+| `f_path` | function | [`progs/asm/freedom.s:28`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L28) | `` |
+| `f_port` | function | [`progs/asm/freedom.s:32`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L32) | `` |
+| `f_rawcap` | function | [`progs/asm/freedom.s:200`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L200) | `` |
+| `f_redir` | function | [`progs/asm/freedom.s:44`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L44) | `` |
+| `f_rel_ss` | function | [`progs/asm/freedom.s:176`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L176) | `` |
+| `f_secure` | function | [`progs/asm/freedom.s:36`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L36) | `` |
+| `f_status` | function | [`progs/asm/freedom.s:48`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L48) | `` |
+| `f_styleattr` | function | [`progs/asm/freedom.s:180`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L180) | `` |
+| `f_stylelen` | function | [`progs/asm/freedom.s:184`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L184) | `` |
+| `f_suppress` | function | [`progs/asm/freedom.s:76`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L76) | `` |
+| `f_tag` | function | [`progs/asm/freedom.s:72`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L72) | `` |
+| `f_tagn` | function | [`progs/asm/freedom.s:88`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L88) | `` |
+| `f_tagnlen` | function | [`progs/asm/freedom.s:92`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L92) | `` |
+| `f_utbuf` | function | [`progs/asm/freedom.s:108`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L108) | `` |
+| `f_utlen` | function | [`progs/asm/freedom.s:112`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L112) | `` |
+| `f_utrem` | function | [`progs/asm/freedom.s:116`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L116) | `` |
+| `f_val` | function | [`progs/asm/freedom.s:144`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L144) | `` |
+| `f_vallen` | function | [`progs/asm/freedom.s:148`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L148) | `` |
+| `f_waitq` | function | [`progs/asm/freedom.s:124`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L124) | `` |
+| `f_ws` | function | [`progs/asm/freedom.s:104`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L104) | `` |
+| `fetch` | function | [`progs/asm/freedom.s:7810`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L7810) | `` |
+| `fetch_css` | function | [`progs/asm/freedom.s:9293`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L9293) | `` |
+| `has_scheme` | function | [`progs/asm/freedom.s:789`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L789) | `` |
+| `head_line` | function | [`progs/asm/freedom.s:7203`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L7203) | `` |
+| `is_void_tag` | function | [`progs/asm/freedom.s:4449`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L4449) | `` |
+| `looks_like_url` | function | [`progs/asm/freedom.s:715`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L715) | `` |
+| `main` | function | [`progs/asm/freedom.s:10291`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L10291) | `` |
+| `make_search` | function | [`progs/asm/freedom.s:1064`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L1064) | `` |
+| `parse_head` | function | [`progs/asm/freedom.s:7460`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L7460) | `` |
+| `print_css_dump` | function | [`progs/asm/freedom.s:10112`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L10112) | `` |
+| `print_dom_dump` | function | [`progs/asm/freedom.s:10212`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L10212) | `` |
+| `put_entity` | function | [`progs/asm/freedom.s:3018`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L3018) | `` |
+| `put_text` | function | [`progs/asm/freedom.s:2915`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L2915) | `` |
+| `put_utf` | function | [`progs/asm/freedom.s:2379`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L2379) | `` |
+| `put_ws` | function | [`progs/asm/freedom.s:2333`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L2333) | `` |
+| `record_attr` | function | [`progs/asm/freedom.s:4117`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L4117) | `` |
+| `recv_body` | function | [`progs/asm/freedom.s:7676`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L7676) | `` |
+| `resolve_redirect` | function | [`progs/asm/freedom.s:1810`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L1810) | `` |
+| `send_all` | function | [`progs/asm/freedom.s:7736`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L7736) | `` |
+| `split_url` | function | [`progs/asm/freedom.s:1295`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L1295) | `` |
+| `tls_close` | function | [`progs/asm/freedom.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/freedom.s#L3) | `` |
+| `_start` | function | [`progs/asm/http.s:709`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/http.s#L709) | `` |
+| `atoi` | function | [`progs/asm/http.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/http.s#L3) | `` |
+| `main` | function | [`progs/asm/http.s:89`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/http.s#L89) | `` |
+| `_start` | function | [`progs/asm/json.s:4169`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L4169) | `` |
+| `js_array_at` | function | [`progs/asm/json.s:3391`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L3391) | `` |
+| `js_count` | function | [`progs/asm/json.s:23`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L23) | `` |
+| `js_err` | function | [`progs/asm/json.s:55`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L55) | `` |
+| `js_find_member` | function | [`progs/asm/json.s:3313`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L3313) | `` |
+| `js_first` | function | [`progs/asm/json.s:19`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L19) | `` |
+| `js_indent` | function | [`progs/asm/json.s:2481`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L2481) | `` |
+| `js_key` | function | [`progs/asm/json.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L3) | `` |
+| `js_key_match` | function | [`progs/asm/json.s:947`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L947) | `` |
+| `js_len` | function | [`progs/asm/json.s:51`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L51) | `` |
+| `js_n` | function | [`progs/asm/json.s:31`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L31) | `` |
+| `js_new` | function | [`progs/asm/json.s:274`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L274) | `` |
+| `js_next` | function | [`progs/asm/json.s:27`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L27) | `` |
+| `js_num` | function | [`progs/asm/json.s:15`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L15) | `` |
+| `js_parse_array` | function | [`progs/asm/json.s:1335`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L1335) | `` |
+| `js_parse_number` | function | [`progs/asm/json.s:851`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L851) | `` |
+| `js_parse_object` | function | [`progs/asm/json.s:983`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L983) | `` |
+| `js_parse_string` | function | [`progs/asm/json.s:437`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L437) | `` |
+| `js_parse_value` | function | [`progs/asm/json.s:1594`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L1594) | `` |
+| `js_peek` | function | [`progs/asm/json.s:397`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L397) | `` |
+| `js_plen` | function | [`progs/asm/json.s:39`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L39) | `` |
+| `js_pool` | function | [`progs/asm/json.s:35`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L35) | `` |
+| `js_pos` | function | [`progs/asm/json.s:47`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L47) | `` |
+| `js_print_str` | function | [`progs/asm/json.s:2524`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L2524) | `` |
+| `js_print_value` | function | [`progs/asm/json.s:2747`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L2747) | `` |
+| `js_query` | function | [`progs/asm/json.s:3460`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L3460) | `` |
+| `js_read_all` | function | [`progs/asm/json.s:59`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L59) | `` |
+| `js_skip_ws` | function | [`progs/asm/json.s:306`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L306) | `` |
+| `js_src` | function | [`progs/asm/json.s:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L43) | `` |
+| `js_str` | function | [`progs/asm/json.s:7`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L7) | `` |
+| `js_type` | function | [`progs/asm/json.s:11`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L11) | `` |
+| `main` | function | [`progs/asm/json.s:3772`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/json.s#L3772) | `` |
+| `_start` | function | [`progs/asm/ldhello.s:14`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/ldhello.s#L14) | `` |
+| `main` | function | [`progs/asm/ldhello.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/ldhello.s#L3) | `` |
+| `_start` | function | [`progs/asm/lz4.s:1535`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lz4.s#L1535) | `` |
+| `lz4_compress_file` | function | [`progs/asm/lz4.s:478`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lz4.s#L478) | `` |
+| `lz4_decompress_file` | function | [`progs/asm/lz4.s:791`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lz4.s#L791) | `` |
+| `lz4_has` | function | [`progs/asm/lz4.s:3`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lz4.s#L3) | `` |
+| `lz4_read_all` | function | [`progs/asm/lz4.s:156`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lz4.s#L156) | `` |
+| `lz4_write_all` | function | [`progs/asm/lz4.s:371`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lz4.s#L371) | `` |
+| `main` | function | [`progs/asm/lz4.s:1228`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lz4.s#L1228) | `` |
+| `_start` | function | [`progs/asm/lzss.s:3497`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L3497) | `` |
+| `lz_buf` | function | [`progs/asm/lzss.s:35`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L35) | `` |
+| `lz_compress` | function | [`progs/asm/lzss.s:2257`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L2257) | `` |
+| `lz_decode` | function | [`progs/asm/lzss.s:1171`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L1171) | `` |
+| `lz_decompress` | function | [`progs/asm/lzss.s:2628`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L2628) | `` |
+| `lz_dst` | function | [`progs/asm/lzss.s:19`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L19) | `` |
+| `lz_dstcap` | function | [`progs/asm/lzss.s:23`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L23) | `` |
+| `lz_dstlen` | function | [`progs/asm/lzss.s:27`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L27) | `` |
+| `lz_encode` | function | [`progs/asm/lzss.s:451`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L451) | `` |
+| `lz_err` | function | [`progs/asm/lzss.s:31`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L31) | `` |
+| `lz_flush_bits` | function | [`progs/asm/lzss.s:223`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L223) | `` |
+| `lz_getbit` | function | [`progs/asm/lzss.s:1051`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L1051) | `` |
+| `lz_has` | function | [`progs/asm/lzss.s:1782`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L1782) | `` |
+| `lz_hdr_get` | function | [`progs/asm/lzss.s:1629`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L1629) | `` |
+| `lz_hdr_put` | function | [`progs/asm/lzss.s:1514`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L1514) | `` |
+| `lz_in_getc` | function | [`progs/asm/lzss.s:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L43) | `` |
+| `lz_mask` | function | [`progs/asm/lzss.s:39`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L39) | `` |
+| `lz_next_mb` | function | [`progs/asm/lzss.s:447`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L447) | `` |
+| `lz_out_literal` | function | [`progs/asm/lzss.s:251`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L251) | `` |
+| `lz_out_pair` | function | [`progs/asm/lzss.s:321`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/asm/lzss.s#L321) | `` |
 
 Next: [SYMBOLS_p13.md](Agent-SYMBOLS_p13)

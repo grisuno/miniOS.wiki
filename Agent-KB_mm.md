@@ -35,7 +35,7 @@ unsigned long cow_fork_...`
   - `PT_USER_RO` (macro, line 46) `#define PT_USER_RO`
   - `PT_USER_RW_ENTRY` (macro, line 47) `#define PT_USER_RW_ENTRY`
   - `PT_PTE_RW` (macro, line 48) `#define PT_PTE_RW`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/boot/bootdefs.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/sched.h), [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/tlb.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/vga_fb.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/boot/bootdefs.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sched.h), [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/tlb.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/vga_fb.h)
 
 ## kernel/mm/paging.c
 - Doc: Page table management for the user window and per-process KPTI.
@@ -81,7 +81,7 @@ void ...`
   - `KMM_DEVICE_FLAGS` (macro, line 211) `#define KMM_DEVICE_FLAGS`
   - `KMM_DEVICE_WINDOWS` (macro, line 286) `#define KMM_DEVICE_WINDOWS`
   - `PT_OWNED_BYTES` (macro, line 411) `#define PT_OWNED_BYTES`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/arch/x86/msr.h), [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/ldso.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/pcache.h), [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/tlb.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/vga_fb.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/boot/bootdefs.h), [`headers/arch/x86/msr.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/msr.h), [`headers/ldso.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/ldso.h), [`headers/minifs.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/minifs.h), [`headers/pcache.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/pcache.h), [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/tlb.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/vga_fb.h)
 
 ## kernel/mm/swap.c
 - Doc: Swap-out/swap-in for the user window (LZ4-compressed disk swap).
@@ -99,7 +99,7 @@ void ...`
   - `SWAP_HDR_SECTORS` (macro, line 20) `#define SWAP_HDR_SECTORS`
   - `SWAP_MAX_SECTORS` (macro, line 21) `#define SWAP_MAX_SECTORS`
   - `SWAP_MAGIC` (macro, line 22) `#define SWAP_MAGIC`
-- Depends on: [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/ide.h), [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/lz4_kernel.h)
+- Depends on: [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/ide.h), [`headers/lz4_kernel.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/lz4_kernel.h)
 
 ## kernel/mm/tlb.c
 - Doc: cross-CPU TLB shootdown (docs/spec/smp-sched.md, "TLB shootdown").
@@ -111,4 +111,4 @@ void ...`
   - `tlb_shootdown_count` (function, line 71) `unsigned long tlb_shootdown_count(void)`
   - `tlb_shootdown_timeouts` (function, line 75) `unsigned long tlb_shootdown_timeouts(void)`
   - `TLB_SHOOT_SPIN_MAX` (macro, line 24) `#define TLB_SHOOT_SPIN_MAX`
-- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/smp.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/spinlock.h), [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/a9f8c5e4f9e061b989960360482bae046dad286a/headers/tlb.h)
+- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sched.h), [`headers/smp.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/smp.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/spinlock.h), [`headers/tlb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/tlb.h)
