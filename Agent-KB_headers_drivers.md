@@ -16,7 +16,7 @@
   - `ahci_write_sectors` (function, line 45) `int ahci_write_sectors(unsigned lba, unsigned count, const void *buf);`
   - `ahci_register_device` (function, line 48) `void ahci_register_device(void);`
   - `DRIVERS_AHCI_H` (macro, line 11) `#define DRIVERS_AHCI_H`
-- Imported by: [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/ahci.c), [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c)
+- Imported by: [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/ahci.c), [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c)
 
 ## headers/drivers/kbd.h
 - Doc: Keyboard layout: US qwerty (default) or Spanish (Spain) qwerty.
@@ -47,7 +47,7 @@
   - `KBD_H` (macro, line 2) `#define KBD_H`
   - `KBD_LAYOUT_EN` (macro, line 6) `#define KBD_LAYOUT_EN`
   - `KBD_LAYOUT_ES` (macro, line 7) `#define KBD_LAYOUT_ES`
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbhid.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/console_in.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/exec.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/vga_fb.c)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbhid.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/console_in.c), [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/exec.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls.c), [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/vga_fb.c)
 
 ## headers/drivers/modifiers.h
 - Doc: Docstring: Unified modifier tracking for cooked and raw paths.
@@ -66,7 +66,7 @@
   - `MOD_ALT` (macro, line 32) `#define MOD_ALT`
   - `MOD_ALTGR` (macro, line 33) `#define MOD_ALTGR`
   - `MOD_SUPER` (macro, line 34) `#define MOD_SUPER`
-- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbhid.c), [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/wm_events.h), [`tests/test_modifiers.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_modifiers.c)
+- Imported by: [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/kbd.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbhid.c), [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/wm_events.h), [`tests/test_modifiers.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_modifiers.c)
 
 ## headers/drivers/mouse.h
 - Doc: Docstring: mouse.h -- boundary of the PS/2 mouse device driver
@@ -77,7 +77,7 @@
   - `mouse_disable` (function, line 14) `void mouse_disable(void);`
   - `mouse_enable` (function, line 17) `void mouse_enable(void);`
   - `MOUSE_H` (macro, line 2) `#define MOUSE_H`
-- Imported by: [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/mouse.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/sched.c)
+- Imported by: [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/mouse.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/sched.c)
 
 ## headers/drivers/nvme.h
 - Layer: infrastructure
@@ -90,7 +90,7 @@
   - `nvme_sectors` (function, line 8) `unsigned long nvme_sectors(void);`
   - `nvme_read_sectors` (function, line 9) `int nvme_read_sectors(unsigned lba, unsigned count, void *buf);`
   - `DRIVERS_NVME_H` (macro, line 2) `#define DRIVERS_NVME_H`
-- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c), [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/nvme.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c)
+- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c), [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/nvme.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c)
 
 ## headers/drivers/pci.h
 - Doc: Docstring: drivers/pci.h -- PCI configuration-space access.
@@ -168,7 +168,7 @@
   - `PCI_PROGIF_XHCI` (macro, line 59) `#define PCI_PROGIF_XHCI`
   - `PCI_CLASS_ANY` (macro, line 62) `#define PCI_CLASS_ANY`
   - `PCI_CLASS_MAX_PASSES` (macro, line 68) `#define PCI_CLASS_MAX_PASSES`
-- Imported by: [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/ahci.c), [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/nvme.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/virtio_blk.c), [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/virtio_net.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/xhci.c), [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c), [`tests/test_pci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_pci.c)
+- Imported by: [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/ahci.c), [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/nvme.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/virtio_blk.c), [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/virtio_net.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/xhci.c), [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/net/rtl8139.c), [`tests/test_pci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c)
 
 ## headers/drivers/usbblk.h
 - Doc: Docstring: drivers/usbblk.h -- boundary of the USB mass-storage driver.
@@ -188,7 +188,7 @@
   - `UBK_BLOCK_SIZE` (macro, line 14) `#define UBK_BLOCK_SIZE`
   - `UBK_MAX_BLOCKS` (macro, line 15) `#define UBK_MAX_BLOCKS`
   - `UBK_MAX_SECTORS` (macro, line 16) `#define UBK_MAX_SECTORS`
-- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c), [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbblk.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_usbblk.c)
+- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c), [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbblk.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c)
 
 ## headers/drivers/usbhid.h
 - Doc: Docstring: drivers/usbhid.h -- boundary of the USB HID boot-protocol driver.
@@ -228,7 +228,7 @@
   - `USBHID_PROTO_NONE` (macro, line 51) `#define USBHID_PROTO_NONE`
   - `HID_REQ_SET_PROTOCOL` (macro, line 54) `#define HID_REQ_SET_PROTOCOL`
   - `HID_PROTOCOL_BOOT` (macro, line 55) `#define HID_PROTOCOL_BOOT`
-- Imported by: [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbhid.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/console_in.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_usbhid.c)
+- Imported by: [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbhid.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/console_in.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c)
 
 ## headers/drivers/virtio_blk.h
 - Doc: Docstring: drivers/virtio_blk.h -- virtio-blk boundary.
@@ -242,7 +242,7 @@
   - `vblk_write_sectors` (function, line 15) `int vblk_write_sectors(unsigned lba, unsigned count, const void *buf);`
   - `vblk_register_device` (function, line 18) `void vblk_register_device(void);`
   - `DRIVERS_VIRTIO_BLK_H` (macro, line 9) `#define DRIVERS_VIRTIO_BLK_H`
-- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/virtio_blk.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c)
+- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/virtio_blk.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c)
 
 ## headers/drivers/virtio_net.h
 - Doc: Docstring: drivers/virtio_net.h -- virtio-net boundary.
@@ -258,7 +258,7 @@
   - `vnet_counters` (function, line 37) `void vnet_counters(unsigned int *tx_frames, unsigned int *rx_frames);`
   - `vnet_link_up` (function, line 40) `int vnet_link_up(void);`
   - `DRIVERS_VIRTIO_NET_H` (macro, line 10) `#define DRIVERS_VIRTIO_NET_H`
-- Imported by: [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/virtio_net.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`net/net.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c)
+- Imported by: [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/virtio_net.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`net/net.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/net/net.c)
 
 ## headers/drivers/xhci.h
 - Doc: Docstring: drivers/xhci.h -- boundary of the xHCI host controller driver.
@@ -316,4 +316,4 @@
   - `XHC_CLASS_MASS_STORAGE` (macro, line 88) `#define XHC_CLASS_MASS_STORAGE`
   - `XHC_SUBCLASS_SCSI` (macro, line 89) `#define XHC_SUBCLASS_SCSI`
   - `XHC_PROTOCOL_BULK_ONLY` (macro, line 90) `#define XHC_PROTOCOL_BULK_ONLY`
-- Imported by: [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbblk.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbhid.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/xhci.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/console_in.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_xhci.c)
+- Imported by: [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbblk.c), [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbhid.c), [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/xhci.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/console_in.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/sched.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_xhci.c)

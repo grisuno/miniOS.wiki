@@ -70,7 +70,7 @@ Previous: [KB_drivers.md](Agent-KB_drivers)
   - `SB16_MODE_TONE` (macro, line 88) `#define SB16_MODE_TONE`
   - `SB16_MODE_PCM` (macro, line 89) `#define SB16_MODE_PCM`
   - `SB16_SQ_CYCLE` (macro, line 91) `#define SB16_SQ_CYCLE`
-- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h), [`headers/pcm2.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/pcm2.h), [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sb16.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sync.h)
+- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h), [`headers/pcm2.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/pcm2.h), [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sb16.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sync.h)
 
 ## drivers/usbblk.c
 - Doc: USB mass storage, Bulk-Only Transport over SCSI.
@@ -127,8 +127,8 @@ Previous: [KB_drivers.md](Agent-KB_drivers)
   - `UBK_CDB6_LEN` (macro, line 181) `#define UBK_CDB6_LEN`
   - `UBK_SENSE_LEN` (macro, line 261) `#define UBK_SENSE_LEN`
   - `UBK_READY_TRIES` (macro, line 293) `#define UBK_READY_TRIES`
-- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/usbblk.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/xhci.h)
-- Imported by: [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_usbblk.c)
+- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/usbblk.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/xhci.h)
+- Imported by: [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c)
 
 ## drivers/usbhid.c
 - Doc: USB HID boot-protocol keyboard and mouse.
@@ -167,8 +167,8 @@ Previous: [KB_drivers.md](Agent-KB_drivers)
   - `USBHID_MAX_DEVS` (macro, line 35) `#define USBHID_MAX_DEVS`
   - `USBHID_INTERVAL` (macro, line 55) `#define USBHID_INTERVAL`
   - `USBHID_MAX_SCANCODES` (macro, line 204) `#define USBHID_MAX_SCANCODES`
-- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/hal_io.h), [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/kbd.h), [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/modifiers.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/usbhid.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/xhci.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/vga_fb.h)
-- Imported by: [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_usbhid.c)
+- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/arch/x86/hal_io.h), [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/kbd.h), [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/modifiers.h), [`headers/drivers/usbhid.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/usbhid.h), [`headers/drivers/xhci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/xhci.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/vga_fb.h)
+- Imported by: [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c)
 
 ## drivers/virtio_blk.c
 - Doc: Docstring: drivers/virtio_blk.c -- Polled legacy virtio-blk driver.
@@ -218,7 +218,7 @@ Previous: [KB_drivers.md](Agent-KB_drivers)
   - `VBLK_REQ_OUT` (macro, line 51) `#define VBLK_REQ_OUT`
   - `VBLK_TMO_MS` (macro, line 53) `#define VBLK_TMO_MS`
   - `VBLK_SECTOR` (macro, line 54) `#define VBLK_SECTOR`
-- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/pci.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/virtio_blk.h)
+- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/pci.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/virtio_blk.h)
 
 ## drivers/virtio_net.c
 - Doc: Docstring: drivers/virtio_net.c -- Polled legacy virtio-net driver.
@@ -272,7 +272,7 @@ int vnet_init(void)`
   - `VNET_CFG_MAC` (macro, line 59) `#define VNET_CFG_MAC`
   - `VNET_CFG_STATUS` (macro, line 60) `#define VNET_CFG_STATUS`
   - `VNET_ST_LINK_UP` (macro, line 61) `#define VNET_ST_LINK_UP`
-- Depends on: [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/pci.h), [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/virtio_net.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/net.h)
+- Depends on: [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/pci.h), [`headers/drivers/virtio_net.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/virtio_net.h), [`headers/net.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/net.h)
 
 
 Next: [KB_drivers_p3.md](Agent-KB_drivers_p3)

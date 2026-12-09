@@ -3,324 +3,336 @@ Previous: [ARCHITECTURE_p3.md](Agent-ARCHITECTURE_p3)
 
 ## External Imports
 
-- [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/ahci.c) -> kernel.h
-- [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c) -> kernel.h
-- [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/ide.c) -> kernel.h
-- [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/kbd.c) -> kernel.h
-- [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/mouse.c) -> kernel.h
-- [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/nvme.c) -> kernel.h
-- [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/pcm2.c) -> kernel.h
-- [`drivers/pcspk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/pcspk.c) -> kernel.h
-- [`drivers/rtc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/rtc.c) -> kernel.h
-- [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/sb16.c) -> kernel.h
-- [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbblk.c) -> kernel.h
-- [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbhid.c) -> kernel.h
-- [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/virtio_blk.c) -> kernel.h
-- [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/virtio_net.c) -> kernel.h
-- [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/xhci.c) -> kernel.h
-- [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/ext4.c) -> kernel.h
-- [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/fat32.c) -> kernel.h
-- [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/fsimg.c) -> kernel.h
-- [`fs/kfile.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/kfile.c) -> kernel.h
-- [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/minifs.c) -> kernel.h
-- [`fs/pcache.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/pcache.c) -> kernel.h
-- [`fs/ramdisk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/ramdisk.c) -> kernel.h, miniz.h
-- [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/vfs.c) -> kernel.h
-- [`fs/zip.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/zip.c) -> kernel.h, miniz.h
-- [`headers/acpi.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/acpi.h) -> stddef.h, stdint.h
-- [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arena.h) -> stddef.h
-- [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/batch.h) -> stdint.h
-- [`headers/desktop_icons.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/desktop_icons.h) -> stdint.h
-- [`headers/desktop_shortcuts.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/desktop_shortcuts.h) -> stdint.h
-- [`headers/drivers/mouse.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/mouse.h) -> kernel.h
-- [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/futex.h) -> stdint.h
-- [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/kernel/console_in.h) -> kernel.h
-- [`headers/kernel/vga_cursor.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/kernel/vga_cursor.h) -> kernel.h
-- [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/leakcheck.h) -> stddef.h, stdio.h, stdlib.h
-- [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/percpu_rq.h) -> stdint.h
-- [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/rcu.h) -> stdint.h
-- [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sched.h) -> stdint.h
-- [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sync.h) -> stdint.h
-- [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/tls_port.h) -> fcntl.h, stdio.h, stdlib.h, unistd.h
-- [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/vga_fb.h) -> stdint.h
-- [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c) -> kernel.h
-- [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/abi.c) -> kernel.h
-- [`kernel/acpi_hw.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/acpi_hw.c) -> kernel.h
-- [`kernel/clip.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/clip.c) -> kernel.h
-- [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/console.c) -> kernel.h, stb/stb_api.h, xxhash.h
-- [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/console_in.c) -> kernel.h
-- [`kernel/cvm_host.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/cvm_host.c) -> cvm.h, cvm_jit.h
-- [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/editor.c) -> kernel.h
-- [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/exec.c) -> kernel.h
-- [`kernel/klog.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/klog.c) -> kernel.h
-- [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/loader.c) -> kernel.h
-- [`kernel/lz4_kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/lz4_kernel.c) -> kernel.h
-- [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/minifetch.c) -> kernel.h, stb_api.h
-- [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/mm.c) -> kernel.h
-- [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/mm/cow.c) -> kernel.h
-- [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/mm/paging.c) -> kernel.h
-- [`kernel/mm/swap.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/mm/swap.c) -> kernel.h
-- [`kernel/mm/tlb.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/mm/tlb.c) -> kernel.h
-- [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/panic.c) -> kernel.h
-- [`kernel/printf.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/printf.c) -> kernel.h
-- [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/proc_sec.c) -> kernel.h
-- [`kernel/redirect.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/redirect.c) -> kernel.h
-- [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/sched.c) -> kernel.h
-- [`kernel/scrollback.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/scrollback.c) -> kernel.h
-- [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/serial.c) -> kernel.h
-- [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c) -> kernel.h, xxhash.h
-- [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/spawn.c) -> kernel.h
-- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/string.c) -> kernel.h
-- [`kernel/symtab.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/symtab.c) -> kernel.h
-- [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls.c) -> kernel.h
-- [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls_proc.c) -> kernel.h
-- [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/tick.c) -> stddef.h
-- [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/time.c) -> kernel.h
-- [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/vga_cursor.c) -> kernel.h
-- [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/vga_fb.c) -> kernel.h, stb_api.h
-- [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/vga_fx.c) -> kernel.h
-- [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/mcp/mcp_dbg_driver.py) -> json, os, select, subprocess, sys, tempfile
-- [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/mcp/mcp_dogfood.py) -> json, os, select, subprocess, sys, tempfile
-- [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/mcp/minios_addons.py) -> json, os, re, shutil, subprocess, tempfile
-- [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/mcp/minios_mcp.py) -> atexit, json, os, signal, subprocess, sys, tempfile, threading, tty
-- [`mcp/test_minios_mcp.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/mcp/test_minios_mcp.py) -> importlib.util, json, os, select, shutil, subprocess, sys, tempfile, unittest
-- [`net/net.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/net.c) -> kernel.h
-- [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/net/rtl8139.c) -> kernel.h
-- [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomedit/doomedit.c) -> math.h, nuklear.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/am_map.c) -> stdio.h
-- [`progs/doomgeneric/d_event.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/d_event.c) -> stdlib.h
-- [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/d_iwad.c) -> ctype.h, stdio.h, stdlib.h, windows.h
-- [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/d_loop.c) -> stdlib.h
-- [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/d_main.c) -> ctype.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/d_net.c) -> stdlib.h
-- [`progs/doomgeneric/deh_str.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/deh_str.h) -> stdio.h
-- [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomdef.h) -> stdio.h
-- [`progs/doomgeneric/doomgeneric.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric.h) -> stdint.h, stdlib.h
-- [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric_minios.c) -> stdint.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric_sdl.c) -> stdbool.h, stdio.h, unistd.h
-- [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric_soso.c) -> fcntl.h, soso.h, stdio.h, sys/ioctl.h, sys/mman.h, termios.h, unistd.h
-- [`progs/doomgeneric/doomgeneric_sosox.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric_sosox.c) -> fcntl.h, nano-X.h, soso.h, stdio.h, sys/ioctl.h, termios.h, unistd.h
-- [`progs/doomgeneric/doomgeneric_win.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric_win.c) -> Windows.h, stdio.h
-- [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric_xlib.c) -> X11/Xatom.h, X11/Xlib.h, X11/Xutil.h, ctype.h, stdio.h, unistd.h
-- [`progs/doomgeneric/doomstat.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomstat.c) -> stdio.h
-- [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomtype.h) -> inttypes.h, limits.h, strings.h
-- [`progs/doomgeneric/f_finale.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/f_finale.c) -> ctype.h, stdio.h
-- [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/g_game.c) -> math.h, stdlib.h
-- [`progs/doomgeneric/gusconf.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/gusconf.c) -> ctype.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/hu_lib.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/hu_lib.c) -> ctype.h
-- [`progs/doomgeneric/hu_stuff.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/hu_stuff.c) -> ctype.h
-- [`progs/doomgeneric/i_cdmus.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_cdmus.c) -> SDL_cdrom.h, stdio.h
-- [`progs/doomgeneric/i_endoom.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_endoom.c) -> stdio.h, txt_main.h
-- [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_input.c) -> ctype.h, fcntl.h, math.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_joystick.c) -> SDL_joystick.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/i_main.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_main.c) -> stdio.h
-- [`progs/doomgeneric/i_minios_sound.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_minios_sound.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/i_scale.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_scale.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_sound.c) -> SDL_mixer.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/i_swap.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_swap.h) -> SDL_endian.h
-- [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_system.c) -> CoreFoundation/CFUserNotification.h, stdarg.h, stdio.h, stdlib.h, unistd.h, windows.h
-- [`progs/doomgeneric/i_timer.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_timer.c) -> stdarg.h
-- [`progs/doomgeneric/i_video.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_video.c) -> fcntl.h, stdarg.h, stdbool.h, stdlib.h, sys/types.h
-- [`progs/doomgeneric/info.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/info.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/m_argv.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_argv.c) -> ctype.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_bbox.h) -> limits.h
-- [`progs/doomgeneric/m_config.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_config.c) -> ctype.h, errno.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/m_controls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_controls.c) -> stdio.h
-- [`progs/doomgeneric/m_fixed.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_fixed.c) -> stdlib.h
-- [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_menu.c) -> ctype.h, stdlib.h
-- [`progs/doomgeneric/m_misc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_misc.c) -> ctype.h, direct.h, errno.h, io.h, stdio.h, stdlib.h, sys/stat.h, sys/types.h, windows.h
-- [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/m_misc.h) -> stdarg.h, stdio.h
-- [`progs/doomgeneric/memio.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/memio.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/net_defs.h) -> stdio.h
-- [`progs/doomgeneric/p_enemy.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_enemy.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_map.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/p_maputl.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_maputl.c) -> stdlib.h
-- [`progs/doomgeneric/p_mobj.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_mobj.c) -> stdio.h
-- [`progs/doomgeneric/p_plats.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_plats.c) -> stdio.h
-- [`progs/doomgeneric/p_saveg.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_saveg.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/p_saveg.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_saveg.h) -> stdio.h
-- [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_setup.c) -> math.h
-- [`progs/doomgeneric/p_spec.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_spec.c) -> stdlib.h
-- [`progs/doomgeneric/p_switch.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/p_switch.c) -> stdio.h
-- [`progs/doomgeneric/r_data.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/r_data.c) -> stdio.h
-- [`progs/doomgeneric/r_main.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/r_main.c) -> math.h, stdlib.h
-- [`progs/doomgeneric/r_plane.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/r_plane.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/r_segs.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/r_segs.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/r_things.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/r_things.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/s_sound.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/sha1.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/sha1.c) -> assert.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/sounds.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/sounds.c) -> stdlib.h
-- [`progs/doomgeneric/st_lib.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/st_lib.c) -> ctype.h, stdio.h
-- [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/st_stuff.c) -> stdio.h
-- [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/statdump.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/v_video.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/v_video.c) -> math.h, png.h, stdio.h
-- [`progs/doomgeneric/w_checksum.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/w_checksum.c) -> stdio.h, stdlib.h
-- [`progs/doomgeneric/w_file.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/w_file.c) -> stdio.h
-- [`progs/doomgeneric/w_file.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/w_file.h) -> stdio.h
-- [`progs/doomgeneric/w_file_stdc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/w_file_stdc.c) -> stdio.h
-- [`progs/doomgeneric/w_wad.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/w_wad.c) -> ctype.h, stdio.h, stdlib.h
-- [`progs/doomgeneric/w_wad.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/w_wad.h) -> stdio.h
-- [`progs/doomgeneric/wi_stuff.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/wi_stuff.c) -> stdio.h
-- [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/z_zone.h) -> stdio.h
-- [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/file/file.c) -> nuklear.h, stb_image.h, stdint.h, stdio.h, stdlib.h
-- [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/file/file_assoc.h) -> stddef.h, stdlib.h
-- [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/freedomui/freedomui_minios.c) -> html_parse.h, link_nav.h, stdint.h, stdio.h, stdlib.h, sys/socket.h, ui.h, unistd.h, url.h
-- [`progs/freedomui/media_unavailable.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/freedomui/media_unavailable.c) -> errno.h, media_decoder.h, stdint.h, sys/types.h, unistd.h
-- [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/freedomui/platform_minios.c) -> errno.h, malloc.h, platform.h, stdio.h, stdlib.h, sys/syscall.h, unistd.h
-- [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/freedomui/ps2_keymap.c) -> stddef.h
-- [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/freedomui/ps2_keymap.h) -> key_event.h, stdint.h
-- [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/lisp/lisp.c) -> ctype.h, errno.h, inttypes.h, limits.h, stdbool.h, stddef.h, stdint.h, stdio.h, stdlib.h
-- [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/lua/lua_main.c) -> lauxlib.h, lua.h, lualib.h, stdio.h, stdlib.h
-- [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/lua/minios.c) -> lauxlib.h, lua.h, stdint.h
-- [`progs/micropython/variants/minios/lib/mip.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/micropython/variants/minios/lib/mip.py) -> os, socket, sys
-- [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/micropython/variants/minios/minios_module.c) -> py/runtime.h, stdint.h
-- [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/minicraft/minicraft.c) -> math.h, stdint.h, stdio.h, stdlib.h, unistd.h
-- [`progs/minios_png.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/minios_png.h) -> stdio.h, stdlib.h
-- [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/cvm_emit.c) -> stdio.h, stdlib.h
-- [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/cvm_emit.h) -> stddef.h
-- [`progs/nuklear/font8x8.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/font8x8.c) -> stdint.h
-- [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/node_editor.c) -> fcntl.h, math.h, nuklear.h, stdio.h, stdlib.h, sys/stat.h, sys/types.h, unistd.h
-- [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/nuklear_minios.c) -> math.h, nuklear.h, stdio.h
-- [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/nuklear_minios.h) -> stdint.h
-- [`progs/nuklear/nuklear_theme.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/nuklear_theme.c) -> nuklear.h, stdio.h
-- [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/paint/paint.c) -> nuklear.h, stb_image.h, stdint.h, stdio.h, stdlib.h
-- [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/piano/piano.c) -> math.h, nuklear.h, stdio.h, stdlib.h
-- [`progs/pokemon/minios_stubs/SDL.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/pokemon/minios_stubs/SDL.h) -> stdint.h
-- [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/pokemon/platform_minios.c) -> gbrt.h, platform_sdl.h, ppu.h, stb_image.h, stdint.h, stdio.h, stdlib.h
-- [`progs/quake2generic/q2generic_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/quake2generic/q2generic_minios.c) -> client/keys.h, quake2.h, quakegeneric.h, stdint.h, stdlib.h
-- [`progs/quake2generic/snddma_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/quake2generic/snddma_minios.c) -> client/client.h, client/snd_loc.h, stdlib.h
-- [`progs/src/apsse.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/apsse.c) -> emmintrin.h, pthread.h, stdint.h, stdio.h, sys/mman.h
-- [`progs/src/cvmfmt.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/cvmfmt.c) -> stdio.h
-- [`progs/src/fptest.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/fptest.c) -> stdio.h
-- [`progs/src/freedom.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/freedom.c) -> stdio.h, sys/socket.h, unistd.h
-- [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/freedom_wl.c) -> stdint.h, stdio.h, sys/socket.h, unistd.h
-- [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/lxabi.c) -> dirent.h, errno.h, fcntl.h, poll.h, pthread.h, signal.h, stdint.h, stdio.h, stdlib.h, sys/eventfd.h, sys/ioctl.h, sys/resource.h, sys/stat.h, sys/syscall.h, sys/sysinfo.h, sys/uio.h, sys/wait.h, unistd.h
-- [`progs/src/lxnet.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/lxnet.c) -> arpa/inet.h, errno.h, fcntl.h, netdb.h, netinet/in.h, netinet/tcp.h, poll.h, stdio.h, stdlib.h, sys/ioctl.h, sys/socket.h, sys/uio.h, unistd.h
-- [`progs/src/lxproc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/lxproc.c) -> errno.h, stdint.h, stdio.h, sys/wait.h, unistd.h
-- [`progs/src/lxsecc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/lxsecc.c) -> errno.h, linux/audit.h, linux/filter.h, linux/seccomp.h, stddef.h, stdio.h, stdlib.h, sys/mman.h, sys/prctl.h, sys/syscall.h, sys/wait.h, unistd.h
-- [`progs/src/lxsel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/lxsel.c) -> errno.h, stdio.h, sys/select.h, sys/syscall.h, unistd.h
-- [`progs/src/lxtls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/lxtls.c) -> curl/curl.h, openssl/err.h, openssl/evp.h, openssl/rand.h, stdio.h
-- [`progs/src/opl3.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/opl3.c) -> stdint.h, stdio.h
-- [`progs/src/pip.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/pip.c) -> errno.h, stdint.h, stdio.h, stdlib.h, unistd.h
-- [`progs/src/sbtone.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/sbtone.c) -> math.h, stdio.h
-- [`progs/src/shell.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/shell.py) -> os, sys
-- [`progs/src/test.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/test.py) -> sys
-- [`progs/src/test_py.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/test_py.py) -> asyncio, os, select, socket, sys
-- [`progs/src/thdemo.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/thdemo.c) -> stdio.h
-- [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/tls_u/tls_u_main.c) -> arpa/inet.h, netdb.h, netinet/in.h, stdarg.h, stdio.h, stdlib.h, sys/socket.h, sys/types.h, unistd.h
-- [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/tls_u/tls_u_port.c) -> arpa/inet.h, fcntl.h, netdb.h, netinet/in.h, poll.h, stdio.h, stdlib.h, sys/socket.h, sys/types.h, unistd.h
-- [`progs/topogpt3/topogpt3.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/topogpt3/topogpt3.c) -> stdio.h, stdlib.h
-- [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/vedit/vedit.c) -> nuklear.h, stdint.h, stdio.h, stdlib.h, sys/stat.h
-- [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/wl/wl_pixbuf.h) -> stddef.h, stdlib.h
-- [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/wl/wlcomp.c) -> stdio.h, stdlib.h, unistd.h
-- [`qga.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/qga.c) -> kernel.h
-- [`smp.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/smp.c) -> kernel.h
-- [`tests/stubs/kernel.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/stubs/kernel.h) -> stdarg.h, stdint.h, stdio.h, stdlib.h
-- [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_abi.c) -> stdio.h
-- [`tests/test_acpi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_acpi.c) -> stdio.h
-- [`tests/test_arena.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_arena.c) -> stdio.h
-- [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_batch.c) -> stdio.h
-- [`tests/test_blur.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_blur.c) -> stdio.h
-- [`tests/test_chrome.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_chrome.c) -> stdio.h
-- [`tests/test_dock.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_dock.c) -> stdio.h
-- [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_doom_pwad.py) -> os, struct, sys, unittest
-- [`tests/test_driver.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_driver.c) -> assert.h, stdio.h
-- [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_ext4.c) -> kernel.h, stdio.h, stdlib.h
-- [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_fat32.c) -> kernel.h, stdio.h, stdlib.h
-- [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_fault.c) -> stdio.h
-- [`tests/test_file_assoc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_file_assoc.c) -> stdio.h
-- [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_freedom_wl.c) -> stdio.h
-- [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_freedomui.c) -> stdio.h
-- [`tests/test_futex.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_futex.c) -> stdio.h
-- [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_fx.c) -> stdio.h
-- [`tests/test_hal_io.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_hal_io.c) -> stdio.h
-- [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_httpd.c) -> stdio.h
-- [`tests/test_jelly.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_jelly.c) -> stdio.h
-- [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_ktime.c) -> stdio.h
-- [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_ldso.c) -> stdio.h
-- [`tests/test_leakcheck.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_leakcheck.c) -> stdio.h
-- [`tests/test_minifs_tools.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_minifs_tools.py) -> os, struct, subprocess, sys, tempfile, unittest
-- [`tests/test_minios_png.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_minios_png.c) -> stdio.h, stdlib.h
-- [`tests/test_mip.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_mip.py) -> http.server, importlib.util, os, subprocess, tempfile, threading, unittest
-- [`tests/test_modifiers.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_modifiers.c) -> stdio.h
-- [`tests/test_notify.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_notify.c) -> stdio.h
-- [`tests/test_paint.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_paint.c) -> stdio.h
-- [`tests/test_panic.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_panic.c) -> stdio.h
-- [`tests/test_pcache.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_pcache.c) -> kernel.h, stdio.h, stdlib.h
-- [`tests/test_pci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_pci.c) -> stdio.h
-- [`tests/test_pcm.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_pcm.c) -> stdio.h, stdlib.h
-- [`tests/test_percpu_rq.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_percpu_rq.c) -> stdio.h
-- [`tests/test_pipe.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_pipe.c) -> stdio.h
-- [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_ps2_keymap.c) -> stdio.h, xkbcommon/xkbcommon-keysyms.h
-- [`tests/test_randmix.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_randmix.c) -> stdio.h
-- [`tests/test_rcu.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_rcu.c) -> stdio.h
-- [`tests/test_rtc.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_rtc.c) -> stdio.h
-- [`tests/test_sanitize.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_sanitize.c) -> stdio.h
-- [`tests/test_seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_seccomp_bpf.c) -> stddef.h, stdio.h
-- [`tests/test_select_map.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_select_map.c) -> stdio.h
-- [`tests/test_sign.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_sign.c) -> stdio.h
-- [`tests/test_sync.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_sync.c) -> stdio.h
-- [`tests/test_theme.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_theme.c) -> stdio.h
-- [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_tick.c) -> stdio.h
-- [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_usbblk.c) -> stdio.h
-- [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_usbhid.c) -> stdio.h
-- [`tests/test_vedit_build.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_vedit_build.c) -> stdio.h
-- [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_vma.c) -> stdio.h, stdlib.h
-- [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_vma_bench.c) -> stdio.h
-- [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_wl.c) -> malloc.h, stdio.h
-- [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_wm.c) -> stdio.h
-- [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_xhci.c) -> stdio.h, stdlib.h
-- [`tls_test.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tls_test.c) -> arpa/inet.h, netinet/in.h, stdio.h, stdlib.h, sys/select.h, sys/socket.h, tls_test_roots.h, unistd.h
-- [`tools/abi_stamp.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/abi_stamp.c) -> stdio.h
-- [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/boot_wl.py) -> json, os, pty, select, socket, subprocess, sys, tempfile, termios, tty
-- [`tools/check_abi_numbers.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_abi_numbers.py) -> os, re, sys
-- [`tools/check_addons.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_addons.py) -> argparse, importlib.util, os, sys
-- [`tools/check_cohesion.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_cohesion.py) -> argparse, json, os, sys
-- [`tools/check_complexity.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_complexity.py) -> argparse, os, re, sys
-- [`tools/check_fork_stubs.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_fork_stubs.py) -> re, sys
-- [`tools/check_kb_sync.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_kb_sync.py) -> argparse, os, subprocess, sys
-- [`tools/check_mutant_anchors.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_mutant_anchors.py) -> pathlib, subprocess, sys, tempfile
-- [`tools/check_spin_discipline.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_spin_discipline.py) -> os, re, sys
-- [`tools/check_surprising.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_surprising.py) -> argparse, collections, json, os, sys
-- [`tools/check_syscall_sanitize.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/check_syscall_sanitize.py) -> re, sys
-- [`tools/clip_bridge.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/clip_bridge.py) -> re, sys
-- [`tools/doom_pwad.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/doom_pwad.py) -> math, struct, sys
-- [`tools/gdb_repro.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/gdb_repro.py) -> importlib.util, os, pty, select, socket, subprocess
-- [`tools/gen_avatar.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/gen_avatar.py) -> PIL, argparse, os, sys, tempfile
-- [`tools/gen_desktop_pngs.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/gen_desktop_pngs.py) -> PIL, argparse, os, sys
-- [`tools/gen_icons.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/gen_icons.py) -> os, struct, sys, zlib
-- [`tools/gen_minifs.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/gen_minifs.py) -> os
-- [`tools/gen_zip_fixtures.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/gen_zip_fixtures.py) -> os, sys, zipfile
-- [`tools/kernel_feature_survey.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/kernel_feature_survey.py) -> os, re, sys
-- [`tools/minifs_dump.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/minifs_dump.py) -> struct, sys
-- [`tools/minifs_fsck.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/minifs_fsck.py) -> os, struct, sys
-- [`tools/minifs_saves.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/minifs_saves.py) -> os, struct, sys
-- [`tools/minios_cli.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/minios_cli.py) -> json, os, select, subprocess, sys, tempfile
-- [`tools/minios_gui.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/minios_gui.py) -> json, os, pty, select, socket, subprocess, sys, tempfile
-- [`tools/minios_hyper.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/minios_hyper.py) -> PIL, json, os, socket, struct, subprocess, sys, tempfile, threading
-- [`tools/mkcpyzip.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/mkcpyzip.py) -> os, sys, zipfile
-- [`tools/mkfs.minifs.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/mkfs.minifs.py) -> os, struct, sys
-- [`tools/mkpak1.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/mkpak1.py) -> os, struct, sys
-- [`tools/mkramdisk.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/mkramdisk.py) -> os, re, struct, sys, zlib
-- [`tools/mkvocab.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/mkvocab.py) -> json, struct, sys
-- [`tools/probe_compute_vga.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/probe_compute_vga.py) -> PIL, json, os, socket, subprocess, sys, tempfile
-- [`tools/probe_minicraft.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/probe_minicraft.py) -> json, os, re, socket, subprocess, sys, tempfile
-- [`tools/qga_client.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/qga_client.py) -> json, os, socket, sys
-- [`tools/repro_gui.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/repro_gui.py) -> json, os, pty, select, socket, subprocess, sys, tempfile
-- [`tools/sign_elf.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/sign_elf.py) -> hashlib, nacl.bindings, os, struct, sys
-- [`tools/test_call_align.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_call_align.py) -> os, shutil, subprocess, sys, tempfile
-- [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
-- [`tools/test_gui_freedom.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
-- [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py) -> PIL, os, sys
-- [`tools/test_gui_icon_cwd.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
-- [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_menu.py) -> os, sys
-- [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
-- [`tools/test_gui_zoom.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_zoom.py) -> PIL, os, sys
-- [`tools/test_http_server.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_http_server.py) -> fcntl, http.server, struct, sys
-- [`tools/test_lisp.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py) -> argparse, os, shutil, subprocess, sys, tempfile
-- [`tools/test_net_fixture.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_net_fixture.py) -> socket, sys, threading
-- [`tools/test_readme_shot.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py) -> PIL, argparse, os, shutil, sys, tempfile
-- [`tools/tls_test.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py) -> datetime, os, re, shlex, socket, ssl, subprocess, sys, threading
-- [`tools/update_sources.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py) -> __future__, argparse, dataclasses, datetime, json, pathlib, subprocess, sys
-- [`tools/wm_layout_sync.py`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py) -> __future__, argparse, pathlib, re, sys
+- [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/ahci.c) -> kernel.h
+- [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c) -> kernel.h
+- [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/ide.c) -> kernel.h
+- [`drivers/kbd.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/kbd.c) -> kernel.h
+- [`drivers/mouse.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/mouse.c) -> kernel.h
+- [`drivers/nvme.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/nvme.c) -> kernel.h
+- [`drivers/pcm2.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/pcm2.c) -> kernel.h
+- [`drivers/pcspk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/pcspk.c) -> kernel.h
+- [`drivers/rtc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/rtc.c) -> kernel.h
+- [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/sb16.c) -> kernel.h
+- [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbblk.c) -> kernel.h
+- [`drivers/usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbhid.c) -> kernel.h
+- [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/virtio_blk.c) -> kernel.h
+- [`drivers/virtio_net.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/virtio_net.c) -> kernel.h
+- [`drivers/xhci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/xhci.c) -> kernel.h
+- [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/ext4.c) -> kernel.h
+- [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/fat32.c) -> kernel.h
+- [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/fsimg.c) -> kernel.h
+- [`fs/kfile.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/kfile.c) -> kernel.h
+- [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/minifs.c) -> kernel.h
+- [`fs/pcache.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/pcache.c) -> kernel.h
+- [`fs/ramdisk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/ramdisk.c) -> kernel.h, miniz.h
+- [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/vfs.c) -> kernel.h
+- [`fs/zip.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/zip.c) -> kernel.h, miniz.h
+- [`headers/acpi.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/acpi.h) -> stddef.h, stdint.h
+- [`headers/arena.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/arena.h) -> stddef.h
+- [`headers/batch.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/batch.h) -> stdint.h
+- [`headers/cred.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/cred.h) -> stdint.h
+- [`headers/desktop_icons.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/desktop_icons.h) -> stdint.h
+- [`headers/desktop_shortcuts.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/desktop_shortcuts.h) -> stdint.h
+- [`headers/drivers/mouse.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/mouse.h) -> kernel.h
+- [`headers/futex.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/futex.h) -> stdint.h
+- [`headers/kernel/console_in.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/kernel/console_in.h) -> kernel.h
+- [`headers/kernel/vga_cursor.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/kernel/vga_cursor.h) -> kernel.h
+- [`headers/ksignal.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/ksignal.h) -> stdint.h
+- [`headers/leakcheck.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/leakcheck.h) -> stddef.h, stdio.h, stdlib.h
+- [`headers/percpu_rq.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/percpu_rq.h) -> stdint.h
+- [`headers/perm.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/perm.h) -> stdint.h
+- [`headers/rcu.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/rcu.h) -> stdint.h
+- [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sched.h) -> stdint.h
+- [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sync.h) -> stdint.h
+- [`headers/tls_port.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/tls_port.h) -> fcntl.h, stdio.h, stdlib.h, unistd.h
+- [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/vga_fb.h) -> stdint.h
+- [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c) -> kernel.h
+- [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/abi.c) -> kernel.h
+- [`kernel/acpi_hw.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/acpi_hw.c) -> kernel.h
+- [`kernel/clip.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/clip.c) -> kernel.h
+- [`kernel/console.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/console.c) -> kernel.h, stb/stb_api.h, xxhash.h
+- [`kernel/console_in.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/console_in.c) -> kernel.h
+- [`kernel/cvm_host.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/cvm_host.c) -> cvm.h, cvm_jit.h
+- [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/editor.c) -> kernel.h
+- [`kernel/exec.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/exec.c) -> kernel.h
+- [`kernel/klog.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/klog.c) -> kernel.h
+- [`kernel/loader.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/loader.c) -> kernel.h
+- [`kernel/lz4_kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/lz4_kernel.c) -> kernel.h
+- [`kernel/minifetch.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/minifetch.c) -> kernel.h, stb_api.h
+- [`kernel/mm.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/mm.c) -> kernel.h
+- [`kernel/mm/cow.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/mm/cow.c) -> kernel.h
+- [`kernel/mm/paging.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/mm/paging.c) -> kernel.h
+- [`kernel/mm/swap.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/mm/swap.c) -> kernel.h
+- [`kernel/mm/tlb.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/mm/tlb.c) -> kernel.h
+- [`kernel/panic.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/panic.c) -> kernel.h
+- [`kernel/printf.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/printf.c) -> kernel.h
+- [`kernel/proc_sec.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/proc_sec.c) -> kernel.h
+- [`kernel/redirect.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/redirect.c) -> kernel.h
+- [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/sched.c) -> kernel.h
+- [`kernel/scrollback.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/scrollback.c) -> kernel.h
+- [`kernel/serial.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/serial.c) -> kernel.h
+- [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c) -> kernel.h, xxhash.h
+- [`kernel/signal.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/signal.c) -> kernel.h
+- [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/spawn.c) -> kernel.h
+- [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/string.c) -> kernel.h
+- [`kernel/symtab.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/symtab.c) -> kernel.h
+- [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls.c) -> kernel.h
+- [`kernel/syscalls_proc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls_proc.c) -> kernel.h
+- [`kernel/tick.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/tick.c) -> stddef.h
+- [`kernel/time.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/time.c) -> kernel.h
+- [`kernel/vga_cursor.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/vga_cursor.c) -> kernel.h
+- [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/vga_fb.c) -> kernel.h, stb_api.h
+- [`kernel/vga_fx.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/vga_fx.c) -> kernel.h
+- [`mcp/mcp_dbg_driver.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/mcp/mcp_dbg_driver.py) -> json, os, select, subprocess, sys, tempfile
+- [`mcp/mcp_dogfood.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/mcp/mcp_dogfood.py) -> json, os, select, subprocess, sys, tempfile
+- [`mcp/minios_addons.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/mcp/minios_addons.py) -> json, os, re, shutil, subprocess, tempfile
+- [`mcp/minios_mcp.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/mcp/minios_mcp.py) -> atexit, json, os, subprocess, sys, tempfile, threading, tty
+- [`mcp/test_minios_mcp.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/mcp/test_minios_mcp.py) -> importlib.util, json, os, select, shutil, subprocess, sys, tempfile, unittest
+- [`net/net.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/net/net.c) -> kernel.h
+- [`net/rtl8139.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/net/rtl8139.c) -> kernel.h
+- [`progs/doomedit/doomedit.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomedit/doomedit.c) -> math.h, nuklear.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/am_map.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/am_map.c) -> stdio.h
+- [`progs/doomgeneric/d_event.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/d_event.c) -> stdlib.h
+- [`progs/doomgeneric/d_iwad.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/d_iwad.c) -> ctype.h, stdio.h, stdlib.h, windows.h
+- [`progs/doomgeneric/d_loop.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/d_loop.c) -> stdlib.h
+- [`progs/doomgeneric/d_main.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/d_main.c) -> ctype.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/d_net.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/d_net.c) -> stdlib.h
+- [`progs/doomgeneric/deh_str.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/deh_str.h) -> stdio.h
+- [`progs/doomgeneric/doomdef.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomdef.h) -> stdio.h
+- [`progs/doomgeneric/doomgeneric.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric.h) -> stdint.h, stdlib.h
+- [`progs/doomgeneric/doomgeneric_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric_minios.c) -> stdint.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric_sdl.c) -> stdbool.h, stdio.h, unistd.h
+- [`progs/doomgeneric/doomgeneric_soso.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric_soso.c) -> fcntl.h, soso.h, stdio.h, sys/ioctl.h, sys/mman.h, termios.h, unistd.h
+- [`progs/doomgeneric/doomgeneric_sosox.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric_sosox.c) -> fcntl.h, nano-X.h, soso.h, stdio.h, sys/ioctl.h, termios.h, unistd.h
+- [`progs/doomgeneric/doomgeneric_win.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric_win.c) -> Windows.h, stdio.h
+- [`progs/doomgeneric/doomgeneric_xlib.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric_xlib.c) -> X11/Xatom.h, X11/Xlib.h, X11/Xutil.h, ctype.h, stdio.h, unistd.h
+- [`progs/doomgeneric/doomstat.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomstat.c) -> stdio.h
+- [`progs/doomgeneric/doomtype.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomtype.h) -> inttypes.h, limits.h, strings.h
+- [`progs/doomgeneric/f_finale.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/f_finale.c) -> ctype.h, stdio.h
+- [`progs/doomgeneric/g_game.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/g_game.c) -> math.h, stdlib.h
+- [`progs/doomgeneric/gusconf.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/gusconf.c) -> ctype.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/hu_lib.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/hu_lib.c) -> ctype.h
+- [`progs/doomgeneric/hu_stuff.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/hu_stuff.c) -> ctype.h
+- [`progs/doomgeneric/i_cdmus.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_cdmus.c) -> SDL_cdrom.h, stdio.h
+- [`progs/doomgeneric/i_endoom.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_endoom.c) -> stdio.h, txt_main.h
+- [`progs/doomgeneric/i_input.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_input.c) -> ctype.h, fcntl.h, math.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_joystick.c) -> SDL_joystick.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/i_main.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_main.c) -> stdio.h
+- [`progs/doomgeneric/i_minios_sound.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_minios_sound.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/i_scale.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_scale.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/i_sound.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_sound.c) -> SDL_mixer.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/i_swap.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_swap.h) -> SDL_endian.h
+- [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_system.c) -> CoreFoundation/CFUserNotification.h, stdarg.h, stdio.h, stdlib.h, unistd.h, windows.h
+- [`progs/doomgeneric/i_timer.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_timer.c) -> stdarg.h
+- [`progs/doomgeneric/i_video.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_video.c) -> fcntl.h, stdarg.h, stdbool.h, stdlib.h, sys/types.h
+- [`progs/doomgeneric/info.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/info.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/m_argv.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_argv.c) -> ctype.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/m_bbox.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_bbox.h) -> limits.h
+- [`progs/doomgeneric/m_config.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_config.c) -> ctype.h, errno.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/m_controls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_controls.c) -> stdio.h
+- [`progs/doomgeneric/m_fixed.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_fixed.c) -> stdlib.h
+- [`progs/doomgeneric/m_menu.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_menu.c) -> ctype.h, stdlib.h
+- [`progs/doomgeneric/m_misc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_misc.c) -> ctype.h, direct.h, errno.h, io.h, stdio.h, stdlib.h, sys/stat.h, sys/types.h, windows.h
+- [`progs/doomgeneric/m_misc.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/m_misc.h) -> stdarg.h, stdio.h
+- [`progs/doomgeneric/memio.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/memio.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/net_defs.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/net_defs.h) -> stdio.h
+- [`progs/doomgeneric/p_enemy.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_enemy.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/p_map.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_map.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/p_maputl.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_maputl.c) -> stdlib.h
+- [`progs/doomgeneric/p_mobj.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_mobj.c) -> stdio.h
+- [`progs/doomgeneric/p_plats.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_plats.c) -> stdio.h
+- [`progs/doomgeneric/p_saveg.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_saveg.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/p_saveg.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_saveg.h) -> stdio.h
+- [`progs/doomgeneric/p_setup.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_setup.c) -> math.h
+- [`progs/doomgeneric/p_spec.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_spec.c) -> stdlib.h
+- [`progs/doomgeneric/p_switch.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/p_switch.c) -> stdio.h
+- [`progs/doomgeneric/r_data.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/r_data.c) -> stdio.h
+- [`progs/doomgeneric/r_main.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/r_main.c) -> math.h, stdlib.h
+- [`progs/doomgeneric/r_plane.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/r_plane.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/r_segs.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/r_segs.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/r_things.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/r_things.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/s_sound.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/s_sound.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/sha1.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/sha1.c) -> assert.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/sounds.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/sounds.c) -> stdlib.h
+- [`progs/doomgeneric/st_lib.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/st_lib.c) -> ctype.h, stdio.h
+- [`progs/doomgeneric/st_stuff.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/st_stuff.c) -> stdio.h
+- [`progs/doomgeneric/statdump.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/statdump.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/v_video.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/v_video.c) -> math.h, png.h, stdio.h
+- [`progs/doomgeneric/w_checksum.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/w_checksum.c) -> stdio.h, stdlib.h
+- [`progs/doomgeneric/w_file.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/w_file.c) -> stdio.h
+- [`progs/doomgeneric/w_file.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/w_file.h) -> stdio.h
+- [`progs/doomgeneric/w_file_stdc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/w_file_stdc.c) -> stdio.h
+- [`progs/doomgeneric/w_wad.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/w_wad.c) -> ctype.h, stdio.h, stdlib.h
+- [`progs/doomgeneric/w_wad.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/w_wad.h) -> stdio.h
+- [`progs/doomgeneric/wi_stuff.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/wi_stuff.c) -> stdio.h
+- [`progs/doomgeneric/z_zone.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/z_zone.h) -> stdio.h
+- [`progs/file/file.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/file/file.c) -> nuklear.h, stb_image.h, stdint.h, stdio.h, stdlib.h
+- [`progs/file/file_assoc.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/file/file_assoc.h) -> stddef.h, stdlib.h
+- [`progs/freedomui/freedomui_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/freedomui/freedomui_minios.c) -> html_parse.h, link_nav.h, stdint.h, stdio.h, stdlib.h, sys/socket.h, ui.h, unistd.h, url.h
+- [`progs/freedomui/media_unavailable.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/freedomui/media_unavailable.c) -> errno.h, media_decoder.h, stdint.h, sys/types.h, unistd.h
+- [`progs/freedomui/platform_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/freedomui/platform_minios.c) -> errno.h, malloc.h, platform.h, stdio.h, stdlib.h, sys/syscall.h, unistd.h
+- [`progs/freedomui/ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/freedomui/ps2_keymap.c) -> stddef.h
+- [`progs/freedomui/ps2_keymap.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/freedomui/ps2_keymap.h) -> key_event.h, stdint.h
+- [`progs/lisp/lisp.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/lisp/lisp.c) -> ctype.h, errno.h, inttypes.h, limits.h, stdbool.h, stddef.h, stdint.h, stdio.h, stdlib.h
+- [`progs/lua/lua_main.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/lua/lua_main.c) -> lauxlib.h, lua.h, lualib.h, stdio.h, stdlib.h
+- [`progs/lua/minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/lua/minios.c) -> lauxlib.h, lua.h, stdint.h
+- [`progs/micropython/variants/minios/lib/mip.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/micropython/variants/minios/lib/mip.py) -> os, socket, sys
+- [`progs/micropython/variants/minios/minios_module.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/micropython/variants/minios/minios_module.c) -> py/runtime.h, stdint.h
+- [`progs/minicraft/minicraft.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/minicraft/minicraft.c) -> math.h, stdint.h, stdio.h, stdlib.h, unistd.h
+- [`progs/minios_png.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/minios_png.h) -> stdio.h, stdlib.h
+- [`progs/nuklear/cvm_emit.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/cvm_emit.c) -> stdio.h, stdlib.h
+- [`progs/nuklear/cvm_emit.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/cvm_emit.h) -> stddef.h
+- [`progs/nuklear/font8x8.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/font8x8.c) -> stdint.h
+- [`progs/nuklear/node_editor.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/node_editor.c) -> fcntl.h, math.h, nuklear.h, stdio.h, stdlib.h, sys/stat.h, sys/types.h, unistd.h
+- [`progs/nuklear/nuklear_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/nuklear_minios.c) -> math.h, nuklear.h, stdio.h
+- [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/nuklear_minios.h) -> stdint.h
+- [`progs/nuklear/nuklear_theme.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/nuklear_theme.c) -> nuklear.h, stdio.h
+- [`progs/paint/paint.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/paint/paint.c) -> nuklear.h, stb_image.h, stdint.h, stdio.h, stdlib.h
+- [`progs/piano/piano.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/piano/piano.c) -> math.h, nuklear.h, stdio.h, stdlib.h
+- [`progs/pokemon/minios_stubs/SDL.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/pokemon/minios_stubs/SDL.h) -> stdint.h
+- [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/pokemon/platform_minios.c) -> gbrt.h, platform_sdl.h, ppu.h, stb_image.h, stdint.h, stdio.h, stdlib.h
+- [`progs/quake2generic/q2generic_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/quake2generic/q2generic_minios.c) -> client/keys.h, quake2.h, quakegeneric.h, stdint.h, stdlib.h
+- [`progs/quake2generic/snddma_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/quake2generic/snddma_minios.c) -> client/client.h, client/snd_loc.h, stdlib.h
+- [`progs/src/apsse.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/apsse.c) -> emmintrin.h, pthread.h, stdint.h, stdio.h, sys/mman.h
+- [`progs/src/cvmfmt.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/cvmfmt.c) -> stdio.h
+- [`progs/src/fptest.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/fptest.c) -> stdio.h
+- [`progs/src/freedom.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/freedom.c) -> stdio.h, sys/socket.h, unistd.h
+- [`progs/src/freedom_wl.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/freedom_wl.c) -> stdint.h, stdio.h, sys/socket.h, unistd.h
+- [`progs/src/getty.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/getty.c) -> stdint.h
+- [`progs/src/login.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/login.c) -> stdint.h
+- [`progs/src/lxabi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/lxabi.c) -> dirent.h, errno.h, fcntl.h, poll.h, pthread.h, stdint.h, stdio.h, stdlib.h, sys/eventfd.h, sys/ioctl.h, sys/resource.h, sys/stat.h, sys/syscall.h, sys/sysinfo.h, sys/uio.h, sys/wait.h, unistd.h
+- [`progs/src/lxnet.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/lxnet.c) -> arpa/inet.h, errno.h, fcntl.h, netdb.h, netinet/in.h, netinet/tcp.h, poll.h, stdio.h, stdlib.h, sys/ioctl.h, sys/socket.h, sys/uio.h, unistd.h
+- [`progs/src/lxproc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/lxproc.c) -> errno.h, stdint.h, stdio.h, sys/wait.h, unistd.h
+- [`progs/src/lxsecc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/lxsecc.c) -> errno.h, linux/audit.h, linux/filter.h, linux/seccomp.h, stddef.h, stdio.h, stdlib.h, sys/mman.h, sys/prctl.h, sys/syscall.h, sys/wait.h, unistd.h
+- [`progs/src/lxsel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/lxsel.c) -> errno.h, stdio.h, sys/select.h, sys/syscall.h, unistd.h
+- [`progs/src/lxtls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/lxtls.c) -> curl/curl.h, openssl/err.h, openssl/evp.h, openssl/rand.h, stdio.h
+- [`progs/src/opl3.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/opl3.c) -> stdint.h, stdio.h
+- [`progs/src/pip.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/pip.c) -> errno.h, stdint.h, stdio.h, stdlib.h, unistd.h
+- [`progs/src/sbtone.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/sbtone.c) -> math.h, stdio.h
+- [`progs/src/sh.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/sh.c) -> stdint.h
+- [`progs/src/shell.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/shell.py) -> os, sys
+- [`progs/src/test.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/test.py) -> sys
+- [`progs/src/test_py.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/test_py.py) -> asyncio, os, select, socket, sys
+- [`progs/src/thdemo.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/thdemo.c) -> stdio.h
+- [`progs/tls_u/tls_u_main.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/tls_u/tls_u_main.c) -> arpa/inet.h, netdb.h, netinet/in.h, stdarg.h, stdio.h, stdlib.h, sys/socket.h, sys/types.h, unistd.h
+- [`progs/tls_u/tls_u_port.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/tls_u/tls_u_port.c) -> arpa/inet.h, fcntl.h, netdb.h, netinet/in.h, poll.h, stdio.h, stdlib.h, sys/socket.h, sys/types.h, unistd.h
+- [`progs/topogpt3/topogpt3.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/topogpt3/topogpt3.c) -> stdio.h, stdlib.h
+- [`progs/vedit/vedit.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/vedit/vedit.c) -> nuklear.h, stdint.h, stdio.h, stdlib.h, sys/stat.h
+- [`progs/wl/wl_pixbuf.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/wl/wl_pixbuf.h) -> stddef.h, stdlib.h
+- [`progs/wl/wlcomp.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/wl/wlcomp.c) -> stdio.h, stdlib.h, unistd.h
+- [`qga.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/qga.c) -> kernel.h
+- [`smp.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/smp.c) -> kernel.h
+- [`tests/stubs/kernel.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/stubs/kernel.h) -> stdarg.h, stdint.h, stdio.h, stdlib.h
+- [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_abi.c) -> stdio.h
+- [`tests/test_acpi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_acpi.c) -> stdio.h
+- [`tests/test_arena.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_arena.c) -> stdio.h
+- [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_batch.c) -> stdio.h
+- [`tests/test_blur.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_blur.c) -> stdio.h
+- [`tests/test_chrome.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_chrome.c) -> stdio.h
+- [`tests/test_cred.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_cred.c) -> stdio.h
+- [`tests/test_dock.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_dock.c) -> stdio.h
+- [`tests/test_doom_pwad.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_doom_pwad.py) -> os, struct, sys, unittest
+- [`tests/test_driver.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_driver.c) -> assert.h, stdio.h
+- [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ext4.c) -> kernel.h, stdio.h, stdlib.h
+- [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_fat32.c) -> kernel.h, stdio.h, stdlib.h
+- [`tests/test_fault.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_fault.c) -> stdio.h
+- [`tests/test_file_assoc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_file_assoc.c) -> stdio.h
+- [`tests/test_freedom_wl.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_freedom_wl.c) -> stdio.h
+- [`tests/test_freedomui.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_freedomui.c) -> stdio.h
+- [`tests/test_futex.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_futex.c) -> stdio.h
+- [`tests/test_fx.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_fx.c) -> stdio.h
+- [`tests/test_hal_io.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_hal_io.c) -> stdio.h
+- [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_httpd.c) -> stdio.h
+- [`tests/test_jelly.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_jelly.c) -> stdio.h
+- [`tests/test_ktime.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ktime.c) -> stdio.h
+- [`tests/test_ldso.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ldso.c) -> stdio.h
+- [`tests/test_leakcheck.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_leakcheck.c) -> stdio.h
+- [`tests/test_minifs_tools.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_minifs_tools.py) -> os, struct, subprocess, sys, tempfile, unittest
+- [`tests/test_minios_png.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_minios_png.c) -> stdio.h, stdlib.h
+- [`tests/test_mip.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_mip.py) -> http.server, importlib.util, os, subprocess, tempfile, threading, unittest
+- [`tests/test_modifiers.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_modifiers.c) -> stdio.h
+- [`tests/test_notify.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_notify.c) -> stdio.h
+- [`tests/test_paint.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_paint.c) -> stdio.h
+- [`tests/test_panic.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_panic.c) -> stdio.h
+- [`tests/test_pcache.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcache.c) -> kernel.h, stdio.h, stdlib.h
+- [`tests/test_pci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c) -> stdio.h
+- [`tests/test_pcm.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c) -> stdio.h, stdlib.h
+- [`tests/test_percpu_rq.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_percpu_rq.c) -> stdio.h
+- [`tests/test_perm.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c) -> stdio.h
+- [`tests/test_pipe.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pipe.c) -> stdio.h
+- [`tests/test_ps2_keymap.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c) -> stdio.h, xkbcommon/xkbcommon-keysyms.h
+- [`tests/test_randmix.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_randmix.c) -> stdio.h
+- [`tests/test_rcu.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rcu.c) -> stdio.h
+- [`tests/test_rtc.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rtc.c) -> stdio.h
+- [`tests/test_sanitize.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c) -> stdio.h
+- [`tests/test_seccomp_bpf.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c) -> stddef.h, stdio.h
+- [`tests/test_select_map.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c) -> stdio.h
+- [`tests/test_sign.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sign.c) -> stdio.h
+- [`tests/test_signal.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_signal.c) -> stddef.h, stdio.h
+- [`tests/test_sync.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sync.c) -> stdio.h
+- [`tests/test_theme.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c) -> stdio.h
+- [`tests/test_tick.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tick.c) -> stdio.h
+- [`tests/test_tty.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tty.c) -> stdio.h
+- [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c) -> stdio.h
+- [`tests/test_usbhid.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c) -> stdio.h
+- [`tests/test_vedit_build.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c) -> stdio.h
+- [`tests/test_vma.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c) -> stdio.h, stdlib.h
+- [`tests/test_vma_bench.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma_bench.c) -> stdio.h
+- [`tests/test_wl.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_wl.c) -> malloc.h, stdio.h
+- [`tests/test_wm.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_wm.c) -> stdio.h
+- [`tests/test_xhci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_xhci.c) -> stdio.h, stdlib.h
+- [`tls_test.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c) -> arpa/inet.h, netinet/in.h, stdio.h, stdlib.h, sys/select.h, sys/socket.h, tls_test_roots.h, unistd.h
+- [`tools/abi_stamp.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/abi_stamp.c) -> stdio.h
+- [`tools/boot_wl.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py) -> json, os, pty, select, socket, subprocess, sys, tempfile, termios, tty
+- [`tools/check_abi_numbers.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_abi_numbers.py) -> os, re, sys
+- [`tools/check_addons.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_addons.py) -> argparse, importlib.util, os, sys
+- [`tools/check_cohesion.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_cohesion.py) -> argparse, json, os, sys
+- [`tools/check_complexity.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_complexity.py) -> argparse, os, re, sys
+- [`tools/check_fork_stubs.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_fork_stubs.py) -> re, sys
+- [`tools/check_kb_sync.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_kb_sync.py) -> argparse, os, subprocess, sys
+- [`tools/check_mutant_anchors.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_mutant_anchors.py) -> pathlib, subprocess, sys, tempfile
+- [`tools/check_provenance.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_provenance.py) -> glob, json, sys
+- [`tools/check_spin_discipline.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_spin_discipline.py) -> os, re, sys
+- [`tools/check_surprising.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_surprising.py) -> argparse, collections, json, os, sys
+- [`tools/check_syscall_sanitize.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py) -> re, sys
+- [`tools/clip_bridge.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/clip_bridge.py) -> re, sys
+- [`tools/doom_pwad.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py) -> math, struct, sys
+- [`tools/gdb_repro.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gdb_repro.py) -> importlib.util, os, pty, select, socket, subprocess
+- [`tools/gen_avatar.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py) -> PIL, argparse, os, sys, tempfile
+- [`tools/gen_desktop_pngs.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_desktop_pngs.py) -> PIL, argparse, os, sys
+- [`tools/gen_icons.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_icons.py) -> os, struct, sys, zlib
+- [`tools/gen_minifs.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_minifs.py) -> os
+- [`tools/gen_zip_fixtures.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_zip_fixtures.py) -> os, sys, zipfile
+- [`tools/kernel_feature_survey.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py) -> os, re, sys
+- [`tools/minifs_dump.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py) -> struct, sys
+- [`tools/minifs_fsck.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py) -> os, struct, sys
+- [`tools/minifs_saves.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py) -> os, struct, sys
+- [`tools/minios_cli.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_cli.py) -> json, os, select, subprocess, sys, tempfile
+- [`tools/minios_gui.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py) -> json, os, pty, select, socket, subprocess, sys, tempfile
+- [`tools/minios_hyper.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py) -> PIL, json, os, socket, struct, subprocess, sys, tempfile, threading
+- [`tools/mkcpyzip.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkcpyzip.py) -> os, sys, zipfile
+- [`tools/mkfs.minifs.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py) -> os, struct, sys
+- [`tools/mkpak1.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkpak1.py) -> os, struct, sys
+- [`tools/mkramdisk.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkramdisk.py) -> os, re, struct, sys, zlib
+- [`tools/mkvocab.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkvocab.py) -> json, struct, sys
+- [`tools/probe_compute_vga.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/probe_compute_vga.py) -> PIL, json, os, socket, subprocess, sys, tempfile
+- [`tools/probe_minicraft.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/probe_minicraft.py) -> json, os, re, socket, subprocess, sys, tempfile
+- [`tools/qga_client.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/qga_client.py) -> json, os, socket, sys
+- [`tools/repro_gui.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/repro_gui.py) -> json, os, pty, select, socket, subprocess, sys, tempfile
+- [`tools/sign_elf.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/sign_elf.py) -> hashlib, nacl.bindings, os, struct, sys
+- [`tools/test_call_align.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_call_align.py) -> os, shutil, subprocess, sys, tempfile
+- [`tools/test_gui_fashion.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_gui_fashion.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
+- [`tools/test_gui_freedom.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_gui_freedom.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
+- [`tools/test_gui_gfxview.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_gui_gfxview.py) -> PIL, os, sys
+- [`tools/test_gui_icon_cwd.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_gui_icon_cwd.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
+- [`tools/test_gui_menu.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_gui_menu.py) -> os, sys
+- [`tools/test_gui_wm.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_gui_wm.py) -> PIL, json, os, socket, subprocess, sys, tempfile, threading
+- [`tools/test_gui_zoom.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_gui_zoom.py) -> PIL, os, sys
+- [`tools/test_http_server.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_http_server.py) -> fcntl, http.server, struct, sys
+- [`tools/test_lisp.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_lisp.py) -> argparse, os, shutil, subprocess, sys, tempfile
+- [`tools/test_net_fixture.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_net_fixture.py) -> socket, sys, threading
+- [`tools/test_readme_shot.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/test_readme_shot.py) -> PIL, argparse, os, shutil, sys, tempfile
+- [`tools/tls_test.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/tls_test.py) -> datetime, os, re, shlex, socket, ssl, subprocess, sys, threading
+- [`tools/update_sources.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/update_sources.py) -> __future__, argparse, dataclasses, datetime, json, pathlib, subprocess, sys
+- [`tools/wm_layout_sync.py`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/wm_layout_sync.py) -> __future__, argparse, pathlib, re, sys
 

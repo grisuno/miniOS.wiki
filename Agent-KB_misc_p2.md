@@ -248,7 +248,7 @@ Previous: [KB_misc.md](Agent-KB_misc)
   - `MC_VORO_DESERT_CELL` (macro, line 858) `#define MC_VORO_DESERT_CELL`
   - `MC_VORO_SNOW_CELL` (macro, line 859) `#define MC_VORO_SNOW_CELL`
   - `MC_LEGACY_WORLD` (macro, line 2916) `#define MC_LEGACY_WORLD`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/minios_abi.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/minios_abi.h)
 
 ## progs/paint/paint.c
 - Doc: Docstring: MiniOS paint program (Nuklear ring-3 app, MiniFS: paint/paint.elf).
@@ -319,7 +319,7 @@ Previous: [KB_misc.md](Agent-KB_misc)
   - `PAINT_TOOL_CIRCLE` (macro, line 55) `#define PAINT_TOOL_CIRCLE`
   - `PAINT_TOOL_FILL` (macro, line 56) `#define PAINT_TOOL_FILL`
   - `PAINT_TOOL_ERASER` (macro, line 57) `#define PAINT_TOOL_ERASER`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/minios_abi.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/nuklear_theme.h)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/minios_abi.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/nuklear_theme.h)
 
 ## progs/piano/piano.c
 - Doc: — a Nuklear piano that plays FM sound through the SB16 driver.
@@ -392,7 +392,7 @@ Previous: [KB_misc.md](Agent-KB_misc)
   - `BTN_W` (macro, line 547) `#define BTN_W`
   - `BTN_GAP` (macro, line 548) `#define BTN_GAP`
   - `NCTRLS` (macro, line 561) `#define NCTRLS`
-- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/minios_abi.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/nuklear/nuklear_theme.h), [`progs/src/opl3.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/src/opl3.c)
+- Depends on: [`kernel/string.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/string.c), [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/minios_abi.h), [`progs/nuklear/nuklear_minios.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/nuklear_minios.h), [`progs/nuklear/nuklear_theme.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/nuklear/nuklear_theme.h), [`progs/src/opl3.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/src/opl3.c)
 
 ## progs/pokemon/minios_stubs/SDL.h
 - Doc: stub for MiniOS cross-compilation
@@ -409,7 +409,7 @@ Previous: [KB_misc.md](Agent-KB_misc)
   - `SDL_GetTicks` (function, line 13) `static inline Uint32 SDL_GetTicks(void)`
   - `SDL_Delay` (function, line 14) `static inline void SDL_Delay(Uint32 ms)`
   - `SDL_H_STUB_MINIOS` (macro, line 3) `#define SDL_H_STUB_MINIOS`
-- Imported by: [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/doomgeneric_sdl.c), [`progs/doomgeneric/i_cdmus.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_cdmus.c), [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_joystick.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/doomgeneric/i_system.c)
+- Imported by: [`progs/doomgeneric/doomgeneric_sdl.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/doomgeneric_sdl.c), [`progs/doomgeneric/i_cdmus.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_cdmus.c), [`progs/doomgeneric/i_joystick.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_joystick.c), [`progs/doomgeneric/i_system.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/doomgeneric/i_system.c)
 
 
 Next: [KB_misc_p3.md](Agent-KB_misc_p3)

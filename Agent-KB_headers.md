@@ -1,5 +1,5 @@
-# Subsystem: headers (page 1 of 6)
-Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2), [KB_headers_p3.md](Agent-KB_headers_p3), [KB_headers_p4.md](Agent-KB_headers_p4), [KB_headers_p5.md](Agent-KB_headers_p5), [KB_headers_p6.md](Agent-KB_headers_p6)
+# Subsystem: headers (page 1 of 7)
+Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2), [KB_headers_p3.md](Agent-KB_headers_p3), [KB_headers_p4.md](Agent-KB_headers_p4), [KB_headers_p5.md](Agent-KB_headers_p5), [KB_headers_p6.md](Agent-KB_headers_p6), [KB_headers_p7.md](Agent-KB_headers_p7)
 
 ## headers/abi.h
 - Doc: Docstring: abi.h -- Boot-time ABI manifest gate contract.
@@ -16,7 +16,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `ABI_CHECKSUM_MISMATCH` (macro, line 20) `#define ABI_CHECKSUM_MISMATCH`
   - `ABI_MANIFEST_NAME` (macro, line 22) `#define ABI_MANIFEST_NAME`
   - `ABI_MANIFEST_MAX` (macro, line 23) `#define ABI_MANIFEST_MAX`
-- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/abi.c), [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_abi.c)
+- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/abi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/abi.c), [`tests/test_abi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_abi.c)
 
 ## headers/acpi.h
 - Doc: Docstring: ACPI platform discovery contract.
@@ -57,7 +57,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `ACPI_PM1_SLP_TYP_MASK` (macro, line 54) `#define ACPI_PM1_SLP_TYP_MASK`
   - `ACPI_PM1_SLP_EN` (macro, line 55) `#define ACPI_PM1_SLP_EN`
   - `ACPI_PM1_SCI_EN` (macro, line 56) `#define ACPI_PM1_SCI_EN`
-- Imported by: [`headers/acpi_hw.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/acpi_hw.h), [`kernel/acpi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/acpi.c), [`kernel/acpi_hw.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/acpi_hw.c), [`tests/test_acpi.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_acpi.c)
+- Imported by: [`headers/acpi_hw.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/acpi_hw.h), [`kernel/acpi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/acpi.c), [`kernel/acpi_hw.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/acpi_hw.c), [`tests/test_acpi.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_acpi.c)
 
 ## headers/acpi_hw.h
 - Doc: Docstring: Kernel-side ACPI platform contract (kernel/acpi_hw.c).
@@ -72,14 +72,14 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `platform_poweroff` (function, line 24) `void platform_poweroff(void) __attribute__((noreturn));`
   - `platform_reboot` (function, line 25) `void platform_reboot(void) __attribute__((noreturn));`
   - `ACPI_HW_H` (macro, line 2) `#define ACPI_HW_H`
-- Depends on: [`headers/acpi.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/acpi.h)
-- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/acpi_hw.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/acpi_hw.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/smp.c)
+- Depends on: [`headers/acpi.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/acpi.h)
+- Imported by: [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/acpi_hw.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/acpi_hw.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`smp.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/smp.c)
 
 ## headers/ap_stub.h
 - Doc: generated from ap_stub.bin - do not edit
 - Layer: testing
 - Language: h
-- Imported by: [`smp.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/smp.c)
+- Imported by: [`smp.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/smp.c)
 
 ## headers/arena.h
 - Doc: Docstring: bump arena for MiniOS, kernel and ring-3 alike.
@@ -101,7 +101,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `kfree` (function, line 25) `* kfree(back);`
   - `MINIOS_ARENA_H` (macro, line 33) `#define MINIOS_ARENA_H`
   - `ARENA_DEFAULT_ALIGN` (macro, line 38) `#define ARENA_DEFAULT_ALIGN`
-- Imported by: [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/spawn.c), [`tests/test_arena.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_arena.c)
+- Imported by: [`kernel/spawn.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/spawn.c), [`tests/test_arena.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_arena.c)
 
 ## headers/audio.h
 - Doc: Unified audio API for MiniOS.
@@ -126,7 +126,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `AUDIO_CHANNELS_MONO` (macro, line 16) `#define AUDIO_CHANNELS_MONO`
   - `AUDIO_FORMAT_U8` (macro, line 17) `#define AUDIO_FORMAT_U8`
   - `AUDIO_FORMAT_S16` (macro, line 18) `#define AUDIO_FORMAT_S16`
-- Imported by: [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/pokemon/platform_minios.c)
+- Imported by: [`progs/pokemon/platform_minios.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/pokemon/platform_minios.c)
 
 ## headers/avatar_data.h
 - Doc: Docstring: Desktop profile avatar, generated by tools/gen_avatar.py.
@@ -135,7 +135,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
 - Symbols:
   - `AVATAR_DATA_H` (macro, line 6) `#define AVATAR_DATA_H`
   - `AVATAR_SIZE` (macro, line 8) `#define AVATAR_SIZE`
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/vga_fb.c)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/vga_fb.c)
 
 ## headers/batch.h
 - Doc: Docstring: batch.h -- Batched synchronous syscall submission.
@@ -154,7 +154,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `BATCH_ERR_COUNT` (macro, line 49) `#define BATCH_ERR_COUNT`
   - `BATCH_ERR_PTR` (macro, line 50) `#define BATCH_ERR_PTR`
   - `BATCH_ERR_OPCODE` (macro, line 51) `#define BATCH_ERR_OPCODE`
-- Imported by: [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/batch.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls.c), [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_batch.c)
+- Imported by: [`kernel/batch.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/batch.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls.c), [`tests/test_batch.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_batch.c)
 
 ## headers/block.h
 - Doc: Block device abstraction for MiniFS.
@@ -175,7 +175,35 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `BLOCK_SIZE` (macro, line 7) `#define BLOCK_SIZE`
   - `BLOCK_SHIFT` (macro, line 8) `#define BLOCK_SHIFT`
   - `SECTORS_PER_BLOCK` (macro, line 9) `#define SECTORS_PER_BLOCK`
-- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c), [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/ext4.c), [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/fat32.c), [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/fsimg.c), [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/minifs.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls.c)
+- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c), [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/ext4.c), [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/fat32.c), [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/fsimg.c), [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/minifs.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls.c)
+
+## headers/cred.h
+- Doc: Docstring: cred.h -- Unix credentials and their transition rules.
+- Layer: utility
+- Language: h
+- Symbols:
+  - `cred_t` (struct, line 20)
+  - `cred_root` (function, line 44) `void cred_root(cred_t *c);`
+  - `cred_is_root` (function, line 45) `int cred_is_root(const cred_t *c);`
+  - `cred_setuid` (function, line 46) `int cred_setuid(cred_t *c, uint32_t uid);`
+  - `cred_setgid` (function, line 47) `int cred_setgid(cred_t *c, uint32_t gid);`
+  - `cred_setreuid` (function, line 48) `int cred_setreuid(cred_t *c, uint32_t ruid, uint32_t euid);`
+  - `cred_setregid` (function, line 49) `int cred_setregid(cred_t *c, uint32_t rgid, uint32_t egid);`
+  - `cred_setresuid` (function, line 50) `int cred_setresuid(cred_t *c, uint32_t ruid, uint32_t euid, uint32_t suid);`
+  - `cred_setresgid` (function, line 51) `int cred_setresgid(cred_t *c, uint32_t rgid, uint32_t egid, uint32_t sgid);`
+  - `cred_setfsuid` (function, line 52) `uint32_t cred_setfsuid(cred_t *c, uint32_t uid);`
+  - `cred_setfsgid` (function, line 53) `uint32_t cred_setfsgid(cred_t *c, uint32_t gid);`
+  - `cred_setgroups` (function, line 54) `int cred_setgroups(cred_t *c, uint32_t n, const uint32_t *list);`
+  - `cred_in_group` (function, line 55) `int cred_in_group(const cred_t *c, uint32_t gid);`
+  - `cred_apply` (function, line 56) `int cred_apply(cred_t *c, cred_op_t op, uint32_t a, uint32_t b, uint32_t d, uint32_t *old_id);`
+  - `cred_exec` (function, line 58) `void cred_exec(cred_t *c, uint32_t file_uid, uint32_t file_gid, int setuid_bit, int setgid_bit);`
+  - `CRED_H` (macro, line 2) `#define CRED_H`
+  - `CRED_ROOT` (macro, line 14) `#define CRED_ROOT`
+  - `CRED_ID_NONE` (macro, line 15) `#define CRED_ID_NONE`
+  - `CRED_EPERM` (macro, line 16) `#define CRED_EPERM`
+  - `CRED_EINVAL` (macro, line 17) `#define CRED_EINVAL`
+  - `CRED_NGROUPS_MAX` (macro, line 18) `#define CRED_NGROUPS_MAX`
+- Imported by: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sched.h), [`headers/shell.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/shell.h), [`kernel/cred.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/cred.c), [`tests/test_cred.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_cred.c)
 
 ## headers/desktop_icons.h
 - Doc: embedded icon pixel data for desktop shortcuts.
@@ -185,7 +213,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `DESKTOP_ICONS_H` (macro, line 8) `#define DESKTOP_ICONS_H`
   - `ICON_EMBEDDED_W` (macro, line 12) `#define ICON_EMBEDDED_W`
   - `ICON_EMBEDDED_H` (macro, line 13) `#define ICON_EMBEDDED_H`
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/vga_fb.c)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/vga_fb.c)
 
 ## headers/desktop_shortcuts.h
 - Doc: configurable desktop icon shortcuts.
@@ -219,7 +247,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `DOCK_BOUNCE_TICKS` (macro, line 59) `#define DOCK_BOUNCE_TICKS`
   - `ICON_PAL_BASE` (macro, line 66) `#define ICON_PAL_BASE`
   - `ICON_PAL_SIZE` (macro, line 67) `#define ICON_PAL_SIZE`
-- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/vga_fb.c)
+- Imported by: [`kernel/vga_fb.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/vga_fb.c)
 
 ## headers/driver.h
 - Doc: Strategy pattern for hardware drivers (thesis correction 2).
@@ -242,7 +270,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `DEV_TYPE_AUDIO` (macro, line 22) `#define DEV_TYPE_AUDIO`
   - `DEV_TYPE_NET` (macro, line 23) `#define DEV_TYPE_NET`
   - `DEV_TYPE_CHAR` (macro, line 24) `#define DEV_TYPE_CHAR`
-- Imported by: [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/ahci.c), [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c), [`drivers/driver.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/driver.c), [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/ide.c), [`drivers/pcspk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/pcspk.c), [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/sb16.c), [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/usbblk.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/virtio_blk.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls.c), [`tests/test_driver.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_driver.c), [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_usbblk.c)
+- Imported by: [`drivers/ahci.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/ahci.c), [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c), [`drivers/driver.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/driver.c), [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/ide.c), [`drivers/pcspk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/pcspk.c), [`drivers/sb16.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/sb16.c), [`drivers/usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/usbblk.c), [`drivers/virtio_blk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/virtio_blk.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls.c), [`tests/test_driver.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_driver.c), [`tests/test_usbblk.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c)
 
 ## headers/editor.h
 - Doc: the built-in line editor contract.
@@ -251,8 +279,8 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
 - Symbols:
   - `shell_cmd_edit` (function, line 15) `void shell_cmd_edit(int argc, char **argv);`
   - `EDITOR_H` (macro, line 2) `#define EDITOR_H`
-- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/kernel.h)
-- Imported by: [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/editor.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c)
+- Depends on: [`headers/kernel.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/kernel.h)
+- Imported by: [`kernel/editor.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/editor.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c)
 
 ## headers/ext4.h
 - Doc: Read-only ext4 loopback/device driver.
@@ -260,21 +288,22 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
 - Language: h
 - Symbols:
   - `ext4_handle_t` (struct, line 22)
-  - `ext4_list` (function, line 35) `int ext4_list(const char *imgpath, const char *dirpath, char names[][EXT4_NAME_MAX + 1], int *isdir, int cap);`
-  - `ext4_vfs_open` (function, line 40) `int ext4_vfs_open(const char *path, int mode, void **handle);`
-  - `ext4_vfs_read` (function, line 41) `int ext4_vfs_read(void *handle, void *buf, unsigned long pos, unsigned long len);`
-  - `ext4_vfs_write` (function, line 43) `int ext4_vfs_write(void *handle, const void *buf, unsigned long pos, unsigned long len);`
-  - `ext4_vfs_close` (function, line 45) `int ext4_vfs_close(void *handle);`
-  - `ext4_vfs_fstat` (function, line 46) `int ext4_vfs_fstat(void *handle, unsigned long *size_out);`
-  - `ext4_vfs_truncate` (function, line 47) `int ext4_vfs_truncate(void *handle, unsigned long size);`
-  - `first` (function, line 50) `* MBR 0x83 entry first (proven by a superblock read), then a magic * scan over 2048-aligned LBAs for superfloppy...`
-  - `ext4_vfs_ops` (variable, line 55) `extern const vfs_ops_t ext4_vfs_ops;`
+  - `ext4_list` (function, line 37) `int ext4_list(const char *imgpath, const char *dirpath, char names[][EXT4_NAME_MAX + 1], int *isdir, int cap);`
+  - `ext4_vfs_open` (function, line 42) `int ext4_vfs_open(const char *path, int mode, void **handle);`
+  - `ext4_vfs_read` (function, line 43) `int ext4_vfs_read(void *handle, void *buf, unsigned long pos, unsigned long len);`
+  - `ext4_vfs_write` (function, line 45) `int ext4_vfs_write(void *handle, const void *buf, unsigned long pos, unsigned long len);`
+  - `ext4_vfs_close` (function, line 47) `int ext4_vfs_close(void *handle);`
+  - `ext4_vfs_fstat` (function, line 48) `int ext4_vfs_fstat(void *handle, unsigned long *size_out);`
+  - `ext4_vfs_owner` (function, line 49) `int ext4_vfs_owner(void *handle, unsigned *uid, unsigned *gid);`
+  - `ext4_vfs_truncate` (function, line 50) `int ext4_vfs_truncate(void *handle, unsigned long size);`
+  - `first` (function, line 53) `* MBR 0x83 entry first (proven by a superblock read), then a magic * scan over 2048-aligned LBAs for superfloppy...`
+  - `ext4_vfs_ops` (variable, line 58) `extern const vfs_ops_t ext4_vfs_ops;`
   - `EXT4_H` (macro, line 2) `#define EXT4_H`
   - `EXT4_NAME_MAX` (macro, line 16) `#define EXT4_NAME_MAX`
   - `EXT4_MAX_DEPTH` (macro, line 17) `#define EXT4_MAX_DEPTH`
   - `EXT4_LIST_CAP` (macro, line 18) `#define EXT4_LIST_CAP`
   - `EXT4_PATH_MAX` (macro, line 19) `#define EXT4_PATH_MAX`
-- Imported by: [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/ext4.c), [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/vfs.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_ext4.c)
+- Imported by: [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/ext4.c), [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/vfs.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ext4.c)
 
 ## headers/fat32.h
 - Doc: Read-only FAT32 loopback driver over ramdisk/MiniFS images.
@@ -297,7 +326,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `FAT32_MAX_DEPTH` (macro, line 17) `#define FAT32_MAX_DEPTH`
   - `FAT32_LIST_CAP` (macro, line 18) `#define FAT32_LIST_CAP`
   - `FAT32_CLUS_MAX` (macro, line 19) `#define FAT32_CLUS_MAX`
-- Imported by: [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/fat32.c), [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/vfs.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_fat32.c)
+- Imported by: [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/fat32.c), [`fs/vfs.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/vfs.c), [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_fat32.c)
 
 ## headers/fsimg.h
 - Doc: One image backend for read-only filesystem drivers.
@@ -310,7 +339,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `fsimg_read` (function, line 32) `int fsimg_read(const fsimg_t *img, unsigned long off, void *buf, unsigned long len);`
   - `fsimg_split` (function, line 40) `int fsimg_split(const char *path, char *left, unsigned llen, char *right, unsigned rlen);`
   - `FSIMG_H` (macro, line 2) `#define FSIMG_H`
-- Imported by: [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/ext4.c), [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/fat32.c), [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/fsimg.c), [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_ext4.c), [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_fat32.c)
+- Imported by: [`fs/ext4.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/ext4.c), [`fs/fat32.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/fat32.c), [`fs/fsimg.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/fsimg.c), [`tests/test_ext4.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ext4.c), [`tests/test_fat32.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_fat32.c)
 
 ## headers/futex.h
 - Doc: Docstring: futex.h -- Fast userspace mutex sleep/wake contract.
@@ -345,8 +374,8 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `FUTEX_NS_PER_S` (macro, line 74) `#define FUTEX_NS_PER_S`
   - `FUTEX_TIMEOUT_INVALID` (macro, line 77) `#define FUTEX_TIMEOUT_INVALID`
   - `FUTEX_TIMEOUT_FOREVER` (macro, line 78) `#define FUTEX_TIMEOUT_FOREVER`
-- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sched.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/spinlock.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sync.h)
-- Imported by: [`kernel/futex.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/futex.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/sched.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls.c), [`tests/test_futex.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_futex.c)
+- Depends on: [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sched.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/spinlock.h), [`headers/sync.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sync.h)
+- Imported by: [`kernel/futex.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/futex.c), [`kernel/sched.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/sched.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls.c), [`tests/test_futex.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_futex.c)
 
 ## headers/httpd.h
 - Doc: Docstring: httpd.h -- Minimal static HTTP/1.0 server contract.
@@ -364,7 +393,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `HTTPD_ERR_METHOD` (macro, line 22) `#define HTTPD_ERR_METHOD`
   - `HTTPD_ERR_PATH` (macro, line 23) `#define HTTPD_ERR_PATH`
   - `HTTPD_ERR_VERSION` (macro, line 24) `#define HTTPD_ERR_VERSION`
-- Imported by: [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/shell.c), [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tests/test_httpd.c)
+- Imported by: [`kernel/shell.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/shell.c), [`tests/test_httpd.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_httpd.c)
 
 ## headers/ide.h
 - Doc: IDE/ATA PIO driver for MiniOS.
@@ -406,7 +435,7 @@ Pages: [KB_headers.md](Agent-KB_headers), [KB_headers_p2.md](Agent-KB_headers_p2
   - `IDE_DRIVE_SLAVE` (macro, line 40) `#define IDE_DRIVE_SLAVE`
   - `IDE_TIMEOUT` (macro, line 43) `#define IDE_TIMEOUT`
   - `IDE_SECTOR_SIZE` (macro, line 46) `#define IDE_SECTOR_SIZE`
-- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/block.c), [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/drivers/ide.c), [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/fs/minifs.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel.c), [`kernel/mm/swap.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/mm/swap.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/kernel/syscalls.c)
+- Imported by: [`drivers/block.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/block.c), [`drivers/ide.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/drivers/ide.c), [`fs/minifs.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/fs/minifs.c), [`kernel.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel.c), [`kernel/mm/swap.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/mm/swap.c), [`kernel/syscalls.c`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/kernel/syscalls.c)
 
 
 Next: [KB_headers_p2.md](Agent-KB_headers_p2)

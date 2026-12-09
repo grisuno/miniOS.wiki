@@ -139,7 +139,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `AHCI_TMO_LINK_MS` (macro, line 146) `#define AHCI_TMO_LINK_MS`
   - `AHCI_TMO_COMRESET_HOLD_MS` (macro, line 147) `#define AHCI_TMO_COMRESET_HOLD_MS`
   - `AHCI_TMO_CMD_MS` (macro, line 148) `#define AHCI_TMO_CMD_MS`
-- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/hal_io.h), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h), [`headers/drivers/ahci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/ahci.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/pci.h)
+- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/arch/x86/hal_io.h), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h), [`headers/drivers/ahci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/ahci.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/pci.h)
 
 ## drivers/block.c
 - Doc: Block device layer for MiniFS.
@@ -165,7 +165,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `BC_WAYS` (macro, line 59) `#define BC_WAYS`
   - `BC_MASK` (macro, line 60) `#define BC_MASK`
   - `BC_LINE` (macro, line 68) `#define BC_LINE(idx)`
-- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/block.h), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h), [`headers/drivers/ahci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/ahci.h), [`headers/drivers/nvme.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/nvme.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/usbblk.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/virtio_blk.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/ide.h)
+- Depends on: [`headers/block.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/block.h), [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h), [`headers/drivers/ahci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/ahci.h), [`headers/drivers/nvme.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/nvme.h), [`headers/drivers/usbblk.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/usbblk.h), [`headers/drivers/virtio_blk.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/virtio_blk.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/ide.h)
 
 ## drivers/driver.c
 - Doc: Device registry for the Strategy-pattern driver layer.
@@ -180,7 +180,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `device_find` (function, line 66) `device_t *device_find(const char *name)`
   - `device_find_by_type` (function, line 76) `device_t *device_find_by_type(int type)`
   - `device_count` (function, line 85) `int device_count(void)`
-- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h)
+- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h)
 
 ## drivers/ide.c
 - Doc: IDE/ATA PIO driver for MiniOS.
@@ -206,7 +206,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `ide_write_sectors` (function, line 184) `int ide_write_sectors(unsigned int lba, unsigned int count, const void *buf)`
   - `ide_read_sector` (function, line 214) `int ide_read_sector(unsigned int lba, void *buf)`
   - `ide_write_sector` (function, line 218) `int ide_write_sector(unsigned int lba, const void *buf)`
-- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/ide.h)
+- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h), [`headers/ide.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/ide.h)
 
 ## drivers/kbd.c
 - Doc: kbd_drop_counts: #define kbd_super (kbd_mods.super) #define kbd_altgr (kbd_mods.altgr) #define...
@@ -250,7 +250,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `KBD_QUEUE_LEN` (macro, line 121) `#define KBD_QUEUE_LEN`
   - `KBD_SCAN_DEL` (macro, line 122) `#define KBD_SCAN_DEL`
   - `KBD_RAW_LEN` (macro, line 141) `#define KBD_RAW_LEN`
-- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/hal_io.h), [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/kbd.h), [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/modifiers.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/vga_fb.h), [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/wm_events.h)
+- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/arch/x86/hal_io.h), [`headers/drivers/kbd.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/kbd.h), [`headers/drivers/modifiers.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/modifiers.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sched.h), [`headers/vga_fb.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/vga_fb.h), [`headers/wm_events.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/wm_events.h)
 
 ## drivers/mouse.c
 - Doc: Docstring: PS/2 mouse device driver (drivers/mouse.c).
@@ -264,7 +264,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `mouse_disable` (function, line 112) `void mouse_disable(void)`
   - `mouse_enable` (function, line 113) `void mouse_enable(void)`
   - `wrong` (function, line 83) `* later packet is framed wrong (a left press reads back as bit 1, * motion warps), permanently. */...`
-- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/hal_io.h), [`headers/drivers/mouse.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/mouse.h)
+- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/arch/x86/hal_io.h), [`headers/drivers/mouse.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/mouse.h)
 
 ## drivers/nvme.c
 - Layer: infrastructure
@@ -322,7 +322,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `NVME_MAX_SECTORS` (macro, line 37) `#define NVME_MAX_SECTORS`
   - `NVME_SECTOR` (macro, line 38) `#define NVME_SECTOR`
   - `NVME_TMO_MS` (macro, line 39) `#define NVME_TMO_MS`
-- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/hal_io.h), [`headers/drivers/nvme.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/nvme.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/drivers/pci.h)
+- Depends on: [`headers/arch/x86/hal_io.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/arch/x86/hal_io.h), [`headers/drivers/nvme.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/nvme.h), [`headers/drivers/pci.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/drivers/pci.h)
 
 ## drivers/pcm2.c
 - Doc: drivers/pcm2.c -- low-latency PCM audio over SB16 single-cycle DMA.
@@ -373,7 +373,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `PCM2_SILENCE` (macro, line 56) `#define PCM2_SILENCE`
   - `PCM2_BLOCK_MS` (macro, line 59) `#define PCM2_BLOCK_MS`
   - `PCM2_BLOCK_SLACK_MS` (macro, line 60) `#define PCM2_BLOCK_SLACK_MS`
-- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/arch/x86/boot/bootdefs.h), [`headers/pcm2.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/pcm2.h), [`headers/pcm_ring.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/pcm_ring.h), [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sb16.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/sched.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/spinlock.h)
+- Depends on: [`headers/arch/x86/boot/bootdefs.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/arch/x86/boot/bootdefs.h), [`headers/pcm2.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/pcm2.h), [`headers/pcm_ring.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/pcm_ring.h), [`headers/sb16.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sb16.h), [`headers/sched.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/sched.h), [`headers/spinlock.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/spinlock.h)
 
 ## drivers/pcspk.c
 - Doc: PC speaker driver with a software master volume.
@@ -398,7 +398,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `SPEAKER_DATA_BIT` (macro, line 22) `#define SPEAKER_DATA_BIT`
   - `SPEAKER_GATE_BIT` (macro, line 23) `#define SPEAKER_GATE_BIT`
   - `SPEAKER_ENABLE_BITS` (macro, line 24) `#define SPEAKER_ENABLE_BITS`
-- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/driver.h), [`headers/pcspk.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/pcspk.h)
+- Depends on: [`headers/driver.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/driver.h), [`headers/pcspk.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/pcspk.h)
 
 ## drivers/rtc.c
 - Doc: CMOS RTC time-of-day reader.
@@ -430,7 +430,7 @@ Pages: [KB_drivers.md](Agent-KB_drivers), [KB_drivers_p2.md](Agent-KB_drivers_p2
   - `RTC_SEC_MIN` (macro, line 28) `#define RTC_SEC_MIN`
   - `RTC_SEC_MAX` (macro, line 29) `#define RTC_SEC_MAX`
   - `RTC_UPDATE_WAIT` (macro, line 33) `#define RTC_UPDATE_WAIT`
-- Depends on: [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/headers/rtc.h)
+- Depends on: [`headers/rtc.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/headers/rtc.h)
 
 
 Next: [KB_drivers_p2.md](Agent-KB_drivers_p2)

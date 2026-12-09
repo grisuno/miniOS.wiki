@@ -1,246 +1,500 @@
-# Symbols (page 28 of 28)
+# Symbols (page 28 of 29)
 Previous: [SYMBOLS_p27.md](Agent-SYMBOLS_p27)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
-| `publickey` | function | [`tools/sign_elf.py:112`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/sign_elf.py#L112) | `def publickey(seed)` |
-| `scalarmult` | function | [`tools/sign_elf.py:88`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/sign_elf.py#L88) | `def scalarmult(p, e)` |
-| `sha512` | function | [`tools/sign_elf.py:61`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/sign_elf.py#L61) | `def sha512(data)` |
-| `sign_digest` | function | [`tools/sign_elf.py:121`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/sign_elf.py#L121) | `def sign_digest(digest, seed)` |
-| `verify_external` | function | [`tools/sign_elf.py:395`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/sign_elf.py#L395) | `def verify_external(sig, digest, pub)` |
-| `cleanup_stale_qemu` | function | [`tools/test_bdd.sh:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L43) | `` |
-| `expect` | function | [`tools/test_bdd.sh:101`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L101) | `` |
-| `expect_count` | function | [`tools/test_bdd.sh:149`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L149) | `` |
-| `expect_exited` | function | [`tools/test_bdd.sh:175`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L175) | `` |
-| `expect_min` | function | [`tools/test_bdd.sh:124`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L124) | `` |
-| `http_fixture_start` | function | [`tools/test_bdd.sh:1624`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L1624) | `` |
-| `http_fixture_stop` | function | [`tools/test_bdd.sh:1631`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L1631) | `` |
-| `http_server_start` | function | [`tools/test_bdd.sh:1612`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L1612) | `` |
-| `http_server_stop` | function | [`tools/test_bdd.sh:1619`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L1619) | `` |
-| `net_fixture_start` | function | [`tools/test_bdd.sh:1636`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L1636) | `` |
-| `net_fixture_stop` | function | [`tools/test_bdd.sh:1643`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L1643) | `` |
-| `refute` | function | [`tools/test_bdd.sh:193`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L193) | `` |
-| `scenario` | function | [`tools/test_bdd.sh:56`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L56) | `` |
-| `scenario_smp` | function | [`tools/test_bdd.sh:78`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L78) | `` |
-| `scenario_uefi` | function | [`tools/test_bdd.sh:218`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L218) | `` |
-| `should_run` | function | [`tools/test_bdd.sh:35`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L35) | `` |
-| `usb_stick_ready` | function | [`tools/test_bdd.sh:757`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_bdd.sh#L757) | `` |
-| `AlignConfig` | class | [`tools/test_call_align.py:24`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_call_align.py#L24) | `class AlignConfig` |
-| `find_minigcc` | function | [`tools/test_call_align.py:59`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_call_align.py#L59) | `def find_minigcc(explicit)` |
-| `main` | function | [`tools/test_call_align.py:79`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_call_align.py#L79) | `def main(argv)` |
-| `run` | function | [`tools/test_call_align.py:74`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_call_align.py#L74) | `def run(argv)` |
-| `Guest` | class | [`tools/test_gui_fashion.py:45`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L45) | `class Guest` |
-| `__init__` | method | [`tools/test_gui_fashion.py:46`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L46) | `def __init__(self)` |
-| `_qmp` | method | [`tools/test_gui_fashion.py:141`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L141) | `def _qmp(self, obj)` |
-| `_reader` | method | [`tools/test_gui_fashion.py:82`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L82) | `def _reader(self)` |
-| `_ser` | method | [`tools/test_gui_fashion.py:70`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L70) | `def _ser(self)` |
-| `count_arrows` | function | [`tools/test_gui_fashion.py:206`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L206) | `def count_arrows(shot_path)` |
-| `dump` | method | [`tools/test_gui_fashion.py:168`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L168) | `def dump(self, name)` |
-| `key` | method | [`tools/test_gui_fashion.py:149`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L149) | `def key(self, qcode, down, up)` |
-| `main` | function | [`tools/test_gui_fashion.py:239`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L239) | `def main()` |
-| `meandiff` | function | [`tools/test_gui_fashion.py:190`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L190) | `def meandiff(a_path, b_path)` |
-| `note` | function | [`tools/test_gui_fashion.py:39`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L39) | `def note(ok, msg)` |
-| `qmp_cmd` | method | [`tools/test_gui_fashion.py:128`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L128) | `def qmp_cmd(self, obj)` |
-| `rel` | method | [`tools/test_gui_fashion.py:161`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L161) | `def rel(self, dx, dy)` |
-| `send` | method | [`tools/test_gui_fashion.py:118`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L118) | `def send(self, line, settle)` |
-| `snapshot` | method | [`tools/test_gui_fashion.py:98`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L98) | `def snapshot(self)` |
-| `stop` | method | [`tools/test_gui_fashion.py:175`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L175) | `def stop(self)` |
-| `wait_for` | method | [`tools/test_gui_fashion.py:110`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L110) | `def wait_for(self, marker, timeout)` |
-| `wait_prompt` | method | [`tools/test_gui_fashion.py:102`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_fashion.py#L102) | `def wait_prompt(self, timeout)` |
-| `Config` | class | [`tools/test_gui_freedom.py:45`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L45) | `class Config` |
-| `Guest` | class | [`tools/test_gui_freedom.py:105`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L105) | `class Guest` |
-| `__init__` | method | [`tools/test_gui_freedom.py:108`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L108) | `def __init__(self, work)` |
-| `_connect` | method | [`tools/test_gui_freedom.py:132`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L132) | `def _connect(self, path)` |
-| `_qmp` | method | [`tools/test_gui_freedom.py:188`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L188) | `def _qmp(self, obj)` |
-| `_reader` | method | [`tools/test_gui_freedom.py:146`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L146) | `def _reader(self)` |
-| `_serial` | method | [`tools/test_gui_freedom.py:141`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L141) | `def _serial(self)` |
-| `around` | function | [`tools/test_gui_freedom.py:283`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L283) | `def around(point)` |
-| `button` | method | [`tools/test_gui_freedom.py:215`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L215) | `def button(self, down)` |
-| `changed_pixels` | function | [`tools/test_gui_freedom.py:273`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L273) | `def changed_pixels(a_path, b_path, box)` |
-| `chord` | method | [`tools/test_gui_freedom.py:207`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L207) | `def chord(self, mod, qcode)` |
-| `content_origin` | function | [`tools/test_gui_freedom.py:264`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L264) | `def content_origin(listing)` |
-| `dump` | method | [`tools/test_gui_freedom.py:231`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L231) | `def dump(self, name)` |
-| `fb_move` | function | [`tools/test_gui_freedom.py:343`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L343) | `def fb_move(g, pos, target)` |
-| `foreground_phase` | function | [`tools/test_gui_freedom.py:300`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L300) | `def foreground_phase(g)` |
-| `keys` | method | [`tools/test_gui_freedom.py:196`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L196) | `def keys(self, events)` |
-| `main` | function | [`tools/test_gui_freedom.py:350`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L350) | `def main()` |
-| `move_to` | function | [`tools/test_gui_freedom.py:337`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L337) | `def move_to(g, frame_size, target)` |
-| `note` | function | [`tools/test_gui_freedom.py:98`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L98) | `def note(ok, msg)` |
-| `qmp_cmd` | method | [`tools/test_gui_freedom.py:181`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L181) | `def qmp_cmd(self, obj)` |
-| `region_diff` | function | [`tools/test_gui_freedom.py:256`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L256) | `def region_diff(a_path, b_path, box)` |
-| `rel` | method | [`tools/test_gui_freedom.py:210`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L210) | `def rel(self, dx, dy)` |
-| `screen_box` | function | [`tools/test_gui_freedom.py:332`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L332) | `def screen_box(origin, box)` |
-| `send` | method | [`tools/test_gui_freedom.py:170`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L170) | `def send(self, line, settle)` |
-| `snapshot` | method | [`tools/test_gui_freedom.py:157`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L157) | `def snapshot(self)` |
-| `stop` | method | [`tools/test_gui_freedom.py:237`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L237) | `def stop(self)` |
-| `tap` | method | [`tools/test_gui_freedom.py:204`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L204) | `def tap(self, qcode)` |
-| `wait_for` | method | [`tools/test_gui_freedom.py:161`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L161) | `def wait_for(self, text, timeout, since)` |
-| `walk` | function | [`tools/test_gui_freedom.py:289`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L289) | `def walk(g, delta)` |
-| `wheel` | method | [`tools/test_gui_freedom.py:221`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_freedom.py#L221) | `def wheel(self, up)` |
-| `Config` | class | [`tools/test_gui_gfxview.py:39`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py#L39) | `class Config` |
-| `dark_share` | function | [`tools/test_gui_gfxview.py:85`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py#L85) | `def dark_share(img, box)` |
-| `gfx_row` | function | [`tools/test_gui_gfxview.py:73`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py#L73) | `def gfx_row(g)` |
-| `last_line` | function | [`tools/test_gui_gfxview.py:63`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py#L63) | `def last_line(g, prefix)` |
-| `main` | function | [`tools/test_gui_gfxview.py:110`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py#L110) | `def main()` |
-| `note` | function | [`tools/test_gui_gfxview.py:56`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py#L56) | `def note(ok, msg)` |
-| `wait_frames` | function | [`tools/test_gui_gfxview.py:95`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_gfxview.py#L95) | `def wait_frames(g, want)` |
-| `Guest` | class | [`tools/test_gui_icon_cwd.py:42`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L42) | `class Guest` |
-| `__init__` | method | [`tools/test_gui_icon_cwd.py:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L43) | `def __init__(self)` |
-| `_qmp` | method | [`tools/test_gui_icon_cwd.py:130`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L130) | `def _qmp(self, obj)` |
-| `_reader` | method | [`tools/test_gui_icon_cwd.py:79`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L79) | `def _reader(self)` |
-| `_ser` | method | [`tools/test_gui_icon_cwd.py:67`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L67) | `def _ser(self)` |
-| `click` | method | [`tools/test_gui_icon_cwd.py:145`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L145) | `def click(self)` |
-| `dump` | method | [`tools/test_gui_icon_cwd.py:155`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L155) | `def dump(self, name)` |
-| `find_icon` | function | [`tools/test_gui_icon_cwd.py:180`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L180) | `def find_icon(shot_path, icon_path)` |
-| `main` | function | [`tools/test_gui_icon_cwd.py:228`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L228) | `def main()` |
-| `note` | function | [`tools/test_gui_icon_cwd.py:36`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L36) | `def note(ok, msg)` |
-| `qmp_cmd` | method | [`tools/test_gui_icon_cwd.py:117`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L117) | `def qmp_cmd(self, obj)` |
-| `rel` | method | [`tools/test_gui_icon_cwd.py:138`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L138) | `def rel(self, dx, dy)` |
-| `send` | method | [`tools/test_gui_icon_cwd.py:107`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L107) | `def send(self, line, settle)` |
-| `snapshot` | method | [`tools/test_gui_icon_cwd.py:95`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L95) | `def snapshot(self)` |
-| `stop` | method | [`tools/test_gui_icon_cwd.py:162`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L162) | `def stop(self)` |
-| `wait_prompt` | method | [`tools/test_gui_icon_cwd.py:99`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L99) | `def wait_prompt(self, timeout)` |
-| `walk` | function | [`tools/test_gui_icon_cwd.py:213`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_icon_cwd.py#L213) | `def walk(g, tx, ty, fw, fh)` |
-| `main` | function | [`tools/test_gui_menu.py:20`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_menu.py#L20) | `def main()` |
-| `Guest` | class | [`tools/test_gui_wm.py:46`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L46) | `class Guest` |
-| `__init__` | method | [`tools/test_gui_wm.py:47`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L47) | `def __init__(self)` |
-| `_qmp` | method | [`tools/test_gui_wm.py:143`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L143) | `def _qmp(self, obj)` |
-| `_reader` | method | [`tools/test_gui_wm.py:87`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L87) | `def _reader(self)` |
-| `_ser` | method | [`tools/test_gui_wm.py:75`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L75) | `def _ser(self)` |
-| `btn` | method | [`tools/test_gui_wm.py:170`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L170) | `def btn(self, down)` |
-| `dump` | method | [`tools/test_gui_wm.py:176`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L176) | `def dump(self, name)` |
-| `key` | method | [`tools/test_gui_wm.py:151`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L151) | `def key(self, qcode, down, up)` |
-| `main` | function | [`tools/test_gui_wm.py:214`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L214) | `def main()` |
-| `meandiff` | function | [`tools/test_gui_wm.py:204`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L204) | `def meandiff(a_path, b_path)` |
-| `note` | function | [`tools/test_gui_wm.py:40`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L40) | `def note(ok, msg)` |
-| `qmp_cmd` | method | [`tools/test_gui_wm.py:130`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L130) | `def qmp_cmd(self, obj)` |
-| `rel` | method | [`tools/test_gui_wm.py:163`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L163) | `def rel(self, dx, dy)` |
-| `send` | method | [`tools/test_gui_wm.py:115`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L115) | `def send(self, line, settle)` |
-| `snapshot` | method | [`tools/test_gui_wm.py:103`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L103) | `def snapshot(self)` |
-| `stop` | method | [`tools/test_gui_wm.py:183`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L183) | `def stop(self)` |
-| `wait_prompt` | method | [`tools/test_gui_wm.py:107`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_wm.py#L107) | `def wait_prompt(self, timeout)` |
-| `main` | function | [`tools/test_gui_zoom.py:22`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_gui_zoom.py#L22) | `def main()` |
-| `Handler` | class | [`tools/test_http_server.py:21`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_http_server.py#L21) | `class Handler(BaseHTTPRequestHandler)` |
-| `do_GET` | method | [`tools/test_http_server.py:24`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_http_server.py#L24) | `def do_GET(self)` |
-| `log_message` | method | [`tools/test_http_server.py:114`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_http_server.py#L114) | `def log_message(self, fmt)` |
-| `LispConfig` | class | [`tools/test_lisp.py:28`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L28) | `class LispConfig` |
-| `LispTest` | class | [`tools/test_lisp.py:37`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L37) | `class LispTest` |
-| `__init__` | method | [`tools/test_lisp.py:40`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L40) | `def __init__(self, binary, suite)` |
-| `build_binary` | function | [`tools/test_lisp.py:308`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L308) | `def build_binary(source, output)` |
-| `check` | method | [`tools/test_lisp.py:47`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L47) | `def check(self, name, actual, expected)` |
-| `check_cli` | method | [`tools/test_lisp.py:142`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L142) | `def check_cli(self)` |
-| `check_error` | method | [`tools/test_lisp.py:70`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L70) | `def check_error(self, name, code, fragment)` |
-| `check_eval` | method | [`tools/test_lisp.py:65`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L65) | `def check_eval(self, name, code, stdout)` |
-| `check_exit_code` | method | [`tools/test_lisp.py:135`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L135) | `def check_exit_code(self)` |
-| `check_file_roundtrip` | method | [`tools/test_lisp.py:121`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L121) | `def check_file_roundtrip(self)` |
-| `check_minigcc_subset` | method | [`tools/test_lisp.py:177`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L177) | `def check_minigcc_subset(self)` |
-| `check_suite_language_only` | method | [`tools/test_lisp.py:159`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L159) | `def check_suite_language_only(self)` |
-| `main` | function | [`tools/test_lisp.py:321`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L321) | `def main()` |
-| `report` | method | [`tools/test_lisp.py:300`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L300) | `def report(self)` |
-| `run_all` | method | [`tools/test_lisp.py:76`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L76) | `def run_all(self)` |
-| `run_expr` | method | [`tools/test_lisp.py:58`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_lisp.py#L58) | `def run_expr(self, code)` |
-| `Config` | class | [`tools/test_net_fixture.py:26`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_net_fixture.py#L26) | `class Config` |
-| `echo_stream` | function | [`tools/test_net_fixture.py:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_net_fixture.py#L43) | `def echo_stream(conn)` |
-| `main` | function | [`tools/test_net_fixture.py:64`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_net_fixture.py#L64) | `def main()` |
-| `serve_tcp` | function | [`tools/test_net_fixture.py:53`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_net_fixture.py#L53) | `def serve_tcp(port)` |
-| `serve_udp` | function | [`tools/test_net_fixture.py:34`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_net_fixture.py#L34) | `def serve_udp(port)` |
-| `Config` | class | [`tools/test_readme_shot.py:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L43) | `class Config` |
-| `check_frame` | function | [`tools/test_readme_shot.py:84`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L84) | `def check_frame(img)` |
-| `count_pixels` | function | [`tools/test_readme_shot.py:79`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L79) | `def count_pixels(img, box, predicate)` |
-| `crop_box` | function | [`tools/test_readme_shot.py:66`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L66) | `def crop_box(size, fractions)` |
-| `main` | function | [`tools/test_readme_shot.py:140`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L140) | `def main(argv)` |
-| `pixels` | function | [`tools/test_readme_shot.py:73`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L73) | `def pixels(img)` |
-| `stage_scene` | function | [`tools/test_readme_shot.py:131`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L131) | `def stage_scene(guest)` |
-| `write_atomic` | function | [`tools/test_readme_shot.py:115`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_readme_shot.py#L115) | `def write_atomic(img, path)` |
-| `fail_msg` | function | [`tools/test_sb16.sh:45`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/test_sb16.sh#L45) | `` |
-| `Server` | class | [`tools/tls_test.py:247`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L247) | `class Server(Thread)` |
-| `__init__` | method | [`tools/tls_test.py:248`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L248) | `def __init__(self, cert, key, tls13_ok)` |
-| `c_bytes` | function | [`tools/tls_test.py:189`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L189) | `def c_bytes(data, name)` |
-| `check` | function | [`tools/tls_test.py:36`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L36) | `def check(cmd)` |
-| `der_bytes` | function | [`tools/tls_test.py:160`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L160) | `def der_bytes(pem_path)` |
-| `ec_pub` | function | [`tools/tls_test.py:178`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L178) | `def ec_pub(key_path)` |
-| `expect` | function | [`tools/tls_test.py:312`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L312) | `def expect(bin_path, args, want_zero, marker)` |
-| `gen_certs` | function | [`tools/tls_test.py:43`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L43) | `def gen_certs()` |
-| `gen_header` | function | [`tools/tls_test.py:197`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L197) | `def gen_header(p)` |
-| `main` | function | [`tools/tls_test.py:325`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L325) | `def main()` |
-| `rsa_params` | function | [`tools/tls_test.py:168`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L168) | `def rsa_params(key_path)` |
-| `run` | function | [`tools/tls_test.py:32`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L32) | `def run(cmd)` |
-| `run` | method | [`tools/tls_test.py:254`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L254) | `def run(self)` |
-| `serve` | function | [`tools/tls_test.py:286`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L286) | `def serve(cert, key)` |
-| `serve_openssl` | function | [`tools/tls_test.py:294`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L294) | `def serve_openssl(cert, key, chain)` |
-| `server_cert` | function | [`tools/tls_test.py:67`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/tls_test.py#L67) | `def server_cert(name, algo, curve, ca_name, ca_algo, curve_ca, extra, subj)` |
-| `GitError` | class | [`tools/update_sources.py:232`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L232) | `class GitError(RuntimeError)` |
-| `GitResult` | class | [`tools/update_sources.py:203`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L203) | `class GitResult` |
-| `Outcome` | class | [`tools/update_sources.py:216`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L216) | `class Outcome` |
-| `Repo` | class | [`tools/update_sources.py:96`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L96) | `class Repo` |
-| `abort_reconcile` | function | [`tools/update_sources.py:351`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L351) | `def abort_reconcile(git, path, strategy)` |
-| `ahead_behind` | function | [`tools/update_sources.py:325`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L325) | `def ahead_behind(git, path, branch)` |
-| `changed` | method | [`tools/update_sources.py:228`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L228) | `def changed(self)` |
-| `conflicted_files` | function | [`tools/update_sources.py:359`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L359) | `def conflicted_files(git, path)` |
-| `current_branch` | function | [`tools/update_sources.py:271`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L271) | `def current_branch(git, path)` |
-| `deepen_upstream` | function | [`tools/update_sources.py:306`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L306) | `def deepen_upstream(git, path, branch, commits)` |
-| `fast_forward` | function | [`tools/update_sources.py:339`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L339) | `def fast_forward(git, path, target)` |
-| `fetch_upstream` | function | [`tools/update_sources.py:294`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L294) | `def fetch_upstream(git, path, branch, shallow_depth)` |
-| `git_out` | function | [`tools/update_sources.py:253`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L253) | `def git_out(git, cwd)` |
-| `handle_pinned` | function | [`tools/update_sources.py:446`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L446) | `def handle_pinned(git, repo, path, dry_run, fetch_enabled)` |
-| `handle_repo` | function | [`tools/update_sources.py:493`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L493) | `def handle_repo(git, repo, directory, dry_run, fetch_enabled, strategy)` |
-| `handle_tracked` | function | [`tools/update_sources.py:375`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L375) | `def handle_tracked(git, repo, path, dry_run, fetch_enabled, strategy)` |
-| `head_sha` | function | [`tools/update_sources.py:261`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L261) | `def head_sha(git, path)` |
-| `is_dirty` | function | [`tools/update_sources.py:276`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L276) | `def is_dirty(git, path)` |
-| `is_shallow` | function | [`tools/update_sources.py:281`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L281) | `def is_shallow(git, path)` |
-| `main` | function | [`tools/update_sources.py:634`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L634) | `def main(argv)` |
-| `ok` | method | [`tools/update_sources.py:211`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L211) | `def ok(self)` |
-| `parse_overrides` | function | [`tools/update_sources.py:614`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L614) | `def parse_overrides(pairs)` |
-| `print_outcome` | function | [`tools/update_sources.py:594`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L594) | `def print_outcome(outcome)` |
-| `print_status` | function | [`tools/update_sources.py:572`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L572) | `def print_status(git, selected, directories)` |
-| `reconcile` | function | [`tools/update_sources.py:344`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L344) | `def reconcile(git, path, target, strategy)` |
-| `resolve_path` | function | [`tools/update_sources.py:286`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L286) | `def resolve_path(directory)` |
-| `rollback` | function | [`tools/update_sources.py:535`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L535) | `def rollback(git, snapshot_path, directories)` |
-| `run_git` | function | [`tools/update_sources.py:236`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L236) | `def run_git(git, cwd)` |
-| `select_repos` | function | [`tools/update_sources.py:599`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L599) | `def select_repos(names)` |
-| `short_sha` | function | [`tools/update_sources.py:266`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L266) | `def short_sha(sha)` |
-| `update_submodules` | function | [`tools/update_sources.py:365`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L365) | `def update_submodules(git, path, submodules)` |
-| `upstream_target` | function | [`tools/update_sources.py:316`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L316) | `def upstream_target(git, path, branch)` |
-| `write_snapshot` | function | [`tools/update_sources.py:513`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/update_sources.py#L513) | `def write_snapshot(path, outcomes)` |
-| `die` | function | [`tools/wl_scoped.sh:9`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wl_scoped.sh#L9) | `` |
-| `mut` | function | [`tools/wl_scoped.sh:77`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wl_scoped.sh#L77) | `` |
-| `mutm` | function | [`tools/wl_scoped.sh:84`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wl_scoped.sh#L84) | `` |
-| `say` | function | [`tools/wl_scoped.sh:8`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wl_scoped.sh#L8) | `` |
-| `WmLayoutSync` | class | [`tools/wm_layout_sync.py:46`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L46) | `class WmLayoutSync` |
-| `WmLayoutSyncConfig` | class | [`tools/wm_layout_sync.py:17`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L17) | `class WmLayoutSyncConfig` |
-| `WmLayoutSyncResult` | class | [`tools/wm_layout_sync.py:36`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L36) | `class WmLayoutSyncResult` |
-| `__init__` | method | [`tools/wm_layout_sync.py:20`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L20) | `def __init__(self, root)` |
-| `__init__` | method | [`tools/wm_layout_sync.py:39`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L39) | `def __init__(self, modes, symbols, checks)` |
-| `__init__` | method | [`tools/wm_layout_sync.py:49`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L49) | `def __init__(self, config)` |
-| `_count_layout_checks` | method | [`tools/wm_layout_sync.py:133`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L133) | `def _count_layout_checks(self, tests_text)` |
-| `_extract_modes` | method | [`tools/wm_layout_sync.py:116`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L116) | `def _extract_modes(self, header_text)` |
-| `_extract_symbols` | method | [`tools/wm_layout_sync.py:125`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L125) | `def _extract_symbols(self, header_text)` |
-| `_read_text` | method | [`tools/wm_layout_sync.py:110`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L110) | `def _read_text(self, path)` |
-| `_require_modes` | method | [`tools/wm_layout_sync.py:138`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L138) | `def _require_modes(self, modes)` |
-| `_require_symbols` | method | [`tools/wm_layout_sync.py:144`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L144) | `def _require_symbols(self, symbols)` |
-| `discover` | method | [`tools/wm_layout_sync.py:53`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L53) | `def discover(self)` |
-| `main` | function | [`tools/wm_layout_sync.py:159`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L159) | `def main(argv)` |
-| `parse_args` | function | [`tools/wm_layout_sync.py:151`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L151) | `def parse_args(argv)` |
-| `render` | method | [`tools/wm_layout_sync.py:66`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L66) | `def render(self, result)` |
-| `synchronize` | method | [`tools/wm_layout_sync.py:101`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_layout_sync.py#L101) | `def synchronize(self, write)` |
-| `die` | function | [`tools/wm_scoped.sh:9`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_scoped.sh#L9) | `` |
-| `say` | function | [`tools/wm_scoped.sh:8`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/tools/wm_scoped.sh#L8) | `` |
-| `vma_alloc_node` | function | [`vma.c:113`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L113) | `static vma_node_t *vma_alloc_node(void)` |
-| `vma_ctx_bind` | function | [`vma.c:52`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L52) | `void vma_ctx_bind(vma_ctx_t *c)` |
-| `vma_ctx_init` | function | [`vma.c:37`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L37) | `void vma_ctx_init(vma_ctx_t *c, vma_node_t *pool)` |
-| `vma_ctx_save` | function | [`vma.c:64`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L64) | `void vma_ctx_save(vma_ctx_t *c)` |
-| `vma_delete_fixup` | function | [`vma.c:264`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L264) | `static void vma_delete_fixup(vma_node_t **root, vma_node_t *x)` |
-| `vma_insert_fixup` | function | [`vma.c:148`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L148) | `static void vma_insert_fixup(vma_node_t **root, vma_node_t *z)` |
-| `vma_node_in_tree` | function | [`vma.c:215`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L215) | `static int vma_node_in_tree(vma_node_t *root, vma_node_t *n)` |
-| `vma_rotate_left` | function | [`vma.c:124`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L124) | `static void vma_rotate_left(vma_node_t **root, vma_node_t *x)` |
-| `vma_rotate_right` | function | [`vma.c:136`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L136) | `static void vma_rotate_right(vma_node_t **root, vma_node_t *x)` |
-| `vma_transplant` | function | [`vma.c:252`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L252) | `static void vma_transplant(vma_node_t **root, vma_node_t *u, vma_node_t *v)` |
-| `vma_tree_delete` | function | [`vma.c:319`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L319) | `int vma_tree_delete(vma_node_t **root, unsigned long base)` |
-| `vma_tree_find` | function | [`vma.c:220`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L220) | `vma_node_t *vma_tree_find(vma_node_t *root, unsigned long base)` |
-| `vma_tree_find_containing` | function | [`vma.c:238`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L238) | `vma_node_t *vma_tree_find_containing(vma_node_t *root, unsigned long va)` |
-| `vma_tree_init` | function | [`vma.c:98`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L98) | `void vma_tree_init(void)` |
-| `vma_tree_insert` | function | [`vma.c:187`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L187) | `vma_node_t *vma_tree_insert(vma_node_t **root, unsigned long base, unsigned long len)` |
-| `vma_tree_minimum` | function | [`vma.c:259`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L259) | `static vma_node_t *vma_tree_minimum(vma_node_t *x)` |
-| `vma_view_load` | function | [`vma.c:86`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L86) | `void vma_view_load(const vma_view_t *v)` |
-| `vma_view_save` | function | [`vma.c:74`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/vma.c#L74) | `void vma_view_save(vma_view_t *v)` |
+| `test_nearest` | function | [`tests/test_paint.c:287`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_paint.c#L287) | `static void test_nearest(void)` |
+| `test_path` | function | [`tests/test_paint.c:273`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_paint.c#L273) | `static void test_path(void)` |
+| `test_plot` | function | [`tests/test_paint.c:171`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_paint.c#L171) | `static void test_plot(void)` |
+| `test_png_codec` | function | [`tests/test_paint.c:228`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_paint.c#L228) | `static void test_png_codec(void)` |
+| `test_png_layout` | function | [`tests/test_paint.c:259`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_paint.c#L259) | `static void test_png_layout(void)` |
+| `CHECK` | macro | [`tests/test_panic.c:16`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_panic.c#L16) | `#define CHECK(cond, msg)` |
+| `always_valid` | function | [`tests/test_panic.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_panic.c#L23) | `static int always_valid(unsigned long addr)` |
+| `deny_valid` | function | [`tests/test_panic.c:35`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_panic.c#L35) | `static int deny_valid(unsigned long addr)` |
+| `main` | function | [`tests/test_panic.c:39`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_panic.c#L39) | `int main(void)` |
+| `never_valid` | function | [`tests/test_panic.c:28`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_panic.c#L28) | `static int never_valid(unsigned long addr)` |
+| `CHECK` | macro | [`tests/test_pcache.c:36`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcache.c#L36) | `#define CHECK(cond, msg)` |
+| `kfree` | function | [`tests/test_pcache.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcache.c#L23) | `void kfree(void *ptr)` |
+| `kmalloc` | function | [`tests/test_pcache.c:19`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcache.c#L19) | `void *kmalloc(unsigned long size)` |
+| `kprintf` | function | [`tests/test_pcache.c:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcache.c#L27) | `int kprintf(const char *fmt, ...)` |
+| `main` | function | [`tests/test_pcache.c:43`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcache.c#L43) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_pci.c:26`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c#L26) | `#define CHECK(cond, msg)` |
+| `FAKE_BUSES` | macro | [`tests/test_pci.c:33`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c#L33) | `#define FAKE_BUSES` |
+| `FAKE_REGS` | macro | [`tests/test_pci.c:34`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c#L34) | `#define FAKE_REGS` |
+| `fake_inl` | function | [`tests/test_pci.c:60`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c#L60) | `static unsigned fake_inl(unsigned short port)` |
+| `fake_outl` | function | [`tests/test_pci.c:39`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c#L39) | `static void fake_outl(unsigned short port, unsigned val)` |
+| `main` | function | [`tests/test_pci.c:79`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c#L79) | `int main(void)` |
+| `set_dev` | function | [`tests/test_pci.c:73`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pci.c#L73) | `static void set_dev(unsigned bus, unsigned dev, unsigned func,                     unsigned id, u...` |
+| `CHECK` | macro | [`tests/test_pcm.c:21`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L21) | `#define CHECK(cond, msg)` |
+| `lcg_next` | function | [`tests/test_pcm.c:104`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L104) | `static unsigned lcg_next(void)` |
+| `main` | function | [`tests/test_pcm.c:144`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L144) | `int main(void)` |
+| `t_model` | function | [`tests/test_pcm.c:109`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L109) | `static void t_model(void)` |
+| `t_overrun` | function | [`tests/test_pcm.c:61`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L61) | `static void t_overrun(void)` |
+| `t_roundtrip` | function | [`tests/test_pcm.c:28`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L28) | `static void t_roundtrip(void)` |
+| `t_underrun` | function | [`tests/test_pcm.c:75`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L75) | `static void t_underrun(void)` |
+| `t_wrap` | function | [`tests/test_pcm.c:44`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L44) | `static void t_wrap(void)` |
+| `t_zero_cap` | function | [`tests/test_pcm.c:91`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pcm.c#L91) | `static void t_zero_cap(void)` |
+| `CHECK` | macro | [`tests/test_percpu_rq.c:17`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_percpu_rq.c#L17) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_percpu_rq.c:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_percpu_rq.c#L24) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_perm.c:16`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L16) | `#define CHECK(cond, msg)` |
+| `GROUP` | macro | [`tests/test_perm.c:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L24) | `#define GROUP` |
+| `OTHER` | macro | [`tests/test_perm.c:25`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L25) | `#define OTHER` |
+| `OWNER` | macro | [`tests/test_perm.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L23) | `#define OWNER` |
+| `main` | function | [`tests/test_perm.c:80`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L80) | `int main(void)` |
+| `test_group` | function | [`tests/test_perm.c:36`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L36) | `static void test_group(void)` |
+| `test_groups` | function | [`tests/test_perm.c:66`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L66) | `static void test_groups(void)` |
+| `test_other` | function | [`tests/test_perm.c:43`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L43) | `static void test_other(void)` |
+| `test_owner` | function | [`tests/test_perm.c:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L27) | `static void test_owner(void)` |
+| `test_owner_precedence` | function | [`tests/test_perm.c:51`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L51) | `static void test_owner_precedence(void)` |
+| `test_root` | function | [`tests/test_perm.c:57`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_perm.c#L57) | `static void test_root(void)` |
+| `CHECK` | macro | [`tests/test_pipe.c:16`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pipe.c#L16) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_pipe.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_pipe.c#L23) | `int main(void)` |
+| `check` | function | [`tests/test_ps2_keymap.c:19`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L19) | `static void check(int cond, const char *name)` |
+| `feed_seq` | function | [`tests/test_ps2_keymap.c:29`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L29) | `static int feed_seq(ps2_state *s, const unsigned char *seq, int n, ps2_key *out)` |
+| `main` | function | [`tests/test_ps2_keymap.c:293`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L293) | `int main(void)` |
+| `press` | function | [`tests/test_ps2_keymap.c:36`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L36) | `static int press(ps2_state *s, unsigned char code, ps2_key *out)` |
+| `release` | function | [`tests/test_ps2_keymap.c:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L41) | `static int release(ps2_state *s, unsigned char code, ps2_key *out)` |
+| `test_caps_lock` | function | [`tests/test_ps2_keymap.c:69`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L69) | `static void test_caps_lock(void)` |
+| `test_chords_have_no_text` | function | [`tests/test_ps2_keymap.c:128`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L128) | `static void test_chords_have_no_text(void)` |
+| `test_control_key_text` | function | [`tests/test_ps2_keymap.c:111`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L111) | `static void test_control_key_text(void)` |
+| `test_extended_keys` | function | [`tests/test_ps2_keymap.c:150`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L150) | `static void test_extended_keys(void)` |
+| `test_fail_closed` | function | [`tests/test_ps2_keymap.c:280`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L280) | `static void test_fail_closed(void)` |
+| `test_function_keys` | function | [`tests/test_ps2_keymap.c:202`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L202) | `static void test_function_keys(void)` |
+| `test_keypad_num_lock` | function | [`tests/test_ps2_keymap.c:218`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L218) | `static void test_keypad_num_lock(void)` |
+| `test_letters_and_shift` | function | [`tests/test_ps2_keymap.c:45`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L45) | `static void test_letters_and_shift(void)` |
+| `test_prefix_sequences` | function | [`tests/test_ps2_keymap.c:263`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L263) | `static void test_prefix_sequences(void)` |
+| `test_punctuation` | function | [`tests/test_ps2_keymap.c:90`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_ps2_keymap.c#L90) | `static void test_punctuation(void)` |
+| `CHECK` | macro | [`tests/test_randmix.c:16`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_randmix.c#L16) | `#define CHECK(c, m)` |
+| `main` | function | [`tests/test_randmix.c:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_randmix.c#L24) | `int main(void)` |
+| `popcount64` | function | [`tests/test_randmix.c:18`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_randmix.c#L18) | `static int popcount64(unsigned long x)` |
+| `CHECK` | macro | [`tests/test_rcu.c:30`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rcu.c#L30) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_rcu.c:37`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rcu.c#L37) | `int main(void)` |
+| `rcu_host_cpu` | function | [`tests/test_rcu.c:19`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rcu.c#L19) | `cpu_t *rcu_host_cpu(void)` |
+| `test_cb` | function | [`tests/test_rcu.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rcu.c#L23) | `static void test_cb(void *arg)` |
+| `CHECK` | macro | [`tests/test_rtc.c:16`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rtc.c#L16) | `#define CHECK(c, m)` |
+| `main` | function | [`tests/test_rtc.c:18`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_rtc.c#L18) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_sanitize.c:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L41) | `#define CHECK(cond, msg)` |
+| `EFAULT` | macro | [`tests/test_sanitize.c:13`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L13) | `#define EFAULT` |
+| `copy_probe` | function | [`tests/test_sanitize.c:61`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L61) | `static long copy_probe(unsigned long uptr, long count, unsigned long elemsz)` |
+| `kmemcpy` | function | [`tests/test_sanitize.c:32`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L32) | `void *kmemcpy(void *dst, const void *src, unsigned long n)` |
+| `main` | function | [`tests/test_sanitize.c:67`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L67) | `int main(void)` |
+| `range_probe` | function | [`tests/test_sanitize.c:48`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L48) | `static long range_probe(unsigned long p, long len)` |
+| `str_probe` | function | [`tests/test_sanitize.c:54`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L54) | `static long str_probe(unsigned long p)` |
+| `user_range_ok` | function | [`tests/test_sanitize.c:20`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L20) | `int user_range_ok(unsigned long p, unsigned long len)` |
+| `user_str_ok` | function | [`tests/test_sanitize.c:26`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sanitize.c#L26) | `int user_str_ok(unsigned long p, unsigned long maxlen)` |
+| `ARGS2_OFF` | macro | [`tests/test_seccomp_bpf.c:30`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L30) | `#define ARGS2_OFF` |
+| `CHECK` | macro | [`tests/test_seccomp_bpf.c:17`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L17) | `#define CHECK(cond, msg)` |
+| `JUMP` | macro | [`tests/test_seccomp_bpf.c:22`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L22) | `#define JUMP(c, k, t, f)` |
+| `NR_MMAP` | macro | [`tests/test_seccomp_bpf.c:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L27) | `#define NR_MMAP` |
+| `NR_MPROTECT` | macro | [`tests/test_seccomp_bpf.c:28`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L28) | `#define NR_MPROTECT` |
+| `NR_OPEN` | macro | [`tests/test_seccomp_bpf.c:26`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L26) | `#define NR_OPEN` |
+| `NR_READ` | macro | [`tests/test_seccomp_bpf.c:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L24) | `#define NR_READ` |
+| `NR_WRITE` | macro | [`tests/test_seccomp_bpf.c:25`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L25) | `#define NR_WRITE` |
+| `PROT_EXEC` | macro | [`tests/test_seccomp_bpf.c:29`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L29) | `#define PROT_EXEC` |
+| `STMT` | macro | [`tests/test_seccomp_bpf.c:21`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L21) | `#define STMT(c, k)` |
+| `data_for` | function | [`tests/test_seccomp_bpf.c:34`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L34) | `static sbpf_data data_for(int nr, unsigned long long a2)` |
+| `main` | function | [`tests/test_seccomp_bpf.c:210`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L210) | `int main(void)` |
+| `test_action_rank` | function | [`tests/test_seccomp_bpf.c:199`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L199) | `static void test_action_rank(void)` |
+| `test_alu_and_jumps` | function | [`tests/test_seccomp_bpf.c:150`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L150) | `static void test_alu_and_jumps(void)` |
+| `test_check_refusals` | function | [`tests/test_seccomp_bpf.c:88`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L88) | `static void test_check_refusals(void)` |
+| `test_freedom_shape` | function | [`tests/test_seccomp_bpf.c:43`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L43) | `static void test_freedom_shape(void)` |
+| `test_scratch_flow` | function | [`tests/test_seccomp_bpf.c:130`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_seccomp_bpf.c#L130) | `static void test_scratch_flow(void)` |
+| `CHECK` | macro | [`tests/test_select_map.c:18`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L18) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_select_map.c:169`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L169) | `int main(void)` |
+| `test_badfd` | function | [`tests/test_select_map.c:160`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L160) | `static void test_badfd(void)` |
+| `test_bit_ops` | function | [`tests/test_select_map.c:25`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L25) | `static void test_bit_ops(void)` |
+| `test_count_and_build` | function | [`tests/test_select_map.c:50`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L50) | `static void test_count_and_build(void)` |
+| `test_result_classes` | function | [`tests/test_select_map.c:90`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L90) | `static void test_result_classes(void)` |
+| `test_result_hup_read_only` | function | [`tests/test_select_map.c:142`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L142) | `static void test_result_hup_read_only(void)` |
+| `test_result_only_requested` | function | [`tests/test_select_map.c:123`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L123) | `static void test_result_only_requested(void)` |
+| `test_union_events` | function | [`tests/test_select_map.c:72`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_select_map.c#L72) | `static void test_union_events(void)` |
+| `CHECK` | macro | [`tests/test_sign.c:20`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sign.c#L20) | `#define CHECK(cond, msg)` |
+| `hexval` | function | [`tests/test_sign.c:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sign.c#L27) | `static unsigned hexval(char c)` |
+| `main` | function | [`tests/test_sign.c:51`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sign.c#L51) | `int main(void)` |
+| `unhex` | function | [`tests/test_sign.c:33`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sign.c#L33) | `static void unhex(unsigned char *out, const char *in, unsigned n)` |
+| `CHECK` | macro | [`tests/test_signal.c:17`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_signal.c#L17) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_signal.c:48`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_signal.c#L48) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_sync.c:37`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sync.c#L37) | `#define CHECK(cond, msg)` |
+| `fresh_all` | function | [`tests/test_sync.c:52`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sync.c#L52) | `static void fresh_all(void)` |
+| `fresh_proc` | function | [`tests/test_sync.c:44`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sync.c#L44) | `static void fresh_proc(int pid)` |
+| `main` | function | [`tests/test_sync.c:63`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sync.c#L63) | `int main(void)` |
+| `proc_get` | function | [`tests/test_sync.c:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sync.c#L24) | `proc_t *proc_get(int pid)` |
+| `schedule` | function | [`tests/test_sync.c:30`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_sync.c#L30) | `void schedule(void)` |
+| `CHECK` | macro | [`tests/test_theme.c:16`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L16) | `#define CHECK(cond, msg)` |
+| `X` | macro | [`tests/test_theme.c:29`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L29) | `#define X(k, i)` |
+| `check_theme_file` | function | [`tests/test_theme.c:78`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L78) | `static void check_theme_file(const char *path)` |
+| `cube_exact` | function | [`tests/test_theme.c:74`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L74) | `static int cube_exact(long v)` |
+| `main` | function | [`tests/test_theme.c:107`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L107) | `int main(void)` |
+| `t_name_ok` | function | [`tests/test_theme.c:34`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L34) | `static int t_name_ok(const char *name)` |
+| `t_parse_line` | function | [`tests/test_theme.c:46`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L46) | `static int t_parse_line(const char *line, int *idx, long v[3])` |
+| `tslot` | struct | [`tests/test_theme.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_theme.c#L23) | `` |
+| `CHECK` | macro | [`tests/test_tick.c:17`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tick.c#L17) | `#define CHECK(cond, msg)` |
+| `dummy` | function | [`tests/test_tick.c:47`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tick.c#L47) | `static void dummy(void *ctx)` |
+| `main` | function | [`tests/test_tick.c:52`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tick.c#L52) | `int main(void)` |
+| `rec_a` | function | [`tests/test_tick.c:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tick.c#L24) | `static void rec_a(void *ctx)` |
+| `rec_b` | function | [`tests/test_tick.c:31`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tick.c#L31) | `static void rec_b(void *ctx)` |
+| `rec_d` | function | [`tests/test_tick.c:38`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tick.c#L38) | `static void rec_d(void *ctx)` |
+| `check` | function | [`tests/test_tty.c:32`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tty.c#L32) | `static void check(int cond, const char *what)` |
+| `check_ready` | function | [`tests/test_tty.c:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tty.c#L41) | `static void check_ready(tty_t *t, const char *want, const char *what)` |
+| `collect` | function | [`tests/test_tty.c:17`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tty.c#L17) | `static void collect(int c)` |
+| `collect_sig` | function | [`tests/test_tty.c:25`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tty.c#L25) | `static void collect_sig(int pgid, int sig)` |
+| `feed_str` | function | [`tests/test_tty.c:49`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tty.c#L49) | `static void feed_str(tty_t *t, const char *s)` |
+| `main` | function | [`tests/test_tty.c:53`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_tty.c#L53) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_usbblk.c:36`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c#L36) | `#define CHECK(cond, msg)` |
+| `device_find` | function | [`tests/test_usbblk.c:26`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c#L26) | `device_t *device_find(const char *name)` |
+| `device_register` | function | [`tests/test_usbblk.c:20`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c#L20) | `int device_register(device_t *dev)` |
+| `main` | function | [`tests/test_usbblk.c:43`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbblk.c#L43) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_usbhid.c:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c#L41) | `#define CHECK(cond, msg)` |
+| `check_usage` | function | [`tests/test_usbhid.c:48`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c#L48) | `static void check_usage(unsigned usage, unsigned char want_sc, int want_e0,                      ...` |
+| `kbd_feed_scancode` | function | [`tests/test_usbhid.c:22`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c#L22) | `int kbd_feed_scancode(unsigned char sc)` |
+| `kbd_q_push` | function | [`tests/test_usbhid.c:30`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c#L30) | `void kbd_q_push(unsigned char c)` |
+| `main` | function | [`tests/test_usbhid.c:59`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_usbhid.c#L59) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_vedit_build.c:33`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L33) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_vedit_build.c:345`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L345) | `int main(void)` |
+| `t_base_of` | function | [`tests/test_vedit_build.c:51`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L51) | `static int t_base_of(const char *fname, char *dst, size_t cap)` |
+| `t_cmd` | function | [`tests/test_vedit_build.c:299`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L299) | `static int t_cmd(const char *name)` |
+| `t_has_ext` | function | [`tests/test_vedit_build.c:40`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L40) | `static int t_has_ext(const char *fname, const char *ext)` |
+| `t_join` | function | [`tests/test_vedit_build.c:71`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L71) | `static int t_join(const char *dir, const char *base, const char *ext,                   char *dst...` |
+| `t_lang_of` | function | [`tests/test_vedit_build.c:101`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L101) | `static int t_lang_of(const char *fname)` |
+| `t_link_fmt` | function | [`tests/test_vedit_build.c:87`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L87) | `static int t_link_fmt(const char *s)` |
+| `t_magic` | function | [`tests/test_vedit_build.c:268`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L268) | `static int t_magic(const char *text, const char *pat, int *mlen)` |
+| `t_matom` | function | [`tests/test_vedit_build.c:188`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L188) | `static int t_matom(const char *pat, int c, int *atom_len)` |
+| `t_mclass` | function | [`tests/test_vedit_build.c:166`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L166) | `static int t_mclass(int c, const char *cls)` |
+| `t_mhere` | function | [`tests/test_vedit_build.c:211`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L211) | `static int t_mhere(const char *text, const char *pat, int *mlen)` |
+| `t_parse_key` | function | [`tests/test_vedit_build.c:312`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L312) | `static int t_parse_key(const char *s)` |
+| `t_run_kind` | function | [`tests/test_vedit_build.c:121`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L121) | `static int t_run_kind(const char *fname)` |
+| `t_str_case` | function | [`tests/test_vedit_build.c:131`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L131) | `static void t_str_case(char *s, int mode)` |
+| `t_transpose` | function | [`tests/test_vedit_build.c:157`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vedit_build.c#L157) | `static void t_transpose(char *s, int len, int pos)` |
+| `CHECK` | macro | [`tests/test_vma.c:20`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L20) | `#define CHECK(cond, msg)` |
+| `black_height` | function | [`tests/test_vma.c:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L27) | `static int black_height(const vma_node_t *n)` |
+| `count_nodes` | function | [`tests/test_vma.c:75`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L75) | `static int count_nodes(const vma_node_t *root)` |
+| `main` | function | [`tests/test_vma.c:231`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L231) | `int main(void)` |
+| `test_file_tags_and_containing` | function | [`tests/test_vma.c:167`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L167) | `static void test_file_tags_and_containing(void)` |
+| `test_full_drain` | function | [`tests/test_vma.c:153`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L153) | `static void test_full_drain(void)` |
+| `test_insert_find_delete` | function | [`tests/test_vma.c:89`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L89) | `static void test_insert_find_delete(void)` |
+| `test_node_recycling` | function | [`tests/test_vma.c:201`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L201) | `static void test_node_recycling(void)` |
+| `test_pool_exhaustion` | function | [`tests/test_vma.c:136`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L136) | `static void test_pool_exhaustion(void)` |
+| `tree_valid` | function | [`tests/test_vma.c:38`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma.c#L38) | `static int tree_valid(const vma_node_t *root)` |
+| `LIST_MAX` | macro | [`tests/test_vma_bench.c:20`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma_bench.c#L20) | `#define LIST_MAX` |
+| `bench` | function | [`tests/test_vma_bench.c:34`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma_bench.c#L34) | `static void bench(int n)` |
+| `l_find` | function | [`tests/test_vma_bench.c:28`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma_bench.c#L28) | `static int l_find(unsigned long b)` |
+| `l_insert` | function | [`tests/test_vma_bench.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma_bench.c#L23) | `static void l_insert(unsigned long b)` |
+| `main` | function | [`tests/test_vma_bench.c:54`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma_bench.c#L54) | `int main(void)` |
+| `now_us` | function | [`tests/test_vma_bench.c:13`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_vma_bench.c#L13) | `static long now_us(void)` |
+| `CHECK` | macro | [`tests/test_wl.c:20`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_wl.c#L20) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_wl.c:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_wl.c#L27) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_wm.c:22`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_wm.c#L22) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_wm.c:29`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_wm.c#L29) | `int main(void)` |
+| `CHECK` | macro | [`tests/test_xhci.c:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_xhci.c#L23) | `#define CHECK(cond, msg)` |
+| `main` | function | [`tests/test_xhci.c:30`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tests/test_xhci.c#L30) | `int main(void)` |
+| `CHECK` | macro | [`tls_test.c:62`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L62) | `#define CHECK(name, cond)` |
+| `bytes_eq` | function | [`tls_test.c:80`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L80) | `static int bytes_eq(const unsigned char *a, const unsigned char *b, int n)` |
+| `hexdigit` | function | [`tls_test.c:67`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L67) | `static int hexdigit(int c)` |
+| `http_over_tls` | function | [`tls_test.c:265`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L265) | `static int http_over_tls(int port, const char *host)` |
+| `main` | function | [`tls_test.c:349`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L349) | `int main(int argc, char **argv)` |
+| `scenario_bad_ca` | function | [`tls_test.c:329`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L329) | `static int scenario_bad_ca(int port)` |
+| `scenario_bad_host` | function | [`tls_test.c:319`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L319) | `static int scenario_bad_host(int port)` |
+| `scenario_expired` | function | [`tls_test.c:339`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L339) | `static int scenario_expired(int port)` |
+| `scenario_good` | function | [`tls_test.c:290`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L290) | `static int scenario_good(int port)` |
+| `scenario_wild_deep` | function | [`tls_test.c:309`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L309) | `static int scenario_wild_deep(int port)` |
+| `scenario_wild_good` | function | [`tls_test.c:295`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L295) | `static int scenario_wild_good(int port)` |
+| `scenario_wild_root` | function | [`tls_test.c:299`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L299) | `static int scenario_wild_root(int port)` |
+| `tcp_connect` | function | [`tls_test.c:249`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L249) | `static int tcp_connect(int port)` |
+| `test_gcm` | function | [`tls_test.c:114`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L114) | `static void test_gcm(void)` |
+| `test_p256` | function | [`tls_test.c:154`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L154) | `static void test_p256(void)` |
+| `test_rsa_ecdsa_vectors` | function | [`tls_test.c:200`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L200) | `static void test_rsa_ecdsa_vectors(void)` |
+| `test_sha256` | function | [`tls_test.c:88`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L88) | `static void test_sha256(void)` |
+| `test_sha384` | function | [`tls_test.c:103`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L103) | `static void test_sha384(void)` |
+| `tls_test_close` | function | [`tls_test.c:54`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L54) | `void tls_test_close(int fd)` |
+| `tls_test_recv` | function | [`tls_test.c:36`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L36) | `int tls_test_recv(int fd, char *buf, int len)` |
+| `tls_test_recv_timeout` | function | [`tls_test.c:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L41) | `int tls_test_recv_timeout(int fd, char *buf, int len, unsigned long ms)` |
+| `tls_test_send` | function | [`tls_test.c:26`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L26) | `int tls_test_send(int fd, const char *buf, int len)` |
+| `unhex` | function | [`tls_test.c:74`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tls_test.c#L74) | `static void unhex(const char *hex, unsigned char *out, int n)` |
+| `main` | function | [`tools/abi_stamp.c:14`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/abi_stamp.c#L14) | `int main(void)` |
+| `wait_for` | function | [`tools/boot_run.sh:31`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_run.sh#L31) | `` |
+| `WlBoot` | class | [`tools/boot_wl.py:67`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L67) | `class WlBoot` |
+| `WlBootConfig` | class | [`tools/boot_wl.py:40`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L40) | `class WlBootConfig` |
+| `__init__` | method | [`tools/boot_wl.py:68`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L68) | `def __init__(self, cfg)` |
+| `boot` | method | [`tools/boot_wl.py:91`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L91) | `def boot(self)` |
+| `close` | method | [`tools/boot_wl.py:80`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L80) | `def close(self)` |
+| `fail` | method | [`tools/boot_wl.py:75`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L75) | `def fail(self, msg)` |
+| `headless` | method | [`tools/boot_wl.py:182`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L182) | `def headless(self)` |
+| `main` | function | [`tools/boot_wl.py:226`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L226) | `def main()` |
+| `proxy` | method | [`tools/boot_wl.py:195`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L195) | `def proxy(self)` |
+| `qmp` | method | [`tools/boot_wl.py:165`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L165) | `def qmp(self, obj)` |
+| `send` | method | [`tools/boot_wl.py:135`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L135) | `def send(self, line)` |
+| `send_wait` | method | [`tools/boot_wl.py:142`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L142) | `def send_wait(self, line, timeout)` |
+| `setup` | method | [`tools/boot_wl.py:154`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L154) | `def setup(self)` |
+| `snapshot` | method | [`tools/boot_wl.py:107`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L107) | `def snapshot(self, timeout)` |
+| `wait_prompt` | method | [`tools/boot_wl.py:124`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/boot_wl.py#L124) | `def wait_prompt(self)` |
+| `main` | function | [`tools/check_abi_numbers.py:177`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_abi_numbers.py#L177) | `def main()` |
+| `normalize` | function | [`tools/check_abi_numbers.py:142`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_abi_numbers.py#L142) | `def normalize(minios_name)` |
+| `parse_abi` | function | [`tools/check_abi_numbers.py:146`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_abi_numbers.py#L146) | `def parse_abi(path)` |
+| `parse_dispatch` | function | [`tools/check_abi_numbers.py:164`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_abi_numbers.py#L164) | `def parse_dispatch(path)` |
+| `parse_ld_stubs` | function | [`tools/check_abi_numbers.py:157`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_abi_numbers.py#L157) | `def parse_ld_stubs(path)` |
+| `load_parser` | function | [`tools/check_addons.py:22`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_addons.py#L22) | `def load_parser()` |
+| `main` | function | [`tools/check_addons.py:31`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_addons.py#L31) | `def main()` |
+| `compute_cohesion` | function | [`tools/check_cohesion.py:31`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_cohesion.py#L31) | `def compute_cohesion(community_nodes, community_edges)` |
+| `extract_communities` | function | [`tools/check_cohesion.py:42`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_cohesion.py#L42) | `def extract_communities(cpg)` |
+| `load_cpg` | function | [`tools/check_cohesion.py:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_cohesion.py#L23) | `def load_cpg(path)` |
+| `main` | function | [`tools/check_cohesion.py:58`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_cohesion.py#L58) | `def main()` |
+| `count_symbols` | function | [`tools/check_complexity.py:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_complexity.py#L24) | `def count_symbols(filepath)` |
+| `load_approval` | function | [`tools/check_complexity.py:46`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_complexity.py#L46) | `def load_approval(policy_path)` |
+| `main` | function | [`tools/check_complexity.py:61`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_complexity.py#L61) | `def main()` |
+| `Config` | class | [`tools/check_fork_stubs.py:18`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_fork_stubs.py#L18) | `class Config` |
+| `check_stubs` | function | [`tools/check_fork_stubs.py:37`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_fork_stubs.py#L37) | `def check_stubs(text, cfg)` |
+| `handler_body` | function | [`tools/check_fork_stubs.py:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_fork_stubs.py#L27) | `def handler_body(text, name)` |
+| `main` | function | [`tools/check_fork_stubs.py:52`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_fork_stubs.py#L52) | `def main()` |
+| `main` | function | [`tools/check_kb_sync.py:43`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_kb_sync.py#L43) | `def main()` |
+| `regenerate_kb` | function | [`tools/check_kb_sync.py:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_kb_sync.py#L24) | `def regenerate_kb()` |
+| `Config` | class | [`tools/check_mutant_anchors.py:17`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_mutant_anchors.py#L17) | `class Config` |
+| `anchor_matches` | function | [`tools/check_mutant_anchors.py:84`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_mutant_anchors.py#L84) | `def anchor_matches(repo, target, expr)` |
+| `bash_unquote` | function | [`tools/check_mutant_anchors.py:26`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_mutant_anchors.py#L26) | `def bash_unquote(expr)` |
+| `main` | function | [`tools/check_mutant_anchors.py:105`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_mutant_anchors.py#L105) | `def main()` |
+| `parse_mutations` | function | [`tools/check_mutant_anchors.py:58`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_mutant_anchors.py#L58) | `def parse_mutations(text)` |
+| `unescaped_quote` | function | [`tools/check_mutant_anchors.py:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_mutant_anchors.py#L41) | `def unescaped_quote(expr)` |
+| `Config` | class | [`tools/check_provenance.py:22`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_provenance.py#L22) | `class Config` |
+| `check_entry` | function | [`tools/check_provenance.py:49`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_provenance.py#L49) | `def check_entry(path, entry, allowed, cfg)` |
+| `check_manifest` | function | [`tools/check_provenance.py:63`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_provenance.py#L63) | `def check_manifest(manifest, cfg)` |
+| `expand_scan` | function | [`tools/check_provenance.py:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_provenance.py#L41) | `def expand_scan(patterns)` |
+| `load_manifest` | function | [`tools/check_provenance.py:35`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_provenance.py#L35) | `def load_manifest(cfg)` |
+| `main` | function | [`tools/check_provenance.py:86`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_provenance.py#L86) | `def main()` |
+| `Config` | class | [`tools/check_spin_discipline.py:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_spin_discipline.py#L23) | `class Config` |
+| `check_file` | function | [`tools/check_spin_discipline.py:64`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_spin_discipline.py#L64) | `def check_file(path)` |
+| `iter_functions` | function | [`tools/check_spin_discipline.py:38`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_spin_discipline.py#L38) | `def iter_functions(path)` |
+| `main` | function | [`tools/check_spin_discipline.py:99`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_spin_discipline.py#L99) | `def main(argv)` |
+| `bfs_min_hops` | function | [`tools/check_surprising.py:56`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_surprising.py#L56) | `def bfs_min_hops(nodes, edges, source, target_community, max_hops)` |
+| `build_graph` | function | [`tools/check_surprising.py:33`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_surprising.py#L33) | `def build_graph(cpg)` |
+| `find_surprising_connections` | function | [`tools/check_surprising.py:87`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_surprising.py#L87) | `def find_surprising_connections(nodes, edges, min_hops)` |
+| `load_cpg` | function | [`tools/check_surprising.py:25`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_surprising.py#L25) | `def load_cpg(path)` |
+| `main` | function | [`tools/check_surprising.py:118`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_surprising.py#L118) | `def main()` |
+| `Config` | class | [`tools/check_syscall_sanitize.py:18`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L18) | `class Config` |
+| `audit_body` | function | [`tools/check_syscall_sanitize.py:163`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L163) | `def audit_body(name, body)` |
+| `audit_file` | function | [`tools/check_syscall_sanitize.py:218`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L218) | `def audit_file(path)` |
+| `checked_names` | function | [`tools/check_syscall_sanitize.py:113`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L113) | `def checked_names(body)` |
+| `delegated_only` | function | [`tools/check_syscall_sanitize.py:123`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L123) | `def delegated_only(body, alias)` |
+| `main` | function | [`tools/check_syscall_sanitize.py:229`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L229) | `def main()` |
+| `split_functions` | function | [`tools/check_syscall_sanitize.py:70`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L70) | `def split_functions(lines)` |
+| `split_top_args` | function | [`tools/check_syscall_sanitize.py:144`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/check_syscall_sanitize.py#L144) | `def split_top_args(argtext)` |
+| `ClipBridgeConfig` | class | [`tools/clip_bridge.py:30`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/clip_bridge.py#L30) | `class ClipBridgeConfig` |
+| `build_plan` | function | [`tools/clip_bridge.py:59`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/clip_bridge.py#L59) | `def build_plan(text, dst, cfg)` |
+| `main` | function | [`tools/clip_bridge.py:84`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/clip_bridge.py#L84) | `def main(argv)` |
+| `printable_line` | function | [`tools/clip_bridge.py:52`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/clip_bridge.py#L52) | `def printable_line(line, cfg)` |
+| `valid_dst` | function | [`tools/clip_bridge.py:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/clip_bridge.py#L41) | `def valid_dst(name, cfg)` |
+| `DoomPwadConfig` | class | [`tools/doom_pwad.py:52`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L52) | `class DoomPwadConfig` |
+| `PwadError` | class | [`tools/doom_pwad.py:161`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L161) | `class PwadError(Exception)` |
+| `build_lumps` | function | [`tools/doom_pwad.py:516`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L516) | `def build_lumps(rows)` |
+| `build_pwad` | function | [`tools/doom_pwad.py:597`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L597) | `def build_pwad(rows)` |
+| `cell_class` | function | [`tools/doom_pwad.py:279`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L279) | `def cell_class(cell)` |
+| `cell_corners` | function | [`tools/doom_pwad.py:269`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L269) | `def cell_corners(row, col)` |
+| `check_multiple` | function | [`tools/doom_pwad.py:655`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L655) | `def check_multiple(name, fmt)` |
+| `check_pwad` | function | [`tools/doom_pwad.py:639`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L639) | `def check_pwad(data)` |
+| `cmd_build` | function | [`tools/doom_pwad.py:816`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L816) | `def cmd_build(grid_path, out_path)` |
+| `cmd_check` | function | [`tools/doom_pwad.py:826`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L826) | `def cmd_check(path)` |
+| `compile_geometry` | function | [`tools/doom_pwad.py:371`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L371) | `def compile_geometry(rows, exit_pos, wall_side)` |
+| `compile_things` | function | [`tools/doom_pwad.py:485`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L485) | `def compile_things(rows)` |
+| `flood_reachable` | function | [`tools/doom_pwad.py:210`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L210) | `def flood_reachable(rows)` |
+| `grid_extents` | function | [`tools/doom_pwad.py:195`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L195) | `def grid_extents(rows)` |
+| `is_wall` | function | [`tools/doom_pwad.py:203`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L203) | `def is_wall(rows, row, col)` |
+| `label_regions` | function | [`tools/doom_pwad.py:291`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L291) | `def label_regions(rows)` |
+| `main` | function | [`tools/doom_pwad.py:834`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L834) | `def main(argv)` |
+| `pad_tex` | function | [`tools/doom_pwad.py:165`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L165) | `def pad_tex(raw)` |
+| `parse_grid` | function | [`tools/doom_pwad.py:172`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L172) | `def parse_grid(text)` |
+| `payload` | function | [`tools/doom_pwad.py:650`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L650) | `def payload(name)` |
+| `read_pwad` | function | [`tools/doom_pwad.py:616`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L616) | `def read_pwad(data)` |
+| `region_sector` | function | [`tools/doom_pwad.py:326`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L326) | `def region_sector(region, door_tag)` |
+| `seg_angle` | function | [`tools/doom_pwad.py:506`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L506) | `def seg_angle(dx, dy)` |
+| `validate_grid` | function | [`tools/doom_pwad.py:240`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L240) | `def validate_grid(rows)` |
+| `vertex` | function | [`tools/doom_pwad.py:386`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/doom_pwad.py#L386) | `def vertex(x, y)` |
+| `main` | function | [`tools/gdb_repro.py:27`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gdb_repro.py#L27) | `def main()` |
+| `quit_doom` | function | [`tools/gdb_repro.py:70`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gdb_repro.py#L70) | `def quit_doom()` |
+| `rs` | function | [`tools/gdb_repro.py:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gdb_repro.py#L23) | `def rs(m, t)` |
+| `send` | function | [`tools/gdb_repro.py:65`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gdb_repro.py#L65) | `def send(line)` |
+| `AvatarConfig` | class | [`tools/gen_avatar.py:38`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L38) | `class AvatarConfig` |
+| `AvatarPainter` | class | [`tools/gen_avatar.py:61`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L61) | `class AvatarPainter` |
+| `__init__` | method | [`tools/gen_avatar.py:64`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L64) | `def __init__(self, cfg)` |
+| `_box` | method | [`tools/gen_avatar.py:73`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L73) | `def _box(self, cx, cy, rx, ry)` |
+| `_gradient` | method | [`tools/gen_avatar.py:77`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L77) | `def _gradient(self, top, bottom, y0, y1, box_fn)` |
+| `_pt` | method | [`tools/gen_avatar.py:70`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L70) | `def _pt(self, p)` |
+| `background` | method | [`tools/gen_avatar.py:83`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L83) | `def background(self)` |
+| `bangs` | method | [`tools/gen_avatar.py:134`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L134) | `def bangs(self)` |
+| `eye` | method | [`tools/gen_avatar.py:103`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L103) | `def eye(self, cx, cy)` |
+| `eyes` | method | [`tools/gen_avatar.py:123`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L123) | `def eyes(self)` |
+| `face` | method | [`tools/gen_avatar.py:96`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L96) | `def face(self)` |
+| `hair_back` | method | [`tools/gen_avatar.py:86`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L86) | `def hair_back(self)` |
+| `load_portrait` | function | [`tools/gen_avatar.py:169`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L169) | `def load_portrait(path, crop)` |
+| `main` | function | [`tools/gen_avatar.py:225`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L225) | `def main(argv)` |
+| `nose_mouth` | method | [`tools/gen_avatar.py:127`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L127) | `def nose_mouth(self)` |
+| `parse_crop` | function | [`tools/gen_avatar.py:180`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L180) | `def parse_crop(text)` |
+| `render` | method | [`tools/gen_avatar.py:157`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L157) | `def render(self)` |
+| `ribbon` | method | [`tools/gen_avatar.py:149`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L149) | `def ribbon(self)` |
+| `write_header` | function | [`tools/gen_avatar.py:191`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_avatar.py#L191) | `def write_header(image, path)` |
+| `fit_wallpaper` | function | [`tools/gen_desktop_pngs.py:81`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_desktop_pngs.py#L81) | `def fit_wallpaper(im)` |
+| `main` | function | [`tools/gen_desktop_pngs.py:99`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_desktop_pngs.py#L99) | `def main()` |
+| `scaled` | function | [`tools/gen_desktop_pngs.py:75`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_desktop_pngs.py#L75) | `def scaled(im, scale)` |
+| `write_atomic` | function | [`tools/gen_desktop_pngs.py:93`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_desktop_pngs.py#L93) | `def write_atomic(img, path)` |
+| `main` | function | [`tools/gen_icons.py:214`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_icons.py#L214) | `def main()` |
+| `make_chunk` | function | [`tools/gen_icons.py:209`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_icons.py#L209) | `def make_chunk(chunk_type, data)` |
+| `make_png` | function | [`tools/gen_icons.py:179`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_icons.py#L179) | `def make_png(pixels, palette, width, height)` |
+| `main` | function | [`tools/gen_zip_fixtures.py:42`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_zip_fixtures.py#L42) | `def main()` |
+| `write_zip` | function | [`tools/gen_zip_fixtures.py:28`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/gen_zip_fixtures.py#L28) | `def write_zip(path, entries)` |
+| `SurveyConfig` | class | [`tools/kernel_feature_survey.py:18`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L18) | `class SurveyConfig` |
+| `count_params` | function | [`tools/kernel_feature_survey.py:59`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L59) | `def count_params(params)` |
+| `find_asm_constraints` | function | [`tools/kernel_feature_survey.py:49`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L49) | `def find_asm_constraints(path, text)` |
+| `find_fnptr_hits` | function | [`tools/kernel_feature_survey.py:43`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L43) | `def find_fnptr_hits(path, text)` |
+| `iter_sources` | function | [`tools/kernel_feature_survey.py:34`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L34) | `def iter_sources(root)` |
+| `main` | function | [`tools/kernel_feature_survey.py:122`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L122) | `def main(argv)` |
+| `render_text` | function | [`tools/kernel_feature_survey.py:103`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L103) | `def render_text(findings)` |
+| `survey` | function | [`tools/kernel_feature_survey.py:67`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/kernel_feature_survey.py#L67) | `def survey(root)` |
+| `die` | function | [`tools/lisp_scoped.sh:9`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/lisp_scoped.sh#L9) | `` |
+| `lisp_mut` | function | [`tools/lisp_scoped.sh:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/lisp_scoped.sh#L41) | `` |
+| `mut_usage` | function | [`tools/lisp_scoped.sh:63`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/lisp_scoped.sh#L63) | `` |
+| `mutant` | function | [`tools/lisp_scoped.sh:20`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/lisp_scoped.sh#L20) | `` |
+| `say` | function | [`tools/lisp_scoped.sh:8`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/lisp_scoped.sh#L8) | `` |
+| `usage` | function | [`tools/make_usb.sh:40`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/make_usb.sh#L40) | `` |
+| `wizard` | function | [`tools/make_usb.sh:56`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/make_usb.sh#L56) | `` |
+| `FS` | class | [`tools/minifs_dump.py:25`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L25) | `class FS` |
+| `__init__` | method | [`tools/minifs_dump.py:26`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L26) | `def __init__(self, fn)` |
+| `_sb` | method | [`tools/minifs_dump.py:30`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L30) | `def _sb(self)` |
+| `blk` | method | [`tools/minifs_dump.py:29`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L29) | `def blk(self, n)` |
+| `inode` | method | [`tools/minifs_dump.py:38`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L38) | `def inode(self, i)` |
+| `ls` | method | [`tools/minifs_dump.py:87`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L87) | `def ls(self, ino, prefix)` |
+| `main` | function | [`tools/minifs_dump.py:106`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L106) | `def main()` |
+| `mode_str` | function | [`tools/minifs_dump.py:16`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L16) | `def mode_str(m)` |
+| `read` | method | [`tools/minifs_dump.py:48`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L48) | `def read(self, ino)` |
+| `resolve` | method | [`tools/minifs_dump.py:68`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L68) | `def resolve(self, path)` |
+| `u16` | function | [`tools/minifs_dump.py:13`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L13) | `def u16(d, o)` |
+| `u32` | function | [`tools/minifs_dump.py:14`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_dump.py#L14) | `def u32(d, o)` |
+| `FSCK` | class | [`tools/minifs_fsck.py:23`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L23) | `class FSCK` |
+| `__init__` | method | [`tools/minifs_fsck.py:24`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L24) | `def __init__(self, fn)` |
+| `_find_base` | method | [`tools/minifs_fsck.py:31`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L31) | `def _find_base(self)` |
+| `_sb` | method | [`tools/minifs_fsck.py:52`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L52) | `def _sb(self)` |
+| `bitmap_free` | method | [`tools/minifs_fsck.py:137`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L137) | `def bitmap_free(self, start, count)` |
+| `blk` | method | [`tools/minifs_fsck.py:49`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L49) | `def blk(self, n)` |
+| `check_counters` | method | [`tools/minifs_fsck.py:146`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L146) | `def check_counters(self)` |
+| `crc32` | function | [`tools/minifs_fsck.py:15`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L15) | `def crc32(data)` |
+| `err` | method | [`tools/minifs_fsck.py:86`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L86) | `def err(self, msg)` |
+| `inode` | method | [`tools/minifs_fsck.py:58`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L58) | `def inode(self, i)` |
+| `inode_crc_ok` | method | [`tools/minifs_fsck.py:65`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L65) | `def inode_crc_ok(self, i)` |
+| `main` | function | [`tools/minifs_fsck.py:173`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L173) | `def main()` |
+| `mark_block` | method | [`tools/minifs_fsck.py:88`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L88) | `def mark_block(self, n)` |
+| `read` | method | [`tools/minifs_fsck.py:71`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L71) | `def read(self, ino)` |
+| `run` | method | [`tools/minifs_fsck.py:161`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L161) | `def run(self)` |
+| `scan_dir` | method | [`tools/minifs_fsck.py:105`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L105) | `def scan_dir(self, ino)` |
+| `scan_inode` | method | [`tools/minifs_fsck.py:93`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L93) | `def scan_inode(self, i)` |
+| `u16` | function | [`tools/minifs_fsck.py:13`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L13) | `def u16(d, o)` |
+| `u32` | function | [`tools/minifs_fsck.py:14`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_fsck.py#L14) | `def u32(d, o)` |
+| `FS` | class | [`tools/minifs_saves.py:85`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L85) | `class FS` |
+| `Image` | class | [`tools/minifs_saves.py:61`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L61) | `class Image` |
+| `__init__` | method | [`tools/minifs_saves.py:64`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L64) | `def __init__(self, fn, base)` |
+| `__init__` | method | [`tools/minifs_saves.py:86`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L86) | `def __init__(self, img)` |
+| `blk` | method | [`tools/minifs_saves.py:75`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L75) | `def blk(self, n)` |
+| `close` | method | [`tools/minifs_saves.py:72`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L72) | `def close(self)` |
+| `cmd_backup` | function | [`tools/minifs_saves.py:271`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L271) | `def cmd_backup(img_path, stage)` |
+| `find_partition_base` | function | [`tools/minifs_saves.py:233`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L233) | `def find_partition_base(fn)` |
+| `inode` | method | [`tools/minifs_saves.py:95`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L95) | `def inode(self, i)` |
+| `is_dir` | method | [`tools/minifs_saves.py:110`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L110) | `def is_dir(self, st)` |
+| `listdir` | method | [`tools/minifs_saves.py:146`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L146) | `def listdir(self, ino)` |
+| `main` | function | [`tools/minifs_saves.py:343`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L343) | `def main(argv)` |
+| `read_file` | method | [`tools/minifs_saves.py:113`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L113) | `def read_file(self, ino)` |
+| `read_file_dir` | method | [`tools/minifs_saves.py:165`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L165) | `def read_file_dir(self, ino)` |
+| `read_file_raw` | method | [`tools/minifs_saves.py:173`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L173) | `def read_file_raw(self, st)` |
+| `resolve` | method | [`tools/minifs_saves.py:197`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L197) | `def resolve(self, path)` |
+| `strict_name` | function | [`tools/minifs_saves.py:224`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L224) | `def strict_name(nm)` |
+| `u16` | function | [`tools/minifs_saves.py:53`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L53) | `def u16(d, o)` |
+| `u32` | function | [`tools/minifs_saves.py:57`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L57) | `def u32(d, o)` |
+| `valid_name` | function | [`tools/minifs_saves.py:216`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L216) | `def valid_name(nm)` |
+| `walk` | function | [`tools/minifs_saves.py:293`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minifs_saves.py#L293) | `def walk(dir_ino, rel)` |
+| `Client` | class | [`tools/minios_cli.py:38`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_cli.py#L38) | `class Client` |
+| `__init__` | method | [`tools/minios_cli.py:39`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_cli.py#L39) | `def __init__(self)` |
+| `close` | method | [`tools/minios_cli.py:87`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_cli.py#L87) | `def close(self)` |
+| `main` | function | [`tools/minios_cli.py:100`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_cli.py#L100) | `def main()` |
+| `request` | method | [`tools/minios_cli.py:56`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_cli.py#L56) | `def request(self, method, params)` |
+| `tool` | method | [`tools/minios_cli.py:77`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_cli.py#L77) | `def tool(self, name, params)` |
+| `QMP` | class | [`tools/minios_gui.py:66`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L66) | `class QMP` |
+| `__init__` | method | [`tools/minios_gui.py:67`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L67) | `def __init__(self, path)` |
+| `_recv` | method | [`tools/minios_gui.py:83`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L83) | `def _recv(self)` |
+| `cmd` | method | [`tools/minios_gui.py:79`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L79) | `def cmd(self, obj)` |
+| `key` | method | [`tools/minios_gui.py:108`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L108) | `def key(self, qcode, up)` |
+| `main` | function | [`tools/minios_gui.py:118`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L118) | `def main()` |
+| `mouse` | method | [`tools/minios_gui.py:98`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L98) | `def mouse(self, dx, dy, click)` |
+| `read_serial` | function | [`tools/minios_gui.py:50`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L50) | `def read_serial(master, timeout)` |
+| `screendump` | method | [`tools/minios_gui.py:114`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_gui.py#L114) | `def screendump(self, path)` |
+| `FrameDiff` | class | [`tools/minios_hyper.py:339`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L339) | `class FrameDiff` |
+| `GdbChannel` | class | [`tools/minios_hyper.py:152`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L152) | `class GdbChannel` |
+| `Guest` | class | [`tools/minios_hyper.py:211`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L211) | `class Guest` |
+| `HyperChecks` | class | [`tools/minios_hyper.py:409`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L409) | `class HyperChecks` |
+| `HyperConfig` | class | [`tools/minios_hyper.py:50`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L50) | `class HyperConfig` |
+| `QmpChannel` | class | [`tools/minios_hyper.py:96`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L96) | `class QmpChannel` |
+| `RspCodec` | class | [`tools/minios_hyper.py:73`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L73) | `class RspCodec` |
+| `__init__` | method | [`tools/minios_hyper.py:99`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L99) | `def __init__(self, path)` |
+| `__init__` | method | [`tools/minios_hyper.py:155`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L155) | `def __init__(self, port)` |
+| `__init__` | method | [`tools/minios_hyper.py:214`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L214) | `def __init__(self, with_gdb)` |
+| `__init__` | method | [`tools/minios_hyper.py:412`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L412) | `def __init__(self, guest)` |
+| `_cmd` | method | [`tools/minios_hyper.py:168`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L168) | `def _cmd(self, payload)` |
+| `_drain` | method | [`tools/minios_hyper.py:162`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L162) | `def _drain(self)` |
+| `_last_frames` | method | [`tools/minios_hyper.py:476`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L476) | `def _last_frames(self)` |
+| `_reader` | method | [`tools/minios_hyper.py:260`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L260) | `def _reader(self)` |
+| `_roundtrip` | method | [`tools/minios_hyper.py:109`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L109) | `def _roundtrip(self, obj)` |
+| `_ser` | method | [`tools/minios_hyper.py:248`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L248) | `def _ser(self)` |
+| `check` | function | [`tools/minios_hyper.py:495`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L495) | `def check(ok, msg)` |
+| `close` | method | [`tools/minios_hyper.py:145`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L145) | `def close(self)` |
+| `close` | method | [`tools/minios_hyper.py:204`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L204) | `def close(self)` |
+| `cont` | method | [`tools/minios_hyper.py:201`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L201) | `def cont(self)` |
+| `count_cursors` | method | [`tools/minios_hyper.py:394`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L394) | `def count_cursors(shot_path)` |
+| `cursor_positions` | method | [`tools/minios_hyper.py:356`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L356) | `def cursor_positions(shot_path)` |
+| `decode` | method | [`tools/minios_hyper.py:85`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L85) | `def decode(frame)` |
+| `dump` | method | [`tools/minios_hyper.py:308`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L308) | `def dump(self, name)` |
+| `encode` | method | [`tools/minios_hyper.py:77`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L77) | `def encode(payload)` |
+| `gdb_chan` | method | [`tools/minios_hyper.py:303`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L303) | `def gdb_chan(self)` |
+| `gfx_frames` | method | [`tools/minios_hyper.py:439`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L439) | `def gfx_frames(self)` |
+| `halt` | method | [`tools/minios_hyper.py:195`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L195) | `def halt(self)` |
+| `key` | method | [`tools/minios_hyper.py:132`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L132) | `def key(self, qcode)` |
+| `main` | function | [`tools/minios_hyper.py:591`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L591) | `def main(argv)` |
+| `mean_diff` | method | [`tools/minios_hyper.py:343`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L343) | `def mean_diff(a_path, b_path)` |
+| `moved_cursors` | method | [`tools/minios_hyper.py:399`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L399) | `def moved_cursors(before_path, after_path)` |
+| `pixel_oob` | method | [`tools/minios_hyper.py:452`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L452) | `def pixel_oob(self)` |
+| `qmp_chan` | method | [`tools/minios_hyper.py:298`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L298) | `def qmp_chan(self)` |
+| `raw` | method | [`tools/minios_hyper.py:117`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L117) | `def raw(self, obj)` |
+| `read_mem` | method | [`tools/minios_hyper.py:185`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L185) | `def read_mem(self, addr, length)` |
+| `regs` | method | [`tools/minios_hyper.py:181`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L181) | `def regs(self)` |
+| `rel` | method | [`tools/minios_hyper.py:126`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L126) | `def rel(self, dx, dy)` |
+| `repl` | function | [`tools/minios_hyper.py:561`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L561) | `def repl(guest)` |
+| `run_boot` | function | [`tools/minios_hyper.py:523`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L523) | `def run_boot(checks, extra_shell, interactive)` |
+| `run_selftest` | function | [`tools/minios_hyper.py:491`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L491) | `def run_selftest()` |
+| `screendump` | method | [`tools/minios_hyper.py:121`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L121) | `def screendump(self, path)` |
+| `send` | method | [`tools/minios_hyper.py:288`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L288) | `def send(self, line, settle)` |
+| `snapshot` | method | [`tools/minios_hyper.py:276`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L276) | `def snapshot(self)` |
+| `status` | method | [`tools/minios_hyper.py:141`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L141) | `def status(self)` |
+| `stop` | method | [`tools/minios_hyper.py:314`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L314) | `def stop(self)` |
+| `sys_trace` | method | [`tools/minios_hyper.py:465`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L465) | `def sys_trace(self)` |
+| `vga_cursor` | method | [`tools/minios_hyper.py:427`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L427) | `def vga_cursor(self)` |
+| `vga_idle` | method | [`tools/minios_hyper.py:415`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L415) | `def vga_idle(self)` |
+| `wait_for` | method | [`tools/minios_hyper.py:280`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/minios_hyper.py#L280) | `def wait_for(self, marker, timeout)` |
+| `build_zip` | function | [`tools/mkcpyzip.py:22`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkcpyzip.py#L22) | `def build_zip(lib_dir, out_zip, skip)` |
+| `main` | function | [`tools/mkcpyzip.py:41`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkcpyzip.py#L41) | `def main()` |
+| `MiniFS` | class | [`tools/mkfs.minifs.py:56`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L56) | `class MiniFS` |
+| `__init__` | method | [`tools/mkfs.minifs.py:57`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L57) | `def __init__(self, total_blocks)` |
+| `add_dir_entry` | method | [`tools/mkfs.minifs.py:154`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L154) | `def add_dir_entry(self, dir_ino, name, child_ino, ftype)` |
+| `alloc_block` | method | [`tools/mkfs.minifs.py:94`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L94) | `def alloc_block(self)` |
+| `alloc_inode` | method | [`tools/mkfs.minifs.py:88`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L88) | `def alloc_inode(self)` |
+| `claim_name` | method | [`tools/mkfs.minifs.py:192`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L192) | `def claim_name(self, parent_ino, name, is_dir)` |
+| `count_free` | function | [`tools/mkfs.minifs.py:50`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L50) | `def count_free(bitmap, count)` |
+| `crc16` | function | [`tools/mkfs.minifs.py:34`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L34) | `def crc16(data)` |
+| `crc32` | function | [`tools/mkfs.minifs.py:42`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L42) | `def crc32(data)` |
+| `create_inode` | method | [`tools/mkfs.minifs.py:113`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L113) | `def create_inode(self, mode, links)` |
+| `create_root` | method | [`tools/mkfs.minifs.py:100`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L100) | `def create_root(self)` |
+| `div_round_up` | function | [`tools/mkfs.minifs.py:31`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L31) | `def div_round_up(n, d)` |
+| `file_mode` | function | [`tools/mkfs.minifs.py:280`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L280) | `def file_mode(data)` |
+| `inode_set_block` | method | [`tools/mkfs.minifs.py:124`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L124) | `def inode_set_block(self, ino, logblk, phys)` |
+| `inode_set_size` | method | [`tools/mkfs.minifs.py:120`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L120) | `def inode_set_size(self, ino, size)` |
+| `main` | function | [`tools/mkfs.minifs.py:289`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L289) | `def main()` |
+| `mark_blocks_used` | method | [`tools/mkfs.minifs.py:84`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L84) | `def mark_blocks_used(self, start, count)` |
+| `mark_inodes_used` | method | [`tools/mkfs.minifs.py:80`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L80) | `def mark_inodes_used(self, start, count)` |
+| `pack_tree` | function | [`tools/mkfs.minifs.py:319`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L319) | `def pack_tree(parent_ino, path, rel)` |
+| `roundup4` | function | [`tools/mkfs.minifs.py:28`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L28) | `def roundup4(v)` |
+| `seal_inode` | method | [`tools/mkfs.minifs.py:108`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L108) | `def seal_inode(self, ino)` |
+| `serialize` | method | [`tools/mkfs.minifs.py:236`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L236) | `def serialize(self)` |
+| `write_dir` | method | [`tools/mkfs.minifs.py:224`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/tools/mkfs.minifs.py#L224) | `def write_dir(self, parent_ino, name)` |
 
+Next: [SYMBOLS_p29.md](Agent-SYMBOLS_p29)

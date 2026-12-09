@@ -31,7 +31,7 @@
   - `SYS_FB_INFO` (macro, line 46) `#define SYS_FB_INFO`
   - `SYS_PCSPK_VOL` (macro, line 47) `#define SYS_PCSPK_VOL`
   - `SYS_SPAWN` (macro, line 48) `#define SYS_SPAWN`
-- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/abb0d975dd5891645e8254c2b0162e3cbcc3231a/progs/minios_abi.h)
+- Depends on: [`progs/minios_abi.h`](https://github.com/grisuno/miniOS/blob/130ce29a8d8f818571c66a52e7aba46fc965b721/progs/minios_abi.h)
 
 ## progs/micropython/variants/minios/mpconfigvariant.h
 - Layer: utility
